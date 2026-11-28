@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "43b771a03f9b2e20",
+ "contentHash": "daad5d2abae913de",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:06:41.968Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection",
+   "summary": "Researchers introduce a common scoring system using token readouts to evaluate model diffing methods for backdoor detection during fine-tuning. They incorporate the J-lens and J++-lens into weight and activation-based methods, finding that J++ improves weight-based approaches across settings. The DeltaW J++ method proved strongest by ranking a backdoor token among its first ten tokens in 11 of 12 settings. Experiments also show that output and activation-based methods can fail under specific fine-tuning penalties, while weight-based methods fail against hidden unit permutation or specific layer training, meaning no single method resists both attacks.",
+   "impact": "Security teams and developers working with fine-tuned models could use these findings to understand the vulnerabilities and limitations of current backdoor detection methods. Since certain attacks can bypass either weight-based or activation-based techniques, developers may need to combine multiple defense strategies to secure fine-tuned models effectively.",
+   "keyPoints": [
+    "Introduced a common scoring system based on token readouts to evaluate weight, activation, and output-based model diffing methods.",
+    "Incorporated the J-lens and J++-lens, showing that J++ improves weight-based methods in all tested settings.",
+    "Identified DeltaW J++ as the strongest single method, ranking the backdoor token in the top ten in 11 out of 12 settings.",
+    "Demonstrated that output and activation-based methods can break under clean input penalties, while weight-based methods fail against hidden unit permutation or restricted layer training."
+   ]
+  },
+  "km": {
+   "title": "ការអានភាពខុសគ្នានៃការលៃតម្រូវម៉ូដែលតាមរយៈកែវយឺត៖ ការប្រៀបធៀបម៉ូដែលសម្រាប់រកមើលទ្វារក្រោយ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំប្រព័ន្ធពិន្ទុរួមមួយដោយផ្អែកលើការអានតូខេន ដើម្បីវាយតម្លៃវិធីសាស្ត្រប្រៀបធៀបម៉ូដែលសម្រាប់ការរកឃើញទ្វារក្រោយក្នុងដំណើរការលៃតម្រូវ។ ពួកគេបានបញ្ចូល J-lens និង J++-lens ទៅក្នុងវិធីសាស្ត្រផ្អែកលើទម្ងន់ និងការធ្វើឱ្យសកម្ម។ លទ្ធផលបង្ហាញថាវិធីសាស្ត្រ DeltaW J++ គឺជាវិធីសាស្ត្រខ្លាំងជាងគេបំផុតក្នុងការដាក់ចំណាត់ថ្នាក់តូខេនទ្វារក្រោយ។ ទោះជាយ៉ាងណាក៏គ្មានវិធីសាស្ត្រណាដែលទប់ទល់នឹងការវាយប្រហារទាំងពីរប្រភេទបានទាំងស្រុងនោះទេ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ការរកឃើញទាំងនេះដើម្បីយល់ពីដែនកំណត់នៃវិធីសាស្ត្ររកឃើញទ្វារក្រោយបច្ចុប្បន្ន។ ការរួមបញ្ចូលគ្នានូវវិធីសាស្ត្រការពារច្រើនអាចជាការចាំបាច់ព្រោះគ្មានវិធីសាស្ត្រណាមួយទប់ទល់នឹងការវាយប្រហារទាំងអស់នោះទេ។",
+   "keyPoints": [
+    "បានណែនាំប្រព័ន្ធពិន្ទុរួមផ្អែកលើការអានតូខេនសម្រាប់ការរកឃើញទ្វារក្រោយ។",
+    "បានបញ្ចូល J-lens និង J++-lens ដើម្បីបង្កើនប្រសិទ្ធភាពវិធីសាស្ត្រផ្អែកលើទម្ងន់។",
+    "កំណត់ស្គាល់ DeltaW J++ ថាជាវិធីសាស្ត្រតែមួយដ៏ខ្លាំងបំផុតក្នុងចំណោមការកំណត់ជាច្រើន។",
+    "បង្ហាញថាវិធីសាស្ត្រនីមួយៗមានចំណុចខ្សោយខុសៗគ្នាចំពោះការវាយប្រហារផ្សេងៗគ្នា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过透镜阅读微调差异：用于后门检测的模型差异分析",
+   "summary": "研究人员引入了一种基于词元读出的通用评分系统，用于评估微调过程中用于后门检测的模型差异方法。他们在基于权重和激活的方法中纳入了 J-lens 及其改进版 J++-lens。实验表明，J++-lens 在所有设置中都改进了基于权重的方法，其中 DeltaW J++ 是最强的单一方法。此外，研究还发现输出和激活方法在特定惩罚下会失效，而基于权重的方法则无法抵御隐藏单元排列或特定层训练，没有任何单一方法能够抵御这两种攻击。",
+   "impact": "安全团队和开发人员可以利用这些发现来了解当前后门检测方法的局限性和漏洞。由于没有单一方法能够抵抗所有攻击，开发人员可能需要结合多种检测策略来确保微调模型的安全性。",
+   "keyPoints": [
+    "引入了基于词元读出的通用评分系统来评估模型差异方法。",
+    "在权重和激活方法中纳入了 J-lens 和 J++-lens。",
+    "DeltaW J++ 被证明是最强的单一方法，在多数设置中将后门词元排在前十名。",
+    "展示了不同防御方法各自的漏洞，没有单一方法能抵御所有攻击。"
+   ]
+  },
+  "ko": {
+   "title": "렌즈를 통해 파인튜닝 차이 읽기: 백도어 탐지를 위한 모델 디ฟ핑",
+   "summary": "연구원들은 파인튜닝 과정에서 백도어 탐지를 위한 모델 디프핑 방법을 평가하기 위해 토큰 리드아웃을 기반으로 하는 공통 채점 시스템을 도입했습니다. 그들은 J-lens와 J++-lens를 가중치 및 활성화 기반 방법에 통합했습니다. 실험 결과 DeltaW J++가 가장 강력한 단일 방법으로 나타났으나, 출력 및 활성화 기반 방법과 가중치 기반 방법 모두 특정 공격에 취약하여 두 공격을 모두 견디는 단일 방법은 없는 것으로 나타났습니다.",
+   "impact": "보안 팀과 개발자는 이러한 연구 결과를 활용하여 현재 백도어 탐지 방법의 한계와 취약점을 파악할 수 있습니다. 단일 방법으로는 모든 공격을 방어할 수 없으므로 개발자는 효과적인 모델 보안을 위해 여러 방어 전략을 결합해야 할 수 있습니다.",
+   "keyPoints": [
+    "토큰 리드아웃을 기반으로 하는 공통 채점 시스템 도입.",
+    "J-lens와 J++-lens를 통합하여 가중치 기반 방법 개선.",
+    "DeltaW J++가 테스트 설정 대부분에서 가장 강력한 단일 방법임을 입증.",
+    "출력 및 활성화 기반 방법과 가중치 기반 방법 모두 각각의 우회 공격에 취약함을 보임."
+   ]
+  }
+ }
+}

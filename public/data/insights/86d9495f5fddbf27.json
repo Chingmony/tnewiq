@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "86d9495f5fddbf27",
+ "contentHash": "b04fdd980d8e0a1e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:06:20.157Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense",
+   "summary": "Researchers propose stateful deception as a cost-exchange primitive for AI-era cyber defense to alter the economics of intrusion. By maintaining adversary-specific persistent state and using a constrained language model as a renderer rather than a state store, defenders can improve the Deception Exchange Rate. An instantiation pairing Cowrie with a local LLM demonstrated that deterministic-layer and prompt optimizations reduced per-session defender costs by around 63% across five open-weight models.",
+   "impact": "Security teams and developers working on AI-driven defenses could use these stateful deception techniques to optimize resource consumption and shift the economic burden back onto attackers. This approach may help defenders manage compute costs while maintaining coherent, isolated interactions for each recognized adversary.",
+   "keyPoints": [
+    "Large language models reduce attacker costs while tempting defenders into unbounded compute.",
+    "Cyber deception is evaluated using the Deception Exchange Rate (DER) to compare adversary effort to defender spending.",
+    "The system uses adversary-specific persistent state while the LLM acts only as a renderer.",
+    "Optimizations cut per-session defender cost by about 63% compared to a naive all-LLM decoy."
+   ]
+  },
+  "km": {
+   "title": "ធ្វើឱ្យភាគីប្រឆាំងចំណាយកាន់តែច្រើន៖ ការបោកប្រាស់ដែលមានស្ថានភាពជាមេត្តាណូដប្តូរតម្លៃសម្រាប់ការការពារស៊ីប៊ែរក្នុងសម័យកាល AI",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឱ្យប្រើប្រាស់ការបោកប្រាស់ដែលមានស្ថានភាពជាមេត្តាណូដប្តូរតម្លៃសម្រាប់ការការពារស៊ីប៊ែរក្នុងសម័យកាល AI ដើម្បីផ្លាស់ប្តូរស្ថានភាពសេដ្ឋកិច្ចនៃការជ្រៀតចូល។ តាមរយៈការរក្សាទុកស្ថានភាពជាក់លាក់របស់អ្នកប្រឆាំង និងការប្រើប្រាស់គំរូភាសាដែលបានកំណត់កម្រិតជាកម្មវិធីបង្ហាញជំនួសឱ្យការផ្ទុកទិន្នន័យ អាចជួយកែលម្អអត្រាប្តូរតម្លៃនៃការបោកប្រាស់។ ការពិសោធន៍ជាមួយ Cowrie និង LLM ក្នុងស្រុកបានបង្ហាញថា ការបង្កើនប្រសិទ្ធភាពកាត់បន្ថយការចំណាយរបស់អ្នកការពារក្នុងមួយវគ្គប្រហែល 63%។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើការការពារដែលជំរុញដោយ AI អាចប្រើប្រាស់បច្ចេកទេសទាំងនេះដើម្បីបង្កើនប្រសិទ្ធភាពការប្រើប្រាស់ធនធាន។ វិធីសាស្ត្រនេះអាចជួយអ្នកការពារក្នុងការគ្រប់គ្រងការចំណាយលើកុំព្យូទ័រខណៈពេលដែលរក្សាបាននូវអន្តរកម្មដាច់ដោយឡែកសម្រាប់អ្នកប្រឆាំងនីមួយៗ។",
+   "keyPoints": [
+    "គំរូភាសាខ្នាតធំកាត់បន្ថយការចំណាយរបស់អ្នកវាយប្រហារខណៈពេលដែលទាក់ទាញអ្នកការពារឱ្យចំណាយលើការគណនា.",
+    "ការបោកប្រាស់ស៊ីប៊ែរត្រូវបានវាយតម្លៃដោយប្រើអត្រាប្តូរតម្លៃនៃការបោកប្រាស់ដើម្បីប្រៀបធៀបការខិតខំប្រឹងប្រែងរបស់អ្នកប្រឆាំង.",
+    "ប្រព័ន្ធប្រើប្រាស់ស្ថានភាពជាក់លាក់របស់អ្នកប្រឆាំងខណៈពេលដែល LLM ដើរតួជាកម្មវិធីបង្ហាញ.",
+    "ការបង្កើនប្រសិទ្ធភាពបានកាត់បន្ថយការចំណាយរបស់អ្នកការពារប្រហែល 63% បើធៀបនឹងការប្រើប្រាស់ LLM ទាំងអស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "让攻击者付出更多代价：状态化欺骗作为人工智能时代网络防御的成本交换基元",
+   "summary": "研究人员提出了将状态化欺骗作为人工智能时代网络防御的成本交换基元，以改变入侵经济学。通过维护针对特定攻击者的持久状态，并使用受约束的语言模型作为渲染器而非状态存储库，防御者可以改善欺骗交换率。将 Cowrie 与本地大语言模型配对的实例化表明，确定性层和提示词优化使每个会话的防御者成本降低了约 63%。",
+   "impact": "致力于人工智能驱动防御的安全团队和开发人员可以利用这些状态化欺骗技术来优化资源消耗，并将经济负担重新转移给攻击者。这种方法可能有助于防御者在保持连贯且隔离的交互的同时管理计算成本。",
+   "keyPoints": [
+    "大型语言模型降低了攻击者的成本，同时诱使防御者消耗无限的计算资源。",
+    "网络欺骗通过欺骗交换率（DER）进行评估，该比率将攻击者耗费的努力与防御者消耗的资源联系起来。",
+    "系统使用攻击者特定的持久状态，而大语言模型仅作为受约束的渲染器。",
+    "确定性层和提示词优化使每个会话的防御者成本降低了约 63%。"
+   ]
+  },
+  "ko": {
+   "title": "적의 비용 부담 증가: AI 시대 사이버 방어를 위한 비용 교환 기본 요소로서의 상태 기반 기만",
+   "summary": "연구원들은 AI 시대 사이버 방어의 침입 경제학을 바꾸기 위해 상태 기반 기만을 비용 교환 기본 요소로 제안했습니다. 공격자별 지속 상태를 유지하고 언어 모델을 상태 저장소가 아닌 제한된 렌더러로 사용하여 기만 교환율을 향상시킬 수 있습니다. Cowrie를 로컬 LLM과 결합한 구현에서 결정론적 레이어와 프롬프트 최적화를 통해 세션당 방어자 비용이 약 63% 감소했습니다.",
+   "impact": "AI 기반 방어를 연구하는 보안 팀과 개발자는 이러한 상태 기반 기만 기술을 사용하여 자원 소비를 최적화하고 경제적 부담을 공격자에게 다시 지울 수 있습니다. 이 접근 방식은 방어자가 연산 비용을 관리하면서 각 공격자에 대해 일관되고 격리된 상호 작용을 유지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "대규모 언어 모델은 공격자의 비용을 줄이고 방어자가 무제한 연산에 빠지도록 유도합니다.",
+    "사이버 기만은 적의 노력과 방어자의 자원 소모를 연결하는 기만 교환율(DER)을 사용하여 평가됩니다.",
+    "시스템은 공격자별 지속 상태를 사용하며 LLM은 렌더러 역할만 합니다.",
+    "최적화를 통해 단순한 전체 LLM 유인책 대비 세션당 방어자 비용이 약 63% 절감되었습니다."
+   ]
+  }
+ }
+}

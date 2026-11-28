@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9c73725bcaa9df65",
+ "contentHash": "883731882311e6ed",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:04:35.753Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "summary": "Researchers investigated whether parameter revisit in looped Mixture-of-Experts architectures provides benefits beyond other design choices. Using matched non-revisit controls, the study found that parameter revisit itself offers almost nothing, with gains actually stemming from network shape, residual scale, the optimizer, and added compute. Consequently, the team proposed LoopTitan-Base as a stronger MoE baseline and open-sourced 17 pretrained models along with their experiment records.",
+   "impact": "This research could help developers and researchers better optimize Mixture-of-Experts models by isolating the true drivers of performance gains, such as network shape and optimizers like Muon, rather than relying on parameter revisit. Technology users may benefit from more efficiently designed models and stronger open-source baselines like LoopTitan-Base.",
+   "keyPoints": [
+    "Parameter revisit in looped MoE architectures buys almost nothing when tested against matched non-revisit controls.",
+    "Most performance gains come from network shape and residual scale, which acts as a lower learning rate under AdamW.",
+    "Under the Muon optimizer, a standard deeper MoE can achieve similar gains without parameter revisit.",
+    "The researchers introduced LoopTitan-Base as a stronger MoE baseline and open-sourced 17 pretrained models."
+   ]
+  },
+  "km": {
+   "title": "LoopTitan៖ តើប៉ារ៉ាម៉ែត្រពិនិត្យឡើងវិញផ្ដល់អត្ថប្រយោជន៍អ្វីខ្លះដល់ Mixture-of-Experts?",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាថាតើការពិនិត្យឡើងវិញនូវប៉ារ៉ាម៉ែត្រក្នុងស្ថាបត្យកម្ម Mixture-of-Experts បង្កើនផលចំណេញលើសពីជម្រើសនៃការរចនាផ្សេងទៀតដែរឬទេ។ តាមរយៈការគ្រប់គ្រងការមិនពិនិត្យឡើងវិញ ការសិក្សាបានរកឃើញថាការពិនិត្យឡើងវិញខ្លួនឯងគឺស្ទើរតែគ្មានប្រយោជន៍អ្វីឡើយ ដោយផលចំណេញពិតប្រាកដគឺមកពីទម្រង់បណ្តាញ មាត្រដ្ឋានសំណល់ អុបទិមាយ័រ និងការគណនាបន្ថែម។ ជាលទ្ធផល ក្រុមការងារបានស្នើ LoopTitan-Base ជាគោលស្តង់ដារ MoE ដែលខ្លាំងជាងមុន និងបានបើកកូដម៉ូដែលដែលបានបណ្តុះបណ្តាលរួចចំនួន ១៧។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវក្នុងការបង្កើនប្រសិទ្ធភាពម៉ូដែល Mixture-of-Experts ដោយផ្តោតលើកត្តាពិតប្រាកដនៃដំណើរការល្អ ដូចជាទម្រង់បណ្តាញ និងអុបទិមាយ័រ Muon ជាជាងពឹងផ្អែកលើការពិនិត្យប៉ារ៉ាម៉ែត្រឡើងវិញ។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានប្រយោជន៍ពីម៉ូដែលដែលមានការរចនាមានប្រសិទ្ធភាពជាងមុន។",
+   "keyPoints": [
+    "ការពិនិត្យប៉ារ៉ាម៉ែត្រឡើងវិញនៅក្នុងស្ថាបត្យកម្ម MoE ស្ទើរតែមិនផ្តល់ប្រយោជន៍អ្វីឡើយនៅពេលប្រៀបធៀបជាមួយការគ្រប់គ្រងដែលគ្មានការពិនិត្យឡើងវិញ។",
+    "ផលចំណេញភាគច្រើនកើតចេញពីទម្រង់បណ្តាញ និងមាត្រដ្ឋានសំណល់ ដែលដើរតួជាអត្រារៀនទាបក្រោម AdamW។",
+    "ក្រោមអុបទិមាយ័រ Muon ម៉ូដែល MoE ស្តង់ដារដែលមានជម្រៅជ្រៅជាងអាចទទួលបានផលចំណេញស្រដៀងគ្នាដោយមិនបាច់ពិនិត្យប៉ារ៉ាម៉ែត្រឡើងវិញ។",
+    "អ្នកស្រាវជ្រាវបានណែនាំ LoopTitan-Base ជាគោលស្តង់ដារ MoE និងបានបើកកូដម៉ូដែលចំនួន ១៧។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LoopTitan：参数重访对 Mixture-of-Experts 有何实际作用？",
+   "summary": "研究人员探讨了循环 Mixture-of-Experts 架构中的参数重访是否能带来超出其他设计选择的好处。通过使用匹配的非重访对照组，研究发现参数重访本身几乎没有带来任何收益，性能提升实际上来自于网络形状、残差缩放、优化器以及增加的计算量。因此，研究团队提出了更强的 MoE 基线 LoopTitan-Base，并开源了 17 个预训练模型及其实验记录。",
+   "impact": "这项研究可以帮助开发人员和安全团队更准确地优化 Mixture-of-Experts 模型，明确性能提升的真正驱动因素（如网络形状和 Muon 优化器），而不是依赖参数重访。技术用户可能会受益于设计更高效的模型和更强的开源基线。",
+   "keyPoints": [
+    "在与匹配的非重访对照组进行对比时，循环 MoE 架构中的参数重访本身几乎没有实际作用。",
+    "大多数性能收益来自网络形状和残差缩放，后者在 AdamW 下充当较低的学习率。",
+    "在 Muon 优化器下，一个更深的标准 MoE 无需参数重访即可获得相似的收益。",
+    "研究人员推出了 LoopTitan-Base 作为更强的 MoE 基线，并开源了 17 个预训练模型。"
+   ]
+  },
+  "ko": {
+   "title": "LoopTitan: 파라미터 재방문이 Mixture-of-Experts에 주는 의미는 무엇인가?",
+   "summary": "연구진은 루프형 Mixture-of-Experts 아키텍처에서 파라미터 재방문이 다른 설계 선택 사항 외에 실질적인 이점을 제공하는지 조사했습니다. 일치하는 비재방문 대조군을 사용한 결과, 파라미터 재방문 자체는 거의 아무런 이득도 주지 않으며 실제 성능 향상은 네트워크 형태, 잔차 스케일, 옵티마이저, 추가된 연산량에서 비롯된다는 사실을 발견했습니다. 이에 따라 연구팀은 더 강력한 MoE 베이스라인으로 LoopTitan-Base를 제안하고, 17개의 사전 학습된 모델과 실험 기록을 오픈소스화했습니다.",
+   "impact": "이번 연구는 개발자와 연구진이 파라미터 재방문에 의존하기보다 네트워크 형태나 Muon 같은 옵티마이저 등 성능 향상의 진정한 동인을 파악하여 Mixture-of-Experts 모델을 더 효과적으로 최적화하는 데 도움을 줄 수 있습니다. 기술 사용자들은 더욱 효율적으로 설계된 모델과 LoopTitan-Base 같은 강력한 오픈소스 베이스라인의 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "루프형 MoE 아키텍처의 파라미터 재방문은 일치하는 비재방문 대조군과 비교했을 때 자체적인 이득이 거의 없습니다.",
+    "대부분의 성능 향상은 네트워크 형태와 잔차 스케일에서 오며, 잔차 스케일은 AdamW 하에서 더 낮은 학습률 역할을 합니다.",
+    "Muon 옵티마이저를 사용하면 파라미터 재방문 없이도 더 깊은 표준 MoE가 유사한 이득을 얻을 수 있습니다.",
+    "연구진은 더 강력한 MoE 베이스라인인 LoopTitan-Base를 제안하고 17개의 사전 학습된 모델을 오픈소스화했습니다."
+   ]
+  }
+ }
+}

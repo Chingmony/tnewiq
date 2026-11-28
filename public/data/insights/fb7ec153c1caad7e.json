@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "fb7ec153c1caad7e",
+ "contentHash": "e356eecb3d17ac8c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:05:58.968Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+   "summary": "Group-based reinforcement learning on long-horizon agent tasks often results in all-fail groups where every trajectory receives zero reward. To address this, researchers introduced SPLICE, a method that constructs local training targets from failed current-policy trajectories online. SPLICE uses a proposal model to select a splice point and generate bounded options, evaluates them using current-policy continuations, and fits the policy on positive targets.",
+   "impact": "This method could help development and security teams working on long-horizon agent tasks by improving performance over standard baselines like GRPO while reducing costly proposal-model computation. It may offer a more efficient alternative to full-trajectory guidance.",
+   "keyPoints": [
+    "Group-based RL often yields all-fail groups with zero reward on long-horizon tasks.",
+    "SPLICE constructs local training targets from failed current-policy trajectories online.",
+    "The method outperforms GRPO and full-trajectory guidance across SWE-bench Verified and BrowseComp-Plus."
+   ]
+  },
+  "km": {
+   "title": "ពេលដែលរាល់ការដាក់ពង្រាយបរាជ័យ៖ ការបញ្ចូលជម្រើសដែលគ្រប់គ្រងដោយអ្នកសិក្សាទៅក្នុង RL ភ្នាក់ងាររយៈពេលវែង",
+   "summary": "ការរៀនពង្រឹងផ្អែកលើក្រុមនៅលើភារកិច្ចភ្នាក់ងាររយៈពេលវែងជារឿយៗនាំឱ្យមានក្រុមដែលបរាជ័យទាំងអស់ដែលទទួលបានរង្វាន់សូន្យ។ ដើម្បីដោះស្រាយបញ្ហានេះ អ្នកស្រាវជ្រាវបានណែនាំ SPLICE ដែលបង្កើតគោលដៅបណ្តុះបណ្តាលក្នុងស្រុកពីគន្លងគោលនយោបាយបច្ចុប្បន្នដែលបរាជ័យតាមអ៊ីនធឺណិត។ SPLICE ប្រើប្រាស់គំរូសំណើដើម្បីជ្រើសរើសចំណុចប្រសព្វ និងបង្កើតជម្រើសដែលមានកំណត់ ដោយវាយតម្លៃពួកវា និងកែសម្រួលគោលនយោបាយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយដល់ក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខដែលធ្វើការលើភ្នាក់ងាររយៈពេលវែងដោយបង្កើនប្រសិទ្ធភាព និងកាត់បន្ថយការគណនាគំរូសំណើដែលមានតម្លៃថ្លៃ។",
+   "keyPoints": [
+    "ការរៀនពង្រឹងផ្អែកលើក្រុមជារឿយៗបង្កើតក្រុមដែលបរាជ័យទាំងអស់នៅលើភារកិច្ចរយៈពេលវែង។",
+    "SPLICE បង្កើតគោលដៅបណ្តុះបណ្តាលក្នុងស្រុកពីគន្លងដែលបរាជ័យ។",
+    "វាដំណើរការល្អជាងវិធីសាស្ត្រ GRPO លើ SWE-bench Verified និង BrowseComp-Plus។"
+   ]
+  },
+  "zh-CN": {
+   "title": "当每次部署都失败：将学习者条件选项拼接进长视野智能体强化学习",
+   "summary": "在长视野智能体任务中，基于群组且带有可验证奖励的强化学习常常产生全失败群组，即所有采样轨迹获得的奖励都为零。为了解决这个问题，研究人员引入了 SPLICE，它能够在线从失败的当前策略轨迹中构建本地训练目标。SPLICE 使用提议模型选择拼接点并生成有界选项，利用当前策略的延续进行估计，并将策略拟合到这些选项上。",
+   "impact": "该方法可能会改善开发和安全团队在长视野智能体任务上的工作，在超越 GRPO 等基准的同时降低高昂的提议模型计算成本。它或许能提供一种比全轨迹引导更有效的替代方案。",
+   "keyPoints": [
+    "基于群组的强化学习在长视野任务中经常产生零奖励的全失败群组。",
+    "SPLICE 在线从失败的当前策略轨迹构建本地训练目标。",
+    "该方法在 SWE-bench Verified 和 BrowseComp-Plus 的所有测试设置中均优于 GRPO 和全轨迹引导基线。"
+   ]
+  },
+  "ko": {
+   "title": "모든 롤아웃이 실패할 때: 학습자 조건부 옵션을 장기 에이전트 강화학습에 접합하기",
+   "summary": "검증 가능한 보상이 있는 장기 에이전트 작업의 그룹 기반 강화학습은 종종 모든 샘플링된 궤적이 0의 보상을 받는 전원 실패 그룹을 초래합니다. 이를 해결하기 위해 연구진은 실패한 현재 정책 궤적에서 온라인으로 로컬 학습 목표를 구성하는 SPLICE를 도입했습니다. SPLICE는 제안 모델을 사용하여 접합점을 선택하고 제한된 옵션을 생성하며, 현재 정책 연속을 사용하여 이를 평가하고 긍정적인 목표에 대해 정책을 맞춥니다.",
+   "impact": "이 방법은 개발 및 보안 팀이 비용이 많이 드는 제안 모델 연산을 줄이면서 표준 기준선보다 성능을 향상시키는 데 도움이 될 수 있습니다. 전체 궤적 지침에 대한 보다 효율적인 대안을 제공할 수 있습니다.",
+   "keyPoints": [
+    "그룹 기반 강화학습은 장기 작업에서 0의 보상을 받는 전원 실패 그룹을 자주 발생시킵니다.",
+    "SPLICE는 실패한 현재 정책 궤적에서 로컬 학습 목표를 온라인으로 구성합니다.",
+    "이 방법은 SWE-bench Verified 및 BrowseComp-Plus에서 GRPO 및 전체 궤적 지침 기준선을 능가합니다."
+   ]
+  }
+ }
+}

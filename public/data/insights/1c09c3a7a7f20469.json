@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1c09c3a7a7f20469",
+ "contentHash": "7ee09ad87356af70",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:07:22.322Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs",
+   "summary": "Researchers propose INSPIRE, a two-stage forecasting framework designed to handle emerging entities in temporal knowledge graphs. The framework addresses challenges such as long-range dispersion and local redundancy in sparse early interactions. INSPIRE combines a shared-pattern predictor with a lightweight individual-evidence adapter.",
+   "impact": "This framework could improve reasoning performance for emerging entities in temporal knowledge graphs, offering better evaluation metrics and accuracy for developers and researchers working with event datasets like ICEWS and GDELT.",
+   "keyPoints": [
+    "INSPIRE is a two-stage forecasting framework for temporal knowledge graphs.",
+    "Stage I uses an availability-aware shared-pattern predictor across the full candidate catalog.",
+    "Stage II optimizes a lightweight individual-evidence adapter using semantic priors and event statistics.",
+    "The official code for INSPIRE is publicly available on GitHub."
+   ]
+  },
+  "km": {
+   "title": "From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើង INSPIRE ដែលជាក្របខ័ណ្ឌព្យាករណ៍ពីរដំណាក់កាលដើម្បីจัดการជាមួយអង្គភាពថ្មីៗនៅក្នុង temporal knowledge graphs។ ក្របខ័ណ្ឌនេះដោះស្រាយបញ្ហាប្រឈមដូចជាការបែកខ្ញែករយៈពេលវែង និងភាពស្ទួនក្នុងស្រុកនៅក្នុងអន្តរកម្មដំបូងដ៏កម្រ។ INSPIRE រួមបញ្ចូលគ្នានូវកម្មវិធីព្យាករណ៍គំរូដែលបានចែករំលែកជាមួយ bộ điềuសម្របសម្រួលភស្តុតាងបុគ្គលដែលមានទម្ងន់ស្រាល។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចកែលម្អដំណើរការហេតុផលសម្រាប់អង្គភាពថ្មីៗនៅក្នុង temporal knowledge graphs ដែលផ្តល់នូវរង្វាស់វាយតម្លៃ និងភាពត្រឹមត្រូវកាន់តែប្រសើរសម្រាប់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការជាមួយชุดទិន្នន័យព្រឹត្តិការណ៍ដូចជា ICEWS និង GDELT។",
+   "keyPoints": [
+    "INSPIRE គឺជាក្របខ័ណ្ឌព្យាករណ៍ពីរដំណាក់កាលសម្រាប់ temporal knowledge graphs។",
+    "ដំណាក់កាលទី I ប្រើប្រាស់កម្មវិធីព្យាករណ៍គំរូដែលបានចែករំលែកដែលដឹងពីលទ្ធភាពទទួលបានទូទាំងកាតាឡុកបេក្ខជនពេញលេញ។",
+    "ដំណាក់កាលទី II បង្កើនប្រសិទ្ធភាពឧបករណ៍កែសម្រួលភស្តុតាងបុគ្គលដែលមានទម្ងន់ស្រាលដោយប្រើប្រាស់ប្រយោគ语义 និងស្ថិតព្រឹត្តិការណ៍។",
+    "កូដផ្លូវការសម្រាប់ INSPIRE មានជាសាធារណៈនៅលើ GitHub ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs",
+   "summary": "研究人员提出了 INSPIRE，这是一个两阶段预测框架，旨在处理时序知识图谱中的新兴实体。该框架解决了稀疏早期交互中的长程离散和局部冗余等挑战。INSPIRE 将共享模式预测器与轻量级个体证据适配器结合起来。",
+   "impact": "该框架可能会改善时序知识图谱中新兴实体的推理性能，为使用 ICEWS 和 GDELT 等事件数据集的开发人员和研究人员提供更好的评估指标和准确性。",
+   "keyPoints": [
+    "INSPIRE 是一个用于时序知识图谱的两阶段预测框架。",
+    "第一阶段使用跨完整候选目录的可用性感知共享模式预测器。",
+    "第二阶段通过结合语义先验和事件统计来优化轻量级个体证据适配器。",
+    "INSPIRE 的官方代码已在 GitHub 上公开。"
+   ]
+  },
+  "ko": {
+   "title": "From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs",
+   "summary": "연구자들은 시간적 지식 그래프에서 새롭게 등장하는 엔티티를 처리하기 위해 설계된 2단계 예측 프레임워크인 INSPIRE를 제안했습니다. 이 프레임워크는 희소한 초기 상호 작용에서 발생하는 장거리 분산 및 로컬 중복성과 같은 문제를 해결합니다. INSPIRE는 공유 패턴 예측기와 경량 개별 증거 어댑터를 결합합니다.",
+   "impact": "이 프레임워크는 시간적 지식 그래프의 신흥 엔티티에 대한 추론 성능을 향상시킬 수 있으며, ICEWS 및 GDELT와 같은 이벤트 데이터셋을 다루는 개발자와 연구원에게 더 나은 평가 지표와 정확성을 제공할 수 있습니다.",
+   "keyPoints": [
+    "INSPIRE는 시간적 지식 그래프를 위한 2단계 예측 프레임워크입니다.",
+    "1단계에서는 전체 후보 카탈로그에 걸쳐 가용성 인식 공유 패턴 예측기를 학습합니다.",
+    "2단계에서는 의미론적 사전 지식과 이벤트 통계를 결합하여 경량 개별 증거 어댑터를 최적화합니다.",
+    "INSPIRE의 공식 코드는 GitHub에 공개되어 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ff56c1faff5e02c5",
+ "contentHash": "31a8fbb779d843b4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:05:18.606Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
+   "summary": "Researchers have introduced HOG-WAM, a method that adds future Histograms of Oriented Gradients as structural supervision derived from demonstration images to improve world-action models. The approach uses an auxiliary HOG diffusion transformer module during training that is removed at inference, preserving the original RGB-to-action architecture. Evaluations show that HOG-WAM achieves higher success rates under various observation corruptions compared to FastWAM, while maintaining comparable performance on clean scenes.",
+   "impact": "This method could help developers and robotics teams build more visually robust control policies that withstand sensor noise and visual corruption. The approach may offer better performance on physical tasks without adding overhead during inference.",
+   "keyPoints": [
+    "HOG-WAM incorporates future Histograms of Oriented Gradients as structural supervision for world-action models.",
+    "An auxiliary HOG diffusion transformer module is used exclusively during training and removed for inference.",
+    "Mixed-noise success on RoboTwin-Plus increased from 78.86% to 82.86% relative to FastWAM.",
+    "Average success across four Franka tasks increased from 40% to 59% under clean observations and from 17% to 24% under noisy observations."
+   ]
+  },
+  "km": {
+   "title": "HOG-WAM៖ ការបង្កើនភាពរឹងមាំផ្នែកមើលឃើញតាមរយៈការព្យាករណ៍ជម្រាលនាពេលអនាគត",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ HOG-WAM ដែលជាវិធីសាស្ត្របន្ថែមអ៊ីស្តូក្រាមនៃជម្រាលតម្រង់ទិសនាពេលអនាគត ជាការគ្រប់គ្រងរចនាសម្ព័ន្ធដែលបានមកពីរូបភាពបង្ហាញ ដើម្បីកែលម្អគំរូសកម្មភាពពិភពលោក។ វិធីសាស្ត្រនេះប្រើប្រាស់ម៉ូឌុលបម្លែងការសាយភាយ HOG បន្ថែមក្នុងអំឡុងពេលបណ្តុះបណ្តាល ដែលត្រូវបោះបង់ចោលពេលសន្និដ្ឋាន ដោយរក្សាស្ថាបត្យកម្ម RGB ទៅសកម្មភាពដើម។ ការវាយតម្លៃបង្ហាញថា HOG-WAM សម្រេចបាននូវអត្រាជោគជ័យខ្ពស់ជាងក្រោមការខូចខាតការសង្កេតផ្សេងៗ បើធៀបនឹង FastWAM ខណៈពេលដែលរក្សាបាននូវដំណើរការស្រដៀងគ្នានៅលើឈុតស្អាត។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមមនុស្សយន្តបង្កើតគោលនយោបាយគ្រប់គ្រងដែលធន់នឹងរូបភាពជាងមុន ដែលអាចទប់ទល់នឹងសំឡេងរំខានរបស់ឧបករណ៍ចាប់សញ្ញា និងការខូចខាតរូបភាព។ វិធីសាស្ត្រនេះអាចផ្តល់នូវដំណើរការប្រសើរជាងមុនលើភារកិច្ចរូបវន្តដោយមិនមានការបន្ថែមបន្ទុកក្នុងពេលសន្និដ្ឋាន។",
+   "keyPoints": [
+    "HOG-WAM រួមបញ្ចូលអ៊ីស្តូក្រាមនៃជម្រាលតម្រង់ទិសនាពេលអនាគតជាការគ្រប់គ្រងរចនាសម្ព័ន្ធសម្រាប់គំរូសកម្មភាពពិភពលោក។",
+    "ម៉ូឌុលបម្លែងការសាយភាយ HOG បន្ថែមត្រូវបានប្រើប្រាស់ផ្តាច់មុខក្នុងអំឡុងពេលបណ្តុះបណ្តាល និងយកចេញសម្រាប់ការសន្និដ្ឋាន។",
+    "ភាពជោគជ័យនៃសំឡេងរំខានចម្រុះនៅលើ RoboTwin-Plus បានកើនឡើងពី 78.86% ដល់ 82.86% បើធៀបនឹង FastWAM។",
+    "ភាពជោគជ័យជាមធ្យមលើភារកិច្ច Franka បួនបានកើនឡើងពី 40% ដល់ 59% ក្រោមការសង្កេតស្អាត និងពី 17% ដល់ 24% ក្រោមការសង្កេតដែលមានសំឡេងរំខាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "HOG-WAM: 通过未来梯度预测提升视觉鲁棒性",
+   "summary": "研究人员推出了 HOG-WAM，这是一种通过添加来自演示图像的未来方向梯度直方图作为结构监督来改进世界动作模型的方法。该方法在训练期间使用辅助的 HOG 扩散 Transformer 模块，并在推理时将其移除，从而保留了原始的 RGB 到动作架构。评估表明，与 FastWAM 相比，HOG-WAM 在各种观测损坏下都能取得更高的成功率，同时在干净场景上保持了相当的性能。",
+   "impact": "该方法可以帮助开发者和机器人团队构建能够抵御传感器噪声和视觉损坏的更具视觉鲁棒性的控制策略。这种方法可能会在物理任务上提供更好的性能，且不会在推理时增加额外开销。",
+   "keyPoints": [
+    "HOG-WAM 将未来的方向梯度直方图纳入世界动作模型的结构监督中。",
+    "辅助的 HOG 扩散 Transformer 模块仅在训练期间使用，并在推理时被移除。",
+    "相比 FastWAM，RoboTwin-Plus 上的混合噪声成功率从 78.86% 提高到 82.86%。",
+    "在四个 Franka 任务中，平均成功率在干净观测下从 40% 提高到 59%，在噪声观测下从 17% 提高到 24%。"
+   ]
+  },
+  "ko": {
+   "title": "HOG-WAM: 미래 기울기 예측을 통한 시각적 견고성 향상",
+   "summary": "연구원들은 월드 액션 모델을 개선하기 위해 시연 이미지에서 파생된 미래의 방향 기울기 히스토그램을 구조적 감독으로 추가하는 방법인 HOG-WAM을 도입했습니다. 이 접근 방식은 학습 중에 보조 HOG 디퓨전 트랜스포머 모듈을 사용하고 추론 시에는 이를 제거하여 기존의 RGB-to-action 아키텍처를 유지합니다. 평 결과에 따르면 HOG-WAM은 깔끔한 장면에서 비교 가능한 성능을 유지하면서도 다양한 관측 손상 상황에서 FastWAM에 비해 더 높은 성공률을 달성합니다.",
+   "impact": "이 방법은 개발자와 로보틱스 팀이 센서 노이즈와 시각적 손상을 견딜 수 있는 시각적으로 더욱 견고한 제어 정책을 구축하는 데 도움을 줄 수 있습니다. 이 접근 방식은 추론 시 오버헤드를 추가하지 않고도 물리적 작업에서 더 나은 성능을 제공할 수 있습니다.",
+   "keyPoints": [
+    "HOG-WAM은 월드 액션 모델을 위한 구조적 감독으로 미래의 방향 기울기 히스토그램을 통합합니다.",
+    "보조 HOG 디퓨전 트랜스포머 모듈은 학습 중에만 독점적으로 사용되며 추론 시에는 제거됩니다.",
+    "RoboTwin-Plus에서의 혼합 노이즈 성공률은 FastWAM 대비 78.86%에서 82.86%로 증가했습니다.",
+    "4개의 Franka 작업에서 평균 성공률은 깨끗한 관측 하에서 40%에서 59%로, 노이즈가 있는 관측 하에서 17%에서 24%로 증가했습니다."
+   ]
+  }
+ }
+}

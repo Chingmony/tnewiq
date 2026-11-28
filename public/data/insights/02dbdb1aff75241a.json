@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "02dbdb1aff75241a",
+ "contentHash": "80e1e275eec1cace",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:03:53.038Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+   "summary": "A recent study investigates how training objectives and architectures shape epistemic uncertainty in world models, comparing the joint-embedding predictive architecture (JEPA) represented by LeWorldModel and the recurrent state-space model (RSSM) represented by DreamerV3. Through controlled state perturbation experiments in ten simulated visual-control environments, researchers analyzed how both models handle EU estimation using last-layer Laplace and ensembles. The findings show that RSSM attenuates state perturbations through its recurrent updates and reconstruction objective, whereas JEPA passes changes through all stages to the uncertainty estimate.",
+   "impact": "These findings could matter for developers and researchers building decision-making systems, as differences in uncertainty estimation affect downstream tasks like unfamiliar-state detection and uncertainty-penalised planning. Engineers may need to consider how architectural choices and training objectives impact a model's ability to reliably signal where its experience ends.",
+   "keyPoints": [
+    "The study compares LeWorldModel (JEPA) and DreamerV3 (RSSM) across ten simulated visual-control environments.",
+    "RSSM attenuates state perturbations using recurrent updates and a pixel-weighted reconstruction objective.",
+    "JEPA lacks these attenuation mechanisms and passes changes through all stages to the uncertainty estimate.",
+    "These architectural differences translate to performance gaps in five uncertainty-related downstream tasks."
+   ]
+  },
+  "km": {
+   "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+   "summary": "ការសិក្សាថ្មីមួយបានពិនិត្យមើលពីរបៀបដែលគោលដៅនៃការបណ្តុះបណ្តាល និងស្ថាបត្យកម្មបង្កើតភាពមិនប្រាកដប្រជាផ្នែក epistemic នៅក្នុងម៉ូដែលពិភពលោក ដោយប្រៀបធៀបរវាង JEPA និង RSSM ។ អ្នកស្រាវជ្រាវបានធ្វើការប្រៀបធៀបដែលគ្រប់គ្រងលើបរិស្ថានគ្រប់គ្រងរូបភាពក្លែងធ្វើចំនួនដប់ ដើម្បីមើលពីរបៀបដែលម៉ូដែលទាំងពីរនេះจัดการភាពមិនប្រាកដប្រជា ។ លទ្ធផលបានបង្ហាញថា RSSM កាត់បន្ថយការរំខានរដ្ឋតាមរយៈការអាប់ដេតដដែលៗ និងគោលដៅនៃការបង្កើតឡើងវិញ ខណៈដែល JEPA បញ្ជូនការផ្លាស់ប្តូរទៅកាន់ការប៉ាន់ប្រមាណភាពមិនប្រាកដប្រជាផ្ទាល់ ។",
+   "impact": "ការរកឃើញទាំងនេះអាចមានសារៈសំខាន់សម្រាប់អ្នកអភិវឌ្ឍន៍ដែលបង្កើតប្រព័ន្ធសម្រេចចិត្ត ដោយសារភាពខុសគ្នាក្នុងការប៉ាន់ប្រមាណភាពមិនប្រាកដប្រជាប៉ះពាល់ដល់ភារកិច្ចផ្សេងៗដូចជាការរកឃើញស្ថានភាពមិនស្គាល់ និងការរៀបចំផែនការ ។ វិស្វករអាចត្រូវពិចារណាពីរបៀបដែលជម្រើសស្ថាបត្យកម្មប៉ះពាល់ដល់សមត្ថភាពរបស់ម៉ូដែល ។",
+   "keyPoints": [
+    "ការសិក្សានេះប្រៀបធៀប LeWorldModel (JEPA) និង DreamerV3 (RSSM) ។",
+    "RSSM កាត់បន្ថយការរំខានរដ្ឋតាមរយៈការអាប់ដេតដដែលៗ និងគោលដៅបង្កើតឡើងវិញ ។",
+    "JEPA គ្មានយន្តការទាំងនេះទេ និងបញ្ជូនការផ្លាស់ប្តូរទៅកាន់ភាពមិនប្រាកដប្រជា ។",
+    "ភាពខុសគ្នានេះនាំឱ្យមានគម្លាតនៅក្នុងភារកិច្ចប្រព័ន្ធបន្តបន្ទាប់ចំនួនប្រាំ ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+   "summary": "一项最新研究探讨了训练目标和架构如何影响世界模型中的认识论不确定性，对比了基于联合嵌入预测架构的LeWorldModel和循环状态空间模型DreamerV3。通过在十个模拟视觉控制环境中进行受控状态扰动实验，研究人员分析了这两种模型如何使用后验不确定性估计。研究发现，RSSM通过其循环更新和重建目标来减弱状态扰动，而JEPA则将变化传递到不确定性估计中。",
+   "impact": "这些发现可能对开发决策系统的开发者和研究人员产生影响，因为不确定性估计的差异会直接影响诸如陌生状态检测和不确定性惩罚规划等下游任务。工程师在设计系统时，可能需要权衡架构选择对模型不确定性信号传导的影响。",
+   "keyPoints": [
+    "该研究在十个模拟视觉控制环境中对比了LeWorldModel（JEPA）和DreamerV3（RSSM）。",
+    "RSSM通过循环更新和像素加权重建目标来减弱状态扰动。",
+    "JEPA没有这些机制，能够将状态变化完全传递至不确定性估计中。",
+    "这些架构差异导致了五个不确定性相关下游任务中的性能差距。"
+   ]
+  },
+  "ko": {
+   "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+   "summary": "최근 연구는 훈련 목표와 아키텍처가 월드 모델의 인식론적 불확실성을 어떻게 형성하는지 조사하며, LeWorldModel로 대표되는 JEPA와 DreamerV3로 대표되는 RSSM을 비교했습니다. 10개의 시뮬레이션 시각 제어 환경에서 제어된 상태 섭동 실험을 통해 연구자들은 두 모델이 후처리를 통해 불확실성을 추정하는 방식을 분석했습니다. 연구 결과, RSSM은 순환 업데이트와 재구성 목표를 통해 상태 섭동을 감쇠시키는 반면, JEPA는 모든 단계를 거쳐 변화를 불확실성 추정치로 전달하는 것으로 나타났습니다.",
+   "impact": "이러한 연구 결과는 의사결정 시스템을 개발하는 개발자와 연구원에게 중요할 수 있으며, 불확실성 추정의 차이가 낯선 상태 감지 및 불확실성 페널티 계획과 같은 하위 작업에 영향을 미치기 때문입니다. 엔지니어는 아키텍처 선택이 모델의 신뢰성에 미치는 영향을 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "본 연구는 10개의 시뮬레이션 시각 제어 환경에서 LeWorldModel(JEPA)과 DreamerV3(RSSM)를 비교했습니다.",
+    "RSSM은 순환 업데이트와 픽셀 가중치 재구성 목표를 통해 상태 섭동을 감쇠시킵니다.",
+    "JEPA에는 이러한 감쇠 메커니즘이 없어 변화를 불확실성 추정치까지 그대로 전달합니다.",
+    "이러한 아키텍처 차이는 다섯 가지 불확실성 관련 하위 작업에서 격차로 이어집니다."
+   ]
+  }
+ }
+}

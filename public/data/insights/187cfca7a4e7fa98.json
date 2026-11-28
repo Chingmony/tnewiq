@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "187cfca7a4e7fa98",
+ "contentHash": "715fe6204fa773d8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:06:31.195Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation",
+   "summary": "Researchers introduce SEPO, a training-free framework for System Prompt Ensemble Optimization designed to address mode collapse in preference-aligned LLMs. The method combines prompt evolution with greedy max-min selection to find behaviorally distinct system prompts under quality constraints, then uniformly samples one prompt per response during inference. Evaluations across four creative generation tasks and three open-weight models show SEPO ranking first in the majority of settings on the harmonic mean of quality, diversity, and novelty.",
+   "impact": "This framework could help developers and users improve LLM creativity at inference time without requiring model retraining. Security teams and technology users may find it useful for generating diverse and novel outputs while maintaining quality constraints.",
+   "keyPoints": [
+    "Preference-aligned LLMs can suffer from mode collapse by concentrating output distributions around narrow high-reward responses.",
+    "SEPO formalizes creative generation as a multi-objective distributional optimization problem using prompt evolution and greedy max-min selection.",
+    "SEPO ranked first in 8 of 12 settings across four creative generation tasks and three open-weight models.",
+    "On average, the method raised LLM-judged diversity and novelty while experiencing a slight decrease in quality."
+   ]
+  },
+  "km": {
+   "title": "ម៉ូដែលមួយ ទម្រង់ជាច្រើន៖ ការវិវត្តន៍នៃសំណុំប្រអប់បញ្ចូលប្រព័ន្ធសម្រាប់ការបង្កើតប្រកបដោយភាពច្នៃប្រឌិត",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ SEPO ដែលជាក្របខ័ណ្ឌគ្មានការបណ្តុះបណ្តាលសម្រាប់ការបង្កើនប្រសិទ្ធភាពសំណុំប្រអប់បញ្ចូលប្រព័ន្ធ ដើម្បីដោះស្រាយបញ្ហាកម្រិតនៃការបង្កើតរបស់ LLM ។ វិធីសាស្ត្រនេះរួមបញ្ចូលគ្នាវឌ្ឍនភាពប្រអប់បញ្ចូលជាមួយការជ្រើសរើសអតិបរមាអប្បបរមាដើម្បីស្វែងរកប្រអប់បញ្ចូលប្រព័ន្ធដែលមានលក្ខណៈខុសគ្នា ហើយយកគំរូតាមការឆ្លើយតបនីមួយៗក្នុងអំឡុងពេលសន្និដ្ឋាន ។ ការវាយតម្លៃលើកិច្ចការបង្កើតការច្នៃប្រឌិតចំនួនបួនបង្ហាញថា SEPO ទទួលបានចំណាត់ថ្នាក់លេខមួយក្នុងស្ថានភាពភាគច្រើន ។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់កែលម្អភាពច្នៃប្រឌិតរបស់ LLM នៅពេលសន្និដ្ឋានដោយមិនចាំបាច់បណ្តុះបណ្តាលម៉ូដែលឡើងវិញ ។",
+   "keyPoints": [
+    "LLM ដែលត្រូវបានតម្រឹមតម្រូវអាចជួបប្រទះការធ្លាក់ចុះទម្រង់នៃការបញ្ចេញមតិ ។",
+    "SEPO បង្កើតការបង្កើតប្រកបដោយភាពច្នៃប្រឌិតជាបញ្ហាក្នុងការបង្កើនប្រសិទ្ធភាពពហុគោលបំណង ។",
+    "SEPO ជាប់ចំណាត់ថ្នាក់លេខមួយក្នុង 8 ក្នុងចំណោម 12 ការកំណត់ ។",
+    "វិធីសាស្ត្រនេះបានដំឡើងកម្រិតចម្រុះ និងភាពថ្មីថ្មោងដែលបានវិនិច្ឆ័យដោយ LLM ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "同一个模型，多种模式：用于创造性生成的演化系统提示词集成",
+   "summary": "研究人员推出了 SEPO，这是一个用于系统提示词集成优化的免训练框架，旨在解决偏好对齐大语言模型中的模式崩塌问题。该方法将提示词演进与贪婪最大最小选择相结合，在质量约束下识别行为不同的系统提示词，然后在推理时为每个响应统一采样一个提示词。在四个创造性生成任务和三个开源权重模型中，SEPO 在质量、多样性和新颖性的调和平均数方面在多数设置中排名第一。",
+   "impact": "该框架可能帮助开发者和用户在推理时提高大语言模型的创造力，而无需进行模型再训练。技术用户可能会发现它有助于在保持质量约束的同时生成多样化且新颖的输出。",
+   "keyPoints": [
+    "偏好对齐的大语言模型可能会表现出模式崩塌，将其输出分布集中在少数高奖励响应周围。",
+    "SEPO 将创造性生成形式化为多目标分布优化问题，结合了提示词演进与贪婪最大最小选择。",
+    "在四个创造性生成任务和三个开源模型中，SEPO 在 12 种设置中的 8 种排名第一。",
+    "平均而言，该方法提高了由大语言模型评估的多样性和新颖性，同时质量略有下降。"
+   ]
+  },
+  "ko": {
+   "title": "하나의 모델, 다양한 모드: 창의적 생성을 위한 진화하는 시스템 프롬프트 앙상블",
+   "summary": "연구원들은 선호도가 정렬된 LLM의 모드 붕괴 문제를 해결하기 위해 설계된 시스템 프롬프트 앙상블 최적화를 위한 훈련이 필요 없는 프레임워크인 SEPO를 소개합니다. 이 방법은 프롬프트 진화와 탐욕적 최소최대 선택을 결합하여 품질 제약 조건 하에서 행동 양식이 다른 시스템 프롬프트를 식별한 다음, 추론 시 응답당 하나의 프롬프트를 균등하게 샘플링합니다. 네 가지 창의적 생성 작업과 세 가지 오픈 웨이트 모델에 걸쳐 평가한 결과, SEPO는 품질, 다양성, 참신함의 조화 평균에서 대다수의 설정에서 1위를 차지했습니다.",
+   "impact": "이 프레임워크는 개발자와 사용자가 모델을 다시 재훈련할 필요 없이 추론 시 LLM의 창의성을 향상시키는 데 도움이 될 수 있습니다. 기술 사용자는 품질 제약을 유지하면서 다양하고 참신한 출력을 생성하는 데 유용하다는 것을 알 수 있습니다.",
+   "keyPoints": [
+    "선호도가 정렬된 LLM은 좁은 범위의 고보상 응답 주변에 출력 분포를 집중시키는 모드 붕괴를 보일 수 있습니다.",
+    "SEPO는 프롬프트 진화와 탐욕적 최소최대 선택을 사용하여 창의적 생성을 다목적 분포 최적화 문제로 형식화합니다.",
+    "SEPO는 네 가지 창의적 생성 작업과 세 가지 오픈 웨이트 모델의 12개 설정 중 8개에서 1위를 차지했습니다.",
+    "평균적으로 이 방법은 LLM이 판단한 다양성과 참신함을 높였으며 품질은 소폭 감소했습니다."
+   ]
+  }
+ }
+}

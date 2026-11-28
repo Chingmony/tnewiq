@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f8cc467becf860a1",
+ "contentHash": "54690d66538961e8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:07:12.165Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Bigger Model or Bigger Table? How Much Backbone a Chorus N-gram Module Replaces",
+   "summary": "Researchers investigated how much of a transformer's backbone can be replaced by the Chorus N-gram module, which adds hashed tables of token bigrams and trigrams. They trained models ranging from 16M to 349M parameters on 1.34 billion tokens of historical Polish text. The findings show that with tables about as large as the backbone, Chorus matches a plain model 1.34 times its size at 16M and 1.16 to 1.20 times from 107M to 349M parameters.",
+   "impact": "This research could help developers and researchers understand the efficiency and trade-offs of integrating N-gram modules into transformer backbones. The findings suggest that while Chorus can match larger plain models, it also trains slower than a plain model of its own size.",
+   "keyPoints": [
+    "Chorus adds hashed tables of token bigrams and trigrams to input and attention.",
+    "Models from 16M to 349M parameters were trained on 1.34 billion tokens of Polish printed before 1918.",
+    "With large tables, each added parameter replaces at most 0.31 backbone parameters.",
+    "Chorus trains slower than a plain model of its size but faster than one achieving the same loss."
+   ]
+  },
+  "km": {
+   "title": "ម៉ូដែលធំ ឬ តារាងធំ? តើម៉ូឌុល Chorus N-gram ជំនួសខ្នងឆ្អឹងប៉ុន្មាន",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលថាតើផ្នែកណាមួយនៃខ្នងឆ្អឹងរបស់ transformer អាចត្រូវបានជំនួសដោយម៉ូឌុល Chorus N-gram ដែលបន្ថែមតារាង hashed នៃ token bigrams និង trigrams ។ ពួកគេបានបណ្តុះបណ្តាលម៉ូដែលដែលមានប៉ារ៉ាម៉ែត្រពី 16M ដល់ 349M លើ 1.34 ពាន់លាន tokens នៃអត្ថបទភាសាប៉ូឡូញបុរាណ ។ លទ្ធផលបង្ហាញថា Chorus អាចផ្គូផ្គងនឹងម៉ូដែលធម្មតាដែលមានទំហំធំជាងវាតាមសមាមាត្រផ្សេងៗគ្នាអាស្រ័យលើទំហំម៉ូដែល ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍យល់ដឹងពីប្រសិទ្ធភាព និងការដោះដូរនៃការបញ្ចូលម៉ូឌុល N-gram ទៅក្នុងខ្នងឆ្អឹង transformer ។ ទោះជាយ៉ាងណា Chorus អាចដំណើរការបណ្តុះបណ្តាលយឺតជាងម៉ូដែលធម្មតាដែលមានទំហំស្មើគ្នា ។",
+   "keyPoints": [
+    "Chorus បន្ថែមតារាង hashed នៃ token bigrams និង trigrams ទៅក្នុងការបញ្ចូលនិងការយកចិត្តទុកដាក់ ។",
+    "ម៉ូដែលពី 16M ដល់ 349M ប៉ារ៉ាម៉ែត្រត្រូវបានបណ្តុះបណ្តាលលើ 1.34 ពាន់លាន tokens ។",
+    "Chorus ត្រូវគ្នាជាមួយម៉ូដែលធម្មតាដែលមានទំហំធំជាងវា 1.34 ដងនៅទំហំ 16M ។",
+    "Chorus បណ្តុះបណ្តាលយឺតជាងម៉ូដែលធម្មតាដែលមានទំហំស្មើគ្នា ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "更大模型还是更大表？Chorus N-gram模块替代了多少骨干网络",
+   "summary": "研究人员探讨了transformer骨干网络中有多少可以被Chorus N-gram模块替代，该模块向输入和注意力机制中添加了token二元组和三元组的哈希表。他们在13.4亿个1918年以前印刷的波兰语token上训练了参数量从16M到349M的模型，并找出了具有相同验证损失的普通模型的大小。研究发现，在配备与骨干网络大小相当的表时，Chorus在16M时能够匹配1.34倍大小的普通模型，在107M到349M时能够匹配1.16到1.20倍大小的普通模型。",
+   "impact": "这项研究可以帮助开发者和技术人员了解在transformer架构中整合N-gram模块的效率与权衡。结果表明，虽然该方法可以匹敌更大的普通模型，但其训练速度比同等大小的普通模型更慢。",
+   "keyPoints": [
+    "Chorus向输入和注意力中添加了token二元组和三元组的哈希表。",
+    "使用1918年以前的13.4亿波兰语token训练了16M至349M参数的模型。",
+    "每增加一个参数，最多可替代0.31个骨干网络参数。",
+    "Chorus的训练速度慢于同等大小的普通模型，但快于达到相同损失的普通模型。"
+   ]
+  },
+  "ko": {
+   "title": "더 큰 모델인가 더 큰 테이블인가? Chorus N-gram 모듈이 대체하는 백본의 규모",
+   "summary": "연구원들은 토큰 바이그램과 트라이그램의 해시 테이블을 입력 및 어텐션에 추가하는 Chorus N-gram 모듈이 트랜스포머 백본의 어느 정도를 대체하는지 조사했습니다. 1918년 이전 인쇄된 13억 4천만 개의 폴란드어 토큰을 사용하여 16M에서 349M 파라미터 규모의 모델을 학습시키고 동일한 검증 손실을 가진 일반 모델의 크기를 비교했습니다. 백본과 비슷한 크기의 테이블을 사용할 때 Chorus는 16M에서 일반 모델 크기의 1.34배, 107M에서 349M 사이에서는 1.16배에서 1.20배 크기의 모델과 성능이 일치하는 것으로 나타났습니다.",
+   "impact": "이번 연구는 개발자와 엔지니어들이 트랜스포머 백본에 N-gram 모듈을 통합할 때의 효율성과 트레이드오프를 이해하는 데 도움이 될 수 있습니다. Chorus는 더 큰 일반 모델과 유사한 성능을 낼 수 있지만, 같은 크기의 일반 모델에 비해 학습 속도가 느리다는 점을 시사합니다.",
+   "keyPoints": [
+    "Chorus는 토큰 바이그램 및 트라이그램의 해시 테이블을 입력과 어텐션에 추가합니다.",
+    "1918년 이전 폴란드어 텍스트 13억 4천만 토큰을 사용하여 16M~349M 파라미터 모델을 학습했습니다.",
+    "추가된 각 파라미터는 최대 0.31개의 백본 파라미터를 대체합니다.",
+    "Chorus는 같은 크기의 일반 모델보다 학습이 느리지만 동일한 손실을 내는 모델보다는 빠릅니다."
+   ]
+  }
+ }
+}

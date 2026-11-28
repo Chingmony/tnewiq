@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "581ec4d9d480a3d2",
+ "contentHash": "fda331d2a38d036a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:05:07.644Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+   "summary": "Researchers tested whether coding agents could perform visual reasoning better than video generation models by writing programs that render answer videos instead of denoising pixels. Tested on VBVR-Pro-Bench, three closed-model agents scored 0.893 to 0.923, outperforming the strongest video model by more than 0.22. The best open-weight model, GLM-5, reached 0.572, scoring higher than all video models except the reinforcement learning-trained one. The findings indicate that program synthesis is a more reliable route to visual reasoning than video generation for tasks computable from a first frame and prompt.",
+   "impact": "This suggests that developers and researchers working on visual tasks could achieve more reliable results through program synthesis rather than relying solely on video generation models. Understanding how agents use depictive and propositional programs may also influence future approaches to artificial reasoning systems.",
+   "keyPoints": [
+    "Coding agents were tested against video models using identical inputs and evaluators on VBVR-Pro-Bench.",
+    "Closed-model agents achieved scores between 0.893 and 0.923, significantly beating video models.",
+    "GLM-5 was the top open-weight model, scoring 0.572.",
+    "Program synthesis proved to be a substantially more reliable path for visual reasoning than video generation."
+   ]
+  },
+  "km": {
+   "title": "แก้ปัญหาวิสัยทัศน์ด้วยโค้ด៖ ភ្នាក់ងារសរសេរកូដគឺជាអ្នកហេតុផលមើលឃើញខ្លាំងជាងម៉ូเดលវิดีโอ",
+   "summary": "អ្នកស្រាវជ្រាវបានធ្វើតេស្តថាតើភ្នាក់ងារសរសេរកូដអាចអនុវត្តការហេតុផលមើលឃើញបានល្អជាងម៉ូដេលបង្កើតវิดีโอដែរឬទេ។ ការសិក្សាបានប្រើប្រាស់ VBVR-Pro-Bench ដើម្បីប្រៀបធៀបភ្នាក់ងារដែលសរសេរកម្មវិធីបង្ហាញវิดีโอចម្លើយជាមួយម៉ូដែលវิดีโอ។ លទ្ធផលបង្ហាញថា ភ្នាក់ងារបិទជិតទទួលបានពិន្ទុចន្លោះពី 0.893 ដល់ 0.923 ដែលខ្ពស់ជាងម៉ូដែលវิดีโอខ្លាំងបំផុត។",
+   "impact": "លទ្ធផលនេះអាចបង្ហាញដល់អ្នកអភិវឌ្ឍន៍ថា ការសំយោគកម្មវិធីគឺជាមធ្យោបាយដែលអាចទុកចិត្តបានជាងសម្រាប់ការហេតុផលមើលឃើញ.",
+   "keyPoints": [
+    "ភ្នាក់ងារសរសេរកូដត្រូវបានធ្វើតេស្តប្រៀបធៀបជាមួយម៉ូដែលវิดีโอ។",
+    "ភ្នាក់ងារបិទជិតទទួលបានពិន្ទុខ្ពស់ជាងម៉ូដែលវิดีโอជាង 0.22។",
+    "GLM-5 គឺជាម៉ូដែលបើកចំហរដែលល្អបំផុតក្នុងចំណោមម៉ូដែលដែលបានសាកល្បង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用代码解决视觉问题：编码智能体比视频模型具备更强的视觉推理能力",
+   "summary": "研究人员测试了编码智能体是否能通过编写程序渲染答案视频来替代去噪像素，从而更好地进行视觉推理。在VBVR-Pro-Bench基准测试中，三个闭源模型智能体的得分在0.893到0.923之间，比最强的视频模型高出0.22以上。表现最好的开源权重模型GLM-5达到了0.572的得分。研究表明，对于可以从首帧和提示词计算出解决方案的任务，程序 synthesis 比视频生成更具可靠性。",
+   "impact": "这表明开发人员和研究人员在处理视觉任务时，通过程序合成可能会获得比纯视频生成模型更可靠的结果，同时也为未来的人工推理系统提供了新的参考。",
+   "keyPoints": [
+    "在相同输入和评估器下对编码智能体与视频模型进行了基准测试。",
+    "闭源智能体的得分显著超越了所有视频模型。",
+    "GLM-5是表现最好的开源模型。",
+    "程序合成被证明是实现视觉推理的更可靠途径。"
+   ]
+  },
+  "ko": {
+   "title": "코드로 비전 해결하기: 코딩 에이전트가 비디오 모델보다 더 강력한 시각적 추론기인 이유",
+   "summary": "연구진은 픽셀을 디노이징하는 대신 답변 비디오를 렌더링하는 프로그램을 작성하는 방식으로 코딩 에이전트가 비디오 생성 모델보다 시각적 추론을 더 잘 수행할 수 있는지 테스트했습니다. VBVR-Pro-Bench에서 세 개의 폐쇄형 모델 에이전트는 0.893에서 0.923 사이의 점수를 기록하여 가장 강력한 비디오 모델을 0.22 이상 앞질렀습니다. 가장 우수한 오픈 웨이트 모델인 GLM-5는 0.572를 기록했습니다.",
+   "impact": "이번 결과는 개발자와 연구자들이 시각적 작업을 수행할 때 비디오 생성 모델에만 의존하는 것보다 프로그램 합성을 통해 더 신뢰할 수 있는 결과를 얻을 수 있음을 시사합니다.",
+   "keyPoints": [
+    "동일한 입력과 평가기를 사용하여 코딩 에이전트와 비디오 모델을 테스트했습니다.",
+    "폐쇄형 모델 에이전트가 비디오 모델보다 높은 점수를 기록했습니다.",
+    "GLM-5는 강화학습을 거친 모델을 제외하고 가장 높은 점수를 얻은 오픈 웨이트 모델입니다.",
+    "프로그램 합성이 비디오 생성보다 시각적 추론에 더 신뢰할 수 있는 경로임을 보여줍니다."
+   ]
+  }
+ }
+}

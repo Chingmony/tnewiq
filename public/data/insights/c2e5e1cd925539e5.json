@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c2e5e1cd925539e5",
+ "contentHash": "b86f9645dfde91a9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:04:57.318Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Transferring Architecture as an Optimization Prior",
+   "summary": "Researchers explore whether a neural network can change its optimization prior by referencing a completely different architecture at initialization. By aligning a target network to the representational geometry of a guide network before training, the target network adopts optimization characteristics without transferring learned features, labels, or gradients. This cross-architecture transfer successfully improves downstream performance in shallow networks by mimicking deeper ones and helps transfer representational granularity from fine-resolution networks to coarser ones.",
+   "impact": "This research could provide developers and researchers with new ways to improve the performance of shallow or coarse-resolution networks by decoupling their architectural destiny from their physical structure at initialization.",
+   "keyPoints": [
+    "Initial geometry determines a model's optimization fate and dictates gradient descent behavior.",
+    "A target network's geometry is aligned to a randomly initialized guide network before downstream training.",
+    "Alignment does not transfer learned features, use labels, or receive gradients.",
+    "The method successfully instills the optimization benefits of depth and finer representational granularity into target networks."
+   ]
+  },
+  "km": {
+   "title": "ការផ្ទេរស្ថាបត្យកម្មជាអាទិភាពនៃការប្រសើរឡើង",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលថាតើបណ្តាញប្រសាទអាចផ្លាស់ប្តូរអាទិភាពនៃការប្រសើរឡើងរបស់វាដោយយោងទៅលើស្ថាបត្យកម្មផ្សេងគ្នាទាំងស្រុងនៅពេលចាប់ផ្តើមដែរឬទេ។ តាមរយៈការតម្រឹមបណ្តាញគោលដៅទៅនឹងធរណីមាត្រតំណាងនៃបណ្តាញណែនាំមុនពេលបណ្តុះបណ្តាល បណ្តាញគោលដៅទទួលបានលក្ខណៈប្រសើរឡើងដោយមិនផ្ទេរលក្ខណៈពិសេសដែលបានរៀន ស្លាក ឬជម្រាល។ ការផ្ទេរឆ្លងស្ថាបត្យកម្មនេះជួយកែលម្អដំណើរការខាងក្រោមនៅក្នុងបណ្តាញរាក់ដោយត្រាប់តាមបណ្តាញជ្រៅ និងជួយផ្ទេរភាពលម្អិតតំណាងពីបណ្តាញដែលមានកម្រិតច្បាស់ខ្ពស់ទៅបណ្តាញដែលមានកម្រិតច្បាស់ទាបជាង។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវវិធីសាស្រ្តថ្មីៗដើម្បីកែលម្អដំណើរការនៃបណ្តាញរាក់ ឬកម្រិតច្បាស់ទាប ដោយផ្តាច់វាសនាស្ថាបត្យកម្មរបស់វាចេញពីរចនាសម្ព័ន្ធរូបវន្តនៅពេលចាប់ផ្តើម។",
+   "keyPoints": [
+    "ធរណីមាត្រដើម ನಿರ್ណ័តជោគវាសនានៃការប្រសើរឡើងរបស់ម៉ូដែលនិងកំណត់ឥរិយាបថនៃការធ្លាក់ចុះជម្រាល។",
+    "ធរណីមាត្រនៃបណ្តាញគោលដៅត្រូវបានតម្រឹមទៅនឹងបណ្តាញណែនាំដែលបានចាប់ផ្តើមដោយចៃដន្យមុនពេលបណ្តុះបណ្តាល។",
+    "ការតម្រឹមមិនផ្ទេរលក្ខណៈពិសេសដែលបានរៀន ប្រើប្រាស់ស្លាក ឬទទួលបានជម្រាលឡើយ។",
+    "វិធីសាស្ត្រនេះជួយបញ្ចូលអត្ថប្រយោជន៍នៃការប្រសើរឡើងនៃជម្រៅនិងភាពលម្អិតតំណាងទៅក្នុងបណ្តាញគោលដៅដោយជោគជ័យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "将架构作为优化先验进行迁移",
+   "summary": "研究人员探讨了神经网络是否可以通过在初始化时引用完全不同的架构来改变其优化先验。通过在下游训练之前将目标网络与随机初始化的引导网络的表征几何形状进行对齐，目标网络无需迁移学习到的特征、标签或梯度即可采用优化特性。这种跨架构的迁移成功提升了浅层网络模仿深层网络时的下游性能，并有助于将细粒度网络的表征粒度迁移到较粗糙的网络中。",
+   "impact": "这项研究可能会为开发人员提供新方法，通过在初始化时将模型的架构命运与其物理结构解耦，来提升浅层或低分辨率网络的性能。",
+   "keyPoints": [
+    "初始几何形状决定了模型的优化命运并支配梯度下降行为。",
+    "在下游训练之前，目标网络的几何形状与随机初始化的引导网络对齐。",
+    "对齐过程不传输学到的特征、不使用标签也不接收梯度。",
+    "该方法成功地将深度和更细表征粒度的优化优势注入到目标网络中。"
+   ]
+  },
+  "ko": {
+   "title": "최적화 사전으로서의 아키텍처 전송",
+   "summary": "연구원들은 신경망이 초기화 시점에 완전히 다른 아키텍처를 참조하여 최적화 사전을 변경할 수 있는지 조사했습니다. 다운스트림 훈련 전에 타겟 네트워크를 무작위로 초기화된 가이드 네트워크의 표현 기하학에 정렬함으로써, 타겟 네트워크는 학습된 특징, 레이블, 기울기를 전송하지 않고도 최적화 특성을 채택합니다. 이러한 아키텍처 간 전송은 얕은 네트워크가 더 깊은 네트워크를 모방하여 다운스트림 성능을 향상시키고, 고해상도 네트워크에서 저해상도 네트워크로 표현 세밀성을 전송하는 데 도움을 줍니다.",
+   "impact": "이 연구는 개발자들에게 초기화 시점에 모델의 아키텍처 운명을 물리적 구조와 분리함으로써 얕거나 해상도가 낮은 네트워크의 성능을 향상시킬 수 있는 새로운 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "초기 기하학은 모델의 최적화 운명을 결정하고 경사 하강법 동작을 지시합니다.",
+    "타겟 네트워크의 기하학은 다운스트림 훈련 전에 무작위로 초기화된 가이드 네트워크에 정렬됩니다.",
+    "정렬은 학습된 특징을 전송하거나 레이블을 사용하거나 기울기를 받지 않습니다.",
+    "이 방법은 깊이의 최적화 이점과 더 나은 표현 세밀성을 타겟 네트워크에 성공적으로 주입합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "530564798a0b40c0",
+ "contentHash": "bb586577668db735",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-28T21:03:42.408Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Repairing the Trustworthiness of Distilled Language Models",
+   "summary": "Researchers propose a targeted repair framework using the proximal Bregman response function (PBRF) to address trustworthiness regressions in distilled language models. The method uses a surrogate proxy dataset to estimate required curvature and applies an odds-ratio objective for preference-based supervision. Experiments demonstrate that this approach improves trustworthy behaviors while preserving downstream performance.",
+   "impact": "This framework could offer developers and researchers a practical alternative to re-distillation or unconstrained preference optimization. It may help fix trustworthiness issues in smaller student models without requiring the original transfer corpus or significantly harming performance.",
+   "keyPoints": [
+    "Distillation can cause trustworthiness regressions in smaller student models despite maintaining downstream performance.",
+    "The proposed PBRF framework removes dependence on the original transfer corpus by using a surrogate proxy dataset.",
+    "An odds-ratio objective enables preference-based supervision while constraining changes to the model.",
+    "Experiments showed up to an 8 percent improvement in trustworthy behavior with less than a 1 percent decrement in perplexity."
+   ]
+  },
+  "km": {
+   "title": "การជួសជុលភាពអាចទុកចិត្តបាននៃម៉ូដែលភាសាដែលបានចម្រាញ់",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើងនូវក្របខណ្ឌជួសជុលគោលដៅមួយដោយប្រើមុខងារឆ្លើយតប proximal Bregman (PBRF) ដើម្បីដោះស្រាយបញ្ហាថយចុះនៃភាពអាចទុកចិត្តបាននៅក្នុងម៉ូដែលភាសាដែលបានចម្រាញ់។ វិធីសាស្ត្រនេះប្រើប្រាស់សំណុំទិន្នន័យប្រូកស៊ីជំនួសដើម្បីប៉ាន់ស្មានខ្សែកោងដែលត្រូវការ និងអនុវត្តគោលបំណងសមាមាត្រឱកាសសម្រាប់ការត្រួតពិនិត្យផ្អែកលើចំណូលចិត្ត។ ការពិសោធន៍បង្ហាញថាវិធីសាស្ត្រនេះជួយកែលម្អឥរិយាបថអាចទុកចិត្តបាន ខណៈពេលដែលរក្សាបាននូវដំណើរការផ្នែកខាងក្រោម។",
+   "impact": "ក្របខណ្ឌនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវជម្រើសជាក់ស្តែងមួយជំនួសឱ្យការចម្រាញ់ឡើងវិញ ឬការបង្កើនប្រសិទ្ធភាពចំណូលចិត្តដែលគ្មានការកំណត់។ វាអាចជួយជួសជុលបញ្ហាភាពអាចទុកចិត្តបាននៅក្នុងម៉ូដែលសិស្សតូចជាងមុន ដោយមិនចាំបាច់មានបណ្តុំទិន្នន័យផ្ទេរដើមឡើយ។",
+   "keyPoints": [
+    "ការចម្រាញ់អាចបណ្តាលឱ្យមានការថយចុះនៃភាពអាចទុកចិត្តបាននៅក្នុងម៉ូដែលសិស្សទោះបីជារក្សាដំណើរការក៏ដោយ។",
+    "ក្របខណ្ឌ PBRF ដែលបានស្នើឡើងជៀសវាងការអាស្រ័យលើបណ្តុំទិន្នន័យផ្ទេរដើមដោយប្រើសំណុំទិន្នន័យប្រូកស៊ី។",
+    "គោលបំណងសមាមាត្រឱកាសអនុញ្ញាតឱ្យមានការត្រួតពិនិត្យផ្អែកលើចំណូលចិត្តខណៈពេលដែលកំណត់ការផ្លាស់ប្តូរម៉ូដែល។",
+    "លទ្ធផលបង្ហាញពីការកែលម្អរហូតដល់ ៨ ភាគរយជាមួយនឹងការថយចុះ perplexity តិចជាង ១ ភាគរយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "修复蒸馏语言模型的可靠性",
+   "summary": "研究人员提出了一种基于近端Bregman响应函数（PBRF）的目标修复框架，以解决蒸馏语言模型中可靠性下降的问题。该方法使用代理数据集来估计所需的曲率，并应用优势比目标进行基于偏好的监督。实验表明，该方法在保持下游性能的同时改善了可靠行为。",
+   "impact": "该框架可能为开发人员提供一种实用的替代方案，以取代重新蒸馏或不受约束的偏好优化。它可能有助于修复小型学生模型的可靠性问题，而无需原始传输语料库。",
+   "keyPoints": [
+    "即使保持下游性能，知识蒸馏也可能引入学生模型可靠性的退化。",
+    "所提出的PBRF框架通过使用代理代理数据集消除了对原始传输语料库的依赖。",
+    "优势比目标允许进行基于偏好的监督，同时限制对蒸馏模型的更改。",
+    "实验结果表明，可靠回归最高可改善8%，而困惑度降幅小于1%。"
+   ]
+  },
+  "ko": {
+   "title": "증류된 언어 모델의 신뢰성 복구",
+   "summary": "연구진은 증류된 언어 모델의 신뢰성 저하 문제를 해결하기 위해 프록시마ل 브레그만 응답 함수(PBRF)를 기반으로 한 표적 복구 프레임워크를 제안합니다. 이 방법은 대리 프록시 데이터셋을 사용하여 필요한 곡률을 추정하고, 선호도 기반 감독을 위해 오즈비 목표를 적용합니다. 실험 결과 이 접근 방식은 다운스트림 성능을 유지하면서 신뢰성 동작을 개선하는 것으로 나타났습니다.",
+   "impact": "이 프레임워크는 개발자들에게 재증류 또는 제약 없는 선호도 최적화에 대한 실용적인 대안을 제공할 수 있습니다. 원래 전송 말뭉치 없이도 더 작은 학생 모델의 신뢰성 문제를 해결하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "지식 증류는 다운스트림 성능이 유지되더라도 더 작은 학생 모델에서 신뢰성 저하를 유발할 수 있습니다.",
+    "제안된 PBRF 프레임워크는 대리 프록시 데이터셋을 사용하여 원래 전송 말뭉치에 대한 의존도를 제거합니다.",
+    "오즈비 목표를 통해 모델 변경을 제약하면서 선호도 기반 감독을 사용할 수 있습니다.",
+    "실험 결과 혼란도(perplexity) 감소가 1퍼센트 미만인 상태에서 신뢰성 회귀가 최대 8퍼센트까지 개선되었습니다."
+   ]
+  }
+ }
+}
