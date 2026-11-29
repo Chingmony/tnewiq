@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6836765298ce95a7",
+ "contentHash": "0eccc3a7fe489ce1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T19:28:29.547Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "OpenKlow Releases ShellBench for Real-Life AI Agent Evaluation, Top Model Achieves Only 62.5% Success Rate",
+   "summary": "Evaluation results show that AI agents still face significant limitations in autonomously handling daily tasks. The OpenKlow Foundation released ShellBench, a benchmark measuring daily task performance based on task types extracted from over 10 million real AI agent usage logs. Even the highest-performing model achieved a task success rate of only 62.5%, and the rate of successfully completing the same task across three attempts was less than half.",
+   "impact": "Security teams and developers may need to consider these performance limitations and reliability inconsistencies when deploying AI agents for autonomous daily tasks. The benchmark could help organizations better evaluate how effectively AI models handle real-world operational scenarios.",
+   "keyPoints": [
+    "The OpenKlow Foundation released ShellBench on November 24 local time.",
+    "ShellBench evaluates AI agent performance using task types extracted from over 10 million real usage logs.",
+    "The highest-performing model achieved a success rate of only 62.5%.",
+    "The rate of successfully executing the same task three times in a row was under 50 percent."
+   ]
+  },
+  "km": {
+   "title": "OpenKlow បញ្ចេញ ShellBench សម្រាប់ការវាយតម្លៃភ្នាក់ងារ AI ក្នុងជីវិតពិត ដែលម៉ូដែលល្អបំផុតទទួលបានអត្រាជោគជ័យត្រឹមតែ 62.5%",
+   "summary": "លទ្ធផលវាយតម្លៃបានបង្ហាញថា ភ្នាក់ងារ AI នៅតែមានកម្រិតកំណត់ច្រើនក្នុងការគ្រប់គ្រងកិច្ចការប្រចាំថ្ងៃដោយស្វ័យប្រវត្តិ។ មូលនិធិ OpenKlow បានបញ្ចេញ ShellBench ដែលជាបា៉ារ៉ូម៉ែត្រវាយតម្លៃវាស់វែងសមត្ថភាពអនុវត្តកិច្ចការប្រចាំថ្ងៃ ដោយផ្អែកលើប្រភេទកិច្ចការដែលបានទាញយកពីកំណត់ហេតុប្រើប្រាស់ភ្នាក់ងារ AI ពិតប្រាកដជាង 10 លាន។ សូម្បីតែម៉ូដែលដែលមានសមត្ថភាពខ្ពស់បំផុតក៏ទទួលបានអត្រាជោគជ័យភារកិច្ចត្រឹមតែ 62.5% ប៉ុណ្ណោះ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចចាំបាច់ត្រូវពិចារណាលើដែនកំណត់ទាំងនេះនៅពេលដាក់ឱ្យប្រើប្រាស់ភ្នាក់ងារ AI សម្រាប់កិច្ចការប្រចាំថ្ងៃ។ បា៉ារ៉ូម៉ែត្រនេះអាចជួយស្ថាប័នក្នុងការវាយតម្លៃម៉ូដែល AI កាន់តែប្រសើរឡើង។",
+   "keyPoints": [
+    "មូលនិធិ OpenKlow បានបញ្ចេញ ShellBench នៅថ្ងៃទី 24 ម៉ោងក្នុងស្រុក។",
+    "ShellBench វាយតម្លៃសមត្ថភាពភ្នាក់ងារ AI ដោយផ្អែកលើកំណត់ហេតុប្រើប្រាស់ជាង 10 លាន។",
+    "ម៉ូដែលដែលមានសមត្ថភាពខ្ពស់បំផុតទទួលបានអត្រាជោគជ័យត្រឹមតែ 62.5% ប៉ុណ្ណោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OpenKlow发布真实生活AI智能体评估工具ShellBench，最佳模型成功率仅为62.5%",
+   "summary": "评估结果表明，AI智能体在自主处理日常任务方面仍然面临显著局限性。OpenKlow基金会于24日发布了基准测试工具ShellBench，该工具基于从1000多万条真实AI智能体使用记录中提取的任务类型来衡量日常任务执行能力。即使是性能最好的模型，其任务成功率也仅为62.5%，而三次执行同一任务均成功的比例甚至不到一半。",
+   "impact": "在部署AI智能体执行日常自主任务时，开发人员和安全团队可能需要考虑这些性能限制和可靠性差异。该基准测试有助于相关组织更好地评估AI模型在真实世界操作场景中的表现。",
+   "keyPoints": [
+    "OpenKlow基金会于当地时间24日发布了ShellBench。",
+    "ShellBench基于超过1000万条真实使用记录中提取的任务类型进行评估。",
+    "性能最高的模型任务成功率仅为62.5%。",
+    "连续三次执行同一任务均成功的比例低于50%。"
+   ]
+  },
+  "ko": {
+   "title": "오픈클로, 실생활 AI 에이전트 평가 '셸벤치' 공개…최고 모델도 성공률 62.5%",
+   "summary": "AI 에이전트가 일상 업무를 자율적으로 처리하는 데 여전히 상당한 한계가 있다는 평가 결과가 나왔다. 오픈클로 재단은 실제 AI 에이전트 사용 기록 1000만건 이상에서 추출한 업무 유형을 바탕으로 일상 업무 수행 능력을 측정하는 벤치마크 셸벤치를 공개했다. 최고 성능 모델조차 과제 성공률이 62.5%에 그쳤으며, 같은 작업을 세 차례 수행해 모두 성공한 비율은 절반에도 못 미쳤다.",
+   "impact": "개발자와 보안 팀은 AI 에이전트를 자율 일상 업무에 배포할 때 이러한 성능 한계와 신뢰성 문제를 고려해야 할 수 있다. 이번 벤치마크는 조직이 실제 운영 시나리오에서 AI 모델의 성능을 더 효과적으로 평가하는 데 도움을 줄 수 있다.",
+   "keyPoints": [
+    "오픈클로 재단은 현지시간 24일 셸벤치를 공개했다.",
+    "셸벤치는 실제 AI 에이전트 사용 기록 1000만건 이상에서 추출한 업무 유형을 바탕으로 한다.",
+    "최고 성능 모델의 과제 성공률은 62.5%에 그쳤다.",
+    "같은 작업을 세 차례 수행해 모두 성공한 비율은 절반에 미치지 못했다."
+   ]
+  }
+ }
+}

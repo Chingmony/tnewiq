@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7b879690781f5731",
+ "contentHash": "9490c05333308d65",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T19:27:17.282Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Transcribe Turbo: more accurate transcripts and natural turn-taking for voice agents, now in public preview",
+   "summary": "Amazon Transcribe Turbo is a new speech-to-text model available in public preview for batch and streaming in US East (Ohio). It delivers a lower Word Error Rate and improved formatting accuracy across multiple languages compared to current production models. The streaming version also introduces semantic turn-taking and runtime ASR hints to improve voice agent interactions.",
+   "impact": "Developers and technology users building voice agents may benefit from improved transcription accuracy, reduced interruption rates, and enhanced context handling without changing core APIs or code. These features could enable more natural conversations and higher menu-routing accuracy for customer service applications.",
+   "keyPoints": [
+    "Turbo streaming is available in English, Portuguese, French, Italian, German and Spanish.",
+    "English streaming Word Error Rate drops by approximately 14% relative, while other languages drop by 11%.",
+    "Semantic turn-taking detects when a caller has finished speaking using content and prosody rather than silence alone.",
+    "Runtime ASR hints allow client applications to send context like menu options and expected entities before each turn."
+   ]
+  },
+  "km": {
+   "title": "Amazon Transcribe Turbo៖ ការចម្លងសំឡេងកាន់តែមានភាពជាក់លាក់ និងការផ្លាស់ប្តូរវេនធម្មជាតិសម្រាប់ភ្នាក់ងារសំឡេង ឥឡូវនេះមានជាសាធារណៈ",
+   "summary": "Amazon Transcribe Turbo គឺជាម៉ូដែលแปลงសំឡេងជាអត្ថបទជំនាន់ក្រោយ ដែលឥឡូវនេះមានជាសាធារណៈសម្រាប់ការស្ទ្រីមនិងបាច់នៅក្នុងតំបន់ US East (Ohio)។ វាផ្តល់នូវកម្រិតកំហុសពាក្យទាបជាង និងការធ្វើទ្រង់ទ្រាយប្រសើរជាងមុនបើធៀបនឹងម៉ូដែលបច្ចុប្បន្ន។ ការស្ទ្រីម Turbo ក៏បានបន្ថែមលក្ខណៈពិសេសថ្មីៗដូចជាការដកវេនដោយ语义 និងព័ត៌មានជំនួយ ASR ផងដែរ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថប្រយោជន៍ពីភាពជាក់លាក់នៃការចម្លងសំឡេងកាន់តែប្រសើរ និងអន្តរកម្មភ្នាក់ងារសំឡេងដែលមានលក្ខណៈធម្មជាតិជាងមុន ដោយមិនចាំបាច់ផ្លាស់ប្តូរកូដ ឬ API នោះឡើយ។",
+   "keyPoints": [
+    "ការស្ទ្រីម Turbo គាំទ្រភាសាអង់គ្លេស ព័រទុយហ្គាល់ បារាំង អ៊ីតាលី អាល្លឺម៉ង់ និងអេស្ប៉ាញ។",
+    "អត្រាកំហុសពាក្យសម្រាប់ការស្ទ្រីមភាសាអង់គ្លេសបានធ្លាក់ចុះប្រហែល ១៤%។",
+    "មុខងារ semantic turn-taking រកឃើញពេលដែលអ្នកនិយាយចប់ដោយផ្អែកលើអត្ថន័យ និងសំឡេងជំនួសឱ្យភាពស្ងៀមស្ងាត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Transcribe Turbo：更精准的转录与更自然的语音智能体轮次交替，现已推出公开预览版",
+   "summary": "Amazon Transcribe Turbo 是一种新一代语音转文本模型，目前在美国东部（俄亥俄州）推出批量和流式传输的公开预览版。与当前生产模型相比，Turbo 降低了词错率，改善了多种语言的格式化准确性。流式传输版本还为语音智能体引入了语义轮次交替和运行时 ASR 提示功能。",
+   "impact": "开发者和技术用户可以利用该模型获得更高的转录准确率、更低的打断率以及更好的上下文处理能力，且无需更改底层 API 或代码。这些新功能可能有助于构建更自然、路由准确率更高的客服语音应用。",
+   "keyPoints": [
+    "Turbo 流式传输支持英语、葡萄牙语、法语、意大利语、德语和西班牙语。",
+    "英语流式传输的词错率相对下降约 14%，其他语言下降约 11%。",
+    "语义轮次交替通过内容和韵律检测说话者是否结束发言，而不仅依赖静音。",
+    "运行时 ASR 提示允许客户端应用在每轮对话前发送菜单选项和预期实体。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Transcribe Turbo: 음성 에이전트를 위한 더 정확한 전사 및 자연스러운 턴테이킹, 이제 공개 미리보기 제공",
+   "summary": "Amazon Transcribe Turbo는 차세대 음성-텍스트 변환 모델로, 현재 미국 동부(오하이오) 리전에서 배치 및 스트리밍을 위한 공개 미리보기로 제공됩니다. 이 모델은 기존 프로덕션 모델에 비해 단어 오류율을 낮추고 여러 언어에서 형식 정확도를 향상시켰습니다. 또한 스트리밍 버전에는 음성 에이전트를 위한 시맨틱 턴테이킹 및 런타임 ASR 힌트 기능이 추가되었습니다.",
+   "impact": "개발자와 기술 사용자는 핵심 API나 코드를 변경하지 않고도 향상된 전사 정확도와 자연스러운 음성 에이전트 상호작용의 이점을 얻을 수 있습니다. 이러한 기능은 고객 서비스 애플리케이션의 대화 자연스러움과 메뉴 라우팅 정확도를 높이는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "Turbo 스트리밍은 영어, 포르투갈어, 프랑스어, 이탈리아어, 독일어, 스페인어를 지원합니다.",
+    "영어 스트리밍 단어 오류율은 상대적으로 약 14% 감소했습니다.",
+    "시맨틱 턴테이킹은 침묵뿐만 아니라 발화 내용과 운율을 바탕으로 발화 완료를 감지합니다.",
+    "런타임 ASR 힌트를 통해 클라이언트 애플리케이션은 매 턴마다 메뉴 옵션과 예상 엔티티를 전달할 수 있습니다."
+   ]
+  }
+ }
+}

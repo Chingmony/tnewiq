@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "09afc31cc8acb9ae",
+ "contentHash": "59dd035ec85d9c1c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T19:26:46.435Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS Device Farm now supports Android emulators and iOS simulators",
+   "summary": "AWS Device Farm now supports Android emulators and iOS simulators alongside real devices for both automated and manual testing. This allows developers to shift testing left to earlier stages of the pipeline like pull requests and smoke tests while reserving real devices for regression and release testing. Virtual devices running the latest supported operating system version typically start in seconds, while others start in about a minute.",
+   "impact": "This update could help development and security teams accelerate testing pipelines at scale by reducing the need to maintain separate infrastructure for virtual devices. Teams may benefit from cost savings and greater flexibility by using the same APIs and frameworks for both virtual and real devices.",
+   "keyPoints": [
+    "AWS Device Farm now supports Android emulators and iOS simulators for automated and manual testing.",
+    "Virtual devices can be used for early-stage testing such as pull requests, code merges, and smoke tests.",
+    "Real devices can still be used for later high-fidelity stages like regression and release testing.",
+    "Virtual devices use existing metered pricing and unmetered Android slots can run either real or virtual devices at no extra charge."
+   ]
+  },
+  "km": {
+   "title": "AWS Device Farm ឥឡូវនេះគាំទ្រកម្មវិធីត្រាប់តាម Android និង iOS simulators",
+   "summary": "AWS Device Farm ឥឡូវនេះគាំទ្រកម្មវិធីត្រាប់តាម Android និង iOS simulators រួមជាមួយនឹងឧបករណ៍ពិតសម្រាប់ការធ្វើតេស្តស្វ័យប្រវត្តិនិងដោយដៃ។ វាជួយឱ្យការធ្វើតេស្តអាចធ្វើឡើងបានលឿនក្នុងដំណាក់កាលដំបូងនៃការអភិវឌ្ឍន៍។ ឧបករណ៍និម្មិតដែលដំណើរការប្រព័ន្ធប្រតិបត្តិការជំនាន់ចុងក្រោយអាចចាប់ផ្តើមក្នុងរយៈពេលប៉ុន្មានវិនាទី។",
+   "impact": "ការអាប់ដេតនេះអាចជួយឱ្យក្រុមអភិវឌ្ឍន៍ពន្លឿនដំណើរការធ្វើតេស្តដោយមិនបាច់ថែទាំកន្លែងផ្ទុកឧបករណ៍និម្មិតដាច់ដោយឡែក។ ក្រុមការងារអាចទទួលបានផលប្រយោជន៍ពីការចំណាយទាបជាងមុននិងការប្រើប្រាស់ API ដដែលសម្រាប់ឧបករណ៍ទាំងពីរ។",
+   "keyPoints": [
+    "AWS Device Farm ឥឡូវនេះគាំទ្រ Android emulators និង iOS simulators ។",
+    "អាចប្រើប្រាស់សម្រាប់ដំណាក់កាលដំបូងនៃការអភិវឌ្ឍន៍។",
+    "ឧបករណ៍ពិតត្រូវបានរក្សាទុកសម្រាប់ការធ្វើតេស្តដំណាក់កាលចុងក្រោយ។",
+    "ប្រើប្រាស់ការកំណត់តម្លៃដែលមានស្រាប់ដោយមិនចាំបាច់មានការគិតប្រាក់បន្ថែមសម្រាប់ unmetered slots របស់ Android ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Device Farm 现已支持 Android 模拟器和 iOS 模拟器",
+   "summary": "AWS Device Farm 现已支持将 Android 模拟器和 iOS 模拟器与真实设备结合用于自动化和手动测试。这使用户能够在开发管道的早期阶段实现更快的大规模测试。支持最新操作系统的虚拟设备通常在几秒钟内启动，其他设备则在大约一分钟内启动。",
+   "impact": "此更新可以帮助开发和安全团队在不维护独立基础设施的情况下加快测试流程。团队可能会通过在虚拟设备和真实设备上使用相同的 API 和框架来节省成本。",
+   "keyPoints": [
+    "AWS Device Farm 支持 Android 模拟器和 iOS 模拟器进行自动化和手动测试。",
+    "可将测试左移至拉取请求、代码合并和冒烟测试等早期阶段。",
+    "真实设备可保留用于回归测试和发布测试等后期高保真阶段。",
+    "虚拟设备使用现有的计费定价，Android 的未计量槽位可免费运行真实或虚拟设备。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Device Farm, 이제 Android 에뮬레이터 및 iOS 시뮬레이터 지원",
+   "summary": "AWS Device Farm은 이제 자동 및 수동 테스트를 위해 실제 장치와 함께 Android 에뮬레이터 및 iOS 시뮬레이터를 지원합니다. 이를 통해 개발 파이프라인 초기 단계에서 더 빠르고 대규모의 테스트를 수행할 수 있습니다. 지원되는 최신 OS 버전을 실행하는 가상 장치는 일반적으로 몇 초 안에 시작됩니다.",
+   "impact": "이 업데이트를 통해 개발 및 보안 팀은 별도의 가상 장치 인프라를 유지 관리할 필요 없이 테스트 파이프라인을 가속화할 수 있습니다. 팀은 가상 장치와 실제 장치에 동일한 API와 프레임워크를 사용하여 비용을 절감할 수 있습니다.",
+   "keyPoints": [
+    "AWS Device Farm에서 자동 및 수동 테스트를 위한 Android 에뮬레이터 및 iOS 시뮬레이터 지원",
+    "풀 리퀘스트, 코드 병합, 스모크 테스트 등 초기 단계에 가상 장치 활용 가능",
+    "회귀 및 릴리스 테스트와 같은 후 2단계에는 실제 장치 유지",
+    "가상 장치는 기존 측정 요금을 사용하며 Android 미계량 슬롯은 추가 비용 없이 실제 또는 가상 장치 실행 가능"
+   ]
+  }
+ }
+}
