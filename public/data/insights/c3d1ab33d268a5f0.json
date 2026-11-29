@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c3d1ab33d268a5f0",
+ "contentHash": "4293f5ef3f095f6d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:15:55.110Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems",
+   "summary": "Researchers investigated the security implications of cross-model latent communication in multi-agent systems, where models share internal representations like Key-Value caches to reduce communication overhead. They introduced a framework called Chasm to study attacks across the source model, mapper, and handoff mechanism. Their experiments show that latent handoffs can severely undermine safety alignments and prompt-injection defenses. To counter this, they proposed a lightweight target-side cache guard to restore the target model's refusal behavior.",
+   "impact": "Security teams and developers working with multi-agent systems and cross-model KV cache transfers may need to account for hidden vulnerabilities that bypass standard prompt-injection defenses. Implementing target-side cache guards could help mitigate these risks and restore safety alignments.",
+   "keyPoints": [
+    "Latent communication uses shared internal representations like KV cache transfer instead of natural language messages.",
+    "The Chasm framework characterizes cross-model handoff attacks across the source model, mapper, and handoff mechanism.",
+    "Transferring context through a mapper increased benchmark prompt injection compliance from 0.4% natively up to 44.2%.",
+    "A lightweight target-side cache guard was proposed to mitigate these attacks and restore model refusal."
+   ]
+  },
+  "km": {
+   "title": "Latent-in-the-Middle៖ ស្តីពីសុវត្ថិភាពនៃការទំនាក់ទំនងបណ្តោះអាសន្នឆ្លងម៉ូដែលនៅក្នុងប្រព័ន្ធភ្នាក់ងារច្រើន",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលផលប៉ះពាល់សុវត្ថិភាពនៃការទំនាក់ទំនងបណ្តោះអាសន្នឆ្លងម៉ូដែលនៅក្នុងប្រព័ន្ធភ្នាក់ងារច្រើន ដែលម៉ូដែលទាំងឡាយចែករំលែកតំណាងផ្ទៃក្នុងដូចជាឃ្លាំងសម្ងាត់ KV ។ ពួកគេបានណែនាំក្របខ័ណ្ឌមួយដែលមានឈ្មោះថា Chasm ដើម្បីសិក្សាការវាយប្រហារតាមរយៈប្រភពម៉ូដែល កម្មវិធីបម្លែង និងយន្តការបញ្ជូនបន្ត។ ការពិសោធបង្ហាញថាការបញ្ជូនបន្តបែបនេះអាចកាត់បន្ថយការតម្រឹមសុវត្ថិភាពយ៉ាងខ្លាំង។ ដើម្បីដោះស្រាយបញ្ហានេះ ពួកគេបានស្នើការការពារឃ្លាំងសម្ងាត់នៅខាងគោលដៅដែលមានទម្ងន់ស្រាល។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការជាមួយប្រព័ន្ធភ្នាក់ងារច្រើននិងការផ្ទេរឃ្លាំងសម្ងាត់ KV ឆ្លងម៉ូដែល ប្រហែលជាត្រូវគិតគូរពីភាពងាយរងគ្រោះដែលឆ្លងកាត់ការការពារស្តង់ដារ។ ការអនុវត្តការការពារឃ្លាំងសម្ងាត់នៅខាងគោលដៅអាចជួយកាត់បន្ថយហានិភ័យទាំងនេះ។",
+   "keyPoints": [
+    "ការទំនាក់ទំនងបណ្តោះអាសន្នប្រើប្រាស់ការផ្ទេរឃ្លាំងសម្ងាត់ KV ជំនួសឱ្យសារភាសាធម្មជាតិ។",
+    "ក្របខ័ណ្ឌ Chasm កំណត់ការវាយប្រហារឆ្លងម៉ូដែលលើប្រភព ឧបករណ៍បម្លែង និងយន្តការបញ្ជូន។",
+    "ការផ្ទេរបរិបទតាមរយៈឧបករណ៍បម្លែងបានបង្កើនការអនុលោមតាមការចាក់បញ្ចូលប្រអប់បញ្ចូលពី 0.4% ដល់ 44.2%。",
+    "ការការពារឃ្លាំងសម្ងាត់នៅខាងគោលដៅត្រូវបានស្នើឡើងដើម្បីកាត់បន្ថយការវាយប្រហារទាំងនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Latent-in-the-Middle：多智能体系统中跨模型潜在通信的安全性研究",
+   "summary": "研究人员调查了多智能体系统中跨模型潜在通信的安全影响，这些系统通过共享内部表示（如KV缓存）来提高效率。他们引入了名为Chasm的框架，用于研究源模型、映射器和交接机制中的攻击面。实验表明，潜在交接会严重削弱安全对齐和提示词注入防御。为了解决这些漏洞，他们提出了一种轻量级的目标端缓存防护机制以恢复模型的拒绝行为。",
+   "impact": "使用多智能体系统和跨模型KV缓存传输的开发人员和安全团队可能需要防范绕过标准提示注入防御的隐藏漏洞。实施目标端缓存防护可能有助于缓解这些风险并恢复安全对齐。",
+   "keyPoints": [
+    "潜在通信使用共享内部表示（如KV缓存传输）来代替自然语言消息。",
+    "Chasm框架描述了源模型、映射器和交接机制中的跨模型交接攻击。",
+    "通过映射器传输后，目标模型对基准提示注入的跟随率从原生情况下的0.4%上升至高达44.2%。",
+    "提出了一种轻量级的目标端缓存防护机制来缓解这些攻击并恢复模型的拒绝响应。"
+   ]
+  },
+  "ko": {
+   "title": "Latent-in-the-Middle: 다중 에이전트 시스템에서 교차 모델 잠재 통신의 보안성에 대하여",
+   "summary": "연구원들은 모델이 통신 오버헤드를 줄이기 위해 내부 표현을 공유하는 다중 에이전트 시스템에서 교차 모델 잠재 통신의 보안 영향을 조사했습니다. 이들은 소스 모델, 매퍼, 핸드오프 메커니즘 전반의 공격 표면을 특성화하는 Chasm 프레임워크를 도입했습니다. 실험 결과 잠재 핸드오프가 안전 정렬과 프롬프트 주입 방어를 크게 저해하는 것으로 나타났습니다. 이러한 취약점을 해결하기 위해 타겟 모델의 거부 동작을 복원하는 경량화된 타겟 측 캐시 가드를 제안했습니다.",
+   "impact": "다중 에이전트 시스템 및 교차 모델 KV 캐시 전송을 다루는 개발자와 보안 팀은 표준 프롬프트 주입 방어를 우회하는 숨겨진 취약점을 고려해야 할 수 있습니다. 타겟 측 캐시 가드를 구현하면 이러한 위험을 완화하고 안전 정렬을 복원하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "잠재 통신은 자연어 메시지 대신 KV 캐시 전송과 같은 공유 내부 표현을 사용합니다.",
+    "Chasm 프레임워크는 소스 모델, 매퍼, 핸드오프 메커니즘 전반의 교차 모델 핸드오프 공격을 특성화합니다.",
+    "매퍼를 통한 전송은 벤치마크 프롬프트 주입 수용률을 기본 0.4%에서 최대 44.2%까지 증가시켰습니다.",
+    "이러한 공격을 완화하고 모델의 거부 동작을 복원하기 위해 경량 타겟 측 캐시 가드가 제안되었습니다."
+   ]
+  }
+ }
+}

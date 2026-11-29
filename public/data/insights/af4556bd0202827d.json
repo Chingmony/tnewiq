@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "af4556bd0202827d",
+ "contentHash": "d06b6d2cd4ed46d0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:16:15.162Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics",
+   "summary": "Researchers have introduced a train-only, constrained language-model pipeline designed to simulate clinical time series while ensuring privacy transparency and temporal realism. A compact GPT-style language model learns cross-biomarker co-occurrence using quantile tokens, while temporal directions are enforced by per-biomarker Markov transitions fit exclusively on training data. A monotone quantile map is applied without using test statistics to preserve model integrity and calibration. Testing on a 5,000-patient simulated testbed showed improved distributional fidelity and near-chance detectability in a membership-inference audit.",
+   "impact": "This approach could offer developers and researchers a method to generate synthetic clinical data with strong privacy and distributional qualities, though it remains a Stage-1 method requiring future validation on real EHR cohorts.",
+   "keyPoints": [
+    "A train-only constrained language-model pipeline was presented for clinical time series simulation.",
+    "Markov transitions and a monotone quantile map are fit exclusively on training data to prevent data leakage.",
+    "Evaluated on a 5,000-patient simulated testbed, the pipeline showed improved distributional fidelity and an AUC of approximately 0.5 in membership-inference audits."
+   ]
+  },
+  "km": {
+   "title": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពីបំពង់បង្ហូរភាសាដែលមានកម្រិត និងកម្រិតកំណត់សម្រាប់ការបណ្តុះបណ្តាលតែប៉ុណ្ណោះ ដែលត្រូវបានរចនាឡើងដើម្បីក្លែងធ្វើស៊េរីពេលវេលាគ្លីនិក ខណៈពេលដែលធានាបាននូវតម្លាភាពความเป็นឯកជន និងភាពប្រាកដនិយមតាមពេលវេលា។ ម៉ូដែលភាសាបង្រួមស្ទីល GPT រៀនពីសហការគ្នារវាងជីវសញ្ញាដោយប្រើនិមិត្តសញ្ញា quantile ហើយទិសដៅបណ្តោះអាសន្នត្រូវបានบังคับដោយការផ្លាស់ប្តូរ Markov ។ ការធ្វើតេស្តនៅលើកន្លែងពិសោធន៍អ្នកជំងឺ 5,000 បានបង្ហាញពីភាពស្មោះត្រង់នៃការចែកចាយដែលប្រសើរឡើង។",
+   "impact": "វិធីសាស្រ្តនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយមួយដើម្បីបង្កើតទិន្នន័យគ្លីនិកសំយោគដែលមានความเป็นឯកជនល្អ ទោះបីវាជាវិធីសាស្រ្តដំណាក់កាលទី 1 ក៏ដោយ។",
+   "keyPoints": [
+    "បំពង់បង្ហូរភាសាដែលមានកម្រិតត្រូវបានបង្ហាញសម្រាប់ការក្លែងធ្វើស៊េរីពេលវេលាគ្លីនិក។",
+    "ការផ្លាស់ប្តូរ Markov និងផែនទី quantile ត្រូវបានបំពាក់លើទិន្នន័យបណ្តុះបណ្តាលតែប៉ុណ្ណោះ។",
+    "ការវាយតម្លៃលើកន្លែងពិសោធន៍អ្នកជំងឺ 5,000 បានបង្ហាញពីភាពស្មោះត្រង់នៃការចែកចាយប្រសើរឡើង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics",
+   "summary": "研究人员提出了一种仅限训练的受约束语言模型管道，旨在模拟临床时间序列，同时确保隐私透明度和时间真实性。紧凑的 GPT 风格语言模型使用分位数标记学习跨生物标志物共现，时间方向则由专门在训练集上拟合的马尔可夫跃迁强制执行。研究人员应用了单调分位数图而未使用测试统计数据，并在 5000 名患者的模拟测试平台上证明了改进的分布保真度。",
+   "impact": "该方法可能为开发人员和安全团队提供一种生成具有强隐私特性的合成临床数据的方法，尽管它目前仍处于需要对真实 EHR 队列进行验证的阶段。",
+   "keyPoints": [
+    "提出了一种用于临床时间序列模拟的仅限训练的受约束语言模型管道。",
+    "马尔可夫跃迁和单调分位数图仅在训练数据上拟合以防止泄漏。",
+    "在 5000 名患者的模拟测试中表现出改进的分布保真度与接近随机的可检测性。"
+   ]
+  },
+  "ko": {
+   "title": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics",
+   "summary": "연구진은 프라이버시 투명성과 시간적 현실성을 보장하면서 임상 시계열을 시뮬레이션하기 위해 훈련 전용 제약 언어 모델 파이프라인을 제시했습니다. 소형 GPT 스타일 언어 모델은 분위수 토큰을 통해 바이오마커 간 동시 발생을 학습하며, 시간적 방향은 훈련 데이터에만 적합된 마르코프 전이를 통해 시행됩니다. 단조로운 분위수 맵은 테스트 통계를 사용하지 않고 적용되어 모델 무결성을 유지하며, 5,000명의 환자 시뮬레이션 테스트베드에서 개선된 분포 충실도를 입증했습니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀에게 강력한 프라이버시 특성을 가진 합성 임상 데이터를 생성할 수 있는 방법을 제공할 수 있으나, 실제 EHR 코호트에 대한 검증이 필요한 1단계 방법입니다.",
+   "keyPoints": [
+    "임상 시계열 시뮬레이션을 위한 훈련 전용 제약 언어 모델 파이프라인이 제시되었습니다.",
+    "데이터 유출을 방지하기 위해 마르코프 전이와 단조로운 분위수 맵이 훈련 데이터에만 적합되었습니다.",
+    "5,000명 환자 테스트베드 평가에서 향상된 분포 충실도와 멤버십 추론 감사 결과를 보였습니다."
+   ]
+  }
+ }
+}

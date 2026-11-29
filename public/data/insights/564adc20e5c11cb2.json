@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "564adc20e5c11cb2",
+ "contentHash": "9af84b5faf8b955b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:13:51.308Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE",
+   "summary": "Researchers propose Northstar, an efficient technique for proving negacyclic arithmetic natively to address the high verification costs of lattice computations. When integrated with existing STARK proving frameworks, Northstar improves performance across prover time, verifier time, and proof size for verifiable FHE constructions. It also enables the first practically deployable, verifiable encrypted multi-asset variant of ERC-20 that can be verified efficiently by a smart contract.",
+   "impact": "This development could improve the efficiency of verifiable fully homomorphic encryption and on-chain verification via smart contracts. Developers and security teams working with lattice-based cryptography and blockchain systems may benefit from reduced proof sizes and improved prover and verifier performance.",
+   "keyPoints": [
+    "Northstar is an efficient technique for proving negacyclic arithmetic natively.",
+    "It integrates with existing STARK proving frameworks to optimize prover time, verifier time, and proof size.",
+    "It enables the first practically deployable verifiable encrypted multi-asset ERC-20 variant for smart contracts."
+   ]
+  },
+  "km": {
+   "title": "Northstar៖ ការគណនាពហុធា Negacyclic ដែលអាចផ្ទៀងផ្ទាត់បានប្រកបដោយប្រសិទ្ធភាព ជាមួយនឹងកម្មវិធីសម្រាប់ ERC-20 ពហុទ្រព្យសម្បត្តិដែលបានអ៊ិនគ្រីបផ្អែកលើ Lattice និង FHE ដែលអាចផ្ទៀងផ្ទាត់បាន",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឱ្យបង្កើត Northstar ដែលជាបច្ចេកទេសមានប្រសិទ្ធភាពសម្រាប់ការបញ្ជាក់ការគណនា negacyclic ដើម ដើម្បីដោះស្រាយបញ្ហាថ្លៃដើមនៃការផ្ទៀងផ្ទាត់ខ្ពស់នៃការគណនា lattice ។ នៅពេលរួមបញ្ចូលជាមួយនឹងក្របខ័ណ្ឌพิสูจន៍ STARK ដែលមានស្រាប់ Northstar ធ្វើឱ្យប្រសើរឡើងនូវដំណើរការទាំងមូលទាក់ទងនឹងពេលវេលាអ្នកพิสูจន៍ ពេលវេលាអ្នកផ្ទៀងផ្ទាត់ និងទំហំភស្តុតាងសម្រាប់ទម្រង់ FHE ដែលអាចផ្ទៀងផ្ទាត់បាន ។ វាក៏អាចបង្កើតប្រភេទ ERC-20 ពហុទ្រព្យសម្បត្តិដែលបានអ៊ិនគ្រីបដែលអាចផ្ទៀងផ្ទាត់បានដំបូងគេ ដែលអាចផ្ទៀងផ្ទាត់បានយ៉ាងមានប្រសិទ្ធភាពដោយកិច្ចសន្យាឆ្លាតវៃ និងអាចដាក់ឱ្យប្រើប្រាស់បានក្នុងប្រព័ន្ធអេកូឡូស៊ីប្លុកឆែនបច្ចុប្បន្ន ។",
+   "impact": "ការអភិវឌ្ឍនេះអាចជួយបង្កើនប្រសិទ្ធភាពនៃការអ៊ិនគ្រីប homomorphic ពេញលេញដែលផ្ទៀងផ្ទាត់បាន និងការផ្ទៀងផ្ទាត់តាមរយៈកិច្ចសន្យាឆ្លាតវៃ ។ អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខដែលធ្វើការជាមួយគ្រីបតូក្រាហ្វីផ្អែកលើ lattice និងប្រព័ន្ធប្លុកឆែនអាចទទួលបានផលប្រយោជន៍ពីទំហំភស្តុតាងដែលបានកាត់បន្ថយ ។",
+   "keyPoints": [
+    "Northstar គឺជាបច្ចេកទេសមានប្រសិទ្ធភាពសម្រាប់ការបញ្ជាក់ការគណនា negacyclic ដើម ។",
+    "វាបញ្ចូលគ្នាជាមួយក្របខ័ណ្ឌ STARK ដែលមានស្រាប់ ដើម្បីបង្កើនប្រសិទ្ធភាពពេលវេលាអ្នកพิสูจន៍ ពេលវេលាអ្នកផ្ទៀងផ្ទាត់ និងទំហំភស្តុតាង ។",
+    "វាអាចបង្កើតប្រភេទ ERC-20 ពហុទ្រព្យសម្បត្តិដែលបានអ៊ិនគ្រីបដំបូងគេដែលអាចផ្ទៀងផ្ទាត់បានសម្រាប់កិច្ចសន្យាឆ្លាតវៃ ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Northstar：高效的可验证负循环多项式算术及其在基于格的加密多资产ERC-20和可验证FHE中的应用",
+   "summary": "研究人员提出了Northstar，这是一种用于原生证明负循环算术的高效技术，旨在解决格计算验证成本相对较高的问题。当与现有的STARK证明框架集成时，Northstar在可验证FHE结构的证明者时间、验证者时间和证明大小方面实现了最佳的整体性能。此外，Northstar被用于构建首个可由智能合约高效验证的、可实际部署在当前区块链生态系统中的可验证加密多资产ERC-20变体。",
+   "impact": "这一进展可能会提高可验证全同态加密以及通过智能合约进行链上验证的效率。使用基于格的密码学和区块链系统的开发者和安全团队可能会受益于减少的证明大小以及改进的证明者和验证者性能。",
+   "keyPoints": [
+    "Northstar是一种用于原生证明负循环算术的高效技术。",
+    "它与现有的STARK证明框架集成，优化了证明者时间、验证者时间和证明大小。",
+    "它实现了首个可实际部署的可验证加密多资产ERC-20变体，能够被智能合约高效验证。"
+   ]
+  },
+  "ko": {
+   "title": "Northstar: 암호화된 래티스 기반 멀티 자산 ERC-20 및 검증 가능한 FHE에 적용되는 효율적이고 검증 가능한 네가시클릭 다항식 산술",
+   "summary": "연구진은 래티스 연산의 상대적으로 높은 검증 비용 문제를 해결하기 위해 네가시클릭 산술을 네이티브하게 증명하는 효율적인 기술인 Northstar를 제안합니다. 기존 STARK 증명 프레임워크와 통합될 때, Northstar는 검증 가능한 FHE 구성을 위한 증명자 시간, 검증자 시간, 증명 크기 전반에서 최고의 전체 성능을 달성합니다. 또한 Northstar는 스마트 계약을 통해 효율적으로 검증할 수 있고 현재 블록체인 생태계에서 실용적으로 배포할 수 있는 최초의 검증 가능한 암호화 멀티 자산 ERC-20 변형을 구축하는 데 사용됩니다.",
+   "impact": "이번 개발은 검증 가능한 완전동형암호 및 스마트 계약을 통한 온체인 검증의 효율성을 향상시킬 수 있습니다. 래티스 기반 암호학과 블록체인 시스템을 다루는 개발자와 보안 팀은 감소된 증명 크기와 향상된 성능의 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "Northstar는 네가시클릭 산술을 네이티브하게 증명하기 위한 효율적인 기술입니다.",
+    "기존 STARK 증명 프레임워크와 통합되어 증명자 시간, 검증자 시간, 증명 크기를 최적화합니다.",
+    "스마트 계약으로 효율적으로 검증 가능한 최초의 실용적 배포 가능 멀티 자산 ERC-20 변형을 구현합니다."
+   ]
+  }
+ }
+}

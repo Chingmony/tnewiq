@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a624fd990fc6d690",
+ "contentHash": "70afbd7871fab447",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:12:30.110Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Elastic Load Balancing for Envoy is now generally available",
+   "summary": "AWS has announced the general availability of ELB for Envoy, a new load balancer type that runs open-source Envoy proxies on dedicated Amazon EC2 instances. The service manages upgrades, security patching, vulnerability monitoring, and capacity across Availability Zones. It allows users to bring existing Envoy configurations and control planes while integrating with AWS features like AWS Certificate Manager and AWS WAF. At launch, the service is available in 14 AWS Regions.",
+   "impact": "Platform teams and developers could benefit by offloading routine proxy fleet maintenance, security patching, and infrastructure capacity management. The use of hardware isolation and automatic vulnerability patching may help improve overall security posture for workloads running Envoy.",
+   "keyPoints": [
+    "ELB for Envoy runs open-source Envoy proxies on dedicated Amazon EC2 instances with hardware isolation from the AWS Nitro System.",
+    "The service automatically handles security patching, CVE monitoring, upgrades, and Availability Zone capacity.",
+    "Users can migrate existing Envoy configurations, extensions, and control planes with minimal configuration and integrate with AWS WAF and ACM.",
+    "It is available in 14 AWS Regions at general availability."
+   ]
+  },
+  "km": {
+   "title": "Elastic Load Balancing សម្រាប់ Envoy ឥឡូវនេះមានជាទូទៅហើយ",
+   "summary": "AWS បានប្រកាសពីការដាក់ឱ្យប្រើប្រាស់ទូទៅនៃ ELB សម្រាប់ Envoy ដែលជាប្រភេទ load balancer ថ្មីដំណើរការ open-source Envoy proxies នៅលើ Amazon EC2 instances ដាច់ដោយឡែក។ សេវាកម្មនេះគ្រប់គ្រងការអាប់ដេត ការបិទរន្ធសុវត្ថិភាព និងសមត្ថភាពឆ្លងកាត់ Availability Zones។ វាអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់នាំយកការកំណត់រចនាសម្ព័ន្ធ Envoy ដែលមានស្រាប់ និងរួមបញ្ចូលជាមួយសេវាកម្ម AWS ផ្សេងទៀត។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យាអាចកាត់បន្ថយពេលវេលាលើការថែទាំប្រព័ន្ធ proxy និងការបិទរន្ធសុវត្ថិភាពដោយស្វ័យប្រវត្តិ។ ការប្រើប្រាស់បច្ចេកវិទ្យាដាច់ដោយឡែកពីគ្នាអាចជួយបង្កើនសុវត្ថិភាពសម្រាប់ភារកិច្ចការងារដែលប្រើប្រាស់ Envoy។",
+   "keyPoints": [
+    "ELB សម្រាប់ Envoy ដំណើរការ open-source Envoy proxies នៅលើ Amazon EC2 instances ដាច់ដោយឡែក។",
+    "សេវាកម្មនេះគ្រប់គ្រងការបិទរន្ធសុវត្ថិភាព និងការអាប់ដេតដោយស្វ័យប្រវត្តិ។",
+    "អ្នកប្រើប្រាស់អាចប្រើប្រាស់ការកំណត់រចនាសម្ព័ន្ធ Envoy ដែលមានស្រាប់របស់ពួកគេដដែល។",
+    "វាមានវត្តមាននៅក្នុង 14 AWS Regions នៅពេលចាប់ផ្តើមនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Elastic Load Balancing for Envoy 现已正式发布",
+   "summary": "AWS 宣布 ELB for Envoy 现已正式可用，这是 Elastic Load Balancing 中的一种新型负载均衡器，可在专用 Amazon EC2 实例上运行开源 Envoy 代理。该服务负责跨可用区的升级、安全修补和容量管理，让平台团队能够专注于应用程序。用户可以原样迁移现有的 Envoy 配置并集成 AWS 相关的安全和证书服务。",
+   "impact": "平台团队和开发者可以借助该服务减轻代理集群的日常维护和安全修补负担。硬件隔离和自动补丁应用有助于提高运行 Envoy 工作负载时的安全保障。",
+   "keyPoints": [
+    "ELB for Envoy 在通过 AWS Nitro System 实现硬件隔离的专用 Amazon EC2 实例上运行开源 Envoy 代理。",
+    "该服务自动监控漏洞、应用安全补丁并管理升级与可用区容量。",
+    "支持引入现有的 Envoy 配置、扩展和控制平面，并可集成 AWS Certificate Manager 和 AWS WAF。",
+    "在正式发布时，该服务在 14 个 AWS 区域可用。"
+   ]
+  },
+  "ko": {
+   "title": "Elastic Load Balancing for Envoy 정식 출시",
+   "summary": "AWS는 오픈소스 Envoy 프록시를 실행하는 새로운 부하 분산기 유형인 ELB for Envoy의 정식 출시를 발표했습니다. 이 서비스는 가용 영역 전반의 업그레이드, 보안 패치, 용량 관리를 담당하여 사용자가 애플리케이션에 집중할 수 있도록 돕습니다. 사용자는 기존의 Envoy 구성과 제어 영역을 그대로 가져와 사용할 수 있으며 AWS WAF 및 AWS Certificate Manager와 통합할 수 있습니다.",
+   "impact": "플랫폼 팀과 개발자는 프록시 인프라 관리에 드는 수고를 덜고 애플리케이션 개발에 집중할 수 있습니다. 하드웨어 격리와 자동 취약점 패치 기능은 Envoy 워크로드의 보안성을 높이는 데 기여할 수 있습니다.",
+   "keyPoints": [
+    "ELB for Envoy는 AWS Nitro System의 하드웨어 격리가 적용된 전용 Amazon EC2 인스턴스에서 오픈소스 Envoy 프록시를 실행합니다.",
+    "보안 취약점(CVE) 모니터링, 운영 체제 및 Envoy 패치, 업그레이드를 자동으로 처리합니다.",
+    "기존 Envoy 구성, 확장 및 제어 영역을 그대로 유지하면서 최소한의 설정으로 AWS 통합을 추가할 수 있습니다.",
+    "정식 출시 시점에 14개의 AWS 리전에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

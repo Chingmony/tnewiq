@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "aa8b714268278b03",
+ "contentHash": "c3cdea0b8090fc6c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:16:47.212Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
+   "summary": "Advances in quantum computing threaten blockchain systems relying on classical digital signatures like ECDSA. A new empirical evaluation assesses 13 signature configurations, including standalone post-quantum and hybrid schemes, across performance, storage, and ledger growth metrics. The study projects these overheads onto five major public blockchains to understand the practical costs of migration. Findings indicate that storage overhead and ledger growth present greater challenges than verification costs.",
+   "impact": "Developers and security teams may need to address substantial storage growth and transaction-size limits when planning migrations to post-quantum cryptography. While verification costs for certain lattice-based schemes remain low, the significant increase in ledger sizes could impact network infrastructure and protocol limits.",
+   "keyPoints": [
+    "Evaluated 13 signature configurations including ECDSA, ML-DSA, Falcon, SLH-DSA, and six hybrid combinations.",
+    "Falcon-512 achieved verification times comparable to ECDSA, but standalone Falcon-512 would have increased historical ledger sizes by 79 to 229 percent.",
+    "Hybrid configurations add modest storage overhead compared to standalone post-quantum schemes, though ECDSA+Falcon-512 roughly doubles verification costs.",
+    "Existing transaction- and script-size limits in Bitcoin and Solana present obstacles to straightforward migration."
+   ]
+  },
+  "km": {
+   "title": "ការវាយតម្លៃហត្ថលេខា Post-Quantum និង Hybrid សម្រាប់ប្លុកឆេន៖ សមត្ថភាព ទំហំផ្ទុក និងការកើនឡើងបញ្ជីប្រតិបត្តិការ",
+   "summary": "ភាពរីកចម្រើនក្នុងកុំព្យូទ័រ ക്វ៉ាន់តូម (quantum) គំរាមកំហែងដល់ប្រព័ន្ធប្លុកឆេនដែលពឹងផ្អែកលើគ្រោងការណ៍ហត្ថលេខាឌីជីថលបុរាណដូចជា ECDSA។ ការវាយតម្លៃជាក់ស្តែងថ្មីមួយបានធ្វើការសិក្សាលើការកំណត់រចនាសម្ព័ន្ធហត្ថលេខាចំនួន ១៣ រួមមានគ្រោងការណ៍ post-quantum ដាច់ដោយឡែក និងបែប hybrid។ ការសិក្សានេះបានវាស់វែងពីថ្លៃដើមនៃការផ្ទៀងផ្ទាត់ ទំហំ និងការ προខានបញ្ជីប្រតិបត្តិការនៅលើប្លុកឆេនសាធារណៈចំនួនប្រាំ។ លទ្ធផលបង្ហាញថាទំហំផ្ទុកអាចជាបញ្ហាប្រឈមធំជាងថ្លៃដើមនៃការផ្ទៀងផ្ទាត់។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងសុវត្ថិភាពអាចនឹងត្រូវដោះស្រាយបញ្ហាកំណើនទំហំផ្ទុក និងដែនកំណត់ទំហំប្រតិបត្តិការ នៅពេលរៀបចំផែនការប្តូរទៅកាន់គ្រោងការណ៍គ្រីបតូក្រាហ្វស៊ី post-quantum។ ទោះបីជាការផ្ទៀងផ្ទាត់សម្រាប់គ្រោងការណ៍ខ្លះនៅតែមានល្បឿនលឿនក៏ដោយ ការកើនឡើងនៃទំហំបញ្ជីប្រតិបត្តិការអាចប៉ះពាល់ដល់រចនាសម្ព័ន្ធបណ្តាញ។",
+   "keyPoints": [
+    "បានវាយតម្លៃការកំណត់រចនាសម្ព័ន្ធហត្ថលេខាចំនួន ១៣ រួមមាន ECDSA, ML-DSA, Falcon, SLH-DSA និងការរួមបញ្ចូលគ្នាបែប hybrid ប្រាំមួយ។",
+    "Falcon-512 សម្រេចបានពេលវេលាផ្ទៀងផ្ទាត់ប្រហាក់ប្រហែលនឹង ECDSA ប៉ុន្តែទំហំបញ្ជីប្រតិបត្តិការនឹងកើនឡើងពី ៧៩ ដល់ ២២៩ ភាគរយ។",
+    "ការកំណត់រចនាសម្ព័ន្ធបែប hybrid បន្ថែមទំហំផ្ទុករតិចតួចបើធៀបនឹងគ្រោងការណ៍ post-quantum ដាច់ដោយឡែក។",
+    "ដែនកំណត់ទំហំប្រតិបត្តិការ និងស្គ្រីបដែលមានស្រាប់ក្នុង Bitcoin និង Solana បង្កើតជាឧបសគ្គដល់ការប្តូរប្រព័ន្ធ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "评估区块链的后量子和混合签名：性能、存储与账本增长",
+   "summary": "量子计算的进步对依赖于ECDSA等传统数字签名方案的区块链系统构成了长期威胁。一项新的实证评估对13种签名配置进行了测试，包括纯后量子方案和混合方案，考察了性能、存储和账本增长指标。研究将这些开销投影到五个公共区块链上，以了解迁移的实际成本。结果表明，存储开销和账本增长可能比验证成本带来更大的挑战。",
+   "impact": "在规划向后量子密码学迁移时，开发人员和安全团队可能需要应对大量的存储增长和交易大小限制。虽然某些基于格的方案的验证成本仍然较低，但账本尺寸的大幅增加可能会影响网络基础设施和协议限制。",
+   "keyPoints": [
+    "评估了13种签名配置，包括ECDSA、ML-DSA-44/65/87、Falcon-512/1024、SLH-DSA-SHA2-128s以及六种混合方案。",
+    "Falcon-512实现了与ECDSA相当的验证时间，但如果历史交易使用它，账本大小将增加79%到229%。",
+    "与纯后量子方案相比，混合配置带来的额外存储开销相对较小，但ECDSA+Falcon-512使验证成本大约翻倍。",
+    "Bitcoin和Solana中现有的交易和脚本大小限制对直接迁移构成了障碍。"
+   ]
+  },
+  "ko": {
+   "title": "블록체인을 위한 포스트 퀀텀 및 하이브리드 서명 평가: 성능, 스토리지 및 원장 증가",
+   "summary": "양자 컴퓨팅의 발전은 ECDSA와 같은 고전적 디지털 서명 체계에 의존하는 블록체인 시스템에 장기적인 위협이 됩니다. 새로운 실증 평가는 단독 포스트 퀀텀 및 하이브리드 체계를 포함하여 13가지 서명 구성의 성능, 스토리지, 원장 증가 지표를 평가했습니다. 이 연구는 마이그레이션의 실제 비용을 파악하기 위해 이러한 오버헤드를 5개의 주요 공공 블록체인에 투영했습니다. 연구 결과 스토리지 오버헤드와 원장 성장이 검증 비용보다 더 큰 과제를 제기할 수 있음이 나타났습니다.",
+   "impact": "개발자와 보안 팀은 포스트 퀀텀 암호화로 마이그레이션을 계획할 때 상당한 스토리지 증가 및 트랜잭션 크기 제한을 해결해야 할 수 있습니다. 특정 격자 기반 체계의 검증 비용은 여전히 낮지만, 원장 크기의 상당한 증가는 네트워크 인프라와 프로토콜 제한에 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "ECDSA, ML-DSA-44/65/87, Falcon-512/1024, SLH-DSA-SHA2-128s 및 6개의 하이브리드 조합을 포함한 13가지 서명 구성을 평가함.",
+    "Falcon-512는 ECDSA와 유사한 검증 시간을 달성했으나, 과거 트랜잭션에 사용되었다면 원장 크기가 79~229% 증가했을 것임.",
+    "하이브리드 구성은 단독 포스트 퀀텀 체계에 비해 상대적으로 적은 추가 스토리지 오버헤드를 발생시키지만, ECDSA+Falcon-512는 검증 비용을 대략 두 배로 늘림.",
+    "Bitcoin과 Solana의 기존 트랜잭션 및 스크립트 크기 제한은 원활한 마이그레이션에 장애물이 됨."
+   ]
+  }
+ }
+}

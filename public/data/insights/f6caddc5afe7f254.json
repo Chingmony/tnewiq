@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f6caddc5afe7f254",
+ "contentHash": "1f5ffaed7b3847dd",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:11:01.031Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon OpenSearch Service optimised engine now publishes data to Amazon S3 Tables",
+   "summary": "The optimized engine for observability in Amazon OpenSearch Service now allows customers sending observability data directly to OpenSearch to publish that data to Amazon S3 Tables. Using publish policies, selected indexes are made available as Apache Iceberg tables in the user's AWS account. This allows engineers and AI agents to query the observability data using Iceberg-compatible tools without adding query load to OpenSearch.",
+   "impact": "This integration could allow developers and teams to reuse observability data with other analytics and AI tools without needing custom export pipelines or parallel ingestion. It may also help lower costs for historical investigations, audits, and long-term trend analysis.",
+   "keyPoints": [
+    "The optimized engine for observability in Amazon OpenSearch Service now publishes data to Amazon S3 Tables.",
+    "Publish policies make selected indexes available as Apache Iceberg tables.",
+    "Users can query data with Amazon EMR Serverless, DuckDB, and other tools without adding query load to OpenSearch.",
+    "The feature is available at no additional charge with OpenSearch 3.9 in specified AWS Regions."
+   ]
+  },
+  "km": {
+   "title": "ម៉ាស៊ីនដែលបានបង្កើនប្រសិទ្ធភាពរបស់ Amazon OpenSearch Service ឥឡូវនេះបោះពុម្ពផ្សាយទិន្នន័យទៅកាន់ Amazon S3 Tables",
+   "summary": "ម៉ាស៊ីនដែលបានបង្កើនប្រសិទ្ធភាពសម្រាប់ភាពអាច观察បាននៅក្នុង Amazon OpenSearch Service ឥឡូវនេះអនុញ្ញាតឱ្យអតិថិជនផ្ញបទិន្នន័យទៅកាន់ OpenSearch បោះពុម្ពផ្សាយទិន្នន័យនោះទៅកាន់ Amazon S3 Tables ។ គោលការណ៍បោះពុម្ពផ្សាយធ្វើឱ្យលិបិក្រមដែលបានជ្រើសរើសអាចប្រើប្រាស់បានជាតារាង Apache Iceberg នៅក្នុងគណនី AWS របស់អ្នក។ វាផ្តល់នូវផ្លូវប្រើប្រាស់ឡើងវិញដោយមិនផ្លាស់ប្តូររបៀបដែលទិន្នន័យចូលទៅក្នុង OpenSearch នោះទេ ហើយអាចឱ្យវិស្វករនិងភ្នាក់ងារ AI សាកសួរទិន្នន័យដោយមិនបាច់បន្ថែមបន្ទុកនៅលើ OpenSearch ។",
+   "impact": "ការរួមបញ្ចូលគ្នានេះអាចអនុញ្ញាតឱ្យក្រុមការងារប្រើប្រាស់ទិន្នន័យឡើងវិញជាមួយឧបករណ៍វិភាគនិង AI ផ្សេងទៀតដោយមិនចាំបាច់មានបំពង់បង្ហូរនាំចេញផ្ទាល់ខ្លួនទេ។ វាក៏អាចជួយកាត់បន្ថយចំណាយសម្រាប់ការស៊ើបអង្កេតប្រវត្តិសាស្ត្រ ការផ្ទៀងផ្ទាត់ និងការវិភាគនិន្នាការរយៈពេលវែងផងដែរ។",
+   "keyPoints": [
+    "ម៉ាស៊ីនដែលបានបង្កើនប្រសិទ្ធភាពសម្រាប់ភាពអាច观察បាននៅក្នុង Amazon OpenSearch Service ឥឡូវនេះបោះពុម្ពផ្សាយទិន្នន័យទៅកាន់ Amazon S3 Tables ។",
+    "គោលការណ៍បោះពុម្ពផ្សាយធ្វើឱ្យលិបិក្រមអាចប្រើប្រាស់ជាតារាង Apache Iceberg ។",
+    "វិស្វករនិងភ្នាក់ងារ AI អាចសាកសួរទិន្នន័យដូចគ្នាជាមួយ Amazon EMR Serverless, DuckDB និងឧបករណ៍ដែលឆបគ្នាជាមួយ Iceberg ។",
+    "មុខងារនេះមានដោយគ្មានការគិតថ្លៃបន្ថែមនៅលើ OpenSearch 3.9 នៅក្នុងតំបន់ AWS ដែលបានកំណត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon OpenSearch Service 优化引擎现在可将数据发布到 Amazon S3 Tables",
+   "summary": "Amazon OpenSearch Service 中用于可观测性的优化引擎现在允许将可观测性数据直接发送到 OpenSearch 的客户将该数据发布到 Amazon S3 Tables。利用发布政策，选定的索引可在您的 AWS 账户中作为 Apache Iceberg 表使用。这项集成提供了一条开放表复用路径，且无需更改数据进入 OpenSearch 的方式，使工程师和 AI 代理能够使用兼容 Iceberg 的工具查询相同的数据，而不会增加 OpenSearch 的查询负载。",
+   "impact": "此集成可能使开发人员和安全团队能够使用其他分析和 AI 工具复用可观测性数据，而无需构建并行的摄取或自定义导出管道。它还可能通过以更低的成本保留数据，从而协助进行历史调查、跨数据集分析、审计和长期趋势分析。",
+   "keyPoints": [
+    "Amazon OpenSearch Service 的可观测性优化引擎现已支持发布数据至 Amazon S3 Tables。",
+    "发布政策可将选定的索引转换为 AWS 账户中的 Apache Iceberg 表。",
+    "工程师和 AI 代理可以使用 Amazon EMR Serverless、DuckDB 等工具查询数据，不会增加 OpenSearch 负担。",
+    "该功能随 OpenSearch 3.9 在指定 AWS 区域推出且不收取额外费用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon OpenSearch Service 최적화 엔진, 이제 Amazon S3 Tables에 데이터 게시",
+   "summary": "Amazon OpenSearch Service의 관측 가능성용 최적화 엔진을 통해, OpenSearch로 관측 가능성 데이터를 직접 전송하는 고객은 이제 해당 데이터를 Amazon S3 Tables에 게시할 수 있습니다. 게시 정책을 사용하면 선택한 인덱스를 AWS 계정에서 Apache Iceberg 테이블로 사용할 수 있습니다. 이를 통해 엔지니어와 AI 에이전트는 OpenSearch에 추가적인 쿼리 부하를 주지 않으면서 Iceberg 호환 도구를 사용하여 동일한 데이터를 쿼리할 수 있습니다.",
+   "impact": "이번 통합을 통해 개발자와 기술 사용자는 사용자 정의 내보내기 파이프라인이나 병렬 수집 파이프라인 없이도 다른 분석 및 AI 도구와 관측 가능성 데이터를 재사용할 수 있습니다. 또한 비용 효율적으로 데이터를 장기 보존하여 이력 조사, 감사, 장기 추세 분석 등에 활용하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "Amazon OpenSearch Service의 관측 가능성용 최적화 엔진이 이제 Amazon S3 Tables로 데이터를 게시합니다.",
+    "게시 정책을 통해 선택한 인덱스를 Apache Iceberg 테이블로 사용할 수 있습니다.",
+    "엔지니어와 AI 에이전트는 OpenSearch에 쿼리 부하를 추가하지 않고도 Amazon EMR Serverless 및 DuckDB 등으로 데이터를 쿼리할 수 있습니다.",
+    "이 기능은 OpenSearch 3.9가 적용된 지정된 AWS 리전에서 추가 비용 없이 제공됩니다."
+   ]
+  }
+ }
+}

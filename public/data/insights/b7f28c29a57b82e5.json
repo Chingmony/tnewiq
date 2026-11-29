@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b7f28c29a57b82e5",
+ "contentHash": "78ef81974ccb569d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:15:01.837Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Poisoning Attacks to Local Differential Privacy Protocols for Dynamic Graphs",
+   "summary": "Researchers have presented a systematic study on data poisoning attacks against privacy-preserving dynamic graphs using local differential privacy (LDP). The study addresses challenges such as scheduling attack resources over time and measuring cumulative impact by introducing an absolute gain metric. To execute these attacks, the researchers proposed a unified framework featuring target node selection, dynamic fake node scale scheduling, and fake edge injection, including a temporal enhanced attack (TEA) strategy.",
+   "impact": "This research may demonstrate that LDP-based dynamic graph protocols are vulnerable to malicious data injection, potentially degrading the accuracy of graph metric estimations. Security teams and developers working with decentralized graph analysis could use these findings to better understand and defend against temporal-based poisoning strategies.",
+   "keyPoints": [
+    "Introduces the first systematic study of data poisoning attacks against privacy-preserving dynamic graphs under the LDP framework.",
+    "Proposes an absolute gain metric to quantify the overall deviation of graph statistical metrics over time.",
+    "Develops a unified poisoning attack framework that includes target node selection, dynamic fake node scale scheduling, and fake edge injection.",
+    "Experiments show that the proposed temporal enhanced attack (TEA) strategy significantly degrades the accuracy of graph metric estimation."
+   ]
+  },
+  "km": {
+   "title": "ការវាយប្រហារបំពុលលើពិធីការភាពឯកជនឌីផេរ៉ង់ស្យែលក្នុងស្រុកសម្រាប់ក្រាហ្វិកឌីណាមិក",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពីការសិក្សាជាប្រព័ន្ធលើការវាយប្រហារបំពុលទិន្នន័យប្រឆាំងនឹងក្រាហ្វិកឌីណាមិកដែលរក្សាភាពឯកជន ដោយប្រើប្រាស់ភាពឯកជនឌីផេរ៉ង់ស្យែលក្នុងស្រុក (LDP)។ ការសិក្សានេះដោះស្រាយបញ្ហាប្រឈមដូចជាការកំណត់ពេល资源វាយប្រហារ និងការវាស់វែងផលប៉ះពាល់ប្រមូលផ្តុំតាមរយៈមាត្រដ្ឋានចំណេញដាច់ខាត។ ដើម្បីអនុវត្តការវាយប្រហារទាំងនេះ អ្នកស្រាវជ្រាវបានស្នើក្របខ័ណ្ឌរួមបញ្ចូលគ្នាដែលរួមមានការជ្រើសរើស node គោលដៅ ការកំណត់កាលវិភាគទំហំ node ក្លែងក្លាយឌីណាមិក និងការបញ្ចូល edge ក្លែងក្លាយ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចបង្ហាញថាពិធីការក្រាហ្វិកឌីណាមិកផ្អែកលើ LDP មានភាពងាយរងគ្រោះចំពោះការបញ្ចូលទិន្នន័យខូចខាត ដែលអាចកាត់បន្ថយភាពត្រឹមត្រូវនៃការប៉ាន់ស្មានមាត្រដ្ឋានក្រាហ្វិក។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ការរកឃើញទាំងនេះដើម្បីយល់ដឹងកាន់តែប្រសើរឡើង និងការពារប្រឆាំងនឹងយុទ្ធសាស្ត្រវាយប្រហារផ្អែកលើពេលវេលា។",
+   "keyPoints": [
+    "ណែនាំការសិក្សាជាប្រព័ន្ធដំបូងនៃការវាយប្រហារបំពុលទិន្នន័យលើក្រាហ្វិកឌីណាមិកក្រោមក្របខ័ណ្ឌ LDP។",
+    "ស្នើមាត្រដ្ឋានចំណេញដាច់ខាតដើម្បីវាស់វែងគម្លាតរួមនៃមាត្រដ្ឋានស្ថិតិក្រាហ្វិកតាមពេលវេលា។",
+    "បង្កើតក្របខ័ណ្ឌវាយប្រហារបំពុលបង្រួបបង្រួមដែលរួមបញ្ចូលការជ្រើសរើស node គោលដៅ និងការបញ្ចូល edge ក្លែងក្លាយ។",
+    "ការពិសោធន៍បង្ហាញថា stratejī វាយប្រហារដែលបានកែលម្អតាមពេលវេលា (TEA) ធ្វើឱ្យខូចខាតដល់ភាពត្រឹមត្រូវនៃការប៉ាន់ស្មានមាត្រដ្ឋានក្រាហ្វិកយ៉ាងខ្លាំង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "针对动态图的本地差分隐私协议投毒攻击",
+   "summary": "研究人员对基于本地差分隐私（LDP）的隐私保护动态图数据投毒攻击进行了系统性研究。该研究引入了绝对增益指标，以解决跨时间调度攻击资源和衡量累积攻击影响等挑战。为了实施这些攻击，研究人员提出了一个统一的攻击框架，包括目标节点选择、动态假节点规模调度以及假边注入，并设计了时间增强攻击策略。",
+   "impact": "这项研究表明基于LDP的动态图协议容易受到恶意数据注入的影响，可能会降低目标节点图指标估计的准确性。开发人员和安全团队可以利用这些发现来更好地理解并防范此类基于时间的投毒策略。",
+   "keyPoints": [
+    "在LDP框架下首次对隐私保护动态图进行数据投毒攻击的系统性研究。",
+    "提出了绝对增益指标，用于量化图统计指标在不同时间前后的总体偏差。",
+    "设计了包含目标节点选择、动态假节点规模调度和假边注入的统一投毒攻击框架。",
+    "实验表明所提出的时间增强攻击策略可以显著降低图指标估计的准确性。"
+   ]
+  },
+  "ko": {
+   "title": "동적 그래프를 위한 로컬 차분 개인정보 보호 프로토콜에 대한 포이즈닝 공격",
+   "summary": "연구원들은 로컬 차분 개인정보 보호(LDP)를 사용하는 프라이버시 보호 동적 그래프에 대한 데이터 포이즈닝 공격에 대한 체계적인 연구를 발표했습니다. 이 연구는 시간에 따른 공격 자원 스케줄링 및 누적 영향 측정과 같은 과제를 해결하기 위해 절대 이득 지표를 도입했습니다. 이러한 공격을 실행하기 위해 연구원들은 대상 노드 선택, 동적 가짜 노드 규모 스케줄링, 가짜 에지 주입을 포함하는 통합 공격 프레임워크를 제안했습니다.",
+   "impact": "이번 연구는 LDP 기반 동적 그래프 프로토콜이 악의적인 데이터 주입에 취약하여 그래프 메트릭 추정의 정확도를 저하시킬 수 있음을 보여줄 수 있습니다. 개발자와 보안 팀은 이러한 연구 결과를 활용하여 시간 기반 포이즈닝 전략을 더 잘 이해하고 이에 대응할 수 있습니다.",
+   "keyPoints": [
+    "LDP 프레임워크 하에서 프라이버시 보호 동적 그래프에 대한 데이터 포이즈닝 공격에 대한 최초의 체계적인 연구를 제시함.",
+    "시간에 따른 그래프 통계 메트릭의 전체적인 편차를 정량화하기 위한 절대 이득 지표를 제안함.",
+    "대상 노드 선택, 동적 가짜 노드 규모 스케줄링, 가짜 에지 주입으로 구성된 통합 포이즈닝 공격 프레임워크를 개발함.",
+    "실험을 통해 제안된 시간 강화 공격(TEA) 전략이 그래프 메트릭 추정의 정확도를 크게 저하시킨다는 것을 입증함."
+   ]
+  }
+ }
+}

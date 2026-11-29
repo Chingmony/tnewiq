@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a9bc069d7df21121",
+ "contentHash": "ad7a8f51d1a1ee27",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-29T02:14:19.126Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Introducing Search for Agents",
+   "summary": "Cloudflare has introduced Search for Agents, a new feature that automates the setup of AI Search for websites through a simple toggle in the Cloudflare dashboard. The service automatically creates an AI Search instance, crawls and indexes site content, and exposes discoverable APIs for AI agents at the user's domain. It builds upon Markdown for Agents by advertising search endpoints via HTML metadata or YAML front matter.",
+   "impact": "This feature could simplify how developers and site owners make their content accessible to AI agents without building custom retrieval infrastructure. Security teams should note that agent access remains subject to existing domain configurations such as bot management, AI Crawl Control, and WAF settings.",
+   "keyPoints": [
+    "Search for Agents can be enabled via a toggle in the Cloudflare dashboard or through the API for all customers including Free tiers.",
+    "The service automatically creates an AI Search instance, crawls zone content, and makes search available from the user's domain.",
+    "Discoverability is achieved by automatically advertising search endpoints on every page using HTML metadata or YAML front matter.",
+    "Agent access to the search endpoints is subject to domain settings like bot management, WAF, and AI Crawl Control configurations."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់ឱ្យដំណើរការ Search for Agents",
+   "summary": "Cloudflare បានដាក់ឱ្យដំណើរការ Search for Agents ដែលជាមុខងារថ្មីមួយជួយសម្រួលដល់ការកំណត់រចនាសម្ព័ន្ធ AI Search សម្រាប់គេហទំព័រតាមរយៈការចុចប៊ូតុងបើកបិទនៅលើផ្ទាំងគ្រប់គ្រង Cloudflare ។ សេវាកម្មនេះបង្កើតគំរូ AI Search ដោយស្វ័យប្រវត្តិ ស្កេន និងធ្វើលិបិក្រមមាតិកាគេហទំព័រ ព្រមទាំងផ្តល់នូវ API ដែល AI agents អាចរកឃើញនៅលើដែនរបស់អ្នកប្រើប្រាស់។ វាពង្រីកបន្ថែមលើ Markdown for Agents ដោយផ្សព្វផ្សាយចំណុចប្រទាក់ស្វែងរកតាមរយៈទិន្នន័យមេ HTML ឬ YAML front matter ។",
+   "impact": "មុខងារនេះអាចជួយសម្រួលដល់អ្នកអភិវឌ្ឍន៍ និងម្ចាស់គេហទំព័រក្នុងការធ្វើឱ្យមាតការបស់ពួកគេអាចចូលប្រើប្រាស់បានដោយ AI agents ដោយមិនចាំបាច់បង្កើតហេដ្ឋារចនាសម្ព័ន្ធទាញយកទិន្នន័យផ្ទាល់ខ្លួនឡើយ។ ក្រុមសន្តិសុខគួរតែដឹងថាការចូលប្រើប្រាស់របស់ agent នៅតែស្ថិតក្រោមការកំណត់រចនាសម្ព័ន្ធដែនដែលមានស្រាប់ដូចជាការគ្រប់គ្រងបូត ការគ្រប់គ្រងការស្កេនរបស់ AI និង WAF ជាដើម។",
+   "keyPoints": [
+    "Search for Agents អាចបើកใช้งานបានតាមរយៈផ្ទាំងគ្រប់គ្រង Cloudflare ឬ API សម្រាប់អតិថិជនទាំងអស់ រួមទាំងកម្រិតឥតគិតថ្លៃផងដែរ។",
+    "សេវាកម្មនេះបង្កើតគំរូ AI Search ស្វ័យប្រវត្តិ ស្កេនមាតិកា និងធ្វើឱ្យការស្វែងរកអាចប្រើប្រាស់បានពីដែនផ្ទាល់ខ្លួន។",
+    "ភាពងាយស្រួលក្នុងការរកឃើញត្រូវបានសម្រេចដោយការផ្សព្វផ្សាយចំណុចប្រទាក់ស្វែងរកនៅលើគ្រប់ទំព័រដោយប្រើប្រាស់ HTML metadata ឬ YAML front matter។",
+    "ការចូលប្រើប្រាស់ចំណុចប្រទាក់ស្វែងរករបស់ agent ត្រូវស្ថិតក្រោមការកំណត់ដែនដូចជា bot management, WAF និង AI Crawl Control ផងដែរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "推出 Search for Agents",
+   "summary": "Cloudflare 推出了 Search for Agents，这是一项新功能，可通过 Cloudflare 仪表板中的一个开关简化网站 AI Search 的设置。该服务会自动创建 AI Search 实例、抓取并索引网站内容，并在用户的域名下公开可供 AI 代理发现和使用的 API。它在 Markdown for Agents 的基础上，通过 HTML 元数据或 YAML front matter 自动通告搜索端点。",
+   "impact": "此功能可以简化开发人员和网站所有者使其内容可供 AI 代理访问的过程，而无需构建自定义的检索基础设施。安全团队应注意，代理访问仍受现有域配置（如机器人管理、AI 爬虫控制和 WAF 配置）的约束。",
+   "keyPoints": [
+    "所有客户（包括免费版用户）都可以通过 Cloudflare 仪表板中的“快速操作”或 API 启用 Search for Agents。",
+    "该服务会自动创建 AI Search 实例，开始抓取和索引区域内容，并使搜索在您的域名下可用。",
+    "通过在每个网页的 HTML 元数据或 YAML front matter 中自动宣传搜索端点，来提升可发现性。",
+    "代理对搜索端点的访问受域设置（例如机器人管理设置、AI 爬虫控制和 WAF 配置）的限制。"
+   ]
+  },
+  "ko": {
+   "title": "Search for Agents 출시",
+   "summary": "Cloudflare는 Cloudflare 대시보드의 간단한 토글을 통해 웹사이트용 AI Search 설정을 자동화하는 새로운 기능인 Search for Agents를 출시했습니다. 이 서비스는 AI Search 인스턴스를 자동으로 생성하고, 사이트 콘텐츠를 크롤링 및 색인화하며, 사용자의 도메인에서 AI 에이전트가 검색하고 사용할 수 있는 API를 노출합니다. 이는 HTML 메타데이터나 YAML front matter를 통해 검색 엔드포인트를 광고함으로써 Markdown for Agents를 기반으로 구축됩니다.",
+   "impact": "이 기능은 개발자와 사이트 소유자가 사용자 지정 검색 인프라를 구축하지 않고도 AI 에이전트가 콘텐츠에 액세스할 수 있도록 하는 방식을 단순화할 수 있습니다. 보안 팀은 에이전트 액세스가 봇 관리, AI 크롤링 제어, WAF 구성과 같은 기존 도메인 설정의 적용을 받는다는 점에 유의해야 합니다.",
+   "keyPoints": [
+    "무료 요금제를 포함한 모든 고객은 Cloudflare 대시보드나 API를 통해 Search for Agents를 활성화할 수 있습니다.",
+    "이 서비스는 AI Search 인스턴스를 자동으로 생성하고, 콘텐츠 크롤링 및 색인화를 시작하며, 사용자의 도메인에서 검색을 사용할 수 있게 합니다.",
+    "검색 엔드포인트는 HTML 메타데이터 또는 YAML front matter를 사용하여 모든 페이지에 자동으로 광고됩니다.",
+    "에이전트의 검색 엔드포인트 사용은 봇 관리, WAF 및 AI 크롤링 제어 설정과 같은 도메인 설정에 따라 달라집니다."
+   ]
+  }
+ }
+}
