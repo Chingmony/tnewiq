@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "aa06496a4a06722e",
+ "contentHash": "7bdc198b2fac4c76",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T02:06:40.678Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "DbFactory Update Upgrades Parameterization to Prevent Script Injection, Performance is More Stable",
+   "summary": "Bouyei.DbFactory, a multi-database access middleware supporting PostgreSQL, MySQL, Oracle, SQL Server, DB2, and SQLite, has released an update. The update improves lambda expression parsing into SQL script statements by implementing parameterization to prevent SQL script injection. It also fixes some type parsing issues and adds support for null object passing.",
+   "impact": "This update could improve security and stability for applications using Bouyei.DbFactory by mitigating script injection risks. Developers might experience more reliable query handling and broader compatibility with types and null objects.",
+   "keyPoints": [
+    "Bouyei.DbFactory is a multi-database access middleware supporting various databases.",
+    "Lambda expressions are parsed into SQL and parameterized to prevent script injection.",
+    "Fixed some type parsing issues and added support for null object passing."
+   ]
+  },
+  "km": {
+   "title": "ការអាប់ដេត DbFactory ធ្វើឱ្យប្រសើរឡើងនូវប៉ារ៉ាម៉ែត្រដើម្បីការពារការបញ្ចូលស្គ្រីប និងការអនុវត្តកាន់តែមានស្ថេរភាព",
+   "summary": "Bouyei.DbFactory គឺជាកម្មវិធីកណ្តាលចូលប្រើប្រាស់មូលដ្ឋានទិន្នន័យច្រើន ដែលបានចេញផ្សាយការអាប់ដេតថ្មី។ ការអាប់ដេតនេះអនុវត្តការចាត់ចែងប៉ារ៉ាម៉ែត្រសម្រាប់ការបកស្រាយកន្សោម lambda ទៅជាស្គ្រីប SQL ដើម្បីការពារការបញ្ចូលស្គ្រីប។ វាក៏បានជួសជុលបញ្ហាបកស្រាយប្រភេទមួយចំនួន និងគាំទ្រដល់ការបញ្ជូនវត្ថុ හිස්ផងដែរ។",
+   "impact": "ការអាប់ដេតនេះអាចជួយបង្កើនសុវត្ថិភាព និងស្ថេរភាពសម្រាប់អ្នកអភិវឌ្ឍន៍ដែលប្រើប្រាស់ Bouyei.DbFactory ។ វាអាចកាត់បន្ថយហានិភ័យនៃការបញ្ចូលស្គ្រីប និងដោះស្រាយបញ្ហាបកស្រាយប្រភេទផ្សេងៗ។",
+   "keyPoints": [
+    "Bouyei.DbFactory គឺជាកម្មវិធីកណ្តាលចូលប្រើប្រាស់មូលដ្ឋានទិន្នន័យច្រើន។",
+    "កន្សោម lambda ត្រូវបកស្រាយទៅជា SQL និងប្រើប្រាស់ប៉ារ៉ាម៉ែត្រដើម្បីការពារការបញ្ចូលស្គ្រីប។",
+    "បានជួសជុលបញ្ហាបកស្រាយប្រភេទមួយចំនួន និងបន្ថែមការគាំទ្រវត្ថុ හිස්។"
+   ]
+  },
+  "zh-CN": {
+   "title": "DbFactory 更新升级参数化防止脚本注入，性能更稳定",
+   "summary": "多数据库访问中间件 Bouyei.DbFactory 发布了更新，支持 pg、mysql、oracle、sqlserver、db2、sqlite 等数据库。本次更新将 lambda 表达式解析为 sql 脚本语句时实现了参数化处理，以防止 sql 脚本注入。此外，更新还修复了部分类型解析问题并支持空对象传参。",
+   "impact": "此次更新通过实施参数化处理防止脚本注入，可能会提高使用该中间件的应用的安全性。开发者可能会受益于更稳定的性能以及对空对象和各种类型更好的支持。",
+   "keyPoints": [
+    "Bouyei.DbFactory 是一个支持多种数据库访问的中间件。",
+    "lambda 解析为 sql 脚本时实现参数化处理以防止脚本注入。",
+    "修复了部分类型解析问题并支持空对象传参。"
+   ]
+  },
+  "ko": {
+   "title": "DbFactory 업데이트, 스크립트 주입 방지를 위한 매개변수화 업그레이드 및 안정적인 성능 제공",
+   "summary": "다양한 데이터베이스 접근을 지원하는 미들웨어 Bouyei.DbFactory가 업데이트를 진행했습니다. 이번 업데이트는 lambda 식을 SQL 스크립트로 파싱할 때 매개변수화를 구현하여 SQL 스크립트 주입을 방지합니다. 또한 일부 타입 파싱 문제를 수정하고 빈 객체 전달을 지원합니다.",
+   "impact": "이번 업데이트는 스크립트 주입 위험을 완화하여 애플리케이션의 보안을 강화할 수 있습니다. 개발자들은 더 안정적인 쿼리 처리와 향상된 타입 및 빈 객체 호환성을 기대할 수 있습니다.",
+   "keyPoints": [
+    "Bouyei.DbFactory는 여러 데이터베이스를 지원하는 접근 미들웨어입니다.",
+    "lambda 식을 SQL 스크립트로 파싱할 때 스크립트 주입 방지를 위한 매개변수화를 구현했습니다.",
+    "일부 타입 파싱 문제를 수정하고 빈 객체 전달을 지원합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "43221054ee723511",
+ "contentHash": "efc13587338ed0c8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T02:00:27.445Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS Certificate Manager announces Essentials and Pro plans",
+   "summary": "AWS Certificate Manager has announced the general availability of new Essentials and Pro plans designed for multi-account AWS environments. These plans allow central security and platform teams to view and manage public, private, and imported certificates across multiple accounts and Regions from a single location. The Pro plan further supports certificates issued directly by AWS Private Certificate Authority as well as related certificate authorities.",
+   "impact": "Central security and platform teams could benefit from streamlined multi-account certificate management, eliminating the need for individual account sign-ins or custom cross-account scripts. Users may also gain better visibility into where certificates are deployed through endpoint telemetry.",
+   "keyPoints": [
+    "AWS Certificate Manager launched Essentials and Pro plans for multi-account AWS environments.",
+    "Teams can view and manage public, private, and imported certificates from one place.",
+    "The Pro plan includes support for AWS Private Certificate Authority certificates and authorities.",
+    "Endpoint telemetry requires AWS Workload Credentials Provider version 4.0.1 or later."
+   ]
+  },
+  "km": {
+   "title": "AWS Certificate Manager ប្រកាសចេញគម្រោង Essentials និង Pro",
+   "summary": "AWS Certificate Manager បានប្រកាសដាក់ឱ្យប្រើប្រាស់ជាទូទៅនូវគម្រោង ACM គឺ Essentials និង Pro។ គម្រោងទាំងនេះជួយឱ្យក្រុមសន្តិសុខ និងក្រុមផ្លែតហ្វូមកណ្តាលនៅក្នុងបរិយាកាស AWS ដែលមានគណនីច្រើន អាចមើល និងគ្រប់គ្រងវិញ្ញាបនបត្រពីកន្លែងតែមួយ។ គម្រោង Pro បន្ថែមវិញ្ញាបនបត្រដែលចេញដោយផ្ទាល់ពី AWS Private Certificate Authority ផងដែរ។",
+   "impact": "ក្រុមសន្តិសុខ និងក្រុមផ្លែតហ្វូមអាចទទួលបានភាពងាយស្រួលក្នុងការគ្រប់គ្រងវិញ្ញាបនបត្រឆ្លងគណនី ដោយមិនចាំបាច់ចូលទៅក្នុងគណនីនីមួយៗ ឬសរសេរស្គ្រីបផ្ទាល់ខ្លួននោះទេ។ អ្នកប្រើប្រាស់ក៏អាចទទួលបានភាពច្បាស់លាស់ពីទីតាំងដែលវិញ្ញាបនបត្រកំពុងប្រើប្រាស់ផងដែរ។",
+   "keyPoints": [
+    "AWS Certificate Manager បានដាក់ចេញគម្រោង Essentials និង Pro។",
+    "អាចមើល និងគ្រប់គ្រងវិញ្ញាបនបត្រសាធារណៈ ឯកជន និងនាំចូលពីកន្លែងតែមួយ។",
+    "គម្រោង Pro គាំទ្រវិញ្ញាបនបត្រពី AWS Private Certificate Authority។",
+    "តម្រូវឱ្យមាន AWS Organizations និងមិនមានតម្លៃអប្បបរមាទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Certificate Manager 宣布推出 Essentials 和 Pro 计划",
+   "summary": "AWS Certificate Manager 宣布正式推出 Essentials 和 Pro 计划。这些计划为多账号 AWS 环境中的中央安全和平台团队提供了一个统一视图，用于查看和管理跨账号及区域的证书。Pro 计划还增加了对由 AWS Private Certificate Authority 直接签发的证书以及相关证书颁发机构的支持。",
+   "impact": "安全和平台团队可以简化多账号环境下的证书管理，无需登录各个账号或编写跨账号脚本。用户还可能通过端点遥测更好地了解证书的部署位置。",
+   "keyPoints": [
+    "AWS Certificate Manager 推出了 Essentials 和 Pro 计划。",
+    "允许从一个地方集中查看公共、私有和导入的 ACM 证书。",
+    "Pro 计划支持 AWS Private Certificate Authority 签发的证书和证书颁发机构。",
+    "计划需要 AWS Organizations，且没有最低费用或许可承诺。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Certificate Manager, Essentials 및 Pro 플랜 발표",
+   "summary": "AWS Certificate Manager가 Essentials 및 Pro 플랜의 정식 출시를 발표했습니다. 이 플랜을 통해 멀티 계정 AWS 환경의 중앙 보안 및 플랫폼 팀은 여러 계정과 리전의 인증서를 한곳에서 보고 관리할 수 있습니다. Pro 플랜에는 AWS Private Certificate Authority에서 직접 발행한 인증서 및 관련 인증 기관에 대한 지원이 추가됩니다.",
+   "impact": "중앙 보안 및 플랫폼 팀은 개별 계정에 로그인하거나 크로스 계정 스크립트를 작성할 필요 없이 멀티 계정 인증서 관리를 간소화할 수 있습니다. 사용자는 엔드포인트 텔레메트리를 통해 인증서가 사용 중인 위치를 더 잘 파악할 수 있습니다.",
+   "keyPoints": [
+    "AWS Certificate Manager가 멀티 계정 환경을 위한 Essentials 및 Pro 플랜을 출시했습니다.",
+    "공개, 비공개, 가져온 인증서를 단일 인벤토리에서 관리할 수 있습니다.",
+    "Pro 플랜은 AWS Private Certificate Authority 인증서를 지원합니다.",
+    "AWS Organizations가 필요하며 최소 요금이나 선결제 약정이 없습니다."
+   ]
+  }
+ }
+}

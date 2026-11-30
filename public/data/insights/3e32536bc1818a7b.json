@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3e32536bc1818a7b",
+ "contentHash": "df4446e010979cc4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T02:06:20.677Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "openJync v2.4.9 Released with Table Maintenance, Preview Validation, Full Progress, CDC Latency Alarms, and Security Hardening",
+   "summary": "openJync has released version 2.4.9 as a feature and stability update following version 2.4.8. The new version introduces features such as single-table background reloading, project-level preview content validation, external baseline structure verification, and CDC latency alarms. It also fixes multiple issues related to full cumulative row counts, CDC replay, login redirection, and system boundaries.",
+   "impact": "This release could help users improve database synchronization management, monitor CDC delays more effectively, and enhance overall system stability and security. Developers and administrators may benefit from the new diagnostic and maintenance capabilities.",
+   "keyPoints": [
+    "Added single-table background reloading and project-level preview content validation.",
+    "Introduced full progress estimation, completion time, and CDC latency alarms.",
+    "Fixed issues including full cumulative row counts, CDC replay, and login redirection."
+   ]
+  },
+  "km": {
+   "title": "openJync v2.4.9 ត្រូវ បាន ដាក់ ឱ្យ ដំណើរការ ជាមួយ ការ ថែទាំ តារាង ការ ផ្ទៀងផ្ទាត់ ការ មើល ជា មុន វឌ្ឍនភាព ពេញលេញ ការ ជូនដំណឹង ភាព យឺតយ៉ាវ CDC និង ការ ពង្រឹង សុវត្ថិភាព",
+   "summary": "openJync បានចេញផ្សាយកំណែ v2.4.9 ដែលជាកំណែមុខងារ និងស្ថេរភាពបន្ទាប់ពីកំណែ v2.4.8 ។ កំណែថ្មីនេះបានបន្ថែមមុខងារដូចជាការផ្ទុកតារាងតែមួយឡើងវិញនៅផ្ទៃខាងក្រោយ ការផ្ទៀងផ្ទាត់មាតិកាមើលជាមុនកម្រិតគម្រោង ការផ្ទៀងផ្ទាត់រចនាសម្ព័ន្ធបាសាឡាញខាងក្រៅ និងការជូនដំណឹងពីភាពយឺតយ៉ាវរបស់ CDC ។ វាក៏បានជួសជុលបញ្ហាជាច្រើនដែលទាក់ទងនឹងចំនួនជួរដេកសរុប ការចាក់សារថ្មីរបស់ CDC និងការបញ្ជូនបន្តការចូលផងដែរ។",
+   "impact": "ការចេញផ្សាយនេះអាចជួយអ្នកប្រើប្រាស់កែលម្អការគ្រប់គ្រងការធ្វើសមកាលកម្មទិន្នន័យ តាមដានភាពយឺតយ៉ាវរបស់ CDC ប្រកបដោយប្រសិទ្ធភាព និងបង្កើនស្ថេរភាព និងសុវត្ថិភាពប្រព័ន្ធទាំងមូល។ អ្នកអភិវឌ្ឍន៍ និងអ្នកគ្រប់គ្រងប្រព័ន្ធអាចទទួលបានអត្ថប្រយោជន៍ពីសមត្ថភាពវិភាគ និងថែទាំថ្មីៗទាំងនេះ។",
+   "keyPoints": [
+    "បានបន្ថែមមុខងារផ្ទុកតារាងតែមួយឡើងវិញនៅផ្ទៃខាងក្រោយ និងការផ្ទៀងផ្ទាត់មាតិកាមើលជាមុនកម្រិតគម្រោង។",
+    "បានណែនាំការប៉ាន់ប្រមាណវឌ្ឍនភាពពេញលេញ ពេលវេលាបញ្ចប់ និងការជូនដំណឹងភាពយឺតយ៉ាវរបស់ CDC ។",
+    "បានជួសជុលបញ្ហារួមមានចំនួនជួរដេកសរុប ការចាក់សារថ្មីរបស់ CDC និងការបញ្ជូនបន្តការចូល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "🔥openJync v2.4.9 发布，表维护与预览校验、全量进度、CDC 延迟告警与安全加固",
+   "summary": "openJync 发布了 v2.4.9 版本，这是一个在 2.4.8 之后的功能与稳定性版本。新版本新增了单表后台重载、项目级预览内容校验、外部基线结构验证、全量进度估算与完成时间以及 CDC 延迟告警等功能。同时，该版本修复了全量累计行数、CDC 重放、登录重定向以及多个系统边界问题。",
+   "impact": "此次更新能够帮助开发者和技术人员提升数据同步的管理效率，并通过新增的延迟告警和进度估算功能改善监控能力。安全加固和边界修复也可能提高系统的稳定性和运行安全性。",
+   "keyPoints": [
+    "新增单表后台重载与项目级预览内容校验功能。",
+    "引入全量进度估算、完成时间以及 CDC 逐表进度与批量延迟告警。",
+    "修复了全量累计行数、CDC 重放、登录重定向等多个已知问题。"
+   ]
+  },
+  "ko": {
+   "title": "openJync v2.4.9 출시: 테이블 유지보수 및 미리보기 검증, 전체 진행률, CDC 지연 경고 및 보안 강화",
+   "summary": "openJync는 2.4.8 버전 이후의 기능 및 안정성 업데이트로 v2.4.9 버전을 출시했습니다. 새 버전에는 단일 테이블 백그라운드 리로드, 프로젝트 수준 미리보기 콘텐츠 검증, 외부 기준선 구조 검증, 전체 진행률 추정 및 완료 시간, CDC 지연 경고 기능이 추가되었습니다. 또한 전체 누적 행 수, CDC 리플레이, 로그인 리디렉션 등과 관련된 여러 문제가 수정되었습니다.",
+   "impact": "이번 릴리스는 개발자와 기술 사용자가 데이터 동기화 관리를 개선하고 CDC 지연을 더 효과적으로 모니터링하는 데 도움을 줄 수 있습니다. 향상된 진단 및 유지보수 기능을 통해 시스템 안정성과 보안이 강화될 수 있습니다.",
+   "keyPoints": [
+    "단일 테이블 백그라운드 리로드 및 프로젝트 수준 미리보기 콘텐츠 검증 기능 추가.",
+    "전체 진행률 추정, 완료 시간, CDC 지연 경고 기능 도입.",
+    "전체 누적 행 수, CDC 리플레이, 로그인 리디렉션 등의 문제 수정."
+   ]
+  }
+ }
+}

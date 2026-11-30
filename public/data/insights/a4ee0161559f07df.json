@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a4ee0161559f07df",
+ "contentHash": "76d23108dd3f82eb",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T02:06:00.584Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Herald: Building reliable multi-channel notifications using message queue concepts",
+   "summary": "Maintaining notification links for alerts, SMS, emails, and chat bots often leads to issues like database replication lag, unverified SMS delivery, broken configurations, and complex conditional code for escalation rules. Herald is a recent project designed to address these reliability problems.",
+   "impact": "Developers building notification pipelines could find this approach useful for managing multi-channel alerts and escalation logic more effectively.",
+   "keyPoints": [
+    "Common issues include database replication delay and unverified delivery.",
+    "Escalation requirements often result in hard-to-maintain conditional code.",
+    "Herald applies message queue concepts to multi-channel notifications."
+   ]
+  },
+  "km": {
+   "title": "Herald៖ ការប្រើប្រាស់គំនិតជួរសារដើម្បីធានាភាពជឿជាក់នៃការជូនដំណឹងតាមបណ្តាញជាច្រើន",
+   "summary": "ការថែទាំបណ្តាញជូនដំណឹងដូចជាការជូនដំណឹង សារ SMS អ៊ីមែល ឬរ៉ូបូត chat ជារឿយៗជួបប្រទះបញ្ហាដូចជាការពន្យារពេលទិន្នន័យ ការបញ្ជូនសារដែលមិនទាន់ផ្ទៀងផ្ទាត់ និងកូដស្មុគស្មាញ។ Herald គឺជាប្រព័ន្ធថ្មីមួយដែលត្រូវបានបង្កើតឡើងដើម្បីដោះស្រាយបញ្ហាទាំងនេះ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់វិធីសាស្ត្រនេះដើម្បីគ្រប់គ្រងបណ្តាញជូនដំណឹង និងតក្កវិជ្ជា escalation ប្រកបដោយប្រសិទ្ធភាពជាងមុន។",
+   "keyPoints": [
+    "បញ្ហាទូទៅរួមមានការពន្យារពេលទិន្នន័យនិងការបញ្ជូនដែលមិនទាន់ច្បាស់លាស់។",
+    "តម្រូវការ escalation តែងតែបង្កើតជាកូដដែលពិបាកថែទាំ។",
+    "Herald ប្រើប្រាស់แนวคิดជួរសារសម្រាប់បណ្តាញជូនដំណឹងច្រើន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Herald：用消息队列的思路，把多渠道通知的可靠性做扎实",
+   "summary": "维护告警、短信、邮件和机器人等通知链路时，常常会遇到主从延迟、短信送达状态不明、渠道失效以及复杂的升级逻辑代码。Herald 是一个旨在解决这些多渠道通知可靠性问题的项目。",
+   "impact": "开发人员可以利用这种思路来简化多渠道通知链路的维护，并更好地处理复杂的升级告警需求。",
+   "keyPoints": [
+    "常见问题包括数据库主从延迟和短信送达状态不明确。",
+    "通知升级需求容易导致难以维护的条件分支代码。",
+    "Herald 引入消息队列思路来提升多渠道通知的可靠性。"
+   ]
+  },
+  "ko": {
+   "title": "Herald: 메시지 큐의 관점을 활용하여 다중 채널 알림의 신뢰성 확보하기",
+   "summary": "경고, SMS, 이메일, 챗봇 등의 알림 채널을 유지 관리할 때 데이터베이스 지연, SMS 수신 여부 불확실, 채널 설정 오류 및 복잡한 조건문 코드로 인한 문제가 발생하기 쉽습니다. Herald는 이러한 신뢰성 문제를 해결하기 위한 최근 프로젝트입니다.",
+   "impact": "개발자들은 이 접근 방식을 통해 다중 채널 알림 파이프라인을 더 효과적으로 관리하고 에스컬레이션 로직을 단순화할 수 있습니다.",
+   "keyPoints": [
+    "일반적인 문제로는 데이터베이스 복제 지연 및 수신 확인 불가 등이 있습니다.",
+    "에스컬레이션 요구사항은 유지 관리하기 어려운 복잡한 조건문 코드를 유발합니다.",
+    "Herald는 메시지 큐 개념을 다중 채널 알림에 적용합니다."
+   ]
+  }
+ }
+}

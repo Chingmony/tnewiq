@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1e17dccc22eb77e1",
+ "contentHash": "260905228734614d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T02:03:55.337Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+   "summary": "Amazon S3 Tables now support direct streaming ingestion through a new PutRows API, enabling applications and devices to write rows directly to Apache Iceberg tables using a single API call. The feature eliminates the need to run custom ingestion infrastructure, micro-batching compute, or compaction systems. S3 Tables automatically validates schemas, writes data into Parquet format, and compacts files for near real-time querying. Data becomes queryable in about a minute after ingestion and can be accessed by any Iceberg-compatible engine.",
+   "impact": "Developers and technology users could achieve cost reductions of up to 80% for workloads requiring near real-time data freshness by avoiding the need to manage custom streaming ingestion infrastructure. Security and data teams may benefit from automated schema validation and compatibility with standard engines like Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB.",
+   "keyPoints": [
+    "The new PutRows API allows writing rows directly into Apache Iceberg tables with a single API call.",
+    "Streaming costs can be reduced by up to 80% compared to managing custom ingestion infrastructure.",
+    "Rows become queryable in about a minute in JSON or Avro OCF formats.",
+    "S3 Tables automatically handle schema validation, Parquet conversion, and file compaction."
+   ]
+  },
+  "km": {
+   "title": "Amazon S3 Tables ឥឡូវនេះគាំទ្រការសរសេរជួរដេកដោយផ្ទាល់ទៅក្នុងតារាង Apache Iceberg ក្នុងតម្លៃទាបជាងរហូតដល់ 80%",
+   "summary": "Amazon S3 Tables ឥឡូវនេះគាំទ្រការបញ្ជូនទិន្នន័យផ្ទាល់តាមរយៈ PutRows API ថ្មី ដែលអនុញ្ញាតឱ្យកម្មវិធី និងឧបករណ៍នានាសរសេរជួរដេកដោយផ្ទាល់ទៅក្នុងតារាង Apache Iceberg ជាមួយនឹងការហៅ API តែមួយ។ លក្ខណៈពិសេសនេះជួយលុបបំបាត់តម្រូវការក្នុងការដំណើរការហេដ្ឋារចនាសម្ព័ន្ធបញ្ជូនទិន្នន័យផ្ទាល់ខ្លួន។ S3 Tables ធ្វើសុពលភាពគ្រោងការណ៍ដោយស្វ័យប្រវត្តិ សរសេរទិន្នន័យជាទម្រង់ Parquet និងបង្រួមឯកសារសម្រាប់ការសាកសួរទិន្នន័យជិតពេលវេលាពិតប្រាកដ។ ទិន្នន័យអាចត្រូវបានសាកសួរក្នុងរយៈពេលប្រហែលមួយនាទីបន្ទាប់ពីការបញ្ជូន។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានការថែទាំចំណាយទាបជាងរហូតដល់ 80% សម្រាប់កិច្ចការដែលត្រូវការទិន្នន័យទាន់សម័យក្នុងពេលវេលាជិតពិតប្រាកដ ដោយជៀសវាងការគ្រប់គ្រងហេដ្ឋារចនាសម្ព័ន្ធផ្ទាល់ខ្លួន។",
+   "keyPoints": [
+    "PutRows API ថ្មីអនុញ្ញាតឱ្យសរសេរជួរដេកដោយផ្ទាល់ទៅក្នុងតារាង Apache Iceberg។",
+    "ការចំណាយលើការបញ្ជូនទិន្នន័យអាចត្រូវបានកាត់បន្ថយរហូតដល់ 80%។",
+    "ជួរដេកក្លាយជាអាចសាកសួរបានក្នុងរយៈពេលប្រហែលមួយនាទីក្នុងទម្រង់ JSON ឬ Avro OCF។",
+    "S3 Tables ដោះស្រាយការផ្ទៀងផ្ទាត់គ្រោងការណ៍ និងការបង្រួមឯកសារដោយស្វ័យប្រវត្តិ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon S3 Tables 现在支持直接将行写入 Apache Iceberg 表中，成本降低高达 80%",
+   "summary": "Amazon S3 Tables 现在通过新的 PutRows API 支持直接流式摄取，允许应用程序和设备通过单个 API 调用直接将行写入 Apache Iceberg 表中。该功能无需运行自定义摄取基础设施、微批处理计算或压缩系统。S3 Tables 会自动验证架构、将数据写入 Parquet 格式并压缩文件，以便进行近实时的查询。摄取后约一分钟内数据即可查询，任何兼容 Iceberg 的引擎均可对其进行访问。",
+   "impact": "开发人员和技术用户可以通过避免管理自定义流式摄取基础设施，为需要近实时数据新鲜度的负载实现高达 80% 的成本降低。数据团队还可能从自动架构验证以及与标准引擎的兼容性中受益。",
+   "keyPoints": [
+    "新的 PutRows API 允许通过单个 API 调用直接将行写入 Apache Iceberg 表中。",
+    "与构建自己的流式摄取相比，流式传输成本可降低高达 80%。",
+    "接收后约一分钟内，JSON 或 Avro OCF 格式的行即可供查询。",
+    "S3 Tables 会自动处理架构验证、Parquet 转换和文件压缩。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon S3 Tables, 이제 최대 80% 더 낮은 비용으로 Apache Iceberg 테이블에 직접 행 쓰기 지원",
+   "summary": "Amazon S3 Tables는 이제 새로운 PutRows API를 통한 직접 스트리밍 수집을 지원하여 애플리케이션과 디바이스가 단일 API 호출로 Apache Iceberg 테이블에 직접 행을 쓸 수 있도록 합니다. 이 새로운 기능으로 인해 사용자 지정 수집 인프라나 마이크로 배치 컴퓨팅을 실행할 필요가 없어졌습니다. S3 Tables는 스키마를 자동으로 검증하고, 데이터를 Parquet 형식으로 쓰며, 실시간에 가까운 쿼리를 위해 파일을 자동으로 압축합니다. 행은 수락된 지 약 1분 후에 쿼리 가능해집니다.",
+   "impact": "개발자와 기술 사용자는 사용자 지정 스트리밍 수집 인프라를 관리할 필요가 없어짐에 따라 실시간에 가까운 데이터 최신성이 요구되는 워크로드에서 최대 80%까지 비용을 절감할 수 있습니다. 또한 표준 엔진과의 호환성과 자동화된 스키마 검증의 이점을 얻을 수 있습니다.",
+   "keyPoints": [
+    "새로운 PutRows API를 사용하여 단일 API 호출로 Apache Iceberg 테이블에 직접 행을 작성할 수 있습니다.",
+    "자체 스트리밍 수집을 구축 및 관리하는 것에 비해 비용을 최대 80%까지 절감할 수 있습니다.",
+    "행은 JSON 또는 Avro OCF 형식으로 수신된 후 약 1분 내에 쿼리가 가능해집니다.",
+    "S3 Tables는 스키마 검증, Parquet 변환 및 파일 압축을 자동으로 처리합니다."
+   ]
+  }
+ }
+}

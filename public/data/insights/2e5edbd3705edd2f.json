@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2e5edbd3705edd2f",
+ "contentHash": "4cddfc574416b08e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T02:05:30.433Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS announces the public preview of AWS IAM Credential Broker",
+   "summary": "AWS has announced the public preview of AWS IAM Credential Broker, a service that allows applications and agents to access external systems like Snowflake, Databricks, Salesforce, Azure, and GCP without requiring teams to rebuild credential handling. It integrates with existing identity providers such as Okta, Microsoft Entra ID, and Auth0 to provide OAuth access tokens and API keys through a single set of APIs. The service supports three OAuth flows and works alongside IAM so workloads can use one identity across AWS and external systems.",
+   "impact": "This service could help developers and security teams eliminate long-lived secrets from code, configuration, and environment variables by providing short-lived access tokens. It may simplify architecture by centralizing credential management and enforcing identity provider policies without requiring extra trust setups in each external system.",
+   "keyPoints": [
+    "AWS IAM Credential Broker is available in public preview in all commercial AWS Regions at no additional cost during the preview.",
+    "Supports machine-to-machine, user-delegated, and on-behalf-of OAuth flows.",
+    "Integrates with identity providers like Okta, Microsoft Entra ID, and Auth0.",
+    "Delivers short-lived access tokens to keep long-lived secrets out of code and environment variables."
+   ]
+  },
+  "km": {
+   "title": "AWS ប្រកាសដាក់ឱ្យប្រើប្រាស់ជាសាធារណៈនូវ AWS IAM Credential Broker",
+   "summary": "AWS បានប្រកាសដាក់ឱ្យប្រើប្រាស់ជាសាធារណៈនូវ AWS IAM Credential Broker ដែលអនុញ្ញាតឱ្យកម្មវិធី និងភ្នាក់ងារអាចចូលប្រើប្រាស់ប្រព័ន្ធខាងក្រៅដូចជា Snowflake, Databricks, Salesforce, Azure និង GCP ដោយមិនបាច់បង្កើតការគ្រប់គ្រងព័ត៌មានសម្ងាត់ឡើងវិញឡើយ។ វាធ្វើការជាមួយអ្នកផ្តល់អត្តសញ្ញាណដែលមានស្រាប់ដូចជា Okta, Microsoft Entra ID ឬ Auth0 ដើម្បីផ្តល់ថូខឹនចូលប្រើប្រាស់ OAuth និងគ្រាប់ចុច API ។ សេវាកម្មនេះគាំទ្រលំហូរ OAuth ចំនួនបី និងដំណើរការជាមួយ IAM ដើម្បីឱ្យបន្ទុកការងារអាចប្រើប្រាស់អត្តសញ្ញាណតែមួយនៅលើ AWS និងប្រព័ន្ធខាងក្រៅ។",
+   "impact": "សេវាកម្មនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការលុបបំបាត់ព័ត៌មានសម្ងាត់អចិន្ត្រៃយ៍ចេញពីកូដ និងអុីនធឺណិត ដោយផ្តល់នូវថូខឹនចូលប្រើប្រាស់រយៈពេលខ្លី។ វាអាចជួយសម្រួលដល់ស្ថាបត្យកម្មតាមរយៈការគ្រប់គ្រងព័ត៌មានសម្ងាត់កណ្តាល និងការអនុវត្តគោលនយោបាយអត្តសញ្ញាណ។",
+   "keyPoints": [
+    "AWS IAM Credential Broker ដាក់ឱ្យប្រើប្រាស់ជាសាធារណៈក្នុងតំបន់ពាណិជ្ជកម្ម AWS ទាំងអស់ដោយឥតគិតថ្លៃក្នុងអំឡុងពេលមើលជាមុន។",
+    "គាំទ្រលំហូរ OAuth បីប្រភេទសម្រាប់ការចូលប្រើប្រាស់។",
+    "រួមបញ្ចូលគ្នាជាមួយអ្នកផ្តល់អត្តសញ្ញាណដូចជា Okta, Microsoft Entra ID និង Auth0 ។",
+    "រក្សាទុកព័ត៌មានសម្ងាត់ដោយសុវត្ថិភាព និងផ្តល់តែថូខឹនរយៈពេលខ្លីប៉ុណ្ណោះដល់កូដ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS 宣布推出 AWS IAM Credential Broker 公共预览版",
+   "summary": "AWS 宣布推出 AWS IAM Credential Broker 的公共预览版，使应用程序和代理能够访问 Snowflake、Databricks、Salesforce 以及 Azure 和 GCP 中的服务，而无需团队在每个应用中重新构建凭据处理。它与您现有的身份提供商（如 Okta、Microsoft Entra ID 或 Auth0）配合使用，通过一组 API 提供 OAuth 访问令牌和 API 密钥。该服务支持三种 OAuth 流程，并与 IAM 协同工作，使工作负载能够使用单一身份访问 AWS 及外部系统中的资源。",
+   "impact": "这项服务可以通过提供短期访问令牌，帮助开发人员和安全团队将长期密钥从代码、配置和环境变量中移除。它还可能通过集中凭据管理并在不需要在每个外部系统中进行额外信任设置的情况下强制执行身份提供商策略，从而简化架构。",
+   "keyPoints": [
+    "AWS IAM Credential Broker 在所有 AWS 商业区域推出公共预览版，预览期间不收取额外费用。",
+    "支持机器到机器、用户委派和代表访问这三种 OAuth 流程。",
+    "与 Okta、Microsoft Entra ID 和 Auth0 等身份提供商集成。",
+    "向代码提供短期访问令牌，使长期密钥远离代码和环境变量。"
+   ]
+  },
+  "ko": {
+   "title": "AWS, AWS IAM Credential Broker 퍼블릭 프리뷰 발표",
+   "summary": "AWS는 애플리케이션과 에이전트가 모든 앱에서 자격 증명 처리를 다시 구축할 필요 없이 Snowflake, Databricks, Salesforce, Azure 및 GCP의 시스템에 접근할 수 있도록 하는 AWS IAM Credential Broker의 퍼블릭 프리뷰를 발표했습니다. Okta, Microsoft Entra ID, Auth0 등 이미 사용 중인 ID 공급자를 통해 작동하며 하나의 API 세트를 통해 OAuth 액세스 토큰과 API 키를 제공합니다. 이 서비스는 세 가지 OAuth 흐름을 지원하며 IAM과 함께 작동하여 워크로드가 AWS와 외부 시스템의 리소스 모두에 단일 ID로 접근할 수 있게 합니다.",
+   "impact": "이 서비스는 개발자와 보안 팀이 코드, 설정 및 환경 변수에서 수명이 긴 비밀 정보를 제거하고 수명이 짧은 액세스 토큰을 사용할 수 있도록 도울 수 있습니다. 각 외부 시스템에서 추가적인 신뢰 설정 없이 ID 공급자의 정책을 적용하고 자격 증명을 중앙화하여 아키텍처를 단순화할 수 있습니다.",
+   "keyPoints": [
+    "AWS IAM Credential Broker는 모든 상용 AWS 리전에서 퍼블릭 프리뷰로 제공되며 프리뷰 기간 동안 추가 비용이 발생하지 않습니다.",
+    "머신 대 머신, 사용자 위임, 대행(on-behalf-of)의 세 가지 OAuth 흐름을 지원합니다.",
+    "Okta, Microsoft Entra ID, Auth0와 같은 ID 공급자와 통합됩니다.",
+    "코드에는 수명이 짧은 액세스 토큰만 전달하여 장기 비밀 정보의 노출을 방지합니다."
+   ]
+  }
+ }
+}
