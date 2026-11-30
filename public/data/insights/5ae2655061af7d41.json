@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5ae2655061af7d41",
+ "contentHash": "ae1b3fd33b71770d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T11:49:27.388Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Replacing residual connections with token-based dynamic routing makes training three times faster, according to Google",
+   "summary": "Google researchers have replaced traditional Transformer residual connections with a token-based dynamic routing method called DeepCrossAttention, or DCA. The team states that equal-weight addition in standard residual connections causes details to dilute in deep networks. The DCA method, presented in an ICML 2025 paper, was officially introduced by Google Research in a blog post on November 23.",
+   "impact": "This new routing method could significantly improve training efficiency for deep neural networks. Developers and researchers working with Transformer models may benefit from faster training times if adopting this approach.",
+   "keyPoints": [
+    "Traditional Transformer residual connections use direct, equal-weight addition of outputs and inputs.",
+    "Google Research introduced DeepCrossAttention (DCA) to replace standard residual connections with token-based dynamic routing.",
+    "The method originates from an ICML 2025 paper and was highlighted in a Google Research blog post on November 23."
+   ]
+  },
+  "km": {
+   "title": "ការជំនួសការតភ្ជាប់សំណល់ដោយការបញ្ជូនផ្លូវថាមវន្តផ្អែកលើ token ធ្វើឱ្យការបណ្តុះបណ្តាលលឿនជាងមុនបីដង យោងតាម Google",
+   "summary": "អ្នកស្រាវជ្រាវរបស់ Google បានជំនួសការតភ្ជាប់សំណល់ Transformer បែបប្រពៃណីជាមួយនឹងវិធីសាស្ត្របញ្ជូនផ្លូវថាមវន្តផ្អែកលើ token ដែលមានឈ្មោះថា DeepCrossAttention ឬ DCA។ ក្រុមការងារបានបញ្ជាក់ថាការបន្ថែមទម្ងន់ស្មើគ្នាក្នុងការតភ្ជាប់សំណល់ស្តង់ដារបណ្តាលឱ្យព័ត៌មានលម្អិតថយចុះនៅក្នុងបណ្តាញជ្រៅ។ វិធីសាស្ត្រ DCA នេះត្រូវបានបង្ហាញនៅក្នុងក្រដាសស្រាវជ្រាវ ICML 2025 និងត្រូវបានណែនាំជាផ្លូវការដោយ Google Research ក្នុងអត្ថបទប្លុកកាលពីថ្ងៃទី ២៣ ខែវិច្ឆិកា។",
+   "impact": "វិធីសាស្ត្របញ្ជូនផ្លូវថ្មីនេះអាចកែលម្អប្រសិទ្ធភាពនៃការបណ្តុះបណ្តាលយ៉ាងខ្លាំងសម្រាប់បណ្តាញសរសៃប្រសាទជ្រៅ។ អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការជាមួយម៉ូដែល Transformer អាចទទួលបានអត្ថប្រយោជន៍ពីពេលវេលាបណ្តុះបណ្តាលលឿនជាងមុនប្រសិនបើពួកគេអនុម័តវិធីសាស្ត្រនេះ។",
+   "keyPoints": [
+    "ការតភ្ជាប់សំណល់ Transformer បែបប្រពៃណីប្រើការបន្ថែមដោយផ្ទាល់និងមានទម្ងន់ស្មើគ្នា។",
+    "Google Research បានណែនាំ DeepCrossAttention (DCA) ដើម្បីជំនួសការតភ្ជាប់សំណល់ស្តង់ដារដោយការបញ្ជូនផ្លូវថាមវន្តផ្អែកលើ token។",
+    "វិធីសាស្ត្រនេះមានប្រភពចេញពីក្រដាសស្រាវជ្រាវ ICML 2025 និងត្រូវបានលើកឡើងនៅក្នុងប្លុក Google Research កាលពីថ្ងៃទី ២៣ ខែវិច្ឆិកា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "残差连接改成按 token 动态路由，Google 说训练快了三倍",
+   "summary": "Google 研究团队提出用一套按 token 动态路由的层间注意力机制来替换 Transformer 传统将上一层输出和输入直接相加的残差连接。他们指出，传统的“等权相加”是深层网络里细节被冲淡的原因。该方法名为 DeepCrossAttention（简称 DCA），源自 ICML 2025 的论文，并由 Google Research 于 11 月 23 日在博客上正式介绍。",
+   "impact": "这种新的层间路由方法可能会大幅提升深层网络的训练速度。使用 Transformer 模型的开发者和研究人员在采用该方法后可能会获得更快的训练体验。",
+   "keyPoints": [
+    "Transformer 的传统残差连接采用上一层输出和输入的等权直接相加。",
+    "Google 团队使用名为 DeepCrossAttention（DCA）的按 token 动态路由层间注意力机制替换了传统残差连接。",
+    "该方法源自 ICML 2025 论文，Google Research 于 11 月 23 日在博客中正式进行了介绍。"
+   ]
+  },
+  "ko": {
+   "title": "잔차 연결을 토큰 기반 동적 라우팅으로 변경하자 Google이 훈련이 세 배 빨라졌다고 밝힘",
+   "summary": "Google 연구팀은 전통적인 Transformer의 잔차 연결인 이전 계층 출력과 입력의 직접적인 합산을 토큰 기반 동적 라우팅을 사용하는 계층 간 어텐션 방식으로 대체했습니다. 연구팀은 표준 잔차 연결의 동일 가중치 합산이 심층 네트워크에서 세부 정보를 희석시키는 원인이라고 밝혔습니다. DeepCrossAttention(DCA)이라는 이 방법은 ICML 2025 논문에서 비롯되었으며, 11월 23일 Google Research 블로그를 통해 공식 소개되었습니다.",
+   "impact": "이 새로운 라우팅 방법은 심층 신경망의 훈련 효율성을 크게 향상시킬 수 있습니다. Transformer 모델을 다루는 개발자와 연구원들은 이 접근 방식을 채택할 경우 더 빠른 훈련 속도의 이점을 얻을 수 있습니다.",
+   "keyPoints": [
+    "전통적인 Transformer 잔차 연결은 출력과 입력의 직접적인 동일 가중치 합산을 사용합니다.",
+    "Google 연구팀은 표준 잔차 연결을 토큰 기반 동적 라우팅인 DeepCrossAttention(DCA)으로 교체했습니다.",
+    "이 방법은 ICML 2025 논문에서 유래했으며 11월 23일 Google Research 블로그를 통해 소개되었습니다."
+   ]
+  }
+ }
+}

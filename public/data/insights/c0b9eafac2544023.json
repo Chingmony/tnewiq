@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c0b9eafac2544023",
+ "contentHash": "f657fedd4f72d929",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-11-30T11:49:57.743Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Following along with an upgrade test, PostgreSQL 19 has only three most useful changes",
+   "summary": "Rishi Goomar tested PostgreSQL 18.6 and 19.0 side-by-side using containers with identical data to evaluate three specific features. The tests covered bulk inserts into tables with foreign keys, NOT IN queries for missing IDs, and the new native repack. PostgreSQL 19 was released on November 19, and the tests were published on November 26 based on the average of seven runs.",
+   "impact": "Database administrators and developers may see performance improvements for bulk inserts on tables with foreign keys without needing to change any SQL statements.",
+   "keyPoints": [
+    "PostgreSQL 19 is 41 percent faster than version 18 when bulk inserting 100,000 rows into tables with foreign keys.",
+    "The tests evaluated foreign key bulk insertion, NOT IN queries for missing IDs, and the new native repack.",
+    "All figures are based on the average of seven benchmark runs."
+   ]
+  },
+  "km": {
+   "title": "តាមដានការធ្វើបច្ចុប្បន្នភាពជាក់ស្តែង PostgreSQL 19 មានការផ្លាស់ប្តូរដែលមានប្រយោជន៍បំផុតត្រឹមតែបីប៉ុណ្ណោះ",
+   "summary": "លោក Rishi Goomar បានធ្វើការសាកល្បងប្រៀបធៀបរវាង PostgreSQL 18.6 និង 19.0 ដោយប្រើប្រាស់ខុងថឺរជាមួយទិន្នន័យដូចគ្នាដើម្បីវាស់ស្ទង់មុខងារចំនួនបី។ ការសាកល្បងនេះរួមមានការបញ្ចូលទិន្នន័យចំនួនច្រើនទៅក្នុងតារាងដែលមានគន្លឹះបរទេស ការស្វែងរក NOT IN សម្រាប់លេខសម្គាល់ដែលបាត់ និងមុខងារ repack ដើមថ្មី។ PostgreSQL 19 ត្រូវបានដាក់ឱ្យប្រើប្រាស់នៅថ្ងៃទី ១៩ ខែវិច្ឆិកា ហើយការសាកល្បងត្រូវបានផ្សាយនៅថ្ងៃទី ២៦ ខែវិច្ឆិកា។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកគ្រប់គ្រងមូលដ្ឋានទិន្នន័យអាចឃើញការកሻ្ពស់ដំណើរការសម្រាប់ការបញ្ចូលទិន្នន័យច្រើនក្នុងពេលតែមួយដោយមិនចាំបាច់ផ្លាស់ប្តូរកូដ SQL នោះទេ។",
+   "keyPoints": [
+    "PostgreSQL 19 លឿនជាងជំនាន់ 18 ចំនួន 41% ក្នុងការបញ្ចូលជួរដេក ១០០,០០០ ទៅក្នុងតារាងដែលមានគន្លឹះបរទេស។",
+    "ការធ្វើតេស្តបានផ្ដោតលើការបញ្ចូលទិន្នន័យ ការស្វែងរក NOT IN និងមុខងារ repack ថ្មី។",
+    "តួលេខទាំងអស់ផ្អែកលើការរត់តេស្តចំនួនប្រាំពីរដង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "跟着做了一遍升级实测，PostgreSQL 19 最有用的改动只有三处",
+   "summary": "Rishi Goomar 搭建了 18.6 和 19.0 两个容器并排跑同一份数据，对 PostgreSQL 19 进行了实测。测试内容涵盖外键批量插入、NOT IN 查缺失 ID 以及新的原生 repack 三项内容。PostgreSQL 19 于 11 月 19 日发布，相关实测于 11 月 26 日发出，所有数字均为七次运行的平均结果。",
+   "impact": "开发人员和数据库管理员可能会发现，在不需要修改任何 SQL 语句的情况下，带外键的表进行批量插入操作时的性能得到了提升。",
+   "keyPoints": [
+    "向带外键的表批量插入 10 万行时，PostgreSQL 19 比 18 快了 41%。",
+    "实测内容包括外键批量插入、NOT IN 查缺失 ID 以及新的原生 repack。",
+    "所有数字基于七次运行的测试结果。"
+   ]
+  },
+  "ko": {
+   "title": "업그레이드 실측을 따라해본 결과, PostgreSQL 19의 가장 유용한 변경 사항은 단 세 가지뿐입니다",
+   "summary": "리시 구마르(Rishi Goomar)는 18.6 및 19.0 컨테이너를 나란히 배치하여 동일한 데이터로 세 가지 사항을 테스트했습니다. 테스트는 외래 키가 있는 테이블에 대한 일괄 삽입, 누락된 ID를 찾는 NOT IN 쿼리, 새로운 네이티브 리팩(repack)을 다루었습니다. PostgreSQL 19는 11월 19일에 출시되었으며 실측 결과는 11월 26일에 발표되었습니다.",
+   "impact": "개발자와 데이터베이스 관리자는 SQL 문을 수정할 필요 없이 외래 키가 있는 테이블의 대량 삽입 작업에서 성능 향상을 기대할 수 있습니다.",
+   "keyPoints": [
+    "외래 키가 있는 테이블에 10만 행을 일괄 삽입할 때 PostgreSQL 19는 18 버전보다 41% 더 빨랐습니다.",
+    "외래 키 일괄 삽입, 누락된 ID 조회, 새로운 네이티브 리팩을 테스트했습니다.",
+    "모든 수치는 7번의 실행 결과에 기반합니다."
+   ]
+  }
+ }
+}
