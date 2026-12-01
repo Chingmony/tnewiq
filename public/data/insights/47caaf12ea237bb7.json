@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "47caaf12ea237bb7",
+ "contentHash": "64f8d03e56c2879d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-01T19:37:31.959Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "summary": "An AI-assisted research paper drafted with the help of Anthropic AI models sparked unwarranted fear about a new encryption attack that could defeat current cryptography systems. Once published, the paper actually described a wildly theoretical attack against MLWE, a form of post-quantum cryptography that forms the basis of ML-KEM and ML-DSA standards. The proposed attack requires generating intermediate mathematical problems with an impractical number of dimensions, far exceeding the number of atoms in the observable universe.",
+   "impact": "Security teams and developers relying on post-quantum cryptography standards may find that the reported threats are purely theoretical rather than practical. This suggests that current cryptographic systems like ML-KEM and ML-DSA remain secure against this specific type of attack.",
+   "keyPoints": [
+    "Hyperbolic headlines suggested an upcoming paper drafted with Anthropic AI would defeat modern cryptography.",
+    "The published paper actually details a theoretical attack against MLWE, the basis for ML-KEM and ML-DSA.",
+    "Applying the algorithm to ML-KEM-512 creates mathematical problems with more than 10 to the power of 3,131 dimensions.",
+    "The observable universe contains roughly 10 to the power of 80 atoms, highlighting the fantastical nature of the requirements."
+   ]
+  },
+  "km": {
+   "title": "ភ្លេចការឃោសនាបំផ្លើសចុះ នេះជាអត្ថន័យពិតនៃឯកសារគ្រីបតូរបស់ Anthropic",
+   "summary": "អត្ថបទស្រាវជ្រាវដែលទទួលបានជំនួយពី AI របស់ Anthropic បានបង្កការភ្ញាក់ផ្អើលយ៉ាងខ្លាំងអំពីការវាយប្រហារការគ្រីបតូថ្មី ប៉ុន្តែការពិតវាគ្រាន់តែជាការវាយប្រហារទ្រឹស្តីដ៏ព្រៃផ្សៃប៉ុណ្ណោះ។ ឯកសារនេះបានពិពណ៌នាអំពីការវាយប្រហារទៅលើ MLWE ដែលជាទម្រង់គ្រីបតូក្រោយសម័យកوانតូម និងជាមូលដ្ឋានគ្រឹះនៃស្តង់ដារ ML-KEM និង ML-DSA។ ការវាយប្រហារដែលបានស្នើឡើងនេះទាមទារនូវវិមាត្រគណិតវិទ្យាដែលមិនអាចយកជាការអនុវត្តបាន ដោយលើសពីចំនួនអាតូមនៅក្នុងចក្រវាលដែលអាចមើលឃើញទៅទៀត។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើស្តង់ដារគ្រីបតូក្រោយសម័យកوانតូម អាចមើលឃើញថាការគំរាមកំហែងទាំងនេះគឺជាទ្រឹស្តីសុទ្ធសាធជាជាងការអនុវត្តជាក់ស្តែង។ នេះបង្ហាញថាមុខងារគ្រីបតូដែលមានស្រាប់ដូចជា ML-KEM និង ML-DSA នៅតែមានសុវត្ថិភាពប្រឆាំងនឹងការវាយប្រហារប្រភេទនេះ។",
+   "keyPoints": [
+    "ចំណងជើងបំផ្លើសបានបង្ហាញថាឯកសារដែលសហការបង្កើតដោយ Anthropic AI នឹងអាចកម្ចាត់គ្រីបតូសម័យទំនើប។",
+    "ឯកសារដែលបានចេញផ្សាយបានពិពណ៌នាអំពីការវាយប្រហារទ្រឹស្តីប្រឆាំងនឹង MLWE ដែលជាមូលដ្ឋានគ្រឹះសម្រាប់ ML-KEM និង ML-DSA។",
+    "ការអនុវត្តក្បួនដោះស្រាយនេះលើ ML-KEM-512 បង្កើតបញ្ហាគណិតវិទ្យាដែលមានវិមាត្រច្រើនជាង 10 លើកទី 3,131។",
+    "ចក្រវាលដែលអាចមើលឃើញមានប្រហែល 10 លើកទី 80 អាតូមប៉ុណ្ណោះ ដែលបង្ហាញពីភាពមិនប្រាកដប្រជានៃការវាយប្រហារនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "抛开夸大其词，来看看Anthropic加密论文的真正含义",
+   "summary": "一篇在Anthropic AI模型帮助下起草的AI辅助研究论文曾引发安全界的广泛担忧，人们一度以为它意味着现今依赖的密码学系统将被攻破。然而论文发布后发现，它实际上描述的是针对MLWE（一种后量子密码学形式）的极度理论化的攻击。这种攻击需要产生带有极其庞大维度的数学问题，远远超过了可观测宇宙中的原子总数。",
+   "impact": "依赖后量子密码学标准的安全团队和开发人员可能会发现，相关报道中的威胁完全是理论上的，而非现实可行的。这表明ML-KEM和ML-DSA等当前的密码学系统针对此类特定攻击仍然是安全的。",
+   "keyPoints": [
+    "夸大的标题曾暗示一篇由Anthropic AI协助起草的论文将击败现代密码学系统。",
+    "实际发布的论文描述的是针对MLWE的理论攻击，MLWE是ML-KEM和ML-DSA标准的基础。",
+    "当应用于ML-KEM-512时，该算法会产生拥有10的3131次方以上维度的数学问题。",
+    "可观测宇宙估计包含约10的80次方个原子，这突显出该攻击需求的不切实际性。"
+   ]
+  },
+  "ko": {
+   "title": "과장은 그만. Anthropic의 암호화 논문이 진정으로 의미하는 것",
+   "summary": "Anthropic AI 모델의 도움으로 작성된 AI 지원 연구 논문은 현재 전 세계가 의존하는 암호화 체계를 무너뜨릴 수 있는 새로운 암호화 공격에 대한 과도한 우려를 불러일으켰습니다. 막상 공개된 논문은 그러한 내용이 아니었으며, 대신 ML-KEM 및 ML-DSA 표준의 기반이 되는 후양자 암호화 형태인 MLWE에 대한 터무니없이 이론적인 공격을 다루고 있었습니다. 제안된 공격은 관측 가능한 우주에 존재하는 원자 수보다 훨씬 많은 차원의 중간 수학적 문제를 생성해야 하는 비현실적인 요구사항을 가지고 있습니다.",
+   "impact": "후양자 암호화 표준에 의존하는 보안 팀과 개발자는 보도된 위협이 실용적이라기보다는 순수하게 이론적이라는 점을 확인할 수 있습니다. 이는 ML-KEM 및 ML-DSA와 같은 현재의 암호화 체계가 이러한 특정 유형의 공격에 대해 여전히 안전함을 시사합니다.",
+   "keyPoints": [
+    "과장된 헤드라인은 Anthropic AI의 도움으로 작성된 논문이 현대 암호화를 무너뜨릴 것이라고 암시했습니다.",
+    "실제 공개된 논문은 ML-KEM 및 ML-DSA의 기반인 MLWE에 대한 이론적 공격을 설명하고 있습니다.",
+    "이 알고리즘을 ML-KEM-512에 적용하면 10의 3,131제곱을 넘는 차원의 수학적 문제가 생성됩니다.",
+    "관측 가능한 우주에는 약 10의 80제곱 개의 원자가 존재하며, 이는 공격 요구사항이 얼마나 비현실적인지 보여줍니다."
+   ]
+  }
+ }
+}

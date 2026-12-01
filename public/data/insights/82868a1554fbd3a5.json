@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "82868a1554fbd3a5",
+ "contentHash": "ad93d6530014a8ab",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-01T19:44:17.198Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Service-affiliated operating mode is now generally available for AWS Private CA",
+   "summary": "AWS Private Certificate Authority has announced the general availability of a service-affiliated operating mode for CAs. This mode allows a private CA in an account to accept certificate requests from only a single AWS service and solely for associated resources. At launch, this can be used with AWS IAM for agents to issue short-lived X.509 credentials. This approach replaces broad permissions with a secure-by-construction model where AWS Private CA enforces correct controls.",
+   "impact": "This feature could help security teams and developers prevent accidental misconfigurations and outages by automatically enforcing the correct controls and preventing deletion while associated with resources. Users maintain ownership and visibility through AWS CloudTrail while limiting the risk of unintended certificate issuance.",
+   "keyPoints": [
+    "Service-affiliated operating mode is generally available for AWS Private CA.",
+    "Only a single AWS service can request certificates from a service-affiliated CA.",
+    "Works with AWS IAM for agents to issue short-lived X.509 credentials.",
+    "Prevents CA deletion while associated with a resource to avoid accidental outages."
+   ]
+  },
+  "km": {
+   "title": "របៀបដំណើរការដែលពាក់ព័ន្ធនឹងសេវាកម្មឥឡូវនេះមានជាទូទៅសម្រាប់ AWS Private CA",
+   "summary": "AWS Private Certificate Authority បានប្រកាសពីការដាក់ឱ្យប្រើប្រាស់ជាទូទៅនូវរបៀបដំណើរការដែលពាក់ព័ន្ធនឹងសេវាកម្មសម្រាប់អាជ្ញាធរវិញ្ញាបនបត្រ។ CA ដែលពាក់ព័ន្ធនឹងសេវាកម្មគឺជា CA ឯកជននៅក្នុងគណនីរបស់អ្នកដែលសេវាកម្ម AWS តែមួយគត់អាចស្នើសុំវិញ្ញាបនបត្របាន។ នៅពេលចាប់ផ្តើម អ្នកអាចប្រើវាជាមួយ AWS IAM for agents ដើម្បីចេញអត្តសញ្ញាណប័ណ្ណ X.509 រយៈពេលខ្លី។",
+   "impact": "មុខងារនេះអាចជួយក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ការពារការកំណត់ខុស និងការដាច់ចរន្តដោយអចេតនា ព្រោះវា enforce ការត្រួតពិនិត្យត្រឹមត្រូវដោយស្វ័យប្រវត្តិ។ អ្នកប្រើប្រាស់នៅតែរក្សាភាពជាម្ចាស់ និងការមើលឃើញតាមរយៈ AWS CloudTrail។",
+   "keyPoints": [
+    "របៀបដំណើរការដែលពាក់ព័ន្ធនឹងសេវាកម្មមានជាទូទៅសម្រាប់ AWS Private CA។",
+    "សេវាកម្ម AWS តែមួយគត់អាចស្នើសុំវិញ្ញាបនបត្រពី CA នោះ។",
+    "ដំណើរការជាមួយ AWS IAM for agents ដើម្បីចេញអត្តសញ្ញាណប័ណ្ណ X.509 រយៈពេលខ្លី។",
+    "ការពារកុំឱ្យលុប CA ខណៈពេលដែលវាត្រូវបានទាក់ទងជាមួយធនធាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Private CA 现已推出服务关联操作模式",
+   "summary": "AWS Private Certificate Authority 宣布为证书颁发机构推出服务关联操作模式。服务关联 CA 是账户中的一个私有 CA，仅允许单个 AWS Service 请求证书，且仅限于关联的资源。在发布时，此功能可与处于预览阶段的 AWS IAM for agents 一起使用，为工作负载颁发短期的 X.509 凭证。这种模式通过结构设计确保安全，而不是依靠复杂的配置。",
+   "impact": "此功能可以通过自动强制实施正确的控制并在 CA 与资源关联时防止其被删除，从而帮助安全团队和开发人员避免意外配置错误和服务中断。用户可以通过 AWS CloudTrail 保持对 CA 的所有权以及对颁发的所有证书的可见性。",
+   "keyPoints": [
+    "服务关联操作模式现已在 AWS Private CA 中全面推出。",
+    "只有单个 AWS 服务可以从服务关联的 CA 请求证书。",
+    "可与 AWS IAM for agents 配合使用以颁发短期的 X.509 凭证。",
+    "可防止在与资源关联时删除 CA，从而有助于避免意外中断。"
+   ]
+  },
+  "ko": {
+   "title": "이제 AWS Private CA에서 서비스 연계 운영 모드를 일반 가용성으로 사용할 수 있습니다",
+   "summary": "AWS Private Certificate Authority는 CA를 위한 서비스 연계 운영 모드의 일반 가용성을 발표했습니다. 서비스 연계 CA는 단일 AWS 서비스만 인증서를 요청할 수 있는 계정 내의 프라이빗 CA입니다. 출시 시점에 AWS IAM for agents와 함께 사용하여 워크로드에 수명이 짧은 X.509 자격 증명을 발급할 수 있습니다. 이 방식은 복잡한 설정 대신 구조적으로 안전한 보안을 제공합니다.",
+   "impact": "이 기능은 올바른 제어를 자동으로 적용하고 리소스와 연결된 동안 CA가 삭제되는 것을 방지하여 보안 팀과 개발자가 우발적인 설정 오류와 중단을 방지하는 데 도움을 줄 수 있습니다. 사용자는 AWS CloudTrail을 통해 소유권과 가시성을 유지할 수 있습니다.",
+   "keyPoints": [
+    "서비스 연계 운영 모드가 AWS Private CA에서 일반 가용성으로 제공됩니다.",
+    "단일 AWS 서비스만 서비스 연계 CA에서 인증서를 요청할 수 있습니다.",
+    "AWS IAM for agents와 함께 작동하여 수명이 짧은 X.509 자격 증명을 발급합니다.",
+    "리소스와 연결된 동안 CA가 삭제되는 것을 방지하여 우발적인 중단을 막습니다."
+   ]
+  }
+ }
+}

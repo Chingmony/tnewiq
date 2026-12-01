@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a525dece854aa9c1",
+ "contentHash": "6031c1c1f2f6e0c8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-01T19:42:26.341Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+   "summary": "AWS has launched a preview of Claude Managed Agents for Amazon Bedrock, a fully managed service operated by AWS and built by Anthropic. The service allows users to build long-running autonomous Claude agents that can plan, execute code, call tools, and handle multi-step tasks within their AWS environment. Input and output data remain within AWS, and access is governed by existing AWS identities and permissions.",
+   "impact": "Technology users and developers may be able to use these managed agents to automate tasks such as legacy system modernization and security incident management. Security teams could benefit from using existing AWS IAM, CloudTrail, and CloudWatch controls to govern and audit agent activity.",
+   "keyPoints": [
+    "Claude Managed Agents for Amazon Bedrock is available in preview across 14 AWS Regions.",
+    "Data is encrypted at rest, and tools and code run within the user's own AWS account.",
+    "There is no additional charge for the service beyond the underlying Claude models and AWS resources used."
+   ]
+  },
+  "km": {
+   "title": "Claude Managed Agents សម្រាប់ Amazon Bedrock ឥឡូវនេះមានក្នុងទម្រង់ជាមុន (preview)",
+   "summary": "AWS បានដាក់ឱ្យដំណើរការ Claude Managed Agents សម្រាប់ Amazon Bedrock ដែលជាសេវាកម្មគ្រប់គ្រងពេញលេញដំណើរការដោយ AWS និងបង្កើតឡើងដោយ Anthropic។ សេវាកម្មនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់បង្កើតភ្នាក់ងារ Claude ស្វយ័តដែលមានរយៈពេលយូរ ដែលអាចរៀបចំផែនការ សរសេរ និងប្រតិបត្តិ ኮូដ ហៅឧបករណ៍ និងដោះស្រាយកិច្ចការច្រើនជំហាននៅក្នុងបរិយាកាស AWS របស់ពួកគេ។ ទិន្នន័យបញ្ចូល និងទិន្នន័យចេញត្រូវបានរក្សាទុកក្នុង AWS ហើយការចូលប្រើប្រាស់ត្រូវគ្រប់គ្រងដោយអត្តសញ្ញាណ និងសិទ្ធិ AWS ដែលមានស្រាប់។",
+   "impact": "ក្រុមការងារផ្នែកបច្ចេកវិទ្យា និងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ភ្នាក់ងារទាំងនេះដើម្បីស្វ័យប្រវត្តិកម្មកិច្ចការដូចជាការធ្វើឱ្យប្រព័ន្ធចាស់ៗទំនើបឡើងវិញ ឬការគ្រប់គ្រងឧប្បត្តិហេតុសុវត្ថិភាព។ ក្រុមសុវត្ថិភាពអាចទទួលបានផលប្រយោជន៍ពីការប្រើប្រាស់ការគ្រប់គ្រង AWS IAM, CloudTrail និង Amazon CloudWatch ដែលមានស្រាប់ដើម្បីគ្រប់គ្រង និងពិនិត្យសកម្មភាពរបស់ភ្នាក់ងារ។",
+   "keyPoints": [
+    "Claude Managed Agents សម្រាប់ Amazon Bedrock មានក្នុងទម្រង់ជាមុននៅ ១៤ តំបន់ AWS។",
+    "ទិន្នន័យត្រូវបានអ៊ិនគ្រីបពេលនៅស្ងៀម ហើយឧបករណ៍ និងកូដរបស់ភ្នាក់ងារដំណើរការនៅក្នុងគណនី AWS ផ្ទាល់ខ្លួនរបស់អ្នក។",
+    "គ្មានការគិតថ្លៃបន្ថែមសម្រាប់សេវាកម្មនេះទេ គឺបង់ប្រាក់ صرفសម្រាប់ម៉ូដែល Claude និងធនធាន AWS ដែលភ្នាក់ងារបានប្រើប្រាស់ប៉ុណ្ណោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "适用于 Amazon Bedrock 的 Claude Managed Agents 现已推出预览版",
+   "summary": "AWS 推出了适用于 Amazon Bedrock 的 Claude Managed Agents 预览版，这是一项由 AWS 运营、Anthropic 构建的完全托管服务。用户可以在自己信任的 AWS 环境中运行 Claude 代理，构建能够进行规划、编写和运行代码、调用工具以及处理长期多步骤任务的自主代理。输入和输出数据保留在 AWS 内部，访问权限由现有的 AWS 身份和权限进行管理。",
+   "impact": "开发人员和技术用户可以利用此服务自动化处理诸如现代化改造遗留系统、管理安全事件或收集审计证据等工作。安全团队可以依靠现有的 AWS IAM、CloudTrail 和 CloudWatch 控件来控制访问并审计代理活动。",
+   "keyPoints": [
+    "适用于 Amazon Bedrock 的 Claude Managed Agents 现已在北美、南美、欧洲和亚太地区的 14 个 AWS 区域推出。",
+    "数据在静态时加密，代理的工具和代码在用户自己的 AWS 账户中运行。",
+    "该服务不收取额外费用，用户只需支付代理使用的 Claude 模型和 AWS 资源费用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock용 Claude Managed Agents 미리 보기 출시",
+   "summary": "AWS는 Anthropic이 구축하고 AWS가 운영하는 완전 관리형 서비스인 Amazon Bedrock용 Claude Managed Agents의 미리 보기를 출시했습니다. 사용자는 신뢰할 수 있는 AWS 환경 내에서 계획을 세우고, 코드를 작성 및 실행하며, 도구를 호출하고, 장기적인 다단계 작업을 처리할 수 있는 자율적인 Claude 에이전트를 빌드할 수 있습니다. 입력 및 출력 데이터는 AWS 내부에 유지되며 접근은 기존 AWS 자격 증명 및 권한으로 제어됩니다.",
+   "impact": "개발자와 기술 사용자는 이 관리형 에이전트를 사용하여 레거시 시스템 현대화, 보안 사고 관리 등의 작업을 자동화할 수 있습니다. 보안 팀은 기존 AWS IAM, CloudTrail, CloudWatch 제어를 활용하여 에이전트 활동을 감사하고 추적할 수 있습니다.",
+   "keyPoints": [
+    "Amazon Bedrock용 Claude Managed Agents는 14개의 AWS 리전에서 미리 보기로 제공됩니다.",
+    "데이터는 저장 시 암호화되며, 에이전트의 도구와 코드는 사용자의 자체 AWS 계정에서 실행됩니다.",
+    "에이전트가 사용하는 Claude 모델과 AWS 리소스에 대한 비용만 지불하며 추가 요금은 없습니다."
+   ]
+  }
+ }
+}

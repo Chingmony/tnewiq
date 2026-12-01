@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "articleId": "77a8cbec03e0a22c",
+ "contentHash": "276f1488d3677133",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-01T19:42:15.888Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Introducing AWS Continuum for software supply chain (Preview)",
+   "summary": "AWS has announced the preview of AWS Continuum for software supply chain, designed to protect developers and AI agents from supply chain attacks. Its public preview blocking capability checks open-source packages and MCP servers before installation, blocking malicious ones using a behavioral detection engine. Additionally, secure-by-design container runtime images for Python, Node.js, Java, and Go are available in gated preview.",
+   "impact": "This capability may help development and security teams automate the vetting of open-source packages and AI agent inputs, reducing manual overhead and lowering exposure to malicious code. The secure container images could also help limit vulnerabilities in production environments.",
+   "keyPoints": [
+    "AWS Continuum for software supply chain is available in preview.",
+    "The blocking capability checks open-source packages and MCP servers before installation.",
+    "Amazon Inspector contributed over 195,000 malicious package reports to the OpenSSF database.",
+    "Secure container runtime images for Python, Node.js, Java, and Go are available in gated preview."
+   ]
+  },
+  "km": {
+   "title": "សូមណែនាំ AWS Continuum សម្រាប់ខ្សែសង្វាក់ផ្គត់ផ្គង់កម្មវិធី (មើលជាមុន)",
+   "summary": "AWS បានប្រកាសពីការមើលជាមុនរបស់ AWS Continuum សម្រាប់ខ្សែសង្វាក់ផ្គត់ផ្គង់កម្មវិធី ដែលត្រូវបានរចនាឡើងដើម្បីការពារអ្នកអភិវឌ្ឍន៍ និងភ្នាក់ងារ AI ពីការវាយប្រហារលើខ្សែសង្វាក់ផ្គត់ផ្គង់។ សមត្ថភាពទប់ស្កាត់របស់វាពិនិត្យមើលកញ្ចប់ប្រភពបើកចំហ និងម៉ាស៊ីនបម្រើ MCP មុនពេលដំឡើង។ លើសពីនេះ រូបភាពកុងតឺន័ររត់ប្រកបដោយសុវត្ថិភាពសម្រាប់ការអភិវឌ្ឍក៏មានផងដែរ។",
+   "impact": "មុខងារនេះអាចជួយក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខស្វ័យប្រវត្តិកម្មក្នុងការផ្ទៀងផ្ទាត់កញ្ចប់ប្រភពបើកចំហ និងកាត់បន្ថយហានិភ័យកូដព្យាបាទ។",
+   "keyPoints": [
+    "AWS Continuum សម្រាប់ខ្សែសង្វាក់ផ្គត់ផ្គង់កម្មវិធីគឺមានក្នុងការមើលជាមុន។",
+    "សមត្ថភាពទប់ស្កាត់ពិនិត្យកញ្ចប់មុនពេលដំឡើង។",
+    "រូបភាពកុងតឺន័ររត់មានសម្រាប់ Python, Node.js, Java និង Go។"
+   ]
+  },
+  "zh-CN": {
+   "title": "推出用于软件供应链的 AWS Continuum（预览版）",
+   "summary": "AWS 宣布推出 AWS Continuum 软件供应链预览版，旨在保护开发人员和 AI 代理免受供应链攻击。其拦截功能在公开预览阶段可在安装前检查开源包和 MCP 服务器，利用行为检测引擎拦截恶意软件。此外，还推出了采用安全设计原则的容器运行时镜像。",
+   "impact": "该功能可能帮助开发和安全团队自动审查开源包和 AI 代理输入，从而减少人工检查工作量并降低恶意代码暴露风险。",
+   "keyPoints": [
+    "AWS Continuum 软件供应链功能现已推出预览版。",
+    "拦截功能会在安装前检查开源包和 MCP 服务器。",
+    "Amazon Inspector 向 OpenSSF 数据库贡献了大量恶意包报告。",
+    "Python、Node.js、Java 和 Go 的安全容器运行时镜像已进入受限预览阶段。"
+   ]
+  },
+  "ko": {
+   "title": "소프트웨어 공급망을 위한 AWS Continuum 소개 (미리 보기)",
+   "summary": "AWS는 개발자와 AI 에이전트를 공급망 공격으로부터 보호하기 위해 설계된 소프트웨어 공급망용 AWS Continuum 미리 보기를 발표했습니다. 차단 기능은 설치 전에 오픈소스 패키지와 MCP 서버를 검사하여 악성 코드를 차단합니다. 또한 Python, Node.js, Java, Go용 보안 설계 컨테이너 런타임 이미지도 제공됩니다.",
+   "impact": "이 기능은 개발 및 보안 팀이 오픈소스 패키지 검증을 자동화하고 악성 코드 노출 위험을 줄이는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "소프트웨어 공급망용 AWS Continuum이 미리 보기로 제공됩니다.",
+    "차단 기능은 설치 전 오픈소스 패키지와 MCP 서버를 확인합니다.",
+    "Python, Node.js, Java, Go용 컨테이너 런타임 이미지가 제공됩니다."
+   ]
+  }
+ }
+}
