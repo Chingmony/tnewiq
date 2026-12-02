@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e889b72ab26ed001",
+ "contentHash": "7dc175a870d68b91",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-02T16:17:49.061Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "summary": "Hewlett Packard Enterprise has released security updates to address two maximum-severity vulnerabilities in Networking Central On-Premises. One of the flaws, tracked as CVE-2026-137285, involves a hard-coded credentials issue with a CVSS score of 10.0. Successful exploitation of these issues could enable an attacker to take full control of affected devices and access sensitive data.",
+   "impact": "Security teams and technology users managing HPE Networking Central On-Premises appliances should apply the available security updates promptly. Failure to patch these critical flaws may leave devices vulnerable to complete takeover and unauthorized access to sensitive information.",
+   "keyPoints": [
+    "HPE released security updates for two maximum-severity flaws in Networking Central On-Premises.",
+    "Vulnerability CVE-2026-137285 carries a maximum CVSS score of 10.0.",
+    "The issue involves hard-coded credentials that could allow appliance takeover and data access."
+   ]
+  },
+  "km": {
+   "title": "HPE បញ្ចេញបំណះកំហុសដែលមានពិន្ទុ ១០.០ ចំនួនពីរ ដែលអាចអនុញ្ញាតឱ្យគ្រប់គ្រងឧបករណ៍ទាំងស្រុង និងចូលប្រើទិន្នន័យ",
+   "summary": "Hewlett Packard Enterprise បានដាក់ឱ្យប្រើប្រាស់បំណះសុវត្ថិភាពសម្រាប់ចំណុចខ្សោយដែលមានកម្រិតធ្ងន់ធ្ងរបំផុតចំនួនពីរនៅក្នុង Networking Central On-Premises។ ចំណុចខ្សោយទាំងនោះរួមមាន CVE-2026-137285 ដែលមានពិន្ទុ CVSS ដល់ទៅ ១០.០ ពាក់ព័ន្ធនឹងបញ្ហាព័ត៌មានសម្ងាត់ដែលបានកំណត់ទុកជាមុន។ ការកេងប្រវ័ញ្ចដោយជោគជ័យអាចអនុញ្ញាតឱ្យជនខិលខូចគ្រប់គ្រងឧបករណ៍ដែលរងផលប៉ះពាល់ និងចូលមើលព័ត៌មានរសើប។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលគ្រប់គ្រងឧបករណ៍ Networking Central On-Premises ควรដំឡើងបំណះសុវត្ថិភាពឱ្យបានឆាប់រហ័ស។ ការខកខានមិនបានជួសជុលចំណុចខ្សោយទាំងនេះ អាចធ្វើឱ្យឧបករណ៍ប្រឈមមុខនឹងការគ្រប់គ្រងទាំងស្រុង និងការចូលប្រើប្រាស់ទិន្នន័យរសើបដោយគ្មានការអនុញ្ញាត។",
+   "keyPoints": [
+    "HPE បានចេញបំណះសុវត្ថិភាពសម្រាប់កំហុសកម្រិតធ្ងន់ធ្ងរបំផុតចំនួនពីរនៅក្នុង Networking Central On-Premises។",
+    "កំហុស CVE-2026-137285 មានពិន្ទុ CVSS ខ្ពស់បំផុត ១០.០។",
+    "បញ្ហានេះពាក់ព័ន្ធនឹងព័ត៌មានសម្ងាត់ដែលបានកំណត់ទុកជាមុន ដែលអាចអនុញ្ញាតឱ្យគ្រប់គ្រងឧបករណ៍ និងចូលប្រើប្រាស់ទិន្នន័យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "HPE 修复两个评级为 10.0 的漏洞，该漏洞可能允许完全控制设备并访问数据",
+   "summary": "慧与科技（HPE）已针对 Networking Central On-Premises 中的两个最高严重性安全漏洞发布了安全更新。其中编号为 CVE-2026-137285 的漏洞包含硬编码凭据问题，其 CVSS 评分高达 10.0。成功利用这些漏洞可能会使攻击者完全控制受影响的设备并访问敏感信息。",
+   "impact": "管理 HPE Networking Central On-Premises 设备的的安全团队和技术用户应尽快应用可用的安全更新。未能修补这些漏洞可能会使设备容易受到完全控制以及对敏感数据的未授权访问。",
+   "keyPoints": [
+    "HPE 为 Networking Central On-Premises 中的两个最高严重性漏洞发布了安全更新。",
+    "漏洞 CVE-2026-137285 的 CVSS 评分为最高级别 10.0。",
+    "该漏洞涉及硬编码凭据问题，可能允许设备接管和数据访问。"
+   ]
+  },
+  "ko": {
+   "title": "HPE, 전체 어플라이언스 제어 및 데이터 접근을 허용할 수 있는 10.0점 취약점 두 건 패치",
+   "summary": "휴렛팩커드 엔터프라이즈는 Networking Central On-Premises의 최고 심각도 보안 취약점 두 건에 대한 보안 업데이트를 배포했습니다. CVE-2026-137285로 추적되는 취약점 중 하나는 CVSS 점수 10.0점의 하드코딩된 자격 증명 문제와 관련이 있습니다. 이러한 취약점을 성공적으로 악용할 경우 공격자는 영향을 받는 기기를 완전히 제어하고 민감한 정보에 접근할 수 있습니다.",
+   "impact": "Networking Central On-Premises 어플라이언스를 관리하는 보안 팀과 기술 사용자는 제공된 보안 업데이트를 신속하게 적용해야 합니다. 이러한 취약점을 패치하지 않을 경우 기기가 완전한 제어권 탈취 및 민감한 정보의 무단 접근에 취약해질 수 있습니다.",
+   "keyPoints": [
+    "HPE가 Networking Central On-Premises의 최고 심각도 결함 두 건에 대한 보안 업데이트를 배포했습니다.",
+    "CVE-2026-137285 취약점은 최고 CVSS 점수인 10.0점을 기록했습니다.",
+    "이 문제는 어플라이언스 제어 및 데이터 접근을 허용할 수 있는 하드코딩된 자격 증명을 포함합니다."
+   ]
+  }
+ }
+}
