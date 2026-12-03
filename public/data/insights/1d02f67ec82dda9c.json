@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1d02f67ec82dda9c",
+ "contentHash": "a8b2c9d07da55304",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-03T18:23:59.533Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "summary": "An active PyPI campaign has been discovered using a technique called DevGating, which uses a victim's Python dependencies as a key to unlock hidden malware payloads. Identified by Island and active since September 25, 2026, the campaign spans four waves and includes eight malicious packages. The attackers have progressively iterated their evasion tactics throughout this period.",
+   "impact": "Security teams and developers may need to monitor Python dependencies more closely, as this novel evasion technique could bypass traditional detection mechanisms. Understanding how payloads are conditionally unlocked may help in creating better defensive measures against repository-based supply chain attacks.",
+   "keyPoints": [
+    "A campaign targeting PyPI uses a technique dubbed DevGating.",
+    "The malware uses the victim's Python dependencies as a key to unlock payloads.",
+    "The activity has been active since September 25, 2026, across four waves and eight packages."
+   ]
+  },
+  "km": {
+   "title": "កញ្ចប់ PyPI មានមេរោគចំនួន 8 ប្រើប្រាស់ Dependencies របស់ Python ជាសោរដើម្បីដោះសោមេរោគលាក់កំបាំង",
+   "summary": "យុទ្ធនាការ PyPI ដែលកំពុងសកម្មមួយត្រូវបានរកឃើញថាបានប្រើប្រាស់បច្ចេកទេសថ្មីមួយហៅថា DevGating ដោយប្រើប្រាស់ Python dependencies របស់ជនរងគ្រោះជាសោរដើម្បីដោះសោមេរោគ។ យុទ្ធនាការនេះត្រូវបានរកឃើញដោយ Island និងមានសកម្មភាពចាប់តាំងពីថ្ងៃទី 25 ខែកញ្ញា ឆ្នាំ 2026 ដោយមានបួនដំណាក់កាល និងកញ្ចប់ចំនួនប្រាំបី។ អ្នកវាយប្រហារបានកែលម្អជាបន្តបន្ទាប់នូវវិធីសាស្ត្រหลบគេចរបស់ពួកគេ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចនឹងត្រូវតាមដាន Python dependencies ឱ្យបានដិតដល់ជាងមុន ព្រោះបច្ចេកទេសหลบគេចថ្មីនេះអាចឆ្លងកាត់ប្រព័ន្ធរកឃើញបែបប្រពៃណី។ ការយល់ដឹងពីរបៀបដែលមេរោគត្រូវបានដោះសោអាចជួយបង្កើតវិធានការការពារឱ្យកាន់តែប្រសើរឡើងប្រឆាំងនឹងការវាយប្រហារលើខ្សែសង្វាក់ផ្គត់ផ្គង់។",
+   "keyPoints": [
+    "យុទ្ធនាការមួយដែលកំណត់គោលដៅលើ PyPI ប្រើប្រាស់បច្ចេកទេសហៅថា DevGating។",
+    "មេរោគប្រើប្រាស់ Python dependencies របស់ជនរងគ្រោះជាសោរដើម្បីដោះសោ payloads។",
+    "សកម្មភាពនេះមានតាំងពីថ្ងៃទី 25 ខែកញ្ញា ឆ្នាំ 2026 ក្នុងចំណោមបួនដំណាក់កាល និងកញ្ចប់ចំនួនប្រាំបី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "8个恶意的PyPI软件包使用Python依赖项作为密钥来解锁隐藏的恶意软件",
+   "summary": "一个针对PyPI仓库的活跃且不断演变的攻击活动被发现使用了一种名为DevGating的新技术，该技术利用受害者的Python依赖项作为密钥来解锁有效载荷。根据Island的报告，该活动自2026年9月25日起一直活跃，涵盖四波攻击和八个软件包，攻击者在此期间不断改进其规避技术。",
+   "impact": "安全团队和开发者可能需要更密切地监控Python依赖项，因为这种新颖的规避技术可能会绕过传统的检测机制。了解有效载荷如何被有条件地解锁，可能有助于针对基于仓库的供应链攻击建立更好的防御措施。",
+   "keyPoints": [
+    "一个针对PyPI的攻击活动使用了被称为DevGating的技术。",
+    "该恶意软件使用受害者的Python依赖项作为密钥来解锁有效载荷。",
+    "该活动自2026年9月25日起活跃，跨越四波攻击包含八个软件包。"
+   ]
+  },
+  "ko": {
+   "title": "8개의 악성 PyPI 패키지가 Python 종속성을 키로 사용하여 숨겨진 악성코드를 해제함",
+   "summary": "피해자의 Python 종속성을 키로 사용하여 페이로드를 해제하는 DevGating이라는 새로운 기술을 사용하는 활성 상태의 PyPI 캠페인이 발견되었습니다. Island에 따르면 이 캠페인은 2026년 9월 25일부터 활성화되어 있으며, 4차례의 웨이브와 8개의 패키지에 걸쳐 있고, 공격자는 회피 기제를 점진적으로 반복하고 있습니다.",
+   "impact": "이 새로운 회피 기술이 기존 탐지 메커니즘을 우회할 수 있으므로, 보안 팀과 개발자는 Python 종속성을 더욱 면밀히 모니터링해야 할 수 있습니다. 페이로드가 조건부로 해제되는 방식을 이해하면 저장소 기반 공급망 공격에 대한 더 나은 방어 조치를 마련하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "PyPI를 겨냥한 캠페인이 DevGating이라는 기술을 사용함.",
+    "악성코드는 피해자의 Python 종속성을 키로 사용하여 페이로드를 해제함.",
+    "이 활동은 2026년 9월 25일 이후 4차례의 웨이브와 8개의 패키지로 진행됨."
+   ]
+  }
+ }
+}

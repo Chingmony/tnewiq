@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e84f351ba8565a47",
+ "contentHash": "f041d026bb187d70",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-03T18:20:26.100Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+   "summary": "NVIDIA CUDA Tile allows developers to write GPU kernels based on tiles instead of individual threads. The compiler automatically maps these operations to threads while managing shared memory and Tensor Cores. Prior to CUDA 13.5, tile kernels were unable to directly call SIMT library device functions.",
+   "impact": "This capability may streamline development for engineers working with GPU kernels by allowing the integration of tile-based code and existing SIMT library calls within a single kernel. Developers could experience more flexibility when building high-performance GPU applications using CUDA 13.5 and newer versions.",
+   "keyPoints": [
+    "NVIDIA CUDA Tile lets developers write GPU kernels using tiles instead of threads.",
+    "The compiler maps operations and manages shared memory and Tensor Cores.",
+    "Before CUDA 13.5, tile kernels could not directly call SIMT library device functions."
+   ]
+  },
+  "km": {
+   "title": "បញ្ចូលកូដ Tile និងការហៅបណ្ណាល័យ SIMT ក្នុង Kernel តែមួយជាមួយ NVIDIA CUDA Tile",
+   "summary": "NVIDIA CUDA Tile អនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍សរសេរ GPU kernels ដោយផ្អែកលើ tiles ជំនួសឱ្យ threads ។ កម្មវិធីចងក្រង (compiler) ធ្វើការផ្គូផ្គងប្រតិបត្តិការទាំងនេះទៅនឹង threads និងគ្រប់គ្រង shared memory ក៏ដូចជា Tensor Cores ។ មុនពេល CUDA 13.5 គឺ tile kernels មិនអាចហៅមុខងារឧបករណ៍បណ្ណាល័យ SIMT ដោយផ្ទាល់បានទេ។",
+   "impact": "លក្ខណៈពិសេសនេះអាចជួយសម្រួលដល់ការអភិវឌ្ឍន៍សម្រាប់វិស្វករដែលធ្វើការជាមួយ GPU kernels ដោយអនុញ្ញាតឱ្យបញ្ចូលគ្នានូវកូដផ្អែកលើ tile និងការហៅបណ្ណាល័យ SIMT នៅក្នុង kernel តែមួយ។ អ្នកអភិវឌ្ឍន៍អាចទទួលបានភាពបត់បែនកាន់តែខ្លាំងនៅពេលបង្កើតកម្មវិធី GPU ដែលមានប្រសិទ្ធភាពខ្ពស់។",
+   "keyPoints": [
+    "NVIDIA CUDA Tile អនុញ្ញាតឱ្យសរសេរ GPU kernels ដោយប្រើ tiles ជំនួសឱ្យ threads ។",
+    "Compiler ធ្វើការផ្គូផ្គងប្រតិបត្តិការ និងគ្រប់គ្រង shared memory និង Tensor Cores ។",
+    "មុនពេល CUDA 13.5 គឺ tile kernels មិនអាចហៅមុខងារឧបករណ៍បណ្ណាល័យ SIMT ដោយផ្ទាល់ទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 NVIDIA CUDA Tile 在一个内核中结合 Tile 代码和 SIMT 库调用",
+   "summary": "NVIDIA CUDA Tile 允许开发者以 tile（区块）而不是 thread（线程）为单位来编写 GPU 内核。编译器会将这些操作映射到线程，并管理共享内存和 Tensor Cores。在 CUDA 13.5 之前，tile 内核无法直接调用 SIMT 库设备函数。",
+   "impact": "此功能可能会简化使用 GPU 内核的开发人员的工作，允许在单个内核中集成基于 tile 的代码和现有的 SIMT 库调用。开发人员在构建高性能 GPU 应用程序时可能会获得更大的灵活性。",
+   "keyPoints": [
+    "NVIDIA CUDA Tile 允许开发者使用 tile 而不是线程编写 GPU 内核。",
+    "编译器负责映射操作并管理共享内存和 Tensor Cores。",
+    "在 CUDA 13.5 之前，tile 内核无法直接调用 SIMT 库设备函数。"
+   ]
+  },
+  "ko": {
+   "title": "NVIDIA CUDA Tile을 사용하여 하나의 커널에서 Tile 코드와 SIMT 라이브러리 호출 결합",
+   "summary": "NVIDIA CUDA Tile을 사용하면 개발자가 스레드 대신 타일 단위로 GPU 커널을 작성할 수 있습니다. 컴파일러는 이러한 연산을 스레드에 매핑하고 공유 메모리 및 Tensor Cores를 관리합니다. CUDA 13.5 이전에는 타일 커널이 SIMT 라이브러리 장치 함수를 직접 호출할 수 없었습니다.",
+   "impact": "이 기능은 단일 커널 내에서 타일 기반 코드와 기존 SIMT 라이브러리 호출을 통합할 수 있게 함으로써 GPU 커널을 다루는 엔지니어들의 개발 과정을 간소화할 수 있습니다. 개발자는 고성능 GPU 애플리케이션을 구축할 때 더 큰 유연성을 얻을 수 있습니다.",
+   "keyPoints": [
+    "NVIDIA CUDA Tile을 통해 스레드 대신 타일을 사용하여 GPU 커널을 작성할 수 있습니다.",
+    "컴파일러가 연산을 매핑하고 공유 메모리와 Tensor Cores를 관리합니다.",
+    "CUDA 13.5 이전에는 타일 커널이 SIMT 라이브러리 장치 함수를 직접 호출할 수 없었습니다."
+   ]
+  }
+ }
+}

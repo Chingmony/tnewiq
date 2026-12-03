@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5aaea9ffd02216e8",
+ "contentHash": "16d85f42e082c4b9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-03T18:22:54.078Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "summary": "A critical vulnerability in CODESYS Control allows attackers to execute code on programmable logic controllers without requiring a password or user action. The exploit only requires network access to the controller's online services. Out of 26 affected products, 13 currently have a fixed version available.",
+   "impact": "This flaw could allow unauthorized code execution and control over industrial systems if network access is not properly secured. Security teams and developers may need to review network configurations and apply available updates to mitigate potential risks.",
+   "keyPoints": [
+    "A critical flaw affects CODESYS Control runtime software used in various PLCs.",
+    "Attackers can run code without a password or user action given network access.",
+    "Thirteen of the 26 affected products currently have a fixed version."
+   ]
+  },
+  "km": {
+   "title": "ពិការភាពធ្ងន់ធ្ងរក្នុង CODESYS អនុញ្ញាតឱ្យពួកហែកឃ័រគ្រប់គ្រងឧបករណ៍បញ្ជាឧស្សាហកម្មដោយគ្មានពាក្យសម្ងាត់",
+   "summary": "ពិការភាពដ៏ធ្ងន់ធ្ងរមួយនៅក្នុង CODESYS Control ដែលជាកម្មវិធីรันថាមប្រើក្នុងឧបករណ៍បញ្ជាឡូជីខលដែលអាចកម្មវិធីបាន អនុញ្ញាតឱ្យអ្នកវាយប្រហារដំណើរការកូដនៅលើឧបករណ៍បញ្ជាដោយគ្មានពាក្យសម្ងាត់ និងដោយគ្មានអន្តរាគមន៍ពីអ្នកប្រើប្រាស់។ តម្រូវការតែមួយគត់គឺការចូលប្រើប្រាស់បណ្តាញទៅកាន់សេវាកម្មអនឡាញរបស់ឧបករណ៍បញ្ជា។ ផលិតផលចំនួនដប់បីក្នុងចំណោមផលិតផលចំនួនម្ភៃប្រាំាំមួយដែលងាយរងគ្រោះមានកំណែកែជួសជុលរួចរាល់ហើយ។",
+   "impact": "បញ្ហានេះអាចអនុញ្ញាតឱ្យមានការប្រតិបត្តិកូដដោយគ្មានការអនុញ្ញាត និងការគ្រប់គ្រងលើប្រព័ន្ធឧស្សាហកម្មប្រសិនបើការចូលប្រើប្រាស់បណ្តាញមិនត្រូវបានការពារឱ្យបានត្រឹមត្រូវ។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចនឹងត្រូវពិនិត្យមើលការកំណត់រចនាសម្ព័ន្ធបណ្តាញ និងដាក់ពង្រាយបច្ចុប្បន្នភាពដែលមានដើម្បីកាត់បន្ថយហានិភ័យ។",
+   "keyPoints": [
+    "ពិការភាពធ្ងន់ធ្ងរប៉ះពាល់ដល់កម្មវិធីรันថាម CODESYS Control ដែលប្រើក្នុង PLC ជាច្រើន។",
+    "អ្នកវាយប្រហារអាចដំណើរការកូដដោយគ្មានពាក្យសម្ងាត់ប្រសិនបើមានការចូលប្រើប្រាស់បណ្តាញ។",
+    "ផលិតផល ១៣ ក្នុងចំណោម ២៦ ដែលរងផលប៉ះពាល់មានកំណែកែជួសជុលហើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CODESYS 存在严重漏洞，允许黑客在无需密码的情况下接管工业控制器",
+   "summary": "CODESYS Control 运行时软件中存在一个严重漏洞，允许攻击者在无需密码和用户操作的情况下在可编程逻辑控制器上运行代码。唯一的条件是能够访问控制器的在线服务网络接口。在 26 个受影响的产品中，有 13 个产品已经有了修复版本。",
+   "impact": "如果网络访问未得到妥善保护，该漏洞可能会允许未经授权的代码执行和对工业系统的控制。安全团队和开发人员可能需要审查网络配置并应用可用更新，以减轻潜在风险。",
+   "keyPoints": [
+    "严重漏洞影响了许多制造商在 PLC 中使用的 CODESYS Control 运行时软件。",
+    "只要有网络访问权限，攻击者就可以在无需密码或用户操作的情况下运行代码。",
+    "26 个受影响的产品中有 13 个已经发布了修复版本。"
+   ]
+  },
+  "ko": {
+   "title": "CODESYS의 치명적인 취약점으로 해커가 비밀번호 없이 산업용 제어기를 탈취할 수 있어",
+   "summary": "다수의 제조사에서 프로그래밍 가능 논리 제어기에 사용하는 런타임 소프트웨어인 CODESYS Control의 치명적인 취약점으로 인해, 공격자는 비밀번호나 사용자 작업 없이 제어기에서 코드를 실행할 수 있습니다. 유일한 요구 사항은 제어기의 온라인 서비스에 대한 네트워크 접근 권한입니다. 영향을 받는 26개 제품 중 13개 제품에 수정 버전이 제공됩니다.",
+   "impact": "이 취약점은 네트워크 접근이 적절히 보호되지 않을 경우 산업 L시스탬에 대한 무단 코드 실행 및 제어를 허용할 수 있습니다. 보안 팀과 개발자는 잠재적 위험을 완화하기 위해 네트워크 구성을 검토하고 사용 가능한 업데이트를 적용해야 할 수 있습니다.",
+   "keyPoints": [
+    "다양한 PLC에서 사용되는 CODESYS Control 런타임 소프트웨어에 치명적인 결함이 존재합니다.",
+    "공격자는 네트워크 접근 권한만 있으면 비밀번호 없이 코드를 실행할 수 있습니다.",
+    "영향을 받는 26개 제품 중 13개 제품에 수정 버전이 나와 있습니다."
+   ]
+  }
+ }
+}
