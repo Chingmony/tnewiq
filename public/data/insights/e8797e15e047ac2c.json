@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e8797e15e047ac2c",
+ "contentHash": "cc8ec61f1fcaf641",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:18:54.066Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "summary": "AWS provides a guided, open-source setup script that delivers four kinds of usage logs for AWS Quick to an Amazon S3 bucket. The logs cover chat activity, agent hours, feedback, and index usage, and the script also creates Quick datasets and an optional starter dashboard. Administrators can use these datasets for usage reporting, internal cost allocation by team, and tracking usage by surface. Additional scripts allow extending the data with Kiro reports and organizational data.",
+   "impact": "Administrators and security teams could use these tools to monitor adoption, track agent hours, and allocate costs across teams, while keeping user activity visible through user_arns. Teams may need to carefully manage IAM access and dataset sharing since viewers can see individual user activity.",
+   "keyPoints": [
+    "An open-source setup script delivers chat activity, agent hours, feedback, and index usage logs to an Amazon S3 bucket.",
+    "The setup creates Amazon CloudWatch Logs deliveries, AWS Glue tables, an Amazon Athena workgroup, and four SPICE datasets.",
+    "Data can be joined with Kiro usage reports and organizational data to support cost allocation and adoption tracking.",
+    "Logs identify individuals through user_arns containing usernames or email addresses, and dataset sharing controls who can view the dashboard."
+   ]
+  },
+  "km": {
+   "title": "តាមដានការប្រើប្រាស់ និងការអនុវត្ត AWS Quick និង Kiro ទូទាំងស្ថាប័នរបស់អ្នក",
+   "summary": "AWS ផ្ដល់នូវស្គ្រីបដំឡើងប្រភពបើកចំហដែលបញ្ជូនកំណត់ហេតុប្រើប្រាស់ចំនួនបួនប្រភេទសម្រាប់ AWS Quick ទៅកាន់ធុង Amazon S3 ។ កំណត់ហេតុទាំងនោះគ្របដណ្តប់លើសកម្មភាពជជែក ម៉ោងភ្នាក់ងារ មតិកែលម្អ និងការប្រើប្រាស់សន្ទស្សន៍ ខណៈពេលដែលស្គ្រីបក៏បង្កើតชุดទិន្នន័យ Quick និងផ្ទាំងគ្រប់គ្រងផងដែរ។ អ្នកគ្រប់គ្រងអាចប្រើប្រាស់ชุดទិន្នន័យទាំងនេះសម្រាប់ការរាយការណ៍ការប្រើប្រាស់ ការបែងចែកថ្លៃដើមផ្ទៃក្នុងតាមក្រុម និងការតាមដានការប្រើប្រាស់។",
+   "impact": "អ្នកគ្រប់គ្រង និងក្រុមសន្តិសុខអាចប្រើប្រាស់ឧបករណ៍ទាំងនេះដើម្បីតាមដានការអនុវត្ត ម៉ោងភ្នាក់ងារ និងការបែងចែកថ្លៃដើម ខណៈពេលដែលសកម្មភាពរបស់អ្នកប្រើប្រាស់អាចមើលឃើញតាមរយៈ user_arns ។ ក្រុមការងារអាចចាំបាច់ត្រូវគ្រប់គ្រងការចូលប្រើប្រាស់ IAM និងការចែករំលែកชุดទិន្នន័យដោយប្រុងប្រយ័ត្ន។",
+   "keyPoints": [
+    "ស្គ្រីបដំឡើងបញ្ជូនកំណត់ហេតុសកម្មភាពជជែក ម៉ោងភ្នាក់ងារ មតិកែលម្អ និងការប្រើប្រាស់សន្ទស្សន៍ទៅកាន់ធុង Amazon S3 ។",
+    "ការដំឡើងបង្កើតការចែកចាយ Amazon CloudWatch Logs តារាង AWS Glue ក្រុមការងារ Amazon Athena និងชุดទិន្នន័យ SPICE ចំនួនបួន។",
+    "ទិន្នន័យអាចត្រូវបានបញ្ចូលគ្នាជាមួយរបាយការណ៍ប្រើប្រាស់ Kiro ដើម្បីគាំទ្រដល់ការបែងចែកថ្លៃដើម។",
+    "កំណត់ហេតុអាចកំណត់អត្តសញ្ញាណបុគ្គលតាមរយៈ user_arns ដែលមានឈ្មោះអ្នកប្រើប្រាស់ ឬអាសយដ្ឋានអ៊ីមែល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "监控整个组织中 AWS Quick 和 Kiro 的使用情况和采用率",
+   "summary": "AWS 提供了一个引导式开源安装脚本，可将 AWS Quick 的四种使用日志传送到您拥有的 Amazon S3 存储桶中。日志涵盖聊天活动、代理工时、反馈和索引使用情况，脚本还会基于这些内容创建 Quick 数据集以及可选的入门仪表板。管理员可以使用这些数据集进行使用情况报告、按团队进行内部成本分摊以及按表面跟踪使用情况。",
+   "impact": "管理员和安全团队可以利用这些工具来监控采用情况、跟踪代理工时并跨团队分摊成本，同时通过 user_arns 保持用户活动可见。由于查看者可以看到个人用户活动，团队可能需要仔细管理 IAM 访问权限和数据集共享。",
+   "keyPoints": [
+    "开源安装脚本将聊天活动、代理工时、反馈和索引使用日志传送到 Amazon S3 存储桶中。",
+    "该设置会创建 Amazon CloudWatch Logs 投递、AWS Glue 表、Amazon Athena 工作组以及四个 SPICE 数据集。",
+    "可以将数据与 Kiro 使用报告以及组织数据结合起来，以支持成本分摊和采用情况跟踪。",
+    "日志通过包含用户名或电子邮件地址的 user_arns 来识别个人，数据集共享控制着谁可以查看仪表板。"
+   ]
+  },
+  "ko": {
+   "title": "조직 전체에서 AWS Quick 및 Kiro 사용량과 채택 모니터링",
+   "summary": "AWS는 가이드가 포함된 오픈 소스 설정 스크립트를 제공하여 AWS Quick에 대한 네 가지 종류의 사용 로그를 사용자가 소유한 Amazon S3 버킷에 전달합니다. 로그는 채팅 활동, 에이전트 시간, 피드백 및 색인 사용량을 다루며, 스크립트는 Quick 데이터셋과 선택적 스타터 대시보드도 생성합니다. 관리자는 이러한 데이터셋을 사용하여 사용량 보고, 팀별 내부 비용 할당, 표면별 사용량 추적을 수행할 수 있습니다.",
+   "impact": "관리자와 보안 팀은 이러한 도구를 사용하여 채택을 모니터링하고, 에이전트 시간을 추적하며, 팀 간 비용을 할당하는 동시에 user_arns를 통해 사용자 활동을 계속 파악할 수 있습니다. 뷰어가 개별 사용자 활동을 볼 수 있으므로 팀은 IAM 액세스 및 데이터셋 공유를 신중하게 관리해야 할 수 있습니다.",
+   "keyPoints": [
+    "오픈 소스 설정 스크립트는 채팅 활동, 에이전트 시간, 피드백, 색인 사용량 로그를 Amazon S3 버킷으로 전달합니다.",
+    "설정은 Amazon CloudWatch Logs 전달, AWS Glue 테이블, Amazon Athena 워크그룹 및 4개의 SPICE 데이터셋을 생성합니다.",
+    "데이터는 Kiro 사용 보고서 및 조직 데이터와 결합되어 비용 할당 및 채택 추적을 지원할 수 있습니다.",
+    "로그는 사용자 이름이나 이메일 주소를 포함하는 user_arns를 통해 개인을 식별하며, 데이터셋 공유는 대시보드를 볼 수 있는 사용자를 제어합니다."
+   ]
+  }
+ }
+}

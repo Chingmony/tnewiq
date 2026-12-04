@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6635470ecc37986f",
+ "contentHash": "a3b97657304ad520",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:15:21.577Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "summary": "Artificial Analysis cofounders Micah Hill-Smith and George Cameron discussed the redesign of their leaderboard in Intelligence Index v5. To counter labs training against public tests, 60% of the weight now comes from private test sets or held-out answers across coding, science, knowledge work, and general capability. Additionally, the team launched Tokedex, an open-source token router and gateway that allows users to set a quality floor using benchmark scores and route to the lowest-cost eligible model.",
+   "impact": "Engineers and technology users may find these private test sets and new benchmarking methods helpful for getting a more accurate evaluation of AI models. The Tokedex router could also provide a practical tool for managing costs by routing requests based on benchmark quality floors.",
+   "keyPoints": [
+    "Intelligence Index v5 allocates 60% of its weight to private test sets or held-out answers.",
+    "Coding, science, knowledge work, and general capability each receive an equal share in the index.",
+    "Artificial Analysis launched Tokedex, an open-source token router and gateway to route to low-cost eligible models using benchmark scores."
+   ]
+  },
+  "km": {
+   "title": "ខាងក្នុង Artificial Analysis v5៖ របៀបដែលតារាងពិន្ទុ AI ត្រូវបានកសាងឡើងវិញ",
+   "summary": "សហស្ថាបនិក Artificial Analysis គឺលោក Micah Hill-Smith និងលោក George Cameron បានពិភាក្សាអំពីការរៀបចំតារាងពិន្ទុឡើងវិញនៅក្នុង Intelligence Index v5។ ដើម្បីទប់ស្កាត់ការបណ្តុះបណ្តាល AI ប្រឆាំងនឹងការធ្វើតេស្តសាធារណៈ ទម្ងន់ 60% ឥឡូវនេះគឺមកពីชุดតេស្តឯកជន ឬចម្លើយដែលលាក់ទុក។ លើសពីនេះ ក្រុមការងារបានដាក់ឱ្យដំណើរការ Tokedex ដែលជាប្រព័ន្ធរ៉ោតថូខឹន និងច្រកទ្វារប្រភពបើកចំហ។",
+   "impact": "ក្រុមការងារផ្នែកសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ชุดតេស្តឯកជនទាំងនេះដើម្បីទទួលបានការវាយតម្លៃម៉ូដែល AI ដែលមានភាពត្រឹមត្រូវជាងមុន។",
+   "keyPoints": [
+    "Intelligence Index v5 ប្រើប្រាស់ទម្ងន់ 60% ពីชุดតេស្តឯកជនឬចម្លើយដែលលាក់ទុក។",
+    "កូដ វិទ្យាសាស្ត្រ ការងារចំណេះដឹង និងសមត្ថភាពទូទៅទទួលបានចំណែកស្មើៗគ្នា។",
+    "Artificial Analysis បានដាក់ឱ្យដំណើរការ Tokedex ជាប្រព័ន្ធរ៉ោតថូខឹនប្រភពបើកចំហ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "深入了解 Artificial Analysis v5：AI 排行榜是如何重建的",
+   "summary": "Artificial Analysis 的联合创始人 Micah Hill-Smith 和 George Cameron 讨论了 Intelligence Index v5 中排行榜的重新设计。为了应对实验室针对公开测试进行训练的情况，60% 的权重现在来自私有测试集或保留答案。此外，该团队推出了 Tokedex，这是一个开源的 token 路由器和网关，允许用户根据基准分数设置质量底线并路由至成本最低的合格模型。",
+   "impact": "开发人员和技术用户可能会发现私有测试集和新的基准测试方法有助于获得更准确的 AI 模型评估。Tokedex 路由器也可能为根据基准质量底线管理成本提供一个实用的工具。",
+   "keyPoints": [
+    "Intelligence Index v5 将 60% 的权重分配给私有测试集或保留答案。",
+    "编码、科学、知识工作和通用能力在指数中各占同等份额。",
+    "Artificial Analysis 推出了 Tokedex，一个基于基准分数路由到最低成本合格模型的开源 token 路由器和网关。"
+   ]
+  },
+  "ko": {
+   "title": "Artificial Analysis v5 내부: AI 리더보드가 재구축된 방식",
+   "summary": "Artificial Analysis의 공동 창업자인 Micah Hill-Smith와 George Cameron은 Intelligence Index v5에서의 리더보드 개편에 대해 논의했습니다. 연구소들이 공개 테스트에 맞춰 모델을 학습시키는 문제를 해결하기 위해, 이제 가중치의 60%는 비공개 테스트 세트나 보류된 정답에서 비롯됩니다. 또한 팀은 벤치마크 점수를 사용하여 품질 하한선을 설정하고 가장 비용이 저렴한 적격 모델로 라우팅할 수 있는 오픈소스 토큰 라우터 및 게이트웨이인 Tokedex를 출시했습니다.",
+   "impact": "개발자와 기술 사용자들은 이러한 비공개 테스트 세트와 새로운 벤치마킹 방법을 통해 AI 모델을 보다 정확하게 평가할 수 있습니다. Tokedex 라우터는 벤치마크 품질 하한선을 기반으로 비용을 관리하는 실용적인 도구가 될 수 있습니다.",
+   "keyPoints": [
+    "Intelligence Index v5는 가중치의 60%를 비공개 테스트 세트 또는 보류된 정답에 할당합니다.",
+    "코딩, 과학, 지식 작업 및 일반 능력이 인덱스에서 각각 동일한 비중을 차지합니다.",
+    "Artificial Analysis는 벤치마크 점수를 이용해 최저 비용의 모델로 라우팅하는 오픈소스 토큰 라우터 Tokedex를 출시했습니다."
+   ]
+  }
+ }
+}

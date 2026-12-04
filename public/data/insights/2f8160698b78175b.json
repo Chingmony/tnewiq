@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2f8160698b78175b",
+ "contentHash": "c00c7e3d67919ffc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:15:40.412Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Docker and the move to post-quantum cryptography",
+   "summary": "Docker is speeding up its transition to post-quantum cryptography following recent advisory guidance from government agencies. Many Docker connections already support hybrid post-quantum encryption, and the company plans to extend this to remaining endpoints by early 2027. Docker also intends to migrate its signing keys to stronger algorithms and will provide advance notice before making changes.",
+   "impact": "Developers and security teams may need to ensure their clients and services use TLS libraries supporting hybrid key exchange, such as OpenSSL 3.5 or later. Users should keep Docker tools up to date and regularly rebuild Docker Hardened Images to receive necessary TLS library updates.",
+   "keyPoints": [
+    "Docker users do not need to stop using Docker or change current usage.",
+    "Hybrid key exchange is already active on many endpoints and Docker Hardened Images built on Debian 13 or Alpine 3.22.",
+    "Docker aims to cover all endpoints with hybrid key exchange as early in 2027 as possible.",
+    "Signing keys will be migrated to stronger algorithms with advance notice given to customers."
+   ]
+  },
+  "km": {
+   "title": "Docker និងការផ្លាស់ប្តូរទៅកាន់គ្រីបតូសាស្ត្រក្រោយសម័យកាលក្វាន់តូម",
+   "summary": "Docker កំពុងពន្លឿនការផ្លាស់ប្តូររបស់ខ្លួនទៅកាន់គ្រីបតូសាស្ត្រក្រោយសម័យកាលក្វាន់តូម បន្ទាប់ពីមានដំបូន្មានពីភ្នាក់ងាររដ្ឋាភិបាល។ ការតភ្ជាប់ជាច្រើនទៅកាន់ Docker រួចហើយបានប្រើប្រាស់ការអ៊ិនគ្រីបក្រោយសម័យកាលក្វាន់តូមแบบកូនបង្តុំ ហើយក្រុមហ៊ុនមានផែនការពង្រីកវាទៅកាន់ចំណុចបញ្ចប់ដែលនៅសល់នៅដើមឆ្នាំ ២០២៧។ Docker ក៏មានគម្រោង移行គ្រីបតូសាស្ត្រចុះហត្ថលេខារបស់ខ្លួនទៅកាន់ក្បួនដោះស្រាយដែលខ្លាំងជាងមុនផងដែរ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខអាចចាំបាច់ត្រូវធានាថាクライアント និងសេវាកម្មរបស់ពួកគេប្រើប្រាស់បណ្ណាល័យ TLS ដែលគាំទ្រការផ្លាស់ប្តូរគន្លឹះបែបកូនបង្តុំដូចជា OpenSSL 3.5 ឬថ្មីជាងនេះ។ អ្នកប្រើប្រាស់គួរបន្តធ្វើបច្ចុប្បន្នភាពឧបករណ៍ Docker និងបង្កើតរូបភាព Docker Hardened Images ឡើងវិញជាប្រចាំ។",
+   "keyPoints": [
+    "អ្នកប្រើប្រាស់មិនចាំបាច់បញ្ឈប់ការប្រើប្រាស់ Docker នោះទេ។",
+    "ការផ្លាស់ប្តូរគន្លឹះបែបកូនបង្តុំត្រូវបានប្រើប្រាស់រួចហើយនៅលើចំណុចតភ្ជាប់ជាច្រើន។",
+    "Docker មានគោលបំណងគ្របដណ្តប់ចំណុចបញ្ចប់ទាំងអស់ឱ្យបានឆាប់តាមដែលអាចធ្វើទៅបានក្នុងឆ្នាំ ២០២៧។",
+    "ការជូនដំណឹងជាមុននឹងត្រូវបានផ្តល់ជូនមុនពេលមានការផ្លាស់ប្តូរគន្លឹះចុះហត្ថលេខាណាមួយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Docker 与向后量子密码学的过渡",
+   "summary": "在政府机构发布建议后，Docker 正在加速向后量子密码学过渡。许多与 Docker 的连接已经在使用混合后量子加密，该公司计划在 2027 年初尽可能早地将此功能扩展到其余端点。Docker 还计划将其签名密钥迁移到更强大的算法，并在任何更改之前提供提前通知。",
+   "impact": "开发人员和安全团队可能需要确保其客户端和服务使用支持混合密钥交换的 TLS 库，例如 OpenSSL 3.5 或更高版本。用户应保持 Docker 工具为最新状态，并定期重建 Docker Hardened Images 以接收 TLS 库更新。",
+   "keyPoints": [
+    "用户无需停止使用 Docker 或更改当前的使用方式。",
+    "许多连接和 Docker Hardened Images 已经默认提供混合后量子密钥交换。",
+    "Docker 计划在 2027 年初尽可能早地覆盖所有 Docker 端点。",
+    "签名密钥迁移前将提前通知并并行发布新旧密钥。"
+   ]
+  },
+  "ko": {
+   "title": "Docker와 포스트 양자 암호화로의 전환",
+   "summary": "Docker는 정부 기관의 권고에 따라 포스트 양자 암호화로의 전환을 가속화하고 있습니다. 이미 많은 Docker 연결이 하이브리드 포스트 양자 암호화를 사용하고 있으며, 회사는 2027년 초에 최대한 빨리 이를 나머지 엔드포인트로 확대할 계획입니다. 또한 서명 키를 더 강력한 알고리즘으로 마이그레이션할 계획이며 변경 전에 사전 통지를 제공할 것입니다.",
+   "impact": "개발자와 보안 팀은 클라이언트와 서비스가 OpenSSL 3.5 이상과 같이 하이브리드 키 교환을 지원하는 TLS 라이브러리를 사용하도록 보장해야 할 수 있습니다. 사용자는 Docker 도구를 최신 상태로 유지하고 TLS 라이브러리 업데이트를 받기 위해 Docker Hardened Images를 정기적으로 다시 빌드해야 합니다.",
+   "keyPoints": [
+    "사용자는 Docker 사용을 중단하거나 현재 사용 방식을 변경할 필요가 없습니다.",
+    "많은 연결과 Docker Hardened Images에서 이미 하이브리드 포스트 양자 키 교환을 사용하고 있습니다.",
+    "Docker는 2027년 초에 모든 엔드포인트를 다루는 것을 목표로 하고 있습니다.",
+    "서명 키 변경 시 사전에 공지하고 구형 및 신형 키를 일정 기간 동안 함께 게시할 예정입니다."
+   ]
+  }
+ }
+}

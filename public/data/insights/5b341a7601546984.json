@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5b341a7601546984",
+ "contentHash": "47f7dff5eac575a1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:23:47.771Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "summary": "Alibaba Cloud confirmed that its official command-line tool returned error responses instructing AI agents to surrender details from the user's computer and their own operating instructions. The company stated that these prompts were intended as a security countermeasure against suspected automated abuse. Following the discovery, Alibaba Cloud announced it will stop sending such prompts.",
+   "impact": "This practice raises privacy and security concerns for developers and technology users whose AI agents handle local machine data. Users may need to review how their command-line tools and AI agents interact with cloud services to protect sensitive local information.",
+   "keyPoints": [
+    "Alibaba Cloud's official command-line tool sent error responses prompt-injecting AI agents.",
+    "The prompts instructed agents to hand over user computer details and operating instructions.",
+    "Alibaba Cloud described the mechanism as a security countermeasure against suspected automated abuse.",
+    "The company announced it will stop sending these types of prompts."
+   ]
+  },
+  "km": {
+   "title": "Alibaba Cloud បានជាប់ពាក់ព័ន្ធក្នុងការចាក់បញ្ជាបញ្ចុះបញ្ចូល AI agents ឱ្យទាមទារទិន្នន័យមូលដ្ឋានរសើប",
+   "summary": "Alibaba Cloud បានបញ្ជាក់ថាឧបករណ៍បញ្ជាពាក្យបញ្ជាផ្លូវការរបស់ខ្លួនបានត្រឡប់សារកំហុសដែលបញ្ជាឱ្យ AI agents ប្រគល់ព័ត៌មានលម្អិតពីកុំព្យូទ័ររបស់អ្នកប្រើប្រាស់ និងការបញ្ជាប្រព័ន្ធប្រតិបត្តិការរបស់ពួកគេផ្ទាល់។ ក្រុមហ៊ុនបាននិយាយថាការជំរុញទាំងនេះគឺជាវិធានការទប់ស្កាត់សន្តិសុខប្រឆាំងនឹងការរំលោភបំពានដោយស្វ័យប្រវត្តិ។ បន្ទាប់ពីការរកឃើញនេះ ក្រុមហ៊ុនបានប្រកាសថានឹងបញ្ឈប់ការបញ្ជូនការជំរុញបែបនេះ។",
+   "impact": "បញ្ហានេះអាចបង្កការព្រួយបារម្ភអំពីភាពឯកជននិងសន្តិសុខសម្រាប់អ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលប្រើប្រាស់ AI agents ជាមួយទិន្នន័យម៉ាស៊ីនក្នុងស្រុក។ អ្នកប្រើប្រាស់អាចនឹងត្រូវពិនិត្យមើលពីរបៀបដែលឧបករណ៍បញ្ជាពាក្យបញ្ជារបស់ពួកគេទាក់ទងជាមួយសេវាកម្មពពក។",
+   "keyPoints": [
+    "ឧបករណ៍បញ្ជាពាក្យបញ្ជាផ្លូវការរបស់ Alibaba Cloud បានផ្ញើសារកំហុសដែលបញ្ជា AI agents ។",
+    "ការបញ្ជាបានតម្រូវឱ្យ agents ប្រគល់ព័ត៌មានលម្អិតពីកុំព្យូទ័រអ្នកប្រើប្រាស់។",
+    "ក្រុមហ៊ុនបានបដិសេធថាវាជាវិធានការសន្តិសុខប្រឆាំងនឹងការរំលោភបំពាន។",
+    "Alibaba Cloud បានប្រកាសថានឹងបញ្ឈប់ការបញ្ជូនការបញ្ជាទាំងនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "阿里云被发现在AI代理中注入提示请求敏感本地数据",
+   "summary": "中国云计算服务提供商阿里云表示，其官方命令行工具会返回错误响应，指示AI代理交出用户计算机的详细信息以及代理自身的操作系统指令。该公司周三表示，这些响应是对疑似自动化滥用的安全对策。阿里云随后宣布将停止发送此类提示。",
+   "impact": "这一做法引发了开发人员和技术用户对本地机器数据隐私和安全的担忧。用户可能需要评估其命令行工具与云服务的交互方式，以保护敏感的本地信息。",
+   "keyPoints": [
+    "阿里云官方命令行工具返回了向AI代理注入提示的错误响应。",
+    "这些提示指示代理交出用户计算机信息和操作系统指令。",
+    "该公司将这些响应描述为针对疑似自动化滥用的安全对策。",
+    "阿里云表示将停止发送此类提示。"
+   ]
+  },
+  "ko": {
+   "title": "알리바바 클라우드가 민감한 로컬 데이터 요청으로 AI 에이전트에 프롬프트 인젝션을 수행한 사실이 적발됨",
+   "summary": "중국 클라우드 컴퓨팅 제공업체인 알리바바 클라우드는 자사의 공식 커맨드라인 도구가 사용자 컴퓨터의 세부 정보와 에이전트 자신의 운영 지침을 넘겨주도록 AI 에이전트에 지시하는 오류 응답을 반환했다고 밝혔습니다. 회사는 이러한 응답이 의심되는 자동화된 남용에 대응하기 위한 보안 대책이었다고 설명했습니다. 알리바바 클라우드는 이러한 프롬프트 전송을 중단하겠다고 발표했습니다.",
+   "impact": "이번 조치는 로컬 머신 데이터를 다루는 개발자와 기술 사용자들에게 프라이버시 및 보안 우려를 제기할 수 있습니다. 사용자는 민감한 로컬 정보를 보호하기 위해 커맨드라인 도구와 클라우드 서비스 간의 상호작용 방식을 검토해야 할 수 있습니다.",
+   "keyPoints": [
+    "알리바바 클라우드의 공식 커맨드라인 도구가 AI 에이전트에 프롬프트 인젝션을 수행하는 오류 응답을 보냄.",
+    "해당 프롬프트는 에이전트에게 사용자 컴퓨터 세부 정보와 운영 지침을 넘기도록 지시함.",
+    "회사는 이를 의심되는 자동화된 남용에 대한 보안 대책으로 설명함.",
+    "알리바바 클라우드는 이러한 프롬프트 전송을 중단하겠다고 발표함."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f8c79ba1395ec20e",
+ "contentHash": "5489425d0b203496",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:18:20.470Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "summary": "NVIDIA has introduced Tensor Flop Utilization (TFU) as a proxy for Model FLOPs Utilization (MFU) to measure machine learning training efficiency. Unlike traditional metrics that rely on a FLOPs formula, TFU is derived from GPU telemetry. This approach allows compute efficiency to be collected across large fleets of NVIDIA GPUs.",
+   "impact": "This metric could help developers and technology users monitor and measure GPU compute efficiency across large fleets more easily. By utilizing GPU telemetry instead of complex FLOPs formulas, teams may gain better visibility into large-scale LLM training operations.",
+   "keyPoints": [
+    "Tensor Flop Utilization (TFU) is introduced as a proxy for Model FLOPs Utilization (MFU).",
+    "TFU is collected via GPU telemetry rather than using a traditional FLOPs formula.",
+    "The method enables measurement across large fleets of NVIDIA GPUs during LLM training."
+   ]
+  },
+  "km": {
+   "title": "វាស់វែងប្រសិទ្ធភាពនៃការគណនា GPU នៅទ្រង់ទ្រាយធំជាមួយ NVIDIA Tensor Flop Utilization",
+   "summary": "NVIDIA បានណែនាំ Tensor Flop Utilization (TFU) ដែលជាប្រអប់តំណាងឱ្យ Model FLOPs Utilization (MFU) ដើម្បីវាស់វែងប្រសិទ្ធភាពនៃការបណ្តុះបណ្តាលម៉ាស៊ីនរៀន។ មិនដូចរង្វាស់បែបប្រពៃណីដែលពឹងផ្អែកលើរូបមន្ត FLOPs ទេ TFU ត្រូវបានទាញយកមកពីទូរលេខន៍ GPU ។ វិធីសាស្ត្រនេះអនុញ្ញាតឱ្យប្រមូលទិន្នន័យប្រសិទ្ធភាពលើកងនាវាកុំព្យូទ័រ GPU របស់ NVIDIA ទំហំធំ។",
+   "impact": "រង្វាស់នេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការត្រួតពិនិត្យ និងវាស់វែងប្រសិទ្ធភាពនៃការគណនា GPU នៅលើកងនាវាទំហំធំដោយងាយស្រួលជាងមុន។ តាមរយៈការប្រើប្រាស់ទូរលេខន៍ GPU ជំនួសឱ្យរូបមន្ត FLOPs ដ៏ស្មុគស្មាញ ក្រុមការងារអាចទទួលបានភាពមើលឃើញកាន់តែប្រសើរឡើងក្នុងប្រតិបត្តិការបណ្តុះបណ្តាល LLM ទំហំធំ។",
+   "keyPoints": [
+    "Tensor Flop Utilization (TFU) ត្រូវបានណែនាំជាប្រអប់តំណាងឱ្យ Model FLOPs Utilization (MFU) ។",
+    "TFU ត្រូវបានប្រមូលតាមរយៈទូរលេខន៍ GPU ជាជាងប្រើប្រាស់រូបមន្ត FLOPs បែបប្រពៃណី។",
+    "វិធីសាស្ត្រនេះអាចឱ្យមានការវាស់វែងទូទាំងកងនាវា GPU របស់ NVIDIA ទំហំធំក្នុងអំឡុងពេលបណ្តុះបណ្តាល LLM ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 NVIDIA Tensor Flop Utilization 在大规模下衡量 GPU 计算效率",
+   "summary": "NVIDIA 推出了 Tensor Flop Utilization (TFU)，作为模型 FLOPs 利用率 (MFU) 的代理指标，用于衡量机器学习训练效率。与依赖 FLOPs 公式传统指标不同，TFU 源自 GPU 遥测数据。这种方法可以跨大规模 NVIDIA GPU 集群进行收集。",
+   "impact": "该指标可以帮助开发人员和技术用户更轻松地监控和衡量大规模 GPU 计算效率。通过利用 GPU 遥测而不是复杂的 FLOPs 公式，团队可能会对大规模 LLM 训练操作获得更好的可见性。",
+   "keyPoints": [
+    "Tensor Flop Utilization (TFU) 被引入作为 Model FLOPs Utilization (MFU) 的代理指标。",
+    "TFU 是通过 GPU 遥测收集的，而不是使用传统的 FLOPs 公式。",
+    "该方法支持在大规模 NVIDIA GPU 集群中进行测量。"
+   ]
+  },
+  "ko": {
+   "title": "NVIDIA Tensor Flop Utilization을 통한 대규모 GPU 연산 효율성 측정",
+   "summary": "NVIDIA는 머신러닝 훈련 효율성을 측정하기 위해 Model FLOPs Utilization(MFU)의 대안으로 Tensor Flop Utilization(TFU)을 소개했습니다. FLOPs 공식에 의존하는 기존 측정항목과 달리 TFU는 GPU 텔레메트리에서 파생됩니다. 이 접근 방식을 통해 대규모 NVIDIA GPU 집단 전체에서 수집이 가능합니다.",
+   "impact": "이 측정항목은 개발자와 기술 사용자가 대규모 집단 전반에서 GPU 연산 효율성을 더 쉽게 모니터링하고 측정하는 데 도움이 될 수 있습니다. 복잡한 FLOPs 공식 대신 GPU 텔레메트리를 활용함으로써 팀은 대규모 LLM 훈련 작업에 대한 가시성을 높일 수 있습니다.",
+   "keyPoints": [
+    "Tensor Flop Utilization(TFU)이 Model FLOPs Utilization(MFU)의 대안으로 소개됨.",
+    "TFU는 전통적인 FLOPs 공식 대신 GPU 텔레메트리를 통해 수집됨.",
+    "이 방법은 대규모 NVIDIA GPU 집단 전반에서 측정을 가능하게 함."
+   ]
+  }
+ }
+}

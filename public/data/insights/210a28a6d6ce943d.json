@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "210a28a6d6ce943d",
+ "contentHash": "0a91e863ee4b26c1",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-04T19:26:55.870Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "QuotaPanel v0.4.0 Supports Custom Quota Sources, Interface Adds Russian",
+   "summary": "QuotaPanel has released version v0.4.0, expanding its supported quota sources from 17 to 28 while opening an interface for custom sources. The desktop panel consolidates quota usage, remaining balances, and reset times across services such as Claude, Codex, Cursor, and DeepSeek. The update also adds Russian interface support and ensures query failures no longer overwrite previous metrics with a red exceeded-limit status.",
+   "impact": "Users tracking multiple AI services can now monitor additional providers or integrate custom quota sources into a single desktop view. Developers may also experience fewer misleading alerts, as query errors no longer falsely mark existing quotas as exceeded.",
+   "keyPoints": [
+    "Supported quota sources expanded from 17 to 28, alongside support for custom sources.",
+    "The desktop interface aggregates quota usage, remaining balances, and reset schedules for platforms like Claude, Codex, Cursor, and DeepSeek.",
+    "Query failures no longer wipe previous data with a red 'exceeded limit' status.",
+    "Russian language support has been added to the interface."
+   ]
+  },
+  "km": {
+   "title": "QuotaPanel v0.4.0 គាំទ្រប្រភពកូតាផ្ទាល់ខ្លួន និងបន្ថែមភាសារុស្ស៊ីលើផ្ទាំងកម្មវិធី",
+   "summary": "QuotaPanel បានបញ្ចេញកំណែ v0.4.0 ដែលបង្កើនការគាំទ្រប្រភពកូតាពី ១៧ ដល់ ២៨ ព្រមទាំងបើកឱ្យប្រើប្រាស់ចំណុចប្រទាក់សម្រាប់ប្រភពផ្ទាល់ខ្លួន។ ផ្ទាំងកុំព្យូទ័រនេះប្រមូលផ្តុំទិន្នន័យកូតាដែលនៅរាយប៉ាយពីសេវាកម្មដូចជា Claude, Codex, Cursor និង DeepSeek មកបង្ហាញលើកាតតែមួយ រួមមានចំនួនដែលបានប្រើ ចំនួននៅសល់ និងពេលវេលាកំណត់ឡើងវិញ។ កំណែថ្មីនេះក៏បានបន្ថែមភាសារុស្ស៊ីលើផ្ទាំងកម្មវិធី និងកែសម្រួលដើម្បីកុំឱ្យការបរាជ័យក្នុងការទាញទិន្នន័យបង្ហាញជាពណ៌ក្រហមថាលើសកម្រិតជំនួសទិន្នន័យចាស់ទៀតឡើយ។",
+   "impact": "អ្នកប្រើប្រាស់ដែលតាមដានសេវាកម្មជាច្រើនអាចត្រួតពិនិត្យប្រភពបន្ថែម ឬភ្ជាប់ប្រភពផ្ទាល់ខ្លួនបានកាន់តែងាយស្រួល។ ការផ្លាស់ប្តូរនេះក៏ជួយកាត់បន្ថយការយល់ច្រឡំដោយសារការទាញទិន្នន័យបរាជ័យលែងបង្ហាញថាកូតាត្រូវបានប្រើលើសកម្រិតទៀតហើយ។",
+   "keyPoints": [
+    "ចំនួនប្រភពកូតាកើនឡើងពី ១៧ ដល់ ២៨ ព្រមទាំងគាំទ្រការបន្ថែមប្រភពផ្ទាល់ខ្លួន។",
+    "ផ្ទាំងកុំព្យូទ័របង្ហាញទិន្នន័យប្រើប្រាស់ កូតានៅសល់ និងពេលវេលាកំណត់ឡើងវិញសម្រាប់ Claude, Codex, Cursor និង DeepSeek។",
+    "ការទាញទិន្នន័យមិនជោគជ័យនឹងលែងប្តូរទិន្នន័យមុនទៅជាស្ថានភាពពណ៌ក្រហមថាលើសកម្រិតទៀតហើយ។",
+    "ផ្ទាំងកម្មវិធីទទួលបានការគាំទ្រភាសារុស្ស៊ី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语",
+   "summary": "桌面面板工具 QuotaPanel 发布 v0.4.0 版本，将支持的额度源从 17 个扩充至 28 个，并开放了自定义接口。该工具用于将 Claude、Codex、Cursor、DeepSeek 等平台的额度用量、剩余情况及重置时间集中展示在一张卡片中。新版本还为界面增加了俄语支持，并调整了查询机制，避免在查询失败时将先前数据直接覆盖为红色的已超限状态。",
+   "impact": "使用多家 AI 服务后台的用户现在能够集中查看更多额度源或接入自行定义的源。查询失败提示的调整也有助于避免用户因网络等错误而误判额度已经耗尽。",
+   "keyPoints": [
+    "额度源数量从 17 个增加到 28 个，并开放了自定义接入接口。",
+    "集中展示 Claude、Codex、Cursor、DeepSeek 等平台的用量、剩余额度与重置时间。",
+    "查询失败不再将上次数据覆盖为红色的“已超限”。",
+    "界面新增俄语支持。"
+   ]
+  },
+  "ko": {
+   "title": "QuotaPanel v0.4.0 사용자 정의 할당량 소스 지원, 인터페이스에 러시아어 추가",
+   "summary": "QuotaPanel이 v0.4.0 버전을 출시하며 지원하는 할당량 소스를 17개에서 28개로 늘리고 사용자 정의 소스 인터페이스를 개방했습니다. 이 데스크톱 패널은 Claude, Codex, Cursor, DeepSeek 등 여러 서비스에 분산된 사용량, 남은 할당량, 초기화 일정을 단일 카드 형태로 통합해 보여줍니다. 이번 업데이트는 인터페이스에 러시아어를 추가했으며, 조회 실패 시 이전 데이터를 빨간색의 한도 초과 상태로 덮어쓰지 않도록 개선했습니다.",
+   "impact": "여러 AI 서비스를 사용하는 이용자는 더 많은 제공자를 확인하거나 자체 소스를 연결하여 데스크톱에서 편리하게 모니터링할 수 있습니다. 또한 조회 오류로 인해 정상적인 할당량이 초과된 것으로 오인되는 현상을 방지할 수 있습니다.",
+   "keyPoints": [
+    "지원 할당량 소스가 17개에서 28개로 확장되었으며 사용자 정의 소스 연결이 가능해졌습니다.",
+    "Claude, Codex, Cursor, DeepSeek 등의 사용량, 잔여량, 초기화 시간을 한 화면에 통합 표시합니다.",
+    "조회 실패 시 이전 데이터를 '한도 초과' 빨간색 상태로 덮어쓰지 않습니다.",
+    "인터페이스 언어로 러시아어가 추가되었습니다."
+   ]
+  }
+ }
+}

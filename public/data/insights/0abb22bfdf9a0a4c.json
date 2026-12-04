@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0abb22bfdf9a0a4c",
+ "contentHash": "3de8b5a200f8b99b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:22:36.115Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "When code is no longer the bottleneck, what is truly scarce?",
+   "summary": "After attending KubeCon last year, bexx conceived an idea to write a Kubernetes Gateway API controller and proxy in Rust for better performance and memory safety. However, progress stalled during implementation because the Rust Kubernetes client library failed to receive sustainable support. This highlighted challenges in the Rust cloud-native ecosystem.",
+   "impact": "Developers building system-level infrastructure in Rust may encounter ecosystem gaps, such as a lack of maintained client libraries, which can stall development projects.",
+   "keyPoints": [
+    "The project aimed to create a Rust-based Kubernetes Gateway API controller and proxy.",
+    "Only one compliant Rust controller existed in the ecosystem at the time.",
+    "Development stalled due to a lack of sustainable support for Rust Kubernetes client libraries."
+   ]
+  },
+  "km": {
+   "title": "នៅពេលដែលកូដលែងជាឧបសគ្គ តើអ្វីជាការខ្វះខាតពិតប្រាកដ?",
+   "summary": "បន្ទាប់ពីត្រឡប់មកពី KubeCon ឆ្នាំមុន bexx មានគំនិតមួយក្នុងការសរសេរ Kubernetes Gateway API controller និង proxy ដោយប្រើ Rust ដើម្បីធានាដំណើរការល្អនិងសុវត្ថិភាពអង្គចងចាំ។ ប៉ុន្តែការអភិវឌ្ឍបានជាប់គាំងនៅពេលចាប់ផ្តើម ដោយសារបណ្ណាល័យ client របស់ Kubernetes សម្រាប់ Rust ខ្វះការគាំទ្រជាបន្តបន្ទាប់។ បញ្ហានេះបង្ហាញពីបញ្ហាប្រឈមក្នុងប្រព័ន្ធអេកូឡូស៊ីរបស់ Rust។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ដែលបង្កើតហេដ្ឋារចនាសម្ព័ន្ធកម្រិតប្រព័ន្ធក្នុង Rust អាចជួបប្រទះការខ្វះខាតបណ្ណាល័យ client ដែលគាំទ្រ ដែលអាចពន្យឺតគម្រោងអភិវឌ្ឍន៍។",
+   "keyPoints": [
+    "គម្រោងនេះមានគោលបំណងបង្កើត controller និង proxy សម្រាប់ Kubernetes Gateway API ដោយប្រើ Rust។",
+    "មាន Rust controller តែមួយគត់ដែលស្របតាមស្ដង់ដារក្នុងប្រព័ន្ធអេកូឡូស៊ីនៅពេលនោះ។",
+    "ការអភិវឌ្ឍបានជាប់គាំងដោយសារតែខ្វះការគាំទ្រជាបន្តបន្ទាប់សម្រាប់បណ្ណាល័យ client របស់ Rust Kubernetes។"
+   ]
+  },
+  "zh-CN": {
+   "title": "代码不再是瓶颈，那真正稀缺的是什么？",
+   "summary": "去年从 KubeCon 回来后，bexx 萌生了用 Rust 编写一个 Kubernetes Gateway API 控制器及代理的想法，旨在追求性能余量和内存安全。但在实际动手时项目却卡住了，因为 Rust 的 Kubernetes 客户端库未能获得持续的支持。这反映出相关生态系统在系统级开发中面临的现实阻碍。",
+   "impact": "使用 Rust 开发系统级基础设施的开发者可能会遇到生态系统不完善、客户端库缺乏持续维护的问题，从而导致开发进度受阻。",
+   "keyPoints": [
+    "开发者计划用 Rust 构建 Kubernetes Gateway API 控制器和代理。",
+    "当时生态中符合 Gateway API 规范的 Rust 控制器仅有一个。",
+    "由于 Rust Kubernetes 客户端库缺乏持续维护，导致实际开发受阻。"
+   ]
+  },
+  "ko": {
+   "title": "코드가 더 이상 병목이 아니라면, 진정으로 부족한 것은 무엇인가?",
+   "summary": "작년 KubeCon 행사 이후 bexx는 성능과 메모리 안전성을 확보하기 위해 Rust로 Kubernetes Gateway API 컨트롤러와 프록시를 작성하겠다는 아이디어를 구상했습니다. 그러나 실제로 개발을 시작했을 때 Rust용 Kubernetes 클라이언트 라이브러리가 지속적인 지원을 받지 못해 작업이 중단되었습니다. 이는 시스템 수준의 개발 과정에서 생태계의 한계를 보여줍니다.",
+   "impact": "Rust로 시스템 수준의 인프라를 구축하는 개발자는 클라이언트 라이브러리의 지속적인 지원 부재와 같은 생태계 공백으로 인해 프로젝트 진행에 차질을 빚을 수 있습니다.",
+   "keyPoints": [
+    "Rust를 사용하여 Kubernetes Gateway API 컨트롤러와 프록시를 만드는 프로젝트를 구상함.",
+    "당시 생태계 내에서 Gateway API 사양을 준수하는 Rust 컨트롤러는 단 하나뿐이었음.",
+    "Rust Kubernetes 클라이언트 라이브러리의 지속적인 지원 부족으로 인해 개발이 중단됨."
+   ]
+  }
+ }
+}

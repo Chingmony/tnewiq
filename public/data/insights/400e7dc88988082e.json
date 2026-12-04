@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "400e7dc88988082e",
+ "contentHash": "74c055c418326de6",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:29:14.846Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority key using ECDSA P-256, starting March 15, 2027. Visitors to affected sites will see a full-page warning instead of the webpage. This change applies specifically to the certificate authority key in the chain.",
+   "impact": "Developers and security teams managing websites or certificate authorities relying on ECDSA P-256 keys may need to transition to alternative key types to prevent their users from encountering full-page warnings in Google Chrome.",
+   "keyPoints": [
+    "Google Chrome will distrust P-256 CA keys starting March 15, 2027.",
+    "Affected websites will display a full-page warning to visitors.",
+    "The policy targets the certificate authority's key in the chain."
+   ]
+  },
+  "km": {
+   "title": "Google Chrome នឹងឈប់ទុកចិត្តកូនសោ CA P-256 ក្នុងខែមីនា ឆ្នាំ 2027 ចំពេលមានការព្រួយបារម្ភអំពីគ្រីបតូក្រាហ្វី",
+   "summary": "Google Chrome មានគម្រោងឈប់ទុកចិត្តគេហទំព័រដែលខ្សែសង្វាក់វិញ្ញាបនបត្រពឹងផ្អែកលើកូនសោរដ្ឋបាលវិញ្ញាបនបត្រដែលប្រើ ECDSA P-256 ចាប់ពីថ្ងៃទី 15 ខែមីនា ឆ្នាំ 2027។ ចាប់ពីថ្ងៃនោះមក អ្នកទស្សនាគេហទំព័រដែលរងផលប៉ះពាល់នឹងឃើញការព្រមានពេញមួយទំព័រជំនួសឱ្យទំព័រធម្មតា។ ការបង្កឡើងនេះគឺមកពីកូនសោរដ្ឋបាលវិញ្ញាបនបត្រនៅក្នុងខ្សែសង្វាក់។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខដែលគ្រប់គ្រងគេហទំព័រអាចចាំបាច់ត្រូវផ្លាស់ប្តូរប្រភេទកូនសោ ដើម្បីជៀសវាងការបង្ហាញការព្រមានដល់អ្នកប្រើប្រាស់នៅលើ Google Chrome។",
+   "keyPoints": [
+    "Google Chrome នឹងឈប់ទុកចិត្តកូនសោ CA P-256 នៅថ្ងៃទី 15 ខែមីនា ឆ្នាំ 2027។",
+    "គេហទំព័រដែលរងផលប៉ះពាល់នឹងបង្ហាញការព្រមានពេញមួយទំព័រ។",
+    "ការផ្លាស់ប្តូរនេះផ្តោតលើកូនសោរដ្ឋបាលវិញ្ញាបនបត្រនៅក្នុងខ្សែសង្វាក់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Google Chrome 计划在 2027 年 3 月不再信任 P-256 CA 密钥",
+   "summary": "Google Chrome 计划从 2027 年 3 月 15 日起，停止信任证书链依赖于使用 ECDSA P-256 的证书颁发机构密钥的网站。从该日期起，受影响网站的访问者将看到整页警告，而不是网页本身。触发此情况的是链中的证书颁发机构密钥。",
+   "impact": "管理依赖 ECDSA P-256 密钥的网站或证书颁发机构的开发人员和安全团队可能需要迁移到其他密钥类型，以防止其用户在 Google Chrome 中遇到整页警告。",
+   "keyPoints": [
+    "Google Chrome 将于 2027 年 3 月 15 日起不再信任 P-256 CA 密钥。",
+    "受影响的网站将向访问者显示整页警告。",
+    "该政策针对的是证书链中的颁发机构密钥。"
+   ]
+  },
+  "ko": {
+   "title": "구글 크롬, 2027년 3월부터 P-256 CA 키 신뢰 중단 예정",
+   "summary": "구글 크롬은 2027년 3월 15일부터 ECDSA P-256을 사용하는 인증 기관 키에 의존하는 인증서 체인을 가진 웹사이트에 대한 신뢰를 중단할 계획이다. 해당 날짜부터 영향을 받는 사이트의 방문자는 웹페이지 대신 전체 페이지 경고를 보게 된다. 이는 체인 내의 인증 기관 키를 대상으로 한다.",
+   "impact": "ECDSA P-256 키를 사용하는 웹사이트나 인증 기관을 관리하는 개발자와 보안 팀은 사용자가 구글 크롬에서 전체 페이지 경고를 보지 않도록 대체 키 유형으로 전환해야 할 수 있다.",
+   "keyPoints": [
+    "구글 크롬은 2027년 3월 15부터 P-256 CA 키를 신뢰하지 않을 예정이다.",
+    "영향을 받는 웹사이트는 방문자에게 전체 페이지 경고를 표시한다.",
+    "이번 조치는 체인 내의 인증 기관 키를 대상으로 한다."
+   ]
+  }
+ }
+}

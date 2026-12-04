@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4f28fd3d5cd90007",
+ "contentHash": "fa7f761eeef83473",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-04T19:28:10.199Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "phimint: Terminal AI coding agent written in Rust v0.16.0 released with doctor checks, model fallback chains, and release signature verification",
+   "summary": "phimint v0.16.0 has been released as a terminal AI coding agent written in Rust. This version introduces three main updates: a doctor check adjudication for agent tasks that can be integrated into CI, non-silent model fallback chains, and binary upgrade verification using signatures before replacement.",
+   "impact": "These new features could help developers ensure agent reliability in continuous integration pipelines and improve security during updates through signature verification.",
+   "keyPoints": [
+    "phimint is a terminal AI coding agent written in Rust.",
+    "Version 0.16.0 adds a doctor check adjudication feature suitable for CI gating.",
+    "Model fallbacks are no longer silent.",
+    "Binary upgrades now require signature verification before replacement."
+   ]
+  },
+  "km": {
+   "title": "phimint៖ ភ្នាក់ងារសរសេរកូដ AI ស្ថានីយសរសេរដោយ Rust v0.16.0 ត្រូវបានចេញផ្សាយជាមួយការពិនិត្យ doctor សង្វាក់ជំនួសម៉ូដែល និងការផ្ទៀងផ្ទាត់ហត្ថលេខាចេញផ្សាយ",
+   "summary": "phimint v0.16.0 ត្រូវបានចេញផ្សាយ ដែលជាភ្នាក់ងារសរសេរកូដ AI ស្ថានីយសរសេរដោយ Rust។ កំណែនេះផ្តោតលើបីចំណុចគឺ ការពិនិត្យសុខភាពភ្នាក់ងារសម្រាប់ CI ការមិនលាក់បាំងសង្វាក់ជំនួសម៉ូដែល និងការផ្ទៀងផ្ទាត់ហត្ថលេខាមុនពេលជំនួសប្រព័ន្ធគោលពីរ។",
+   "impact": "លក្ខណៈពិសេសទាំងនេះអាចជួយអ្នកអភិវឌ្ឍន៍ធានាបាននូវភាពជឿជាក់របស់ភ្នាក់ងារក្នុងដំណើរការ CI និងបង្កើនសុវត្ថិភាពតាមរយៈការផ្ទៀងផ្ទាត់ហត្ថលេខា។",
+   "keyPoints": [
+    "phimint គឺជាភ្នាក់ងារសរសេរកូដ AI ស្ថានីយសរសេរដោយ Rust។",
+    "កំណែ 0.16.0 បន្ថែមមុខងារពិនិត្យ doctor សម្រាប់ CI។",
+    "ការជំនួសម៉ូដែលលែងស្ងាត់ស្ងៀមទៀតហើយ។",
+    "ការដំឡើងប្រព័ន្ធគោលពីរទាមទារការផ្ទៀងផ្ទាត់ហត្ថលេខាជាមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
+   "summary": "phimint v0.16.0 已正式发布，这是一个用 Rust 编写的终端 AI 编程 agent。该版本主要带来了三项更新：为 agent 引入了可用于 CI 门禁的体检裁决功能，使模型降级不再静默，并在替换二进制文件前进行签名校验。",
+   "impact": "这些更新可能帮助开发者在持续集成流程中更好地把控 agent 的状态，并通过签名验证提高二进制升级的安全性。",
+   "keyPoints": [
+    "phimint 是一个用 Rust 编写的终端 AI 编程 agent。",
+    "0.16.0 版本新增了可用于 CI 的 doctor 探针裁决机制。",
+    "模型降级链不再采用静默处理方式。",
+    "升级二进制文件前必须先进行验签。"
+   ]
+  },
+  "ko": {
+   "title": "phimint: Rust로 작성된 터미널 AI 코딩 agent v0.16.0 출시: doctor 점검, 모델 폴백 체인 및 릴리스 서명 검증",
+   "summary": "Rust로 작성된 터미널 AI 코딩 agent인 phimint v0.16.0이 출시되었습니다. 이번 버전은 CI에 적용할 수 있는 doctor 점검 기능, 음소거되지 않는 모델 폴백 체인, 바이너리 교체 전 서명 검증이라는 세 가지 주요 변경 사항을 제공합니다.",
+   "impact": "이러한 기능들은 개발자가 지속적 통합 파이프라인에서 agent의 신뢰성을 확보하고 서명 검증을 통해 업데이트 보안을 강화하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "phimint는 Rust로 작성된 터미널 AI 코딩 agent입니다.",
+    "버전 0.16.0은 CI 게이트에 사용할 수 있는 doctor 점검 기능을 추가했습니다.",
+    "모델 폴백이 더 이상 조용히 처리되지 않습니다.",
+    "바이너리 업그레이드 시 교체 전에 서명 검증이 필수가 되었습니다."
+   ]
+  }
+ }
+}
