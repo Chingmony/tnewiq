@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4d5ed2a08cb2c7f6",
+ "contentHash": "78ca92c875212936",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-05T10:51:27.607Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "DeepSeek modified into recurrent Transformer, running 8 rounds on 4 GPUs",
+   "summary": "DeepSeek has been adapted into a recurrent Transformer architecture capable of running eight recurrent cycles using four GPUs. The source also questions whether incorporating recurrence into an encoder provides greater utility.",
+   "impact": "This approach could demonstrate how to run recurrent Transformer designs on limited hardware configurations consisting of four GPUs. It may also lead developers to evaluate the effectiveness of recurrent encoders.",
+   "keyPoints": [
+    "DeepSeek was modified into a recurrent Transformer",
+    "The design runs eight recurrent cycles on four GPUs",
+    "Questions whether recurrence in the encoder is truly more useful"
+   ]
+  },
+  "km": {
+   "title": "DeepSeek ត្រូវ​បាន​កែប្រែ​ទៅជា Recurrent Transformer ដោយ​ប្រើ GPU ចំនួន ៤ អាច​ដំណើរការ​បាន ៨ ជុំ",
+   "summary": "DeepSeek ត្រូវ​បាន​កែប្រែ​ទៅជា​ស្ថាបត្យកម្ម Recurrent Transformer ដែល​អាច​ដំណើរការ​វដ្ត​វិលជុំ​បាន ៨ ជុំ​លើ GPU ចំនួន ៤។ ប្រភព​ក៏បាន​ចោទសួរ​ផងដែរ​ថា​តើ​ការដាក់​យន្តការ​វិលជុំ​ចូលទៅក្នុង Encoder ពិតជា​មាន​ប្រសិទ្ធភាព​ជាង​ដែរ​ឬទេ។",
+   "impact": "វិធីសាស្ត្រ​នេះ​អាច​បង្ហាញ​ពី​របៀប​ដំណើរការ​រចនាសម្ព័ន្ធ Recurrent Transformer លើ​ធនធាន GPU កម្រិត ៤ គ្រាប់។ វា​ក៏​អាច​ជួយ​អ្នក​អភិវឌ្ឍន៍​ពិចារណា​ឡើងវិញ​អំពី​គុណសម្បត្តិ​នៃ​ការប្រើ Recurrence ក្នុង Encoder។",
+   "keyPoints": [
+    "DeepSeek ត្រូវ​បាន​កែសម្រួល​ទៅជា Recurrent Transformer",
+    "អាច​ដំណើរការ​បាន ៨ ជុំ​ដោយ​ប្រើ GPU ចំនួន ៤",
+    "ចោទសួរ​ពី​ប្រសិទ្ធភាព​នៃ​ការដាក់​យន្តការ​វិលជុំ​ក្នុង Encoder"
+   ]
+  },
+  "zh-CN": {
+   "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+   "summary": "DeepSeek被改造为循环Transformer架构，仅需4张GPU即可实现8轮循环。内容同时探讨了将循环机制引入编码器是否确实更有效用。",
+   "impact": "该方案可能为在4张GPU等有限硬件资源下部署循环Transformer架构提供借鉴。开发者也可能借此重新评估编码器中循环结构的实际作用。",
+   "keyPoints": [
+    "DeepSeek被改造为循环Transformer",
+    "使用4张GPU可进行8轮循环",
+    "探讨了在编码器中加入循环是否真正更有用"
+   ]
+  },
+  "ko": {
+   "title": "DeepSeek, 순환 트랜스포머로 대폭 개조... GPU 4장으로 8회 순환 가능",
+   "summary": "DeepSeek가 순환 트랜스포머 구조로 개조되어 GPU 4장만으로 8회의 순환을 실행할 수 있게 되었습니다. 또한 순환 구조를 인코더에 도입하는 것이 실제로 더 유용한지에 대한 의문도 함께 다루어졌습니다.",
+   "impact": "이 방식은 개발자가 GPU 4장 수준의 제한된 하드웨어에서 순환 트랜스포머 모델을 실행하는 데 참고가 될 수 있습니다. 인코더 내 순환 구조 도입의 실질적 효용성을 검토하는 계기가 될 수도 있습니다.",
+   "keyPoints": [
+    "DeepSeek가 순환 트랜스포머 아키텍처로 개조됨",
+    "GPU 4장으로 8회 순환 실행 가능",
+    "인코더에 순환 구조를 적용하는 것이 실제로 유용한지 의문 제기"
+   ]
+  }
+ }
+}
