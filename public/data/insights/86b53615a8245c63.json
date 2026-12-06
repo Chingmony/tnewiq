@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "86b53615a8245c63",
+ "contentHash": "a10086d5c3ff9055",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-06T10:36:42.721Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Chrome Plans to Stop Trusting CA Keys Using ECDSA P-256 Algorithm",
+   "summary": "Google announced that starting March 15, 2027, Chrome will stop trusting Certificate Authority keys that use the ECDSA P-256 algorithm. Websites with a P-256 CA on their certificate chain will display full-page security warnings unless their certificates are replaced before that date. Affected certificates must be renewed by a CA that does not use ECDSA P-256 keys, with recommendations pointing toward CNSA 1.0-compliant options.",
+   "impact": "Website operators and developers managing digital certificates may need to audit their certificate chains and migrate away from ECDSA P-256 CA keys before March 15, 2027, to avoid full-page security warnings for users. Security teams should ensure their infrastructure transitions to supported key types.",
+   "keyPoints": [
+    "Chrome will stop trusting ECDSA P-256 CA keys starting March 15, 2027.",
+    "Websites using affected certificate chains will show full-page security warnings after the deadline.",
+    "Replacements should ideally use CNSA 1.0-compliant or other non-ECDSA P-256 CA keys."
+   ]
+  },
+  "km": {
+   "title": "Chrome ផែនការបញ្ឈប់ការជឿទុកចិត្តលើសោ CA ដែលប្រើក្បួនដោះស្រាយ ECDSA P-256",
+   "summary": "Google បានប្រកាសថា ចាប់ពីថ្ងៃទី ១៥ ខែមីនា ឆ្នាំ ២០២៧ Chrome នឹងបញ្ឈប់ការជឿទុកចិត្តលើសោស្ថាប័នចេញវិញ្ញាបនបត្រ CA ដែលប្រើប្រាស់ក្បួនដោះស្រាយ ECDSA P-256។ គេហទំព័រដែលមាន P-256 CA នៅលើខ្សែសង្វាក់វិញ្ញាបនបត្ររបស់ពួកគេនឹងបង្ហាញការព្រមានសុវត្ថិភាពពេញមួយទំព័រ បើទោះបីជាវិញ្ញាបនបត្រត្រូវបានជំនួសមុនកាលបរិច្ឆេទនោះក៏ដោយ។ វិញ្ញាបនបត្រដែលរងផលប៉ះពាល់ត្រូវតែចេញដោយ CA ដែលមិនប្រើប្រាស់សោ ECDSA P-256 ដែលស្របតាម CNSA 1.0។",
+   "impact": "អ្នកគ្រប់គ្រងគេហទំព័រ និងអ្នកអភិវឌ្ឍន៍អាចចាំបាច់ត្រូវពិនិត្យឡើងវិញនូវខ្សែសង្វាក់វិញ្ញាបនបត្រ និងប្តូរចេញពីសោ CA ECDSA P-256 មុនថ្ងៃទី ១៥ ខែមីនា ឆ្នាំ ២០២៧ ដើម្បីជៀសវាងការព្រមានសុវត្ថិភាពពេញមួយទំព័រសម្រាប់អ្នកប្រើប្រាស់។",
+   "keyPoints": [
+    "Chrome នឹងឈប់ទុកចិត្តសោ CA ECDSA P-256 ចាប់ពីថ្ងៃទី ១៥ ខែមីនា ឆ្នាំ ២០២៧។",
+    "គេហទំព័រដែលប្រើប្រាស់ខ្សែសង្វាក់វិញ្ញាបនបត្ររងផលប៉ះពាល់នឹងបង្ហាញការព្រមានសុវត្ថិភាព។",
+    "ការជំនួសគួរតែប្រើប្រាស់ប្រភេទដែល இស្របតាម CNSA 1.0។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Chrome 计划停止信任使用 ECDSA P-256 算法的 CA 密钥",
+   "summary": "谷歌宣布，自2027年3月15日起，Chrome将停止信任使用ECDSA P-256算法的证书颁发机构密钥。证书链上挂着P-256 CA的网站在该日期之后将看到整页的安全警告，除非在此之前更换证书。受影响证书的新证书必须由不使用ECDSA P-256密钥的CA签发，最好符合CNSA 1.0标准。",
+   "impact": "网站运营商和开发人员可能需要在此期限前检查其证书链并更换受影响的证书，以避免用户在访问时遇到整页安全警告。安全团队应确保基础设施及时过渡到支持的密钥类型。",
+   "keyPoints": [
+    "Chrome将于2027年3月15日停止信任ECDSA P-256 CA密钥。",
+    "受影响的网站在此日期后将显示整页安全警告。",
+    "新证书应由不使用ECDSA P-256密钥的CA签发，最好符合CNSA 1.0标准。"
+   ]
+  },
+  "ko": {
+   "title": "Chrome, ECDSA P-256 알고리즘을 사용하는 CA 키 신뢰 중단 계획",
+   "summary": "구글은 2027년 3월 15일부터 ECDSA P-256 알고리즘을 사용하는 인증기관(CA) 키에 대한 신뢰를 중단한다고 발표했습니다. 인증서 체인에 P-256 CA가 포함된 웹사이트는 해당 일 이후 인증서를 교체하지 않으면 전체 페이지에 보안 경고가 표시됩니다. 영향을 받는 인증서는 ECDSA P-256 키를 사용하지 않는 CA에서 발급받아야 하며, CNSA 1.0을 준수하는 것이 권장됩니다.",
+   "impact": "웹사이트 운영자와 개발자는 사용자의 전체 페이지 보안 경고를 방지하기 위해 2027년 3월 15일 이전에 인증서 체인을 검토하고 ECDSA P-256 CA 키에서 전환해야 할 수 있습니다. 보안 팀은 인프라가 지원되는 키 유형으로 전환되도록 해야 합니다.",
+   "keyPoints": [
+    "Chrome은 2027년 3월 15일부터 ECDSA P-256 CA 키 신뢰를 중단합니다.",
+    "영향을 받는 인증서 체인을 사용하는 웹사이트에는 마감일 이후 전체 페이지 보안 경고가 표시됩니다.",
+    "새 인증서는 CNSA 1.0을 준수하는 등 비 ECDSA P-256 CA 키로 발급되어야 합니다."
+   ]
+  }
+ }
+}
