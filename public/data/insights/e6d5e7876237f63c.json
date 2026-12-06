@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e6d5e7876237f63c",
+ "contentHash": "b5b5817dfcef2ac8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-06T19:24:28.512Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Jync v2.6.0 Released with Multi-Instance Clustering and ETL Monitoring",
+   "summary": "Jync has released version 2.6.0, introducing multi-instance clustering, ETL operation monitoring, and a unified changelog. The update also fixes reliability issues such as PostgreSQL metadata database LOBs, and all 2.5.x users are recommended to upgrade. New features include node registration, heartbeats, online status and execution lease visualization, supporting active, draining, and stopped states, along with evacuation and health probes.",
+   "impact": "Developers and system administrators managing Jync deployments could benefit from improved cluster management, shared sessions via Spring Session JDBC, and enhanced reliability. Upgrading from version 2.5.x may resolve known reliability issues related to PostgreSQL metadata databases.",
+   "keyPoints": [
+    "Introduces multi-instance clustering with node registration, heartbeats, and online status visualization.",
+    "Supports ACTIVE, DRAINING, and STOPPED states alongside evacuation and health probes.",
+    "Enables shared sessions and deployment using Spring Session JDBC for seamless user experience across instances.",
+    "Fixes reliability issues such as PostgreSQL metadata database LOBs and recommends upgrading for all 2.5.x users."
+   ]
+  },
+  "km": {
+   "title": "Jync v2.6.0 ចេញផ្សាយជាមួយ群集群 និងការតាមដាន ETL",
+   "summary": "Jync បានបញ្ចេញកំណែ v2.6.0 ដែលបានបន្ថែម群集群ពហុវិស័យ ការតាមដានដំណើរការ ETL និងកំណត់ហេតុផ្លាស់ប្តូរឯកភាព។ កំណែនេះក៏បានជួសជុលបញ្ហាភាពជឿជាក់ដូចជា LOB ฐานទ dữ liệu metadatas PostgreSQL ផងដែរ។ អ្នកប្រើប្រាស់ 2.5.x ទាំងអស់ត្រូវបានណែនាំឱ្យធ្វើបច្ចុប្បន្នភាព។",
+   "impact": "ក្រុមការងារបច្ចេកទេសនិងអ្នកប្រើប្រាស់ប្រព័ន្ធអាចទទួលបានអត្ថប្រយោជន៍ពីការគ្រប់គ្រង群集群ដែលបានปรับปรุงប្រសើរឡើង។ ការដំឡើងកំណែថ្មីនេះអាចជួយដោះស្រាយបញ្ហាភាពជឿជាក់ដែលមានស្រាប់។",
+   "keyPoints": [
+    "បន្ថែម群集群ពហុវិស័យ ការចុះឈ្មោះ node និងសញ្ញាណបេះដូង។",
+    "គាំទ្រស្ថានភាព ACTIVE, DRAINING និង STOPPED។",
+    "ជួសជុលបញ្ហាភាពជឿជាក់ PostgreSQL LOB។"
+   ]
+  },
+  "zh-CN": {
+   "title": "🔥Jync v2.6.0 · 多实例集群、ETL 运行监控与统一变更日志",
+   "summary": "Jync v2.6.0 版本新增了多实例集群、ETL 运行监控与统一变更日志，并修复了 PostgreSQL 元数据库 LOB 等可靠性问题。官方建议所有 2.5.x 用户升级。新版本带来了节点登记、心跳、在线状态与执行租约可视化，支持 ACTIVE、DRAINING、STOPPED 状态以及撤离与健康探针。",
+   "impact": "开发者和技术团队可以通过升级到新版本获得多实例集群管理能力和共享会话支持，从而提升系统的高可用性和运维效率。升级还可以解决先前版本中存在的 PostgreSQL 元数据库可靠性问题。",
+   "keyPoints": [
+    "新增多实例集群功能，支持节点登记、心跳和在线状态可视化。",
+    "支持 ACTIVE、DRAINING、STOPPED 状态及撤离与健康探针。",
+    "开启 Spring Session JDBC 后支持实例间无感共享会话与部署。",
+    "修复了 PostgreSQL 元数据库 LOB 等可靠性问题。"
+   ]
+  },
+  "ko": {
+   "title": "Jync v2.6.0 출시: 멀티 인스턴스 클러스터링, ETL 모니터링 및 통합 변경 로그",
+   "summary": "Jync v2.6.0 버전은 멀티 인스턴스 클러스터링, ETL 실행 모니터링, 통합 변경 로그를 추가했으며 PostgreSQL 메타데이터베이스 LOB 등의 신뢰성 문제를 수정했습니다. 모든 2.5.x 사용자에게 업그레이드가 권장됩니다. 새로운 기능으로는 노드 등록, 하트비트, 온라인 상태 및 실행 임대 시각화 등이 포함되며 ACTIVE, DRAINING, STOPPED 상태를 지원합니다.",
+   "impact": "개발자와 시스템 운영자는 개선된 클러스터 관리 기능과 인스턴스 간 세션 공유 기능을 통해 시스템 안정성을 높일 수 있습니다. 업그레이드를 통해 기존의 데이터베이스 관련 신뢰성 문제를 해결할 수 있습니다.",
+   "keyPoints": [
+    "노드 등록, 하트비트, 온라인 상태 시각화를 포함한 멀티 인스턴스 클러스터링 추가.",
+    "ACTIVE, DRAINING, STOPPED 상태 및 헬스 프롭 지원.",
+    "Spring Session JDBC를 통한 인스턴스 간 세션 공유 및 배포 지원.",
+    "PostgreSQL 메타데이터베이스 LOB 등 신뢰성 문제 수정."
+   ]
+  }
+ }
+}
