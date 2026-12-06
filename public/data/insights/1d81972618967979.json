@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1d81972618967979",
+ "contentHash": "eb7e1177160d5902",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-06T01:50:47.821Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "summary": "According to Rapid7, attackers who take over a mailbox in Zimbra Collaboration Suite can quietly retain access even after the owner changes their password. This technique is part of nine vulnerabilities detailed in a recent report, with five having no public fix. Zimbra released version 10.1.22 on the same day the report was published.",
+   "impact": "Security teams and users relying on Zimbra Collaboration Suite may face persistent unauthorized access even after initiating password resets. Developers and administrators should review the new software release and monitor for updates addressing the unpatched vulnerabilities.",
+   "keyPoints": [
+    "Attackers can maintain access to Zimbra mailboxes after password resets.",
+    "Rapid7 detailed nine vulnerabilities in a report, including five without public fixes.",
+    "Zimbra released version 10.1.22 on the same day."
+   ]
+  },
+  "km": {
+   "title": "កំហុសឆ្គងថ្មីដែលមិនទាន់បានបិទនៅក្នុង Zimbra អនុញ្ញាតឱ្យពួកហฮ្ែកឃ័ររក្សាការចូលប្រើប្រាស់ប្រអប់សំបុត្រសូម្បីតែបន្ទាប់ពីប្តូរពាក្យសម្ងាត់ក៏ដោយ",
+   "summary": "ក្រុមហ៊ុនសន្តិសុខស៊ីនធឺណិត Rapid7 បានឱ្យដឹងថា ពួកហែកឃ័រដែលគ្រប់គ្រងប្រអប់សំបុត្រនៅក្នុង Zimbra Collaboration Suite អាចរក្សាការចូលប្រើប្រាស់ដោយស្ងៀមស្ងាត់ បន្ទាប់ពីម្ចាស់បានប្តូរពាក្យសម្ងាត់របស់ពួកគេរួច។ បច្ចេកទេសនេះគឺជាផ្នែកមួយក្នុងចំណោមភាពខ្សោយចំនួនប្រាំបួនដែលមានรายละเอียดនៅក្នុងរបាយការណ៍ ដោយប្រាំក្នុងចំណោមនោះមិនមានដំណោះស្រាយជាសាធារណៈទេ។ Zimbra បានបញ្ចេញកំណែ 10.1.22 នៅថ្ងៃជាមួយគ្នា។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់ Zimbra Collaboration Suite អាចប្រឈមមុខនឹងការចូលប្រើប្រាស់ដោយគ្មានការអនុញ្ញាតទោះបីជាបានកំណត់ពាក្យសម្ងាត់ឡើងវិញក៏ដោយ។ អ្នកអភិវឌ្ឍន៍និងអ្នកគ្រប់គ្រងគួរតែពិនិត្យមើលកំណែ सफ្វែរថ្មីនិងតាមដានការអាប់ដេតដែលដោះស្រាយភាពខ្សោយទាំងនោះ។",
+   "keyPoints": [
+    "ពួកហែកឃ័រអាចរក្សាការចូលប្រើប្រាស់ប្រអប់សំបុត្រ Zimbra បន្ទាប់ពីប្តូរពាក្យសម្ងាត់។",
+    "Rapid7 បានលម្អិតភាពខ្សោយចំនួនប្រាំបួន រួមទាំងប្រាំដែលគ្មានដំណោះស្រាយសាធារណៈ។",
+    "Zimbra បានបញ្ចេញកំណែ 10.1.22 នៅថ្ងៃជាមួយគ្នា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Zimbra 新漏洞允许黑客在重置密码后继续保持邮箱访问权限且未修补",
+   "summary": "网络安全公司 Rapid7 周三表示，攻击者在接管自托管电子邮件和日历平台 Zimbra Collaboration Suite 中的邮箱后，即使所有者更改了密码，也可以悄悄保留访问权限。该技术是报告中详细说明的九个漏洞之一，其中五个被列为没有公开修复方案。Zimbra 在同一天发布了 10.1.22 版本。",
+   "impact": "依赖 Zimbra Collaboration Suite 的安全团队和用户可能会在重置密码后仍面临持续的未授权访问。开发人员和管理员应审查新软件版本，并密切关注解决未修补漏洞的更新。",
+   "keyPoints": [
+    "攻击者在重置密码后仍可维持对 Zimbra 邮箱的访问权限。",
+    "Rapid7 在报告中详述了九个漏洞，其中五个没有公开修复方案。",
+    "Zimbra 在同一天发布了 10.1.22 版本。"
+   ]
+  },
+  "ko": {
+   "title": "Zimbra의 새로운 패치되지 않은 결함으로 인해 해커가 비밀번호 재설정 후에도 사서함 액세스 유지 가능",
+   "summary": "사이버보안 기업 Rapid7은 자체 호스팅 이메일 및 캘린더 플랫폼인 Zimbra Collaboration Suite의 사서함을 탈취한 공격자가 소유자가 비밀번호를 변경한 후에도 조용히 액세스 권한을 유지할 수 있다고 수요일 밝혔습니다. 이 기법은 보고서에 상세히 설명된 9개의 취약점 중 하나이며, 이 중 5개는 공개된 수정 사항이 없는 것으로 나타났습니다. Zimbra는 같은 날 버전 10.1.22를 출시했습니다.",
+   "impact": "Zimbra Collaboration Suite를 사용하는 보안 팀과 사용자는 비밀번호를 재설정한 후에도 지속적인 무단 엑세스 위험에 직면할 수 있습니다. 개발자와 관리자는 새로운 소프트웨어 릴리스를 검토하고 패치되지 않은 취약점을 해결하는 업데이트를 모니터링해야 합니다.",
+   "keyPoints": [
+    "공격자는 비밀번호 재설정 후에도 Zimbra 사서함에 대한 액세스 권한을 유지할 수 있습니다.",
+    "Rapid7은 공개된 수정 사항이 없는 5개를 포함해 9개의 취약점을 보고서에서 상세히 다뤘습니다.",
+    "Zimbra는 같은 날 버전 10.1.22를 출시했습니다."
+   ]
+  }
+ }
+}

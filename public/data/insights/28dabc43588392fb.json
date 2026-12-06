@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "28dabc43588392fb",
+ "contentHash": "ce0dfe68699bc6c9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-06T01:45:14.562Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "datasette-llm 0.2a0",
+   "summary": "Simon Willison has released datasette-llm version 0.2a0. Installing Datasette Agent now automatically pulls in the datasette-llm dependency and LLM. Additionally, datasette-llm introduces a new datasette llm sub-command to Datasette.",
+   "impact": "This release could make it easier for developers to configure API keys directly through Datasette when LLM is not available on the system path. Users managing installations via Homebrew or uv tool install may find this subcommand helpful for standard LLM operations.",
+   "keyPoints": [
+    "datasette-llm 0.2a0 has been released.",
+    "Installing Datasette Agent automatically pulls in datasette-llm and LLM dependencies.",
+    "A new datasette llm sub-command makes standard LLM commands available within Datasette.",
+    "API keys can now be configured using the datasette llm keys set command."
+   ]
+  },
+  "km": {
+   "title": "datasette-llm 0.2a0",
+   "summary": "Simon Willison បានចេញផ្សាយ datasette-llm កំណែ 0.2a0។ ការដំឡើង Datasette Agent ឥឡូវនេះទាញយកកញ្ចប់ datasette-llm និង LLM ដោយស្វ័យប្រវត្តិ។ ជាងនេះទៅទៀត datasette-llm បន្ថែមពាក្យបញ្ជាក្រោម datasette llm ទៅក្នុង Datasette ផងដែរ។",
+   "impact": "ការអាប់ដេតនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍កំណត់រចនាសម្ព័ន្ធគ្រាប់ចុច API បានយ៉ាងងាយស្រួលដោយផ្ទាល់តាមរយៈ Datasette នៅពេលដែល LLM មិនស្ថិតនៅលើផ្លូវប្រព័ន្ធ។",
+   "keyPoints": [
+    "datasette-llm 0.2a0 ត្រូវ បាន ចេញ ផ្សាយ។",
+    "ការដំឡើង Datasette Agent ទាញយក datasette-llm និង LLM ដោយស្វ័យប្រវត្តិ។",
+    "ពាក្យបញ្ជា datasette llm ថ្មីផ្តល់នូវពាក្យបញ្ជា LLM ស្តង់ដារ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "datasette-llm 0.2a0",
+   "summary": "Simon Willison 发布了 datasette-llm 0.2a0 版本。安装 Datasette Agent 现在会自动拉取 datasette-llm 依赖项以及 LLM。datasette-llm 现在为 Datasette 添加了一个 datasette llm 子命令，从而使所有标准的 LLM 命令都可用。",
+   "impact": "此版本可能会让开发人员在无法通过系统路径直接访问 LLM 时，更方便地直接通过 Datasette 配置 API 密钥。使用 Homebrew 或 uv 工具安装的用户可能会发现此子命令简化了操作。",
+   "keyPoints": [
+    "datasette-llm 0.2a0 已发布。",
+    "安装 Datasette Agent 会自动引入 datasette-llm 和 LLM。",
+    "新增了 datasette llm 子命令以提供标准 LLM 命令。",
+    "可以通过 datasette llm keys set 配置 API 密钥。"
+   ]
+  },
+  "ko": {
+   "title": "datasette-llm 0.2a0",
+   "summary": "Simon Willison이 datasette-llm 0.2a0 버전을 출시했습니다. 이제 Datasette Agent를 설치하면 datasette-llm 의존성과 LLM이 자동으로 포함됩니다. 또한 datasette-llm은 Datasette에 새로운 datasette llm 하위 명령어를 추가하여 표준 LLM 명령어를 모두 사용할 수 있게 합니다.",
+   "impact": "이번 릴리스를 통해 개발자는 시스템 경로에 LLM이 없을 때도 Datasette를 통해 직접 API 키를 더 쉽게 구성할 수 있습니다. Homebrew나 uv tool을 사용하는 사용자들에게 유용할 수 있습니다.",
+   "keyPoints": [
+    "datasette-llm 0.2a0 버전이 출시되었습니다.",
+    "Datasette Agent 설치 시 datasette-llm 및 LLM이 자동으로 끌어와집니다.",
+    "새로운 datasette llm 하위 명령어가 추가되었습니다.",
+    "datasette llm keys set 명령어를 사용하여 API 키를 설정할 수 있습니다."
+   ]
+  }
+ }
+}

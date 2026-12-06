@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "457c231f24523e06",
+ "contentHash": "9d37ae0d4102626c",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-06T01:44:54.492Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "summary": "Simon Willison introduced Datasette Agent, an AI assistant designed for Datasette to help analyze and explore data stored in a SQLite database. A video demo showcases its capabilities, including integration with Datasette Charts to annotate charts and explain gaps in visualized data. The tool is available for testing via a preview instance at agent.datasette.io using GitHub authentication.",
+   "impact": "Developers and data analysts using Datasette may use Datasette Agent to explore SQLite databases and automate chart annotations more easily. The preview instance allows technology users to test AI-assisted data analysis workflows firsthand.",
+   "keyPoints": [
+    "Datasette Agent is an AI assistant for exploring and analyzing SQLite data in Datasette.",
+    "The tool integrates with Datasette Charts, enabling capabilities like adding annotations to explain data gaps.",
+    "A preview instance is accessible at agent.datasette.io with GitHub sign-in to prevent abuse."
+   ]
+  },
+  "km": {
+   "title": "Datasette Agent - ជំនួយការ AI សម្រាប់វិភាគទិន្នន័យនៅក្នុង SQLite (Datasette Advent ថ្ងៃទី ៤)",
+   "summary": "Simon Willison បានណែនាំ Datasette Agent ដែលជាជំនួយការ AI សម្រាប់ Datasette ក្នុងការជួយវិភាគ និងស្វែងយល់ពីទិន្នន័យដែលផ្ទុកក្នុងមូលដ្ឋានទិន្នន័យ SQLite។ វីដេអូបង្ហាញពីសមត្ថភាពរបស់វា រួមទាំងការរួមបញ្ចូលគ្នាជាមួយ Datasette Charts ដើម្បីបន្ថែមចំណារពន្យល់លើគំនូសតាងអំពីគម្លាតទិន្នន័យ។ ឧបករណ៍នេះអាចចូលសាកល្បងបានតាមរយៈ agent.datasette.io ដោយប្រើគណនី GitHub ដើម្បីផ្ទៀងផ្ទាត់។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកវិភាគទិន្នន័យដែលប្រើ Datasette អាចប្រើ Datasette Agent ដើម្បីជួយសម្រួលដល់ការស្វែងយល់ទិន្នន័យ SQLite និងការបង្កើតចំណារពន្យល់លើគំនូសតាង។ ឧទាហរណ៍សាកល្បងនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់បច្ចេកវិទ្យាសាកល្បងដំណើរការការងារវិភាគទិន្នន័យដោយជំនួយពី AI ដោយផ្ទាល់។",
+   "keyPoints": [
+    "Datasette Agent គឺជាជំនួយការ AI សម្រាប់រុករក និងវិភាគទិន្នន័យ SQLite នៅក្នុង Datasette។",
+    "វាមានការរួមបញ្ចូលគ្នាជាមួយ Datasette Charts ដែលអនុញ្ញាតឱ្យបន្ថែមការពន្យល់លើគម្លាតទិន្នន័យ។",
+    "អ្នកប្រើប្រាស់អាចសាកល្បងនៅលើ agent.datasette.io ដោយចូលតាមរយៈ GitHub ដើម្បីការពារការរំលោភបំពាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Datasette Agent - 用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天）",
+   "summary": "Simon Willison 介绍了 Datasette Agent，这是一款用于 Datasette 的 AI 助手，可帮助分析和探索 SQLite 数据库中的数据。演示视频展示了其与 Datasette Charts 的集成，例如让该代理在图表上添加注释以解释可视化数据中的间隙。该工具已在 agent.datasette.io 预览实例中开放体验，用户可通过 GitHub 登录进行尝试。",
+   "impact": "使用 Datasette 的开发者和技术用户可以借助 Datasette Agent 更轻松地分析 SQLite 数据并自动生成图表注释。预览实例使用户能够直接体验由 AI 辅助的数据分析工作流。",
+   "keyPoints": [
+    "Datasette Agent 是用于在 Datasette 中探索和分析 SQLite 数据的 AI 助手。",
+    "该工具集成了 Datasette Charts，可用于在图表上添加注释以解释数据间距。",
+    "用户可通过 GitHub 登录访问 agent.datasette.io 预览实例进行体验以防止滥用。"
+   ]
+  },
+  "ko": {
+   "title": "Datasette Agent - SQLite 데이터 분석을 위한 AI 어시스턴트 (Datasette Advent 4일 차)",
+   "summary": "Simon Willison은 SQLite 데이터베이스에 저장된 데이터를 탐색하고 분석할 수 있도록 돕는 Datasette용 AI 어시스턴트인 Datasette Agent를 소개했습니다. 데모 영상에서는 시각화된 데이터의 공백을 설명하기 위해 차트에 주석을 달도록 요청하는 등 Datasette Charts와의 연동 기능이 공개되었습니다. 이 도구는 남용 방지를 위해 GitHub 로그인을 요구하는 agent.datasette.io 미리보기 인스턴스에서 직접 체험해 볼 수 있습니다.",
+   "impact": "Datasette를 사용하는 개발자와 사용자는 Datasette Agent를 통해 SQLite 데이터를 보다 편리하게 탐색하고 차트 주석 작업을 수행할 수 있습니다. 제공된 미리보기 인스턴스를 통해 AI 지원 데이터 분석 방식을 직접 시험해 볼 수 있습니다.",
+   "keyPoints": [
+    "Datasette Agent는 Datasette에서 SQLite 데이터를 탐색하고 분석하는 AI 어시스턴트입니다.",
+    "Datasette Charts와 연동되어 데이터 공백을 설명하는 차트 주석 추가 등의 작업을 수행할 수 있습니다.",
+    "남용 방지 목적의 GitHub 로그인을 통해 agent.datasette.io 미리보기 인스턴스에서 사용해 볼 수 있습니다."
+   ]
+  }
+ }
+}

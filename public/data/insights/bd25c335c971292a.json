@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bd25c335c971292a",
+ "contentHash": "2b637edf023d08a3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-06T01:46:58.575Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "summary": "Simon Willison's Weblog highlights Datasette Lite, which runs the server-side Datasette Python web application entirely in the browser using WebAssembly and Pyodide. A video introduction demonstrates its capabilities and usefulness, including a map showing squirrel data from the 2019 Squirrel Census. Users can consult the Datasette Lite documentation for details on supported options.",
+   "impact": "This approach could allow developers and users to run server-side database applications directly inside web browsers without needing a remote server. It may offer a new way to analyze and visualize data locally using familiar Python tools compiled to WebAssembly.",
+   "keyPoints": [
+    "Datasette Lite runs Datasette entirely in the browser via WebAssembly and Pyodide.",
+    "A video introduction explains the tool's capabilities and use cases.",
+    "The demonstration features data and mapping from the 2019 Squirrel Census.",
+    "Full coverage of supported options is available in the Datasette Lite documentation."
+   ]
+  },
+  "km": {
+   "title": "Datasette ក្នុង WebAssembly ໂດຍប្រើ Datasette Lite (Datasette Advent Day 4)",
+   "summary": "ប្លុករបស់ Simon Willison បានបង្ហាញអំពី Datasette Lite ដែលដំណើរការកម្មវិធីបណ្តាញ Python របស់ Datasette ទាំងស្រុងនៅក្នុងកម្មវិធីរុករកតាមអ៊ីនធឺណិត ដោយសារ WebAssembly និង Pyodide។ ការណែនាំជាវីដេអូបង្ហាញពីសមត្ថភាព និងប្រយោជន៍របស់វា រួមទាំងទិន្នន័យពីជំរឿន squirrels ឆ្នាំ ២០១៩។ អ្នកប្រើប្រាស់អាចពិនិត្យមើលឯកសាររបស់ Datasette Lite សម្រាប់ជម្រើសផ្សេងៗដែលបានគាំទ្រ។",
+   "impact": "វិធីសាស្ត្រនេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់ដំណើរការកម្មវិធីមូលដ្ឋានទិន្នន័យនៅខាងម៉ាស៊ីនបម្រើដោយផ្ទាល់នៅក្នុងកម្មវិធីរុករកតាមអ៊ីនធឺណិតដោយមិនចាំបាច់មានម៉ាស៊ីនបម្រើចម្ងាយឆ្ងាយ។ វាអាចផ្តល់នូវមធ្យោបាយថ្មីមួយដើម្បីវិភាគ និងមើលឃើញទិន្នន័យក្នុងស្រុក។",
+   "keyPoints": [
+    "Datasette Lite ដំណើរការ Datasette ទាំងស្រុងនៅក្នុងកម្មវិធីរុករកតាមអ៊ីនធឺណិតតាមរយៈ WebAssembly និង Pyodide។",
+    "មានការណែនាំជាវីដេអូពន្យល់ពីមុខងារ និងករណីប្រើប្រាស់របស់វា។",
+    "ការបង្ហាញនេះរួមបញ្ចូលទាំងទិន្នន័យ squirrels ពីជំរឿនឆ្នាំ ២០១៩ នៅលើផែនទី។",
+    "ឯកសារ Datasette Lite មានព័ត៌មានពេញលេញស្តីពីជម្រើសដែលគាំទ្រ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 Datasette Lite 在 WebAssembly 中运行 Datasette (Datasette Advent Day 4)",
+   "summary": "Simon Willison 的博客介绍了 Datasette Lite，它借助 WebAssembly 和 Pyodide 在浏览器中完全运行服务器端的 Datasette Python Web 应用程序。文章包含一个视频介绍，展示了该工具的功能以及实用性，其中使用了来自 2019 年松鼠普查的数据。用户可以参考 Datasette Lite 文档以了解该工具支持的各种选项。",
+   "impact": "这种方法可以使开发人员和用户无需远程服务器即可直接在网页浏览器中运行服务器端数据库应用程序。它可能会提供一种使用编译为 WebAssembly 的常见 Python 工具在本地分析和可视化数据的新方法。",
+   "keyPoints": [
+    "Datasette Lite 通过 WebAssembly 和 Pyodide 在浏览器中完全运行 Datasette。",
+    "视频介绍展示了该工具的功能和用例。",
+    "演示中包含了来自 2019 年松鼠普查的数据和地图。",
+    "有关支持选项的完整说明可在 Datasette Lite 文档中找到。"
+   ]
+  },
+  "ko": {
+   "title": "Datasette Lite를 사용한 WebAssembly의 Datasette (Datasette Advent Day 4)",
+   "summary": "시몬 윌리슨의 블로그에서는 WebAssembly와 Pyodide 덕분에 브라우저 내에서 서버 측 Datasette Python 웹 애플리케이션을 완전히 실행하는 Datasette Lite를 조명합니다. 비디오 소개를 통해 이 도구의 기능과 유용성을 보여주며, 2019년 스쿼럴 센서스의 데이터도 포함되어 있습니다. 지원되는 다양한 옵션에 대한 전체 내용은 Datasette Lite 문서를 참조할 수 있습니다.",
+   "impact": "이 접근 방식은 개발자와 사용자가 원격 서버 없이도 웹 브라우저 내에서 직접 서버 측 데이터베이스 응용 프로그램을 실행할 수 있게 해줄 수 있습니다. WebAssembly로 컴파일된 친숙한 Python 도구를 사용하여 로컬에서 데이터를 분석하고 시각화하는 새로운 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "Datasette Lite는 WebAssembly와 Pyodide를 통해 브라우저에서 Datasette를 완전히 실행합니다.",
+    "비디오 소개에서 도구의 기능과 유용성을 설명합니다.",
+    "데모에는 2019년 스쿼럴 센서스의 데이터와 지도가 포함되어 있습니다.",
+    "지원되는 옵션에 대한 자세한 내용은 Datasette Lite 문서에서 확인할 수 있습니다."
+   ]
+  }
+ }
+}
