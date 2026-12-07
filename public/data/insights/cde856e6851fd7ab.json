@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cde856e6851fd7ab",
+ "contentHash": "9772e5d4316c64a7",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-07T01:56:32.592Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "The Case for AI Systems Engineering",
+   "summary": "An essay based on a keynote for AI Engineer Sydney at NeurIPS examines the current discourse around AI engineering amid debates over productivity and return on investment. While some specialized labs report rapid growth and revenue gains, broader economic metrics like estimates from Goldman Sachs and the Federal Reserve show only modest GDP gains. To move past anecdotal debates, the author proposes an AI systems engineering mental model based on four core constraints: intelligence-bound, efficiency-bound, context-bound, and throughput-bound.",
+   "impact": "Engineers and technology organizations may use the four-bounds framework to identify whether their AI constraints stem from model intelligence, computational costs, context access, or infrastructure limits. Addressing these specific bottlenecks could help teams justify AI spending and optimize deployment architectures.",
+   "keyPoints": [
+    "Goldman Sachs and the Federal Reserve estimate AI lifted GDP by only 0.1% in 2026 despite heavy industry spending.",
+    "The author identifies four operational bottlenecks in AI engineering: intelligence-bound, efficiency-bound, context-bound, and throughput-bound.",
+    "Efficiency bounds cover constraints in financial cost and execution time, absorbing issues often labeled as reliability limitations.",
+    "Throughput bounds involve infrastructure bottlenecks such as GPU limits, rate limits, and custom ASIC performance."
+   ]
+  },
+  "km": {
+   "title": "ទឡ្ហីករណ៍សម្រាប់ការវិស្វកម្មប្រព័ន្ធ AI",
+   "summary": "អត្ថបទផ្អែកលើសុន្ទរកថាសំខាន់សម្រាប់ AI Engineer Sydney នៅ NeurIPS បានពិនិត្យមើលការជជែកដេញដោលនាពេលបច្ចុប្បន្នជុំវិញវិស្វកម្ម AI ចំពេលមានមតិផ្ទុយគ្នាលើផលិតភាព និងផលត្រឡប់មកវិញនៃការវិនិយោគ។ ខណៈពេលដែលបន្ទប់ពិសោធន៍ជំនាញមួយចំនួនបង្ហាញពីកំណើនយ៉ាងឆាប់រហ័ស ទិន្នន័យសេដ្ឋកិច្ចទូលំទូលាយពី Goldman Sachs និង Federal Reserve បង្ហាញថា AI ជួយបង្កើន GDP ត្រឹមតែ 0.1% ប៉ុណ្ណោះ។ ដើម្បីកាត់បន្ថយការជជែកដោយគ្មានមូលដ្ឋានច្បាស់លាស់ អ្នកនិពន្ធបានស្នើក្របខ័ណ្ឌវិស្វកម្មប្រព័ន្ធ AI ដោយផ្អែកលើកត្តាកំណត់ចំនួនបួនគឺ Intelligence-bound, Efficiency-bound, Context-bound និង Throughput-bound។",
+   "impact": "វិស្វករ និងស្ថាប័នបច្ចេកវិទ្យាអាចប្រើប្រាស់ក្របខ័ណ្ឌនេះដើម្បីកំណត់ឱ្យដឹងច្បាស់ថាឧបសគ្គរបស់ពួកគេកើតចេញពីកម្រិតភាពវៃឆ្លាតរបស់ម៉ូឌែល ការចំណាយ បរិបទ ឬហេដ្ឋារចនាសម្ព័ន្ធ។ ការដោះស្រាយបញ្ហាជាក់លាក់ទាំងនេះអាចជួយក្រុមការងារបង្ហាញពីប្រសិទ្ធភាពនៃការចំណាយលើ AI។",
+   "keyPoints": [
+    "Goldman Sachs និង Federal Reserve ប៉ាន់ប្រមាណថា AI បានជួយបង្កើន GDP ត្រឹមតែ 0.1% ប៉ុណ្ណោះនៅឆ្នាំ 2026។",
+    "អ្នកនិពន្ធកំណត់ឧបសគ្គស្នូលចំនួនបួនក្នុងការវិស្វកម្ម AI រួមមាន Intelligence-bound, Efficiency-bound, Context-bound និង Throughput-bound។",
+    "កត្តាកម្រិត Efficiency-bound រួមបញ្ចូលទាំងបញ្ហាថ្លៃដើម និងពេលវេលា ព្រមទាំងបញ្ហាទាក់ទងនឹងភាពអាចទុកចិត្តបាន។",
+    "កត្តាកម្រិត Throughput-bound ពាក់ព័ន្ធនឹងកង្វះហេដ្ឋារចនាសម្ព័ន្ធដូចជា GPU និងដែនកំណត់អត្រាប្រើប្រាស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "倡导 AI 系统工程",
+   "summary": "一篇基于 NeurIPS 期间 AI Engineer Sydney 主题演讲的文章，深入探讨了当前关于 AI 工程话语体系中的生产力与投资回报率争议。尽管部分前沿实验室实现了营收和规模的高速增长，但高盛和美联储等机构预计 2026 年 AI 仅能拉动 0.1% 的 GDP 增长。为了摆脱缺乏科学性的争论，作者提出了一套 AI 系统工程思维模型，将其划分为四种核心约束瓶颈：智能受限、效率受限、上下文受限以及吞吐量受限。",
+   "impact": "开发人员和技术团队可以借助这四种约束模型，准确识别 AI 系统落地受阻是因为模型能力、计算成本、上下文缺失还是底层基础设施限制。这可能有助于企业更有针对性地优化架构，并评估其 AI 支出的实际投资回报。",
+   "keyPoints": [
+    "高盛与美联储估计 AI 在 2026 年仅能为 GDP 带来 0.1% 的提升，引发对实际投资回报率的关注。",
+    "文章提出了 AI 工程的四大约束模型：智能受限、效率受限、上下文受限与吞吐量受限。",
+    "效率受限涵盖了成本与运行时间约束，可靠性问题在本质上也常归结为效率问题。",
+    "吞吐量受限涉及 GPU、速率限制以及 Cerebras 和 Groq 等专用 ASIC 芯片解决的基础设施瓶颈。"
+   ]
+  },
+  "ko": {
+   "title": "AI 시스템 엔지니어링의 필요성",
+   "summary": "NeurIPS의 AI Engineer Sydney 기조연설을 바탕으로 작성된 에세이에서 생산성과 투자 대비 수익을 둘러싼 최근 AI 엔지니어링 담론을 검토했습니다. 일부 전문 연구 조직의 빠른 성장세에도 불구하고, Goldman Sachs와 Federal Reserve는 2026년 AI가 GDP를 0.1% 끌어올리는 데 그칠 것으로 추정했습니다. 이러한 상황에서 저자는 모호한 논쟁을 지양하고 지능 제약, 효율성 제약, 컨텍스트 제약, 처리량 제약이라는 네 가지 병목 현상을 중심으로 한 AI 시스템 엔지니어링 사고 모델을 제시했습니다.",
+   "impact": "엔지니어와 기술 조직은 이 네 가지 제약 모델을 활용하여 시스템의 한계가 모델 성능, 비용, 컨텍스트 접근성, 또는 인프라 중 어디에 기인하는지 진단할 수 있습니다. 이를 통해 AI 투자 지출의 정당성을 확보하고 배포 아키텍처를 최적화할 수 있을 것으로 보입니다.",
+   "keyPoints": [
+    "Goldman Sachs와 Federal Reserve는 2026년 AI의 GDP 기여도를 0.1% 수준으로 추정했습니다.",
+    "저자는 AI 엔지니어링의 4대 병목으로 지능 제약, 효율성 제약, 컨텍스트 제약, 처리량 제약을 정의했습니다.",
+    "효율성 제약은 비용 및 시간 문제를 포함하며, 신뢰성 관련 이슈도 이 범주로 수렴됩니다.",
+    "처리량 제약은 GPU 제한, 호출 속도 제한, 맞춤형 ASIC 기반 인프라 성능 등과 직결됩니다."
+   ]
+  }
+ }
+}
