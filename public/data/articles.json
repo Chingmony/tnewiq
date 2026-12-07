@@ -1,7 +1,960 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-07T01:54:11.905Z",
+ "generatedAt": "2026-12-07T11:39:07.694Z",
  "articles": [
+  {
+   "id": "755191421240fc69",
+   "sourceId": "the-decoder",
+   "sourceName": "The Decoder",
+   "originalTitle": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+   "originalUrl": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+   "originalLanguage": "en",
+   "originalDescription": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to…",
+   "publishedAt": "2026-12-07T11:30:28.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "c271695411a1ab50"
+  },
+  {
+   "id": "a679c789a13b8827",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌",
+   "originalUrl": "https://www.oschina.net/news/504116",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "12月5日，由CANN开源社区主办、南京大学承办的2026 CANN挑战赛全国总决赛正式收官。作为面向高校学子的底层AI技术盛会，本届赛事旨在将前沿产业课题引入校园，打通产学研壁垒，培育兼具算法能力与硬件思维的CANN开发者。这不仅是一场技术的巅峰较量，更是国内开源生态与基础软件人才培养的深度融合。活动当天，南京大学C...",
+   "publishedAt": "2026-12-07T10:51:34.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "d0ee4bab318e7501"
+  },
+  {
+   "id": "c0c67f66913a8549",
+   "sourceId": "the-decoder",
+   "sourceName": "The Decoder",
+   "originalTitle": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+   "originalUrl": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+   "originalLanguage": "en",
+   "originalDescription": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate…",
+   "publishedAt": "2026-12-07T09:37:20.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "f81d897cdfb6cf6d"
+  },
+  {
+   "id": "1f630015e2416227",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+   "originalUrl": "https://www.qbitai.com/2026/12/515845.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+   "publishedAt": "2026-12-07T09:22:45.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "d1849371860c8840"
+  },
+  {
+   "id": "79ab60c269dbdcad",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "IvorySQL 6.0 发布：15 天跟进 PG 19，实时分析新突破，Oracle 兼容再进阶",
+   "originalUrl": "https://www.oschina.net/news/504115",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "导语 2026 年 12 月 4 日，IvorySQL 社区正式发布 IvorySQL 6.0。IvorySQL 是由瀚高软件发起、开放原子开源基金会支持的开源数据库项目，基于 PostgreSQL 构建，并提供 Oracle 兼容能力。 IvorySQL 6.0 版本将内核升级至 PostgreSQL 19，同时进一步提升了上游版本跟进与发布效率，将大版本发布时效缩短至上游版本发布后的...",
+   "publishedAt": "2026-12-07T09:19:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "10b6531c5609a94d"
+  },
+  {
+   "id": "69e6caced3d51c1c",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+   "originalUrl": "https://www.oschina.net/news/504114",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "微软最近开源的 Freehand 是一个 agent harness（智能体运行框架），它做的事情可以用一句话说完：把决定权全交给模型。README 里的对照表列得很清楚——常规 harness 用长系统提示词规定策略、铺几十个预制工具、靠固定阈值决定什么事该忘；Freehand 只给一段纯描述性的运行环境说明、一个 bash，然后让模型自己决定其余...",
+   "publishedAt": "2026-12-07T08:59:04.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "3011d513f61f5766"
+  },
+  {
+   "id": "485203c721441378",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218188",
+   "originalLanguage": "ko",
+   "originalDescription": "AI가 막대한 부를 창출하는 시대에도 대다수 인간은 빈곤에 시달릴 수 있다는 경고가 나왔다. AI를 소유한 소수에게 부가 집중되면 경제가 급성장하더라도 대부분의 인간은 부유층을 위한 서비스 노동에 종사하는 '집사 경제(Butler economy)'가 등장할 수 있다는 것이다.알렉스 이마스 구글 딥마인드 AGI 경제학 책임자는 3일(현지시간) 공개된 공식 팟캐스트에서 AI 시대에는 경제 성장 자체보다 AI가 창출한 부를 어떻게 분배하느냐가 중요하다고 지적했다.시카고대학교 부스경영대학원 경제학…",
+   "publishedAt": "2026-12-07T08:55:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "6a2386ac7d3647ad"
+  },
+  {
+   "id": "5d1bed5ecb29b029",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+   "originalLanguage": "ko",
+   "originalDescription": "귀가 중 차에서 낮게 울리는 소리를 들은 운전자가 주행 소음을 2분간 녹음해 앤트로픽의 ‘클로드’에 분석을 맡겼다. 클로드는 녹음과 주행 속도를 바탕으로 뒷바퀴 베어링을 원인으로 지목했으며, 차주는 이튿날 정비소에서도 같은 진단을 받았다고 밝혔다.레딧 이용자 ‘u/poetry_in_shm’은 클로드 커뮤니티 ‘r/ClaudeAI’에 귀가하던 중 차량에서 평소와 다른 소리가 나기 시작했다고 밝혔다.옆에서 오토바이 엔진을 조정하는 것처럼 낮은 소리가 반복해서 울렸다고 설명했다. 자동차 정비 지식이…",
+   "publishedAt": "2026-12-07T08:50:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "84735d95849d89c2"
+  },
+  {
+   "id": "6be8b35526bd5efc",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218183",
+   "originalLanguage": "ko",
+   "originalDescription": "AI 에이전트에 엔비디아 H100 GPU 16개와 24시간을 주고 언어모델 개발을 맡겼더니, 일부 인간 개발 모델보다 적은 학습 연산으로 더 높은 평가 점수를 냈다. 연구진은 AI가 후속 모델을 만들고 그 모델이 다시 다음 모델을 개선하는 ‘재귀적 자기개선(RSI)’의 진전을 추적하기 위해, 우선 사전학습을 어디까지 자동화할 수 있는지 평가했다.MATS 리서치와 튀빙겐 AI 센터 등이 참여한 연구진은 4일(현지시간) AI 에이전트의 사전학습 능력을 평가하는…",
+   "publishedAt": "2026-12-07T08:50:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "mobile-hardware"
+   ],
+   "imageUrl": null,
+   "contentHash": "20520593dc626919"
+  },
+  {
+   "id": "9e9e6b94081226fe",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218185",
+   "originalLanguage": "ko",
+   "originalDescription": "막대한 개발 비용과 안전 문제에도 불구하고 AI 기업들이 경쟁을 멈추지 못하는 이유로 '재귀적 자기개선(RSI)'의 승자독식 효과가 지목됐다. AI가 스스로 더 뛰어난 AI를 개발하는 단계에 들어서면 불과 몇달의 기술 격차가 경쟁사들이 따라잡기 어려운 지능 격차로 이어질 수 있다는 것이다. 먼저 도달한 기업이 AI 시장을 넘어 세계 경제까지 장악할 가능성도 제기됐다.AI 발전 시나리오 'AI 2027'의 공동 저자인 다니엘 코코타일로 전 오픈AI 연구원은 1일(현지시간) 공개된 렉스…",
+   "publishedAt": "2026-12-07T08:50:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "fd31a3eb7937082b"
+  },
+  {
+   "id": "5b50870b421c3d26",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "DBCart V5.0.0 多语言跨境商城发布｜一家独立站，经营多个海外市场",
+   "originalUrl": "https://www.oschina.net/news/504113",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "同一款商品，在美国店面用英文介绍、以美元定价，在日本店面用日文介绍、以日元定价。两地买家看到各自市场的商品与配送选项，商家在同一个后台管理商品、库存和订单。 DBCart官网：https://dbcart.loongdom.cn DBCart V5.0.0 是面向出海品牌、外贸零售商和跨境卖家的多语言跨境商城系统。 新版支持私有化部署，商家可以...",
+   "publishedAt": "2026-12-07T08:49:53.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "83becc0d07f0f535"
+  },
+  {
+   "id": "a64c4049418ee0f7",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218191",
+   "originalLanguage": "ko",
+   "originalDescription": "구글과 오픈AI, 앤트로픽의 월 200달러대 최고급 AI 구독 상품을 비교한 결과, 구글의 ‘AI 울트라’에서 예상 작업량이 가장 많았다. 비교 대상 가운데 에이전트 아레나 지수 최고점은 앤트로픽의 ‘클로드 페이블 5.2’가 기록했다.AI 평가기관 아레나는 4일(현지시간) 에이전트 아레나 데이터와 세미애널리시스의 추정치를 바탕으로 구독 상품별 월간 사용 한도를 API 정가로 환산한 금액을 모델별 작업당 API 비용 중앙값으로 나눴다.이 방식으로 계산한 월간 예상 작업량은 구글의 ‘제미나이 4…",
+   "publishedAt": "2026-12-07T08:35:28.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "0ba205bb03359a44"
+  },
+  {
+   "id": "3b2f098769486fa4",
+   "sourceId": "the-hacker-news",
+   "sourceName": "The Hacker News",
+   "originalTitle": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "originalUrl": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "originalLanguage": "en",
+   "originalDescription": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan…",
+   "publishedAt": "2026-12-07T08:28:10.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "cybersecurity"
+   ],
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png",
+   "contentHash": "3cb179a72d8f3f1f"
+  },
+  {
+   "id": "0b3ca8e02d84da4a",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "评测，正在成为端侧AI的“最后一公里”",
+   "originalUrl": "https://www.qbitai.com/2026/12/515814.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+   "publishedAt": "2026-12-07T08:03:39.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "c88c5a00029a0391"
+  },
+  {
+   "id": "e576a563a0121c32",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Centaur Video",
+   "originalUrl": "https://www.producthunt.com/products/centaur-video",
+   "originalLanguage": "en",
+   "originalDescription": "Create more human videos with help of an AI harness. Discussion | Link",
+   "publishedAt": "2026-12-07T07:55:28.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "883701b3c96be8ba"
+  },
+  {
+   "id": "bf5fee82751b8df9",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218192",
+   "originalLanguage": "ko",
+   "originalDescription": "건설 현장의 위험 탐지용 지능형(AI) CCTV를 위한 전용 성능평가 기준이 마련된다.한국인터넷진흥원(KISA)은 국토안전관리원, 서울특별시와 건설 현장 지능형 CCTV 성능 향상을 위한 업무협약을 체결했다고 7일 밝혔다. 지능형 CCTV는 AI로 영상을 분석해 위험 상황 등을 자동 탐지하는 제품이다.이번 협약은 작업 환경이 수시로 바뀌는 건설 현장에 맞는 평가 체계를 만들기 위해 추진됐다. KISA는 향후 현장 작업 특성과 위험 요인을 반영한 평가 기준을 마련하고, 성능시험 안전 분야에…",
+   "publishedAt": "2026-12-07T07:50:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "aa48f632d50516a5"
+  },
+  {
+   "id": "baebdd8d05322e8b",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+   "originalUrl": "https://www.qbitai.com/2026/12/515803.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "算力基础设施发展迎来基于RSI的第三次跃迁",
+   "publishedAt": "2026-12-07T07:47:59.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "8b787c54fabdaa94"
+  },
+  {
+   "id": "bb9f2319c1d8c577",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218194",
+   "originalLanguage": "ko",
+   "originalDescription": "아마존이 과거 판매량이나 전력 사용량에 휴일·개점 일정 등을 설명한 문장을 더해 수요를 예측하는 AI 모델 ‘크로노스-3(Chronos-3)’를 공개했다. 아마존 자체 평가에서 이 모델에 텍스트 정보를 제공하자, 같은 모델이 수치 데이터만으로 예측했을 때보다 오차가 평균 약 30% 줄었다.아마존은 4일(현지시간) 시간에 따라 기록된 수치인 ‘시계열’ 데이터를 예측하는 크로노스의 세 번째 버전을 발표했다. 크로노스-3는 매장의 정상 영업 개시나 서버 이전처럼 과거 기록에 아직 나타나지 않은…",
+   "publishedAt": "2026-12-07T07:45:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "8650684b7989f4a5"
+  },
+  {
+   "id": "e51b1d57d4f1d469",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "就在周三！MEET2027就要来了！",
+   "originalUrl": "https://www.qbitai.com/2026/12/515731.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+   "publishedAt": "2026-12-07T07:26:50.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "fb36581fec3751bc"
+  },
+  {
+   "id": "f3c1ef4c6f0acae2",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "Linux 5.x 系列内核“退役”，但遗留了两千多个 CVE",
+   "originalUrl": "https://www.oschina.net/news/504111/linux-kernel-5-x-eol",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "Linux 稳定版内核维护者 Greg Kroah-Hartman 在 12 月 1 日提交了一个 commit，标题是「Mark 5.10 and 5.15 as end-of-life」。提交信息里那句告别话说得很轻：「它们跑得不错，但大家现在应该转向一个『现代』版本了。」 接着他给了理由，是一串数字： 「就此刻而言，最后一批 5.15.y 和 5.10.y 内核发布里，它们的树中...",
+   "publishedAt": "2026-12-07T07:25:15.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "62ae80e29d5abb31"
+  },
+  {
+   "id": "ce1cd81dc57c00b8",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Ante",
+   "originalUrl": "https://www.producthunt.com/products/ante-3",
+   "originalLanguage": "en",
+   "originalDescription": "The knowledge base for the AI era Discussion | Link",
+   "publishedAt": "2026-12-07T07:22:25.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "80a9651e364743fd"
+  },
+  {
+   "id": "e14a1ba1ef3fcc19",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+   "originalUrl": "https://www.qbitai.com/2026/12/515753.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "还有福利可以领取",
+   "publishedAt": "2026-12-07T07:21:56.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "345e1f2795facbd5"
+  },
+  {
+   "id": "5c41849b11148481",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218190",
+   "originalLanguage": "ko",
+   "originalDescription": "마이크로소프트(MS) 산하 깃허브의 ‘코파일럿 퓨전’이 아티피셜 애널리시스의 코딩 에이전트 평가에서 1위를 차지했다. 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작업당 4.13달러였다.아티피셜 애널리시스는 4일(현지시간) 11월 도입한 ‘코딩 에이전트 인덱스 v2.1’을 기준으로 코파일럿 퓨전의 평가 결과를 공개했다.깃허브 코파일럿 명령줄 도구(CLI)에서 퓨전의 ‘맥스’ 설정을 사용한 구성이 60점을…",
+   "publishedAt": "2026-12-07T07:20:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "d89becffd33d2a44"
+  },
+  {
+   "id": "d93f6103991fcd97",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218159",
+   "originalLanguage": "ko",
+   "originalDescription": "미국 자율주행 배달로봇 기업 서브 로보틱스가 보행자가 많은 곳에서 로봇의 주행을 개선하는 AI 모델을 공개했다. 회사는 초기 적용 결과 혼잡 구간의 주행 속도가 50% 이상 빨라졌고, 원격 감독자의 개입 횟수는 약 3분의 1 줄었다고 밝혔다.서브 로보틱스는 2일(현지시간) ‘서브 공유 공간 파운데이션 모델(Serve Shared-Space Foundation Model)’을 출시했다.이 모델은 로스앤젤레스와 마이애미, 시카고 등에서 운용 중인 로봇 2000대 이상의 실제 배달 데이터를 활용해…",
+   "publishedAt": "2026-12-07T07:16:57.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "aadc7a4deba01348"
+  },
+  {
+   "id": "0473bff184d76d8b",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218181",
+   "originalLanguage": "ko",
+   "originalDescription": "애플이 AI 에이전트용 앱스토어 구축을 내부적으로 논의했다고 블룸버그가 6일(현지시간) 보도했다. 아이폰 앱을 내려받으면 해당 앱과 연동된 에이전트도 함께 설치하는 방안이 거론됐다.앱을 설치하면 아이메시지(iMessage) 확장 기능을 함께 쓸 수 있는 것과 비슷한 방식이다. 앞서 디 인포메이션도 지난 5월 애플이 외부 AI 에이전트를 앱스토어에 수용하는 방안을 모색하고 있다고 보도했다.애플은 그동안 외부 개발사가 앱의 기능을 시리에 연결할 수 있도록 해 왔다. 지난 11월에는 ‘iOS…",
+   "publishedAt": "2026-12-07T07:09:55.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "cf0ba06c322e7e64"
+  },
+  {
+   "id": "90413bb6b568e644",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "DBPanel 1.1.7 发布，支持 Git 原子发布网站和 DBCart 5.0 极速安装",
+   "originalUrl": "https://www.oschina.net/news/504108",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "2026 年 12 月 7 日，珑大面板 DBPanel 发布 1.1.7。DBPanel 是面向 Ubuntu 和 Debian 的免费服务器管理面板，可集中管理网站、数据库、备份和安全防护。本次更新开放 DBCart 5.0 极速安装，支持从 Git 仓库发布网站，并优化多文件部署和 Laravel 调度记录。 从 Git 仓库原子发布网站 DBPanel 支持 GitHub、GitLab、Git...",
+   "publishedAt": "2026-12-07T06:58:04.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "246cc86f0ae969fc"
+  },
+  {
+   "id": "dd52e93239402ac0",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+   "originalLanguage": "ko",
+   "originalDescription": "중국 AI 칩 기업 무어스레드가 단일 AI 컴퓨팅 클러스터용으로 자체 GPU ‘MTT S5000’ 2만개를 공급하며 대규모 클러스터 상용화 단계에 진입했다.무어스레드는 6일 상하이증권거래소 공시를 통해 단일 AI 클러스터에 MTT S5000 2만개를 납품했으며, 고객사 확인 기준 설치와 전원 가동까지 마쳤다고 밝혔다.단일 클러스터 기준으로는 회사 설립 이후 최대 물량이다. 블룸버그에 따르면 이번 클러스터는 대규모 AI 모델 학습을 주력으로 하면서 추론 작업도 함께 처리하도록 설계됐다.주문은…",
+   "publishedAt": "2026-12-07T06:40:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "mobile-hardware"
+   ],
+   "imageUrl": null,
+   "contentHash": "7feb8417c1b9234c"
+  },
+  {
+   "id": "214106d4f92550af",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218186",
+   "originalLanguage": "ko",
+   "originalDescription": "LG유플러스가 AI 개발에서 서비스 배포까지 걸리는 시간을 60% 이상 단축한 통합 개발·운영 시스템을 글로벌 무대에서 공개했다.LGU+는 지난 3일(현지시간) 미국 라스베이거스에서 열린 아마존웹서비스(AWS)의 연례 기술 행사 'AWS 리인벤트 2026'에서 AI 개발 전 과정을 통합 관리하는 시스템 '익시 심플로우(ixi-simflow)' 구축 사례를 소개했다고 7일 밝혔다.이번 행사에서 정성권 LGU+ CTO(전무)는 AWS 클라우드를 활용해 AI 통화 에이전트 '익시오(ixi-O)'와…",
+   "publishedAt": "2026-12-07T06:26:57.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "cloud-infrastructure"
+   ],
+   "imageUrl": null,
+   "contentHash": "523f1d7b4d1a61f6"
+  },
+  {
+   "id": "00f35e744bc0ef93",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "플리토, 실리콘밸리에 법인 설립…고품질 AI 데이터로 현지 공략",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218184",
+   "originalLanguage": "ko",
+   "originalDescription": "AI 데이터·솔루션 전문 플리토(대표 이정수)는 미국 시장공략을 본격화하기 위해 실리콘밸리 현지 법인 '보글(Vogl) AI Inc.'를 설립한다고 7일 밝혔다.미국 법인은 내년 1월 200만달러(약 26억원) 출자로 설립되며 플리토가 100% 지분을 보유하게 된다.플리토는 2026년 3분기 누적 데이터 판매 매출(약 212억원) 중 80% 이상이 해외 수출이 차지하고 있는만큼 미국 현지 거점을 통해 글로벌 성장세를 가속화할 계획이다.이 회사는 그동안 글로벌 AI 기업을 대상으로 고품질 AI…",
+   "publishedAt": "2026-12-07T06:24:41.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "75a3feb0ab5de46c"
+  },
+  {
+   "id": "feab478798f9355a",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "LG엔솔, 랜섬웨어 의심 공격에 글로벌 생산 차질…LG CNS 비상",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218182",
+   "originalLanguage": "ko",
+   "originalDescription": "LG에너지솔루션이 랜섬웨어로 추정되는 사이버 공격을 받고 국내외 전체 생산라인 가동을 멈추는 초유의 사태가 빚어졌다.LG에너지솔루션은 7일 공시를 통해 \"12월6일 새벽 외부로부터의 사이버 공격 확인 후 추가 피해 확산 방지를 위한 선제적 네트워크 시스템 차단에 따라 생산활동을 중단한다\"고 밝혔다. 중단 범위는 오창 1·2공장을 포함한 국내외 전 사업장이다.회사 측은 생산활동 재개 시점은 정해지지 않았지만 향후 보안 검증과 생산시설별 안전성 점검을 거쳐 법인별로 생산을 순차 재개할 방침이라고…",
+   "publishedAt": "2026-12-07T06:23:09.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "77dca76c3fdeb8fd"
+  },
+  {
+   "id": "10a617fd8d1dfde1",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+   "originalUrl": "https://www.qbitai.com/2026/12/515687.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "奥特曼：我根本没派活",
+   "publishedAt": "2026-12-07T06:21:22.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "cf8dd0a5b85a68da"
+  },
+  {
+   "id": "875164bd167d7adb",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "구글 딥마인드, 논문 수만 편 ‘린’으로 변환…수학 증명 라이브러리 공개",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218187",
+   "originalLanguage": "ko",
+   "originalDescription": "구글 딥마인드가 수학·컴퓨터과학 논문 수만편의 정의와 정리, 증명을 AI로 ‘린(Lean) 4’ 코드로 옮긴 자료를 공개했다. 변환 과정에서 만든 정의와 정리를 후속 연구에 재사용할 수 있도록 공유 라이브러리도 함께 내놓았다.딥마인드는 최근 깃허브에 ‘포멀 페이퍼스(Formal Papers)’ 프로젝트를 공개했다.공유 라이브러리 ‘페이퍼립(PaperLib)’은 린 커뮤니티의 ‘매스립(Mathlib)’ 등 기존 라이브러리를 바탕으로 구축됐다. 논문을 린으로 옮기는 데 필요한 정의나 보조 정리가…",
+   "publishedAt": "2026-12-07T06:20:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "d3b7662c36dea479"
+  },
+  {
+   "id": "7ba5cdccf5e30270",
+   "sourceId": "the-hacker-news",
+   "sourceName": "The Hacker News",
+   "originalTitle": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "originalUrl": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "originalLanguage": "en",
+   "originalDescription": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened…",
+   "publishedAt": "2026-12-07T06:16:21.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "cybersecurity"
+   ],
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg",
+   "contentHash": "64f3600b4f0cac25"
+  },
+  {
+   "id": "0e97997b1c2eba4b",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "HippO",
+   "originalUrl": "https://www.producthunt.com/products/hippo-3",
+   "originalLanguage": "en",
+   "originalDescription": "Your workstation's AI coding agents, in your pocket Discussion | Link",
+   "publishedAt": "2026-12-07T06:03:43.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "4107aee3a70bd174"
+  },
+  {
+   "id": "4a1fc3b0a9b3c67c",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "Lisp 机器拒绝被历史遗忘",
+   "originalUrl": "https://www.oschina.net/news/504106/lisp-machines-the-parentheses-of-history",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "11 月 30 日，波兰开发者 Paweł Lasek 公开了一个模拟器，目标硬件是 Symbolics XL1200——一台 1980 年代的单用户 Lisp 工作站。项目网页顶上盖了个假橡皮图章： 「Yes, it's coded by AI / RUNAWAY EXPERIMENT / Started as a weekend test • Got out of hand」 用 LLM 写代码去模拟一台为符号 AI 造的机器，这个组合...",
+   "publishedAt": "2026-12-07T05:58:16.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "bfdbd62e06a69acb"
+  },
+  {
+   "id": "a41179952f244b51",
+   "sourceId": "the-hacker-news",
+   "sourceName": "The Hacker News",
+   "originalTitle": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "originalUrl": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "originalLanguage": "en",
+   "originalDescription": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a…",
+   "publishedAt": "2026-12-07T05:42:14.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "cybersecurity"
+   ],
+   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
+   "contentHash": "d0d9f6b85e14afa1"
+  },
+  {
+   "id": "9c2a900d50a2f11e",
+   "sourceId": "simon-willison",
+   "sourceName": "Simon Willison's Weblog",
+   "originalTitle": "LLM UI Smells & How to Avoid Them",
+   "originalUrl": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "originalLanguage": "en",
+   "originalDescription": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that…",
+   "publishedAt": "2026-12-07T05:33:18.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "835efa03ca22c2b4"
+  },
+  {
+   "id": "6f249db8cbcd3f74",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "구글, '제미나이 4 네온'으로 기업 시장 약진...안티그래비티 500만명",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218180",
+   "originalLanguage": "ko",
+   "originalDescription": "구글이 최신 AI 모델 '제미나이 4'를 앞세워 오픈AI와 앤트로픽이 주도해 온 기업용 AI 시장에서 입지를 넓히고 있다. 모델 성능 개선과 가격 경쟁력이 기업 고객 확보와 실제 사용량 증가로 이어지고 있다는 분석이다.디 인포메이션은 5일(현지시간) 구글이 지난 9월 말부터 잇달아 공개한 제미나이 4 모델군이 오픈AI와 앤트로픽의 동급 모델에 견줄 만한 성능을 보이며 기업 고객을 확보하고 있다고 전했다.특히 지난달 18일 출시한 '제미나이 4 네온'은 최상위 모델인 '카본'과 비슷한 성능을…",
+   "publishedAt": "2026-12-07T05:11:08.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "f95b771d601c5ef8"
+  },
+  {
+   "id": "5f8a2db679ffc04f",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+   "originalUrl": "https://www.qbitai.com/2026/12/515669.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "模型、数据、训练框架都开源了",
+   "publishedAt": "2026-12-07T04:55:49.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "96d4426e816c0104"
+  },
+  {
+   "id": "3add8a56772e316e",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "텐센트, AI로 수학 난제 65개 해결…중국 오픈웨이트 모델의 약진",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218171",
+   "originalLanguage": "ko",
+   "originalDescription": "텐센트가 오픈웨이트 AI 모델과 수학 연구 에이전트를 활용해 미해결 수학 문제 65개를 해결했다고 발표했다. 오픈AI와 앤트로픽 등이 미공개 내부 모델로 잇달아 수학 연구 성과를 내놓는 가운데, 모델 가중치와 추론 기록까지 공개해 외부 연구자들이 검증하고 후속 연구에 활용할 수 있도록 한 것이 특징이다.텐센트는 2일 공식 블로그를 통해 범용 AI 모델 'Hy4'와 다중 에이전트 기반 증명 시스템 '하이프로버(HyProver)'를 활용한 수학 연구 결과를 공개했다. Hy4의 모델 가중치는…",
+   "publishedAt": "2026-12-07T04:47:56.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "a3045444d10e12a1"
+  },
+  {
+   "id": "8039d2c6c359e906",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218178",
+   "originalLanguage": "ko",
+   "originalDescription": "앤트로픽이 AI가 생성하는 코드의 양이 폭증하자 약 20년간 소프트웨어 개발의 표준으로 자리 잡은 버전 관리 시스템 '깃(Git)'을 사내 핵심 코드 저장소에서 자체 시스템으로 대체했다. AI의 코드 작성 속도를 기존 개발 인프라가 감당하지 못하면서, 인간 개발자를 중심으로 설계한 개발 환경 자체를 바꾸기 시작한 것이다.비즈니스 인사이더는 6일(현지시간) 앤트로픽이 AI 에이전트의 코딩 작업 증가에 대응하기 위해 자체 버전 관리 시스템 '사이언(Scion)'을 구축한 사례를 소개했다.앤트로픽이…",
+   "publishedAt": "2026-12-07T04:03:54.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "958bba071d17356b"
+  },
+  {
+   "id": "c9bb09a7bab2fefe",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+   "originalUrl": "https://www.qbitai.com/2026/12/515661.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "大规模回环DiT视频生成模型即将发布",
+   "publishedAt": "2026-12-07T03:48:56.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "e3ac28778b75a2e5"
+  },
+  {
+   "id": "077020d109522d0d",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218179",
+   "originalLanguage": "ko",
+   "originalDescription": "SK하이닉스와 TSMC가 최대 고객인 엔비디아에 대한 매출 의존도를 낮추기 위해 고객 다변화에 나서고 있다. 젠슨 황 엔비디아 CEO를 둘러싼 논란과 미국 정부의 중국 반도체 우회 유출 조사로 특정 기업에 지나치게 의존하는 AI 반도체 공급망의 취약성이 드러났다는 분석이다.파이낸셜타임스(FT)는 6일(현지시간) 엔비디아가 SK하이닉스와 TSMC 매출의 약 20%를 차지하는 최대 고객이라며, 최근 황 CEO의 일시적인 퇴진과 복귀를 계기로 두 기업의 고객 다변화 필요성이 커졌다고 보도했다.특히…",
+   "publishedAt": "2026-12-07T03:48:46.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "8f015a2233390f29"
+  },
+  {
+   "id": "8ef85d7dda15d66a",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+   "originalUrl": "https://www.qbitai.com/2026/12/515631.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "千禧年七大难题在ShoaI开启全网直播",
+   "publishedAt": "2026-12-07T03:47:18.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "dfdece6fb36bf2d2"
+  },
+  {
+   "id": "f632536d5226d899",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "微软发布语音识别模型 MAI Transcribe 2.5",
+   "originalUrl": "https://www.oschina.net/news/504105/microsoft-mai-transcribe-2-5",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "微软旗下语音识别模型 MAI Transcribe 2.5 已正式发布，几个数字摆在一起有点不讲道理：一小时音频六秒内处理完，10000 个自定义关键词，65 种语言，每小时音频 0.10 美元——算下来一分钟音频六分钱。 价格和前代一样没涨。前代 MAI Transcribe 2 是 9 月 3 日发的，当时打的就是「最快、最准、最便宜」这张牌。这次微软...",
+   "publishedAt": "2026-12-07T03:44:51.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "d5dfedfce7b2300c"
+  },
+  {
+   "id": "b16a1307c9e9044d",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Hook Demo",
+   "originalUrl": "https://www.producthunt.com/products/hook-demo",
+   "originalLanguage": "en",
+   "originalDescription": "Social content for your app, cut from your own footage Discussion | Link",
+   "publishedAt": "2026-12-07T03:41:44.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "ec9bb7f9697489a2"
+  },
+  {
+   "id": "b7e8c1e59c950124",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "🔥ApiGo接口发布平台 v5.6.1 发布",
+   "originalUrl": "https://www.oschina.net/news/504104",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "ApiGo（apigo.cn） 是一款基于 AI 技术的企业级低代码 API 开发与治理平台。 通过 AI 办公智能体使用自然语言对话即可将数据变成标准 REST API 和MCP服务， 实现从设计、开发到运维的全生命周期AI智能化管理。支持WorkBuddy、千问办公、豆包等AI办公平台MCP接入。平台内置支持多数据源（mysql、oracle 、postgresql、Kin...",
+   "publishedAt": "2026-12-07T03:36:21.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "13930fb653319721"
+  },
+  {
+   "id": "2323aa117850a9b9",
+   "sourceId": "meta-newsroom",
+   "sourceName": "Meta Newsroom",
+   "originalTitle": "One-year update on Meta’s compliance with Australia’s social media ban",
+   "originalUrl": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+   "originalLanguage": "en",
+   "originalDescription": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year. In our January 2026 update, we said that ongoing compliance would be “a multi-layered process that we will…",
+   "publishedAt": "2026-12-07T03:33:51.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": "https://about.fb.com/wp-content/uploads/2024/01/DM-Teen-Default_Parent-Controls-Bundle_Header.jpg?fit=1920%2C1080",
+   "contentHash": "96b349bae61106f3"
+  },
+  {
+   "id": "6207d1d8a2f7246b",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "오픈AI, '4차원 푸앵카레 추측' 반증 주장…네이처 \"손꼽히는 수학 성과\"",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218169",
+   "originalLanguage": "ko",
+   "originalDescription": "오픈AI가 미공개 AI 모델을 활용해 60년 넘게 풀리지 않았던 수학 난제인 '4차원 매끄러운 푸앵카레 추측(smooth 4D Poincaré conjecture)'을 반증했다고 주장했다. 과학 전문지 네이처는 이를 리만 가설, 나비에-스토크스 난제와 함께 올해 AI가 내놓은 가장 중요한 수학 연구 성과 중 하나로 꼽았다. 증명이 사실로 확인된다면 120년 넘게 이어진 푸앵카레 추측 연구의 마지막 미해결 문제를 AI가 해결하는 셈이다.오픈AI는 4일(현지시간) 공개 수학 연구 저장소인…",
+   "publishedAt": "2026-12-07T03:29:51.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "9a20e52ee1fd03f6"
+  },
+  {
+   "id": "bd7b631bad777156",
+   "sourceId": "qbitai",
+   "sourceName": "量子位",
+   "originalTitle": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+   "originalUrl": "https://www.qbitai.com/2026/12/515608.html",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+   "publishedAt": "2026-12-07T03:25:08.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "f1afda752933ce7d"
+  },
+  {
+   "id": "a9777da007a6a23d",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明",
+   "originalUrl": "https://www.oschina.net/news/504102/anthropic-openai-joint-statement-cryptography",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "Anthropic 和 OpenAI 在 12 月 5 日发了一份联合声明。措辞很克制，但底下的事不小：两家在测试未发布模型时，各自独立发现保护互联网的某些密码学存在弱点。 要点是这几句：弱点出在底层数学里，一直就存在；不影响 NIST 的后量子标准；对公众不是即时威胁。 两家立刻报了美国政府，之后一直紧密配合，包括在披露什么、...",
+   "publishedAt": "2026-12-07T03:14:48.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "f2b54433f526fe1f"
+  },
+  {
+   "id": "64a2bffada851f60",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "래블업, 중동 최대 ICT 전시회 'GITEX 2026'서 소버린 AI 인프라 기술 시연",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218177",
+   "originalLanguage": "ko",
+   "originalDescription": "AI 인프라 솔루션 전문 래블업(대표 신정규)이 중동 지역의 소버린 AI 수요 발굴에 나선다.래블업은 8~11일(현지시간) 아랍에미리트(UAE) 두바이에서 열리는 중동 최대 ICT 전시회 'GITEX 글로벌 2026'에 참가해 기업·공공기관용 AI 인프라 운영 기술을 시연한다고 7일 밝혔다.이 회사는 자체 인프라에서 AI 추론·다중 에이전트 서비스 운영과정을 선보일 예정이다. AI 인프라 관리 플랫폼 '백엔드닷에이아이(Backend.AI)'가 여러 제조사의 GPU·NPU를 통합 관리하고…",
+   "publishedAt": "2026-12-07T03:12:54.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "27081280fe32097a"
+  },
+  {
+   "id": "1d4dc9884ab93890",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218175",
+   "originalLanguage": "ko",
+   "originalDescription": "이스트소프트(대표 정상원)는 오는 14일 설치형 AI 에이전트 ‘알비서’의 베타 버전을 출시한다고 7일 밝혔다.알비서는 이용자의 요청에 따라 PC와 웹에서 일상과 업무를 돕는 AI 비서 프로그램으로 기존에 사용하던 AI 서비스를 연결하면 내장 브라우저를 직접 조작해 자료 조사와 문서작성, 쇼핑, 여행 예약 등을 지원한다. 결제가 필요하면 이용자가 선택할 수 있도록 안내한다.올해 상반기부터 알비서를 개발해온 이스트소프트는 지난 8월 정부의 ‘모두의 AI’ 사업 참여를 알리며 알비서를 공개한 바…",
+   "publishedAt": "2026-12-07T03:11:53.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "e21a9e36aeb87b07"
+  },
+  {
+   "id": "5cb4af3a41018274",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "크래프톤, ‘뉴립스 2026’서 구두발표 포함 9편 논문 선정",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218170",
+   "originalLanguage": "ko",
+   "originalDescription": "크래프톤(대표 김창한)은 세계 3대 AI 학회 중 하나인 ‘뉴립스(NeurIPS) 2026’에서 구두 발표(Oral)를 비롯해 메인트랙에서 총 9편의 논문이 채택됐다고 밝혔다.뉴립스 2026 메인 트랙에는 논문 3만709편이 제출돼 7900편이 채택됐다. 이 가운데 구두 발표 논문은 112편, 전체 제출 논문의 약 0.36%에 해당한다. 크래프톤은 구두 발표와 스포트라이트(Spotlight)에 각 1편씩을 포함해 총 9편이 채택됐다.구두 발표에 선정된 논문의 기법은 크래프톤의 소형 언어모델…",
+   "publishedAt": "2026-12-07T02:58:36.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "97d8f6bcec1a2e06"
+  },
+  {
+   "id": "61e92065e5c2bc77",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "SmartCall v2.1.0发布 VoxLock防旁人打断 AI通话只响应主叫",
+   "originalUrl": "https://www.oschina.net/news/504101",
+   "originalLanguage": "zh-CN",
+   "originalDescription": ":book: 项目简介 SmartCall 是一套基于 AI 大模型 + Asterisk 通信引擎 + 实时音频链路构建的新一代开源 AI 语音通话框架。 音频链路：通话音频经 Asterisk AudioSocket 直达独立 Python Agent，完成 ASR → LLM → TTS 的全双工对话；Java 侧专注呼叫控制、会话编排与业务集成，延迟更低、并发更强。 引入依赖、声明一个...",
+   "publishedAt": "2026-12-07T02:57:09.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "developer-tools",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "506b7074756eb8f6"
+  },
+  {
+   "id": "f6ead5f4d5ee8e56",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "'AI 브라우저' 어사이드, 80억 시드 투자 유치…YC 후속 투자",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218168",
+   "originalLanguage": "ko",
+   "originalDescription": "AI 브라우저 전문 어사이드(대표 김효준)가 약 80억원(600만달러) 규모의 시드 투자를 유치했다고 7일 밝혔다. 2025년 가을 배치 프로그램에 참여했던 와이콤비네이터(YC)가 후속 투자에 나섰고, 실리콘밸리 유명 창업자들이 개인 투자자로 대거 투자대열에 가세했다.이번 라운드에는 YC와 함께 기예르모 라우치 버셀 CEO, 투오마스 아트만 리니어 공동창업자, 데인 크네히트 클라우드플레어 최고기술책임자(CTO), 브라이언 김 전 앤드리슨 호로위츠(a16z) 파트너, 김태용 EO 대표 등이…",
+   "publishedAt": "2026-12-07T02:53:50.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai",
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "acbe9b3e485b0cd9"
+  },
+  {
+   "id": "15077c5b020d7197",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "GIST·서울대, 무작위 벡터로 AI 학습용 정답 풀이 확보율 2배 높여",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218166",
+   "originalLanguage": "ko",
+   "originalDescription": "광주과학기술원(GIST)과 서울대학교 공동 연구진이 AI 모델의 입력에 무작위 숫자 벡터를 추가해 고난도 수학 문제에서 정답에 도달한 풀이를 한 개 이상 확보한 비율을 약 2.1배로 높였다. 이렇게 수집한 풀이를 학습데이터로 활용한 모델은 기존 방식으로 수집한 풀이를 학습한 모델과 비교해 5개 수학 평가셋의 평균 정답률이 1.66%포인트 높았다.해당 연구는 호주 시드니에서 열리는 국제 AI 학회 '신경정보처리시스템학회(NeurIPS) 2026'에 채택됐다. 연구진은 지난 5월 최초 공개한…",
+   "publishedAt": "2026-12-07T02:50:49.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "f586516d4f5d2e33"
+  },
+  {
+   "id": "203723dab94c769e",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "egomemo",
+   "originalUrl": "https://www.producthunt.com/products/egomemo",
+   "originalLanguage": "en",
+   "originalDescription": "A Mac notes app that keeps your references in view Discussion | Link",
+   "publishedAt": "2026-12-07T02:24:42.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "b56c75248ac8c36f"
+  },
+  {
+   "id": "f147cc309eda5054",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Dimble",
+   "originalUrl": "https://www.producthunt.com/products/dimble",
+   "originalLanguage": "en",
+   "originalDescription": "A different menu bar manager for macOS 27 Discussion | Link",
+   "publishedAt": "2026-12-07T01:27:28.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "d6e5d006c57d0852"
+  },
   {
    "id": "36b9db66bd88f69d",
    "sourceId": "aitimes-kr",
@@ -17,6 +970,38 @@
    ],
    "imageUrl": null,
    "contentHash": "042cc0d58703ea9a"
+  },
+  {
+   "id": "0d7ac22855ef674c",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Verduni",
+   "originalUrl": "https://www.producthunt.com/products/verduni",
+   "originalLanguage": "en",
+   "originalDescription": "Language learning, Tap-to-translate PDF & eBook reader Discussion | Link",
+   "publishedAt": "2026-12-07T00:37:07.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "3714dea08a2ad8ec"
+  },
+  {
+   "id": "1d0f89fe55ad6c4d",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Miga",
+   "originalUrl": "https://www.producthunt.com/products/miga",
+   "originalLanguage": "en",
+   "originalDescription": "Turn TikTok and Instagram recipes into real recipes Discussion | Link",
+   "publishedAt": "2026-12-07T00:27:13.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "0a4432b6aff12bbe"
   },
   {
    "id": "0555fd650894cb6d",
@@ -117,6 +1102,22 @@
    "contentHash": "a72c5669ce0aa96f"
   },
   {
+   "id": "7add165c4c6c3f02",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Opaline",
+   "originalUrl": "https://www.producthunt.com/products/rudel",
+   "originalLanguage": "en",
+   "originalDescription": "Local analytics for Claude Code, Codex and Antigravity Discussion | Link",
+   "publishedAt": "2026-12-06T20:27:39.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "2626c69a64a7c4b4"
+  },
+  {
    "id": "2d5f451276cd678e",
    "sourceId": "the-verge-ai",
    "sourceName": "The Verge AI",
@@ -133,6 +1134,22 @@
    "contentHash": "88280f14d39db6e5"
   },
   {
+   "id": "bf646629e6aee310",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Virtual Audio Cable",
+   "originalUrl": "https://www.producthunt.com/products/virtual-audio-cable",
+   "originalLanguage": "en",
+   "originalDescription": "Record, route and mix audio between Windows apps Discussion | Link",
+   "publishedAt": "2026-12-06T17:47:18.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "e45ba034932182f5"
+  },
+  {
    "id": "99abf4bd06f9ceda",
    "sourceId": "the-decoder",
    "sourceName": "The Decoder",
@@ -147,6 +1164,38 @@
    ],
    "imageUrl": null,
    "contentHash": "a982a5533fa7686e"
+  },
+  {
+   "id": "50aee4236318897d",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "OpenBase by Afterfault",
+   "originalUrl": "https://www.producthunt.com/products/openbase-by-afterfault",
+   "originalLanguage": "en",
+   "originalDescription": "Browser infrastructure for AI agents Discussion | Link",
+   "publishedAt": "2026-12-06T16:56:30.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "60bac53683ade647"
+  },
+  {
+   "id": "4fb25be904848ecb",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "FirstRun",
+   "originalUrl": "https://www.producthunt.com/products/firstrun",
+   "originalLanguage": "en",
+   "originalDescription": "Free AI onboarding audits on your own Claude plan Discussion | Link",
+   "publishedAt": "2026-12-06T16:56:06.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "a17c98bc8812a011"
   },
   {
    "id": "91ae6dc2d53c57a8",
@@ -179,6 +1228,38 @@
    ],
    "imageUrl": null,
    "contentHash": "b44eb3299b3312a5"
+  },
+  {
+   "id": "bc771778e9ba425a",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Prestream",
+   "originalUrl": "https://www.producthunt.com/products/prestream",
+   "originalLanguage": "en",
+   "originalDescription": "Interview answers in your Mac's notch, 100% local Discussion | Link",
+   "publishedAt": "2026-12-06T15:47:49.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "156eaaf9b91a7119"
+  },
+  {
+   "id": "03e469882f2ed05c",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Index for Mac",
+   "originalUrl": "https://www.producthunt.com/products/unite-for-macos",
+   "originalLanguage": "en",
+   "originalDescription": "A Finder that finds things for you Discussion | Link",
+   "publishedAt": "2026-12-06T15:37:59.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "ad614382a400395c"
   },
   {
    "id": "5834f633d0523f24",
@@ -244,6 +1325,22 @@
    ],
    "imageUrl": null,
    "contentHash": "bbc818694bc7872b"
+  },
+  {
+   "id": "4d2bdff5b95e6edb",
+   "sourceId": "product-hunt",
+   "sourceName": "Product Hunt",
+   "originalTitle": "Morrow",
+   "originalUrl": "https://www.producthunt.com/products/morrow-5",
+   "originalLanguage": "en",
+   "originalDescription": "One brain for your company's people and AI agents Discussion | Link",
+   "publishedAt": "2026-12-06T12:03:26.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "startups-products"
+   ],
+   "imageUrl": null,
+   "contentHash": "d5986305af55cf7f"
   },
   {
    "id": "27c39af346a168e8",
@@ -1894,6 +2991,58 @@
    "contentHash": "953e86ef9e574cd3"
   },
   {
+   "id": "dfc4322178a47869",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+   "originalUrl": "https://arxiv.org/abs/2612.07984v1",
+   "originalLanguage": "en",
+   "originalDescription": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will…",
+   "publishedAt": "2026-12-04T18:59:56.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "bda53cd52db34900"
+  },
+  {
+   "id": "7bdbdfac60f5fee4",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+   "originalUrl": "https://arxiv.org/abs/2612.07980v1",
+   "originalLanguage": "en",
+   "originalDescription": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted…",
+   "publishedAt": "2026-12-04T18:59:39.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "0bdd51b0e054a379"
+  },
+  {
+   "id": "3159c5ccb615e0c2",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "What Dating Apps Show About Us: A Sociotechnical Measurement Study of Security and Privacy Weaknesses in Android Dating Applications",
+   "originalUrl": "https://arxiv.org/abs/2612.07974v1",
+   "originalLanguage": "en",
+   "originalDescription": "Dating applications process highly sensitive personal data, including location, relationship intent, sexual orientation, and intimate communications, whose exposure can lead to documented real-world harms such as stalking, coercion, outing, and reputational damage. We present a…",
+   "publishedAt": "2026-12-04T18:58:17.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity",
+    "mobile-hardware"
+   ],
+   "imageUrl": null,
+   "contentHash": "f938f7571adc57b0"
+  },
+  {
    "id": "d62c8719f3858e8c",
    "sourceId": "techcrunch-ai",
    "sourceName": "TechCrunch AI",
@@ -1959,6 +3108,126 @@
    "contentHash": "b8dec92a74f4a704"
   },
   {
+   "id": "3bae9ec48c4a4c66",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "Manifold-Weighted Neural Networks",
+   "originalUrl": "https://arxiv.org/abs/2612.07950v1",
+   "originalLanguage": "en",
+   "originalDescription": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog…",
+   "publishedAt": "2026-12-04T18:44:29.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "023bfc8531184002"
+  },
+  {
+   "id": "bbddc3e05bb8b00b",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+   "originalUrl": "https://arxiv.org/abs/2612.07943v1",
+   "originalLanguage": "en",
+   "originalDescription": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different…",
+   "publishedAt": "2026-12-04T18:41:24.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai",
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "185c6ea031a5f1c1"
+  },
+  {
+   "id": "c8964d895d4995cc",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Denoising Predictive Coding: End-to-End Generative World Models",
+   "originalUrl": "https://arxiv.org/abs/2612.07941v1",
+   "originalLanguage": "en",
+   "originalDescription": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is…",
+   "publishedAt": "2026-12-04T18:41:07.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "8759e328214d8bfe"
+  },
+  {
+   "id": "46f47ef1d52de0ec",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+   "originalUrl": "https://arxiv.org/abs/2612.07929v1",
+   "originalLanguage": "en",
+   "originalDescription": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait…",
+   "publishedAt": "2026-12-04T18:32:25.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "6359a335f0941894"
+  },
+  {
+   "id": "d13c391393ade23e",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Debiasing Functions of Multiple Private Statistics in Postprocessing",
+   "originalUrl": "https://arxiv.org/abs/2612.07928v1",
+   "originalLanguage": "en",
+   "originalDescription": "Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,...,X_p$ by plugging noisy versions of these statistics into $F$. This plug-in estimator, however, can be severely biased. We show that an unbiased estimator can often be obtained by…",
+   "publishedAt": "2026-12-04T18:31:55.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "45d62649240f551a"
+  },
+  {
+   "id": "431a213bd99872c3",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+   "originalUrl": "https://arxiv.org/abs/2612.07926v1",
+   "originalLanguage": "en",
+   "originalDescription": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude…",
+   "publishedAt": "2026-12-04T18:31:24.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "29768224c4ca25af"
+  },
+  {
+   "id": "2d083f33834fac1d",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+   "originalUrl": "https://arxiv.org/abs/2612.07921v1",
+   "originalLanguage": "en",
+   "originalDescription": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access…",
+   "publishedAt": "2026-12-04T18:24:57.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "ef5f57854492333f"
+  },
+  {
    "id": "6635470ecc37986f",
    "sourceId": "latent-space",
    "sourceName": "Latent Space",
@@ -1973,6 +3242,23 @@
    ],
    "imageUrl": "https://i.ytimg.com/vi/fJ9ikum0zaA/maxresdefault.jpg",
    "contentHash": "a3b97657304ad520"
+  },
+  {
+   "id": "44939ba14fc0ba6e",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "AI Agents Can Self-Govern",
+   "originalUrl": "https://arxiv.org/abs/2612.07908v1",
+   "originalLanguage": "en",
+   "originalDescription": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber…",
+   "publishedAt": "2026-12-04T18:11:45.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "890d5a5b8ae6ec63"
   },
   {
    "id": "2f8160698b78175b",
@@ -1991,6 +3277,57 @@
    "contentHash": "c00c7e3d67919ffc"
   },
   {
+   "id": "0518f88abe1a0eb8",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+   "originalUrl": "https://arxiv.org/abs/2612.07896v1",
+   "originalLanguage": "en",
+   "originalDescription": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse…",
+   "publishedAt": "2026-12-04T18:02:32.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "df0afff1a3f7fa5e"
+  },
+  {
+   "id": "6661fd57801e7fec",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+   "originalUrl": "https://arxiv.org/abs/2612.07894v1",
+   "originalLanguage": "en",
+   "originalDescription": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific…",
+   "publishedAt": "2026-12-04T18:01:50.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "89d221472f5c08ac"
+  },
+  {
+   "id": "85cb0d428065900c",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+   "originalUrl": "https://arxiv.org/abs/2612.07891v1",
+   "originalLanguage": "en",
+   "originalDescription": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel…",
+   "publishedAt": "2026-12-04T17:58:54.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "c7b8f8488c13a105"
+  },
+  {
    "id": "b59d3691f5d8e879",
    "sourceId": "the-decoder",
    "sourceName": "The Decoder",
@@ -2005,6 +3342,40 @@
    ],
    "imageUrl": null,
    "contentHash": "3b707180b3bfdd4c"
+  },
+  {
+   "id": "76719d8ad8cfce60",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+   "originalUrl": "https://arxiv.org/abs/2612.07885v1",
+   "originalLanguage": "en",
+   "originalDescription": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation…",
+   "publishedAt": "2026-12-04T17:55:23.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "43ac453156c76107"
+  },
+  {
+   "id": "11f811f7a92c4cab",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "EIDORA: The Embedding Space Explorer for Collection Data",
+   "originalUrl": "https://arxiv.org/abs/2612.07877v1",
+   "originalLanguage": "en",
+   "originalDescription": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual encodings, allow researchers to investigate patterns and relationships, examine…",
+   "publishedAt": "2026-12-04T17:51:57.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "30bceace20c42791"
   },
   {
    "id": "eb1ca91dabc016f8",
@@ -2023,6 +3394,244 @@
    "contentHash": "7a72b330119d5ad8"
   },
   {
+   "id": "6274cea4a4cec3a5",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "General-purpose language models predict variant effects across molecular systems",
+   "originalUrl": "https://arxiv.org/abs/2612.07874v1",
+   "originalLanguage": "en",
+   "originalDescription": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These…",
+   "publishedAt": "2026-12-04T17:48:34.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "e3fb1f88759c048d"
+  },
+  {
+   "id": "546bb6a8fb66a35c",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Nonlocal Sampling Games and Classical Verification of Quantum Sampling",
+   "originalUrl": "https://arxiv.org/abs/2612.07873v1",
+   "originalLanguage": "en",
+   "originalDescription": "We introduce and study nonlocal sampling games, a variant of nonlocal games in which a classical verifier extracts a sample from a target distribution, rather than only an accept/reject bit. We define sampling self-tests, which certify that every sufficiently successful…",
+   "publishedAt": "2026-12-04T17:46:56.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "f1a6f54639f3e83a"
+  },
+  {
+   "id": "db9b68c4de9a7405",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+   "originalUrl": "https://arxiv.org/abs/2612.07869v1",
+   "originalLanguage": "en",
+   "originalDescription": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing…",
+   "publishedAt": "2026-12-04T17:43:30.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "3ebdcbf8af441ef5"
+  },
+  {
+   "id": "fb86b5826ecf5758",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+   "originalUrl": "https://arxiv.org/abs/2612.07866v1",
+   "originalLanguage": "en",
+   "originalDescription": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or…",
+   "publishedAt": "2026-12-04T17:42:30.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "3218f1856412a411"
+  },
+  {
+   "id": "96386e030652e083",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+   "originalUrl": "https://arxiv.org/abs/2612.07865v1",
+   "originalLanguage": "en",
+   "originalDescription": "Artificial intelligence (AI) increasingly supports high-stakes decisions in healthcare, business, education, criminal justice, and other areas of society. To ensure the interpretability of these decisions, leading scholars have advocated systematically replacing black-box AI…",
+   "publishedAt": "2026-12-04T17:42:18.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "3f90620cef38cc16"
+  },
+  {
+   "id": "0479b025370f9db9",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+   "originalUrl": "https://arxiv.org/abs/2612.07863v1",
+   "originalLanguage": "en",
+   "originalDescription": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii)…",
+   "publishedAt": "2026-12-04T17:40:23.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "456b53946f5fc4cc"
+  },
+  {
+   "id": "70dd09bba955fab5",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+   "originalUrl": "https://arxiv.org/abs/2612.07862v1",
+   "originalLanguage": "en",
+   "originalDescription": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly…",
+   "publishedAt": "2026-12-04T17:40:19.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "a3bc0563b5ad6d2f"
+  },
+  {
+   "id": "3827c94efd3fd72a",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+   "originalUrl": "https://arxiv.org/abs/2612.07857v1",
+   "originalLanguage": "en",
+   "originalDescription": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what…",
+   "publishedAt": "2026-12-04T17:36:43.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "80213bcd4ff4521f"
+  },
+  {
+   "id": "511f401eab733ffd",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis",
+   "originalUrl": "https://arxiv.org/abs/2612.07856v1",
+   "originalLanguage": "en",
+   "originalDescription": "Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition. Most existing handwriting datasets are primarily designed for optical character recognition and provide limited…",
+   "publishedAt": "2026-12-04T17:35:19.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "7c5ef3e02e558e3e"
+  },
+  {
+   "id": "da019318e5111915",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "Lattice $φ^4$ theory from neural networks",
+   "originalUrl": "https://arxiv.org/abs/2612.07855v1",
+   "originalLanguage": "en",
+   "originalDescription": "We present the first numerical realization of periodic lattice $φ^4$ theory in neural network field theory, sampling the full Boltzmann measure in parameter space. In two dimensions, we build fields from fixed spatial patterns with random weights drawn according to the field…",
+   "publishedAt": "2026-12-04T17:34:05.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "86349d5c4e2fe056"
+  },
+  {
+   "id": "4fdec2322bc68385",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Unifying Reasoning and Planning through Energy Minimization",
+   "originalUrl": "https://arxiv.org/abs/2612.07853v1",
+   "originalLanguage": "en",
+   "originalDescription": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with additional computation. However…",
+   "publishedAt": "2026-12-04T17:32:43.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "bfe0ac61a344e02a"
+  },
+  {
+   "id": "ea0481e823de729f",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+   "originalUrl": "https://arxiv.org/abs/2612.07837v1",
+   "originalLanguage": "en",
+   "originalDescription": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of…",
+   "publishedAt": "2026-12-04T17:17:02.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "ee46572440b52107"
+  },
+  {
+   "id": "6a119d932914fb45",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support",
+   "originalUrl": "https://arxiv.org/abs/2612.07834v1",
+   "originalLanguage": "en",
+   "originalDescription": "Multimodal alignment and multimodal generation are two important technologies that are vastly used in the field of Artificial Intelligence (AI). Due to multimodal alignment, AI models are able to detect the similarity between two different modalities of data by transforming…",
+   "publishedAt": "2026-12-04T17:14:27.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "c20afcc8fe648eaa"
+  },
+  {
+   "id": "0dbc05d2dffdcd85",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts",
+   "originalUrl": "https://arxiv.org/abs/2612.07830v1",
+   "originalLanguage": "en",
+   "originalDescription": "We present Archaeo-NER-Greek, the first manually annotated Named Entity Recognition (NER) dataset and benchmark for archaeological texts in Modern Greek, intended to support information extraction and search over archaeological literature. The corpus comprises 1,464 sentences…",
+   "publishedAt": "2026-12-04T17:13:16.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "5fb634fe4034e692"
+  },
+  {
    "id": "6e8b6ff50c66bf0a",
    "sourceId": "the-decoder",
    "sourceName": "The Decoder",
@@ -2037,6 +3646,57 @@
    ],
    "imageUrl": null,
    "contentHash": "34e0845608967c43"
+  },
+  {
+   "id": "abe3c05c8a5766ac",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+   "originalUrl": "https://arxiv.org/abs/2612.07827v1",
+   "originalLanguage": "en",
+   "originalDescription": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effectively, students need an accurate understanding of how they work. We surveyed 145…",
+   "publishedAt": "2026-12-04T17:12:05.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "f465a2d9f3dbd232"
+  },
+  {
+   "id": "5fd5f59101355747",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "A Successor-Measure-Based Framework for Unsupervised RL",
+   "originalUrl": "https://arxiv.org/abs/2612.07822v1",
+   "originalLanguage": "en",
+   "originalDescription": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing such generalist agents. Rather than assuming a given reward function, URL…",
+   "publishedAt": "2026-12-04T17:10:24.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "894f96c4936a29d9"
+  },
+  {
+   "id": "ca308feaa061d765",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking",
+   "originalUrl": "https://arxiv.org/abs/2612.07818v1",
+   "originalLanguage": "en",
+   "originalDescription": "Forecasting how bacteria remodel gene expression across unseen environments and newly se- quenced genomes remains difficult because prokaryotic regulation couples local promoter se- quence with polycistronic operon organization. Existing perturbation benchmarks often overstate…",
+   "publishedAt": "2026-12-04T17:03:50.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "69bb05b985ee9a6b"
   },
   {
    "id": "2bef3a09353717ac",
@@ -2054,6 +3714,142 @@
    ],
    "imageUrl": null,
    "contentHash": "9d7260752937e440"
+  },
+  {
+   "id": "43cb58bd845591be",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+   "originalUrl": "https://arxiv.org/abs/2612.07814v1",
+   "originalLanguage": "en",
+   "originalDescription": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research…",
+   "publishedAt": "2026-12-04T17:00:55.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "bc34d5a2969dd2eb"
+  },
+  {
+   "id": "8c560d965ed3ae99",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
+   "originalUrl": "https://arxiv.org/abs/2612.07806v1",
+   "originalLanguage": "en",
+   "originalDescription": "Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases remain consistent with a delegated task or make its recorded history…",
+   "publishedAt": "2026-12-04T16:55:49.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "ca3d6f82bc60579a"
+  },
+  {
+   "id": "116726fa8ca62cd2",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "VoXtream3: Efficient Streaming Multilingual TTS",
+   "originalUrl": "https://arxiv.org/abs/2612.07804v1",
+   "originalLanguage": "en",
+   "originalDescription": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps…",
+   "publishedAt": "2026-12-04T16:53:33.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "cde3b30b5a880c34"
+  },
+  {
+   "id": "039a94a3ef5e8be0",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+   "originalUrl": "https://arxiv.org/abs/2612.07802v1",
+   "originalLanguage": "en",
+   "originalDescription": "Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a…",
+   "publishedAt": "2026-12-04T16:52:51.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "c8eacc0d3f7e920f"
+  },
+  {
+   "id": "6b3133b702d08c74",
+   "sourceId": "arxiv-cs-lg",
+   "sourceName": "arXiv cs.LG",
+   "originalTitle": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
+   "originalUrl": "https://arxiv.org/abs/2612.07792v1",
+   "originalLanguage": "en",
+   "originalDescription": "Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the same concept can activate disjoint index sets. We show that the dictionary of a…",
+   "publishedAt": "2026-12-04T16:47:45.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "0dfeba66fd229be9"
+  },
+  {
+   "id": "8f2d7e5366777646",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Cross-Source Disagreement in U.S. News Is Concentrated in a Minority of Matched Claims",
+   "originalUrl": "https://arxiv.org/abs/2612.07784v1",
+   "originalLanguage": "en",
+   "originalDescription": "News sources covering the same events often diverge in the claims they report. Existing measures summarize this divergence with a single score per news source. In contrast, we present a claim-level statistical analysis of cross-source disagreement. Analyzing year-long corpora…",
+   "publishedAt": "2026-12-04T16:44:25.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "0459d4e5cd6b1637"
+  },
+  {
+   "id": "55c4ae579f6edba7",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI",
+   "originalTitle": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+   "originalUrl": "https://arxiv.org/abs/2612.07782v1",
+   "originalLanguage": "en",
+   "originalDescription": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture the rich information of real-world multimodal media. To…",
+   "publishedAt": "2026-12-04T16:43:06.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "a0abd384c2e5900c"
+  },
+  {
+   "id": "fead1571b5540132",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+   "originalUrl": "https://arxiv.org/abs/2612.07780v1",
+   "originalLanguage": "en",
+   "originalDescription": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader…",
+   "publishedAt": "2026-12-04T16:41:37.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "9a0ae3ecdb4de0e4"
   },
   {
    "id": "aed08a179ce440aa",
@@ -2105,6 +3901,40 @@
    "contentHash": "ae27c10eab19f08e"
   },
   {
+   "id": "e405f6a476ff6f92",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models",
+   "originalUrl": "https://arxiv.org/abs/2612.07723v1",
+   "originalLanguage": "en",
+   "originalDescription": "Masked diffusion language models corrupt text by replacing tokens with a mask symbol, and in the standard formulation every token is masked with the same probability. Several methods make that probability depend on a per-token weight derived from a signal such as corpus…",
+   "publishedAt": "2026-12-04T16:04:18.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "31fd56f61252f039"
+  },
+  {
+   "id": "e87ac67226d2fbbd",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+   "originalUrl": "https://arxiv.org/abs/2612.07718v1",
+   "originalLanguage": "en",
+   "originalDescription": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven…",
+   "publishedAt": "2026-12-04T16:00:53.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "ec24624ff0f3f417"
+  },
+  {
    "id": "7dd96501f27b5a89",
    "sourceId": "openai-news",
    "sourceName": "OpenAI News",
@@ -2138,6 +3968,40 @@
    "contentHash": "5489425d0b203496"
   },
   {
+   "id": "bea58a9e2cb7f01b",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Algebraic Modeling and Verification of Anomalous Machine-Code Execution",
+   "originalUrl": "https://arxiv.org/abs/2612.07699v1",
+   "originalLanguage": "en",
+   "originalDescription": "Many security faults in native code surface as anomalous regimes of machine-code execution, which a trace of one run can record. Existing trace analyses give no verdicts proved on the observed path under stated assumptions and separate from unproved ones. The paper builds an…",
+   "publishedAt": "2026-12-04T15:51:38.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "2286845db9be3312"
+  },
+  {
+   "id": "f5b892b1b00d82b1",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Short Signature-Free Transactions in Byzantine Consensus",
+   "originalUrl": "https://arxiv.org/abs/2612.07696v1",
+   "originalLanguage": "en",
+   "originalDescription": "User signatures on transactions dominate the bandwidth of a post-quantum blockchain, as standardized signature schemes are over $10\\times$ larger than their elliptic-curve counterparts. We revisit an idea that dates back to PBFT, in which a user shares a symmetric key with…",
+   "publishedAt": "2026-12-04T15:50:42.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "bc9f4a0d13934fe0"
+  },
+  {
    "id": "e8797e15e047ac2c",
    "sourceId": "aws-machine-learning-blog",
    "sourceName": "AWS Machine Learning Blog",
@@ -2153,6 +4017,57 @@
    ],
    "imageUrl": null,
    "contentHash": "cc8ec61f1fcaf641"
+  },
+  {
+   "id": "fc431682af24ab4e",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
+   "originalUrl": "https://arxiv.org/abs/2612.07682v1",
+   "originalLanguage": "en",
+   "originalDescription": "LLM-based retrievers still struggle with reasoning-intensive retrieval. Recent embedders address this by generating a few continuous thinking tokens before forming the embedding, laying the reasoning out along the sequence. Depth-recurrent, or looped, LLMs add computation in…",
+   "publishedAt": "2026-12-04T15:44:55.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "ad9094e080a8a495"
+  },
+  {
+   "id": "605af7458b2959c7",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+   "originalUrl": "https://arxiv.org/abs/2612.07680v1",
+   "originalLanguage": "en",
+   "originalDescription": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reuse directly. Local corrections thus…",
+   "publishedAt": "2026-12-04T15:44:26.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "3126e10918a10bfb"
+  },
+  {
+   "id": "04a0cf83b95986fb",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+   "originalUrl": "https://arxiv.org/abs/2612.07676v1",
+   "originalLanguage": "en",
+   "originalDescription": "Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus. Scaffolded supervised self-training (ScafRSI) improves over 22 generations…",
+   "publishedAt": "2026-12-04T15:41:47.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "798f54f8d2ce5b3b"
   },
   {
    "id": "f9b5ba2b552675bf",
@@ -2171,6 +4086,23 @@
    "contentHash": "880d860e03bd7ae3"
   },
   {
+   "id": "80c57187fc6e30f3",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "Tokenization Renormalization Group",
+   "originalUrl": "https://arxiv.org/abs/2612.07659v1",
+   "originalLanguage": "en",
+   "originalDescription": "Byte-pair encoding (BPE) is a lossless compression algorithm used to replace sequences of symbols, like character strings that spell out English sentences, with shorter sequences of multi-symbol ``tokens\", like words or subwords. In its encoding phase, BPE works by recursively…",
+   "publishedAt": "2026-12-04T15:32:59.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "919c849ccffd8e4d"
+  },
+  {
    "id": "4d233fcb8e8623e4",
    "sourceId": "huggingface-blog",
    "sourceName": "Hugging Face Blog",
@@ -2187,6 +4119,40 @@
    "contentHash": "63af96675c0ed6fb"
   },
   {
+   "id": "ec2aa98657eaa11d",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "\"The Secret Is in the Sauce\": Partitioning Agent Skills to Protect Core Logic",
+   "originalUrl": "https://arxiv.org/abs/2612.07652v1",
+   "originalLanguage": "en",
+   "originalDescription": "Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, while hosting entire Skills remotely increases seller-side computational costs. Our key insight is that a Skill's core functionalities directly…",
+   "publishedAt": "2026-12-04T15:28:55.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "87b75356b4858ca8"
+  },
+  {
+   "id": "3fb83b659f406e03",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs",
+   "originalUrl": "https://arxiv.org/abs/2612.07641v1",
+   "originalLanguage": "en",
+   "originalDescription": "Driven by recent advances in VLMs, dense video captions have evolved to be significantly more detailed, extending beyond salient visual entities to describe complex spatio-temporal interactions and associations. However, most existing caption metrics rely heavily on text…",
+   "publishedAt": "2026-12-04T15:23:48.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "622e30433b00ca62"
+  },
+  {
    "id": "ac806ba356a9863a",
    "sourceId": "the-decoder",
    "sourceName": "The Decoder",
@@ -2201,6 +4167,58 @@
    ],
    "imageUrl": null,
    "contentHash": "fb7e9d45b6354a8d"
+  },
+  {
+   "id": "d80526299c45435f",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "originalUrl": "https://arxiv.org/abs/2612.07628v1",
+   "originalLanguage": "en",
+   "originalDescription": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what…",
+   "publishedAt": "2026-12-04T15:17:18.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "aba862350b5de86a"
+  },
+  {
+   "id": "e605f005995bd1c6",
+   "sourceId": "arxiv-cs-cl",
+   "sourceName": "arXiv cs.CL",
+   "originalTitle": "SPEAR: Span-focused and Persona-Enhanced AI Text Detection",
+   "originalUrl": "https://arxiv.org/abs/2612.07623v1",
+   "originalLanguage": "en",
+   "originalDescription": "The extensive use of large language models (LLMs) for writing assistance has blurred the boundary between human and AI-generated text, creating a growing challenge for robust and generalizable AI-text detection. Existing AI detection datasets include text generated by multiple…",
+   "publishedAt": "2026-12-04T15:15:28.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "7426778e4a5e0b15"
+  },
+  {
+   "id": "486a87fc36d66942",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+   "originalUrl": "https://arxiv.org/abs/2612.07614v1",
+   "originalLanguage": "en",
+   "originalDescription": "AI backdoors could soon pose a significant threat to national security. If a cyber attacker plants hidden backdoors into models developed by a company like Anthropic or OpenAI, they could be used to compromise any organization those companies serve, such as government and…",
+   "publishedAt": "2026-12-04T15:06:59.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "2057d299ebcd849e"
   },
   {
    "id": "c12dde1a71d4e54c",
@@ -2235,6 +4253,75 @@
    "contentHash": "23f6669ed46888a9"
   },
   {
+   "id": "2e8aa3d8955824c3",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+   "originalUrl": "https://arxiv.org/abs/2612.07555v1",
+   "originalLanguage": "en",
+   "originalDescription": "People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own, but the prompts together often reveal a fixed secret. Existing defenses, from…",
+   "publishedAt": "2026-12-04T14:31:28.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "9b926dbac9a563da"
+  },
+  {
+   "id": "11bc03f8c1fc5ebd",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Exploring The Industry Transition To Post-Quantum Cryptography",
+   "originalUrl": "https://arxiv.org/abs/2612.07544v1",
+   "originalLanguage": "en",
+   "originalDescription": "Millions of digital systems must transition from traditional public-key cryptography to post-quantum cryptography (PQC). Driven by the threat that data encrypted with traditional cryptography today can be harvested and decrypted once sufficiently powerful quantum computers…",
+   "publishedAt": "2026-12-04T14:25:48.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "7c6d232b49279371"
+  },
+  {
+   "id": "3fe8a96cdcde6c92",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64",
+   "originalUrl": "https://arxiv.org/abs/2612.07540v1",
+   "originalLanguage": "en",
+   "originalDescription": "Cryptanalytic model extraction recovers the parameters of a neural network, up to its symmetries, from black-box queries alone. Since the paper of Carlini, Jagielski and Mironov at CRYPTO 2020, a line of work has made these attacks faster and able to reach deeper networks. This…",
+   "publishedAt": "2026-12-04T14:21:45.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "694e348699c9d24e"
+  },
+  {
+   "id": "f33786575f20fc9b",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Secret-Key and Public-Key SHE with Unlimited Ciphertexts from Random Ideal Rank Metric Codes",
+   "originalUrl": "https://arxiv.org/abs/2612.07535v1",
+   "originalLanguage": "en",
+   "originalDescription": "The secret-key somewhat homomorphic encryption (SHE) scheme of Aguilar Melchor, Dyseryn and Gaborit (DCC 2025) evaluates low-degree polynomials on ciphertexts built from random ideal codes in the rank metric. Its decryption is a fixed linear map, so all noise vectors share a…",
+   "publishedAt": "2026-12-04T14:16:56.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "c053cd397dc74c47"
+  },
+  {
    "id": "c2b076fcd4c63414",
    "sourceId": "the-verge-ai",
    "sourceName": "The Verge AI",
@@ -2249,6 +4336,23 @@
    ],
    "imageUrl": null,
    "contentHash": "c2359cdf905f649d"
+  },
+  {
+   "id": "56fd0a301976b863",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+   "originalUrl": "https://arxiv.org/abs/2612.07426v1",
+   "originalLanguage": "en",
+   "originalDescription": "Demand for inconspicuous IP addresses has fueled the growth of residential proxy (RESIP) providers, which relay customer traffic through end-user devices (exits). Their addresses enable ad fraud, credential stuffing, large-scale scraping, and other abuse. Prior work studied…",
+   "publishedAt": "2026-12-04T13:03:35.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "b7aef800deeb5b0f"
   },
   {
    "id": "5be1d72e7c0eb145",
@@ -2267,6 +4371,24 @@
    "contentHash": "09e445516c8d2e0e"
   },
   {
+   "id": "d76edac70ea507cf",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+   "originalUrl": "https://arxiv.org/abs/2612.07401v1",
+   "originalLanguage": "en",
+   "originalDescription": "Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs independently generate…",
+   "publishedAt": "2026-12-04T12:47:09.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "d4fae38ad07f4be3"
+  },
+  {
    "id": "72f9f36deb0e1314",
    "sourceId": "the-decoder",
    "sourceName": "The Decoder",
@@ -2281,6 +4403,23 @@
    ],
    "imageUrl": null,
    "contentHash": "1a6b1af401ec69d7"
+  },
+  {
+   "id": "8372c0b1547bbb2f",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "ONE-MS-1: A Micro-Services Based Network Traffic Dataset",
+   "originalUrl": "https://arxiv.org/abs/2612.07368v1",
+   "originalLanguage": "en",
+   "originalDescription": "The shift towards cloud-native applications has been accelerating in recent years, constituting a paradigm shift that is heavily distributed by nature, taking advantage of features such as scalability, flexibility, and high availability. However, this evolution also introduces…",
+   "publishedAt": "2026-12-04T12:07:32.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "457118ab2db13202"
   },
   {
    "id": "b28747164e9327a5",
@@ -2314,6 +4453,23 @@
    ],
    "imageUrl": null,
    "contentHash": "1c38fbceb875fa0c"
+  },
+  {
+   "id": "e84dc6ac5ebf8cb8",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Efficient Software Security Evaluation: A Human-in-the-Loop Approach",
+   "originalUrl": "https://arxiv.org/abs/2612.07335v1",
+   "originalLanguage": "en",
+   "originalDescription": "The security of complex software projects is influenced by many factors, such as code quality, system configurations, and their supply chain ecosystem, including review processes and CI/CD security. This paper addresses the challenges associated with evaluating the security…",
+   "publishedAt": "2026-12-04T11:39:03.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "7048a4e22b31b00a"
   },
   {
    "id": "0abb22bfdf9a0a4c",
@@ -2413,6 +4569,42 @@
    "contentHash": "f7173f912e8e0c00"
   },
   {
+   "id": "d0c95753102c52db",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Infer, Don't Negotiate: Unilateral ML-Based Cipher Selection for DNSSEC",
+   "originalUrl": "https://arxiv.org/abs/2612.07315v1",
+   "originalLanguage": "en",
+   "originalDescription": "Cryptographic agility, migrating to stronger algorithms, is a prerequisite for DNSSEC's long-term security, yet it is stuck: almost all signed domains use a single algorithm. Ciphersuite negotiation needs changes at both ends and hence has still not been deployed. We reframe…",
+   "publishedAt": "2026-12-04T11:23:00.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "68ca599e9569adc1"
+  },
+  {
+   "id": "0de11ad8061c5a8e",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models",
+   "originalUrl": "https://arxiv.org/abs/2612.07314v1",
+   "originalLanguage": "en",
+   "originalDescription": "We plant inert trigger-to-marker payloads in ten feed-forward neurons of three small language models (Qwen3-0.6B, Qwen2.5-0.5B, SmolLM2-360M) and apply three defences to the 54 accepted payloads, each against matched random edits and the unedited model: static detectors that…",
+   "publishedAt": "2026-12-04T11:22:17.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity",
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "7a3a5dfde7ffabb8"
+  },
+  {
    "id": "6dcd4befc65ad7fc",
    "sourceId": "the-hacker-news",
    "sourceName": "The Hacker News",
@@ -2427,6 +4619,23 @@
    ],
    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg",
    "contentHash": "5bb39335195fa817"
+  },
+  {
+   "id": "2acf0b4f8a877797",
+   "sourceId": "arxiv-cs-cr",
+   "sourceName": "arXiv cs.CR",
+   "originalTitle": "When Does Cascade Forgery Work? Exploitability Conditions for Engagement-Injection Attacks on Propagation-Based Misinformation Detectors",
+   "originalUrl": "https://arxiv.org/abs/2612.07266v1",
+   "originalLanguage": "en",
+   "originalDescription": "Propagation-based misinformation detectors use cascade structure, although engagement is easier to manufacture than persuasive text. We formalize cascade forgery, a budgeted, insertion-only attack that adds accounts and engagements to a false claim's cascade without changing…",
+   "publishedAt": "2026-12-04T10:46:20.000Z",
+   "discoveredAt": "2026-12-07T11:39:07.694Z",
+   "topics": [
+    "research-papers",
+    "cybersecurity"
+   ],
+   "imageUrl": null,
+   "contentHash": "e0c4f399efc97d24"
   },
   {
    "id": "4f28fd3d5cd90007",
@@ -2980,7 +5189,7 @@
    "id": "66d540952f07b8b4",
    "sourceId": "oschina-news",
    "sourceName": "开源中国 资讯",
-   "originalTitle": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署",
+   "originalTitle": "Qwen4-35B-A3B 开源发布：支持百万上下文、可自托管部署",
    "originalUrl": "https://www.oschina.net/news/504062",
    "originalLanguage": "zh-CN",
    "originalDescription": "阿里通义千问团队今天开源发布 Qwen4-35B-A3B。参数 35B，但每次推理只激活 3B，原生多模态，支持百万上下文。 官方给的定位是“面向真实世界的生产力”——这句话放在开源公告里有点虚，但后面那些具体设计确实在说明同一件事：让它在普通硬件上跑得动。 先把参数说清楚，因为这个名字有点绕。 主模型参数量 35B，但它额...",
@@ -2990,7 +5199,7 @@
     "developer-tools"
    ],
    "imageUrl": null,
-   "contentHash": "f0d967e129d5eaaf"
+   "contentHash": "45102027f8e055df"
   },
   {
    "id": "7254990b119447b5",
@@ -22469,2157 +24678,6 @@
    ],
    "imageUrl": null,
    "contentHash": "996d96bbf7679ba3"
-  },
-  {
-   "id": "637318b7f1d1bd5e",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-   "originalUrl": "https://www.qbitai.com/2026/11/513155.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "3D生成的竞争重点正在从“能看”转向“能用”",
-   "publishedAt": "2026-11-27T03:45:19.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "d437dbe805de5de1"
-  },
-  {
-   "id": "a063b16e223d7f89",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-   "originalUrl": "https://www.qbitai.com/2026/11/513125.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": null,
-   "publishedAt": "2026-11-27T03:33:11.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "a2702700aea00f9e"
-  },
-  {
-   "id": "9473e13eaef80fda",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "百亿具身独角兽破壁，玩家集体涌向它的牌桌",
-   "originalUrl": "https://www.qbitai.com/2026/11/513101.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": null,
-   "publishedAt": "2026-11-27T03:23:25.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "1c5b65f67103af23"
-  },
-  {
-   "id": "88c999e8eb3ee559",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "앤트로픽, MCP 서버에 '스킬' 도입…에이전트에 업무 노하우 전달",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217847",
-   "originalLanguage": "ko",
-   "originalDescription": "앤트로픽이 AI 에이전트 연결 표준인 모델 컨텍스트 프로토콜(MCP)을 통해 업무 수행 방법을 담은 '스킬(Skills)'을 제공하는 기능을 도입했다. 외부 도구와 데이터를 연결하는 데 더해 업무 노하우 전달과 장시간 작업 위임까지 지원하며 복잡한 업무 자동화를 돕는다는 취지다.앤트로픽은 24일(현지시간) 공식 블로그를 통해 클로드와 클로드 코드에서 'MCP를 통한 스킬(Skills over MCP)' 기능을 공개 베타로 출시했다고 밝혔다.스킬은 AI 에이전트가 특정 업무를 수행하는 방법을…",
-   "publishedAt": "2026-11-27T03:23:23.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "e6dd69712fdcdd6d"
-  },
-  {
-   "id": "64a0e78fb4ccff21",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Depost AI",
-   "originalUrl": "https://www.producthunt.com/products/depost-ai",
-   "originalLanguage": "en",
-   "originalDescription": "The LinkedIn AI agent that learns what works for your brand Discussion | Link",
-   "publishedAt": "2026-11-27T03:17:55.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products",
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "913dbf4ff0b95300"
-  },
-  {
-   "id": "03565eb61aa17fcf",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "영국 중앙은행 총재 \"미공개 최첨단 AI, 암호화 체계 위협 가능성\"",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217858",
-   "originalLanguage": "ko",
-   "originalDescription": "앤드루 베일리 영국 중앙은행(BoE) 총재가 금융 시스템의 암호화 체계에 대한 질문을 받고 아직 일반에 공개되지 않은 최첨단 AI 모델의 강력한 성능과 개발사들의 신중한 공개 방침을 언급했다. 영국 중앙은행도 AI의 빠른 발전이 암호 기술을 위협할 수 있다며 금융기관에 보안 체계 전환을 서두를 것을 권고했다.베일리 총재는 26일(현지시간) 금융안정 보고서 발표 후 기자회견에서 기존 암호 기술을 해독할 수 있는 AI 모델이 이미 개발됐다는 소문에 관한 질문을 받았다.그는 지난 4월 등장한…",
-   "publishedAt": "2026-11-27T03:15:03.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "d00a9ac6bfcc4c09"
-  },
-  {
-   "id": "502b87b53f7dae9e",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "스위스 정부 \"AI 에이전트 활용 사이버 공격 5건 확인…4건 침해 성공\"",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217851",
-   "originalLanguage": "ko",
-   "originalDescription": "스위스에서 AI 에이전트를 활용한 사이버 공격 5건이 발생했으며, 이 중 4건에서 실제 시스템 침해가 확인됐다. 공격 대상에는 일반 기업뿐 아니라 전력과 수도, 통신 등 핵심 인프라 운영업체도 포함됐다.스위스 연방 사이버보안청(BACS)은 지난 24일(현지시간) 자국 기업과 핵심 인프라 운영업체를 대상으로 한 AI 에이전트 활용 사이버 공격 사례를 공식 발표했다.이어 26일에는 최근 며칠 사이 확인된 공격 5건 중 4건에서 시스템 침해가 발생했다고 밝혔다. 공격 대상에는 핵심 인프라 운영업체…",
-   "publishedAt": "2026-11-27T03:02:04.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "e31d3a83b27ed6d3"
-  },
-  {
-   "id": "923303cffbc2618d",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "SAP, AI 중심 구조조정 추진…최소 1만명 감원 검토",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217860",
-   "originalLanguage": "ko",
-   "originalDescription": "유럽 최대 소프트웨어 기업인 독일 SAP가 AI 중심으로 사업 구조를 전환하기 위해 최소 1만명 규모의 감원을 검토하고 있다. 전체 직원의 약 9%에 해당하는 규모로, 제품 개발과 영업 등 전반적인 조직을 재편하려는 움직임이다.블룸버그는 26일(현지시간) 정통한 소식통을 인용, SAP 경영진이 전 세계 직원 가운데 최소 1만명을 줄이는 구조조정 방안을 논의하고 있다고 보도했다.감원 규모와 시행 시점은 아직 확정되지 않았으며, 노사 협의 과정에서 변경될 가능성도 있다. 모든 부서에서 인력 감축…",
-   "publishedAt": "2026-11-27T02:58:46.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "cceec48bfec95c9c"
-  },
-  {
-   "id": "f075e94eeb48cb64",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "第三批嘉宾来袭！速戳报名MEET2027，驭见AI新共识！",
-   "originalUrl": "https://www.qbitai.com/2026/11/513091.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "倒计时两周，报名从速！",
-   "publishedAt": "2026-11-27T02:56:03.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "6c822d390c7b14a8"
-  },
-  {
-   "id": "fa20c5d49144ace7",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "蚂蚁百灵 Ling-3.2-air 开源发布，提升编程、智能体与多模态能力",
-   "originalUrl": "https://www.oschina.net/news/503847",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "蚂蚁百灵发布并开源了新一代大模型：Ling-3.2-air，1240 亿总参数，每个 token 只激活 55 亿。 先看这个稀疏度：124B 里只激活 5.5B，约 4.4%。也就是说，它的推理成本对标的是一个 5.5B 的小模型，但参数池有 124B。这个比例比很多 MoE 模型都要激进。 架构细节在模型卡里写得很全：属于 Hybrid-linear MoE，35 层 KDA ...",
-   "publishedAt": "2026-11-27T02:54:52.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "69c188d7a14ffbea"
-  },
-  {
-   "id": "b8669e955394bfee",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "실험 실패하면 가설 다시 세운다…ETRI, 스스로 연구하고 논문 쓰는 AI 개발",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217859",
-   "originalLanguage": "ko",
-   "originalDescription": "한국전자통신연구원(ETRI)이 연구 주제 선정부터 가설 수립, 실험, 논문 작성까지 스스로 수행하는 AI 에이전트를 개발했다. 실험에 실패하면 원인을 분석해 가설이나 연구 방향을 수정하고, 연구 과정과 검증 근거를 기록해 논문의 신뢰성을 높이는 것이 특징이다.ETRI는 26일 자율 연구 AI 에이전트 '유라(YouRA)'를 개발했다고 밝혔다. 국제 공개 평가체계인 'MLR-벤치(MLR-Bench)'를 활용한 논문 완성형 평가에서 일본 사카나AI의 'AI 사이언티스트-V2'와 싱가포르국립대의…",
-   "publishedAt": "2026-11-27T02:54:48.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "f9a9cabc24879d49"
-  },
-  {
-   "id": "18fe19a5525472dd",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "一键工具狗（mini-tools）v1.0.0 正式发布",
-   "originalUrl": "https://www.oschina.net/news/503845",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "微信小程序「一键工具狗」（mini-tools）v1.0.0 正式发布。 这是一个面向普通用户的工具合集，内置 34 个真实可用的工具，覆盖计算、生活、图片、文本、学习、办公六大场景。它坚持隐私优先、本机处理的设计。没有后端服务、不需要注册登录、没有会员和广告。所有工具均可在无网环境离线运行，用户输入的文字、数字、金额...",
-   "publishedAt": "2026-11-27T02:52:29.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "157984e26f08fe53"
-  },
-  {
-   "id": "43882fd8e88fa5e2",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "Quarkus 4.0 发布：Java 21 起步，网络层升级到 Vert.x 5，新增 HTTP/3 与 Quarkus Data",
-   "originalUrl": "https://www.oschina.net/news/503844/quarkus-4-0-released",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "Quarkus 项目团队于 11 月 25 日发布了新的大版本 Quarkus 4.0。项目核心开发者 Guillaume Smet 在官方博客中介绍，这个版本从规划、筹备到发布历时两年，其间团队仍按原有节奏持续发布 Quarkus 3 的小版本。 底层全面升级 Quarkus 4 要求至少使用 Java 21，不再支持 Java 17，官方推荐使用 Java 25。容器镜像默认基于 ...",
-   "publishedAt": "2026-11-27T02:43:35.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "developer-tools",
-    "programming-languages"
-   ],
-   "imageUrl": null,
-   "contentHash": "82c663c4b9b538b4"
-  },
-  {
-   "id": "cff7faaadcb0a1a2",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "화웨이, 삼성·하이닉스에 도전…HBM4 대비 데이터 핀 두배 설계",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217848",
-   "originalLanguage": "ko",
-   "originalDescription": "중국 화웨이가 삼성전자와 SK하이닉스에 맞설 차세대 고대역폭메모리(HBM) 설계 기술을 학술대회에서 공개할 예정이다. 한국 기업들의 최신 제품인 'HBM4'의 두 배에 달하는 데이터 입출력 핀을 갖춘 설계로, 아직 실제 칩 제작이나 성능 검증 여부는 확인되지 않았다.블룸버그는 26일(현지시간) 화웨이 연구진이 내년 2월 미국 샌프란시스코에서 열리는 국제고체회로학회(ISSCC)에서 차세대 주문형 HBM 설계에 관한 연구 논문을 발표할 예정이라고 보도했다.이에 따르면 화웨이가 설계한 주문형…",
-   "publishedAt": "2026-11-27T02:38:05.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "32f34c8c524ed900"
-  },
-  {
-   "id": "363bca599edb390d",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "LGU+, 현대차·기아 배송로봇에 5G 단독모드 실증",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217845",
-   "originalLanguage": "ko",
-   "originalDescription": "LG유플러스(대표 홍범식)는 현대차·기아 로보틱스랩과 실제 운영 중인 로봇에 5G 단독모드(SA)를 적용한 기술 실증을 마쳤다고 27일 밝혔다.5G SA는 LTE망을 병행하는 비단독모드(NSA)와 달리 5G 기지국과 5G 코어망만으로 통신한다. 하나의 망을 여러 가상 네트워크로 나눠 서비스별로 다른 통신 자원과 품질을 제공하는 '네트워크 슬라이싱'을 활용할 수 있는 것이 특징이다.실증은 지난 19일 현대차·기아 양재동 사옥에서 운영 중인 배송로봇 '달이 딜리버리(DAL-e Delivery)'를…",
-   "publishedAt": "2026-11-27T02:30:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "ffc323871a3fcd3f"
-  },
-  {
-   "id": "7139bcc9efbd44a1",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "SK증권, LG CNS AIDC 매출 본격화로 내년 성장 가속화 전망",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217850",
-   "originalLanguage": "ko",
-   "originalDescription": "LG CNS(대표 현신균)가 AI 데이터센터 사업의 본격화로 내년 영업이익이 20% 이상 늘어날 것이라는 전망이 나왔다.남효지 SK증권 연구원은 금융권 차세대시스템 사업과 더불어 AI 데이터센터 사업의 본격적인 매출로 LG CNS가 내년 매출 7조1000억원, 영업이익 7439억원을 실현할 것으로 내다봤다. 올해보다 각각 9.2%, 26.0% 늘어난 수치다.AI 데이터센터 사업은 3분기부터 반영된 삼송 데이터센터 코로케이션(서버 입주 공간 임대) 매출과 더불어 내년에는 죽전 데이터센터 매출이…",
-   "publishedAt": "2026-11-27T02:30:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "e92ee32fd4da13f4"
-  },
-  {
-   "id": "d287cc8c6c84c5c3",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "같은 정책도 AI마다 판단 제각각…GPT·클로드는 성과, 딥시크는 민주성 중시",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217854",
-   "originalLanguage": "ko",
-   "originalDescription": "같은 정책을 두고도 AI 모델에 따라 주민 여론과 정책 효과, 예산 효율 등을 고려하는 비중이 크게 다른 것으로 나타났다. 국내에서도 국민의 정책 제안과 토론 의견을 분석하는 데 AI를 활용하는 가운데 공공기관이 AI를 선정할 때 성능뿐 아니라 판단 기준도 평가해야 한다는 연구 결과가 나왔다.경기연구원은 26일 '똑똑한 AI면 충분할까, 성능 평가에서 가치 평가로' 보고서를 발간했다.연구진은 한국·미국·중국·프랑스의 AI 모델 8종에 청년 구직활동 지원, 수요응답형 버스 확대, 도심 인근…",
-   "publishedAt": "2026-11-27T02:29:41.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "333aab36c696b495"
-  },
-  {
-   "id": "60eddeee530487a3",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "벤타엑스·스톤브이스튜디오, 영화 '한산'에 AI 접목한 VR 콘텐츠 내년 출시",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217857",
-   "originalLanguage": "ko",
-   "originalDescription": "벤타엑스와 스톤브이스튜디오가 영화 '한산'의 제작 데이터를 AI 기술로 재구성한 가상현실(VR) 콘텐츠를 내년 출시한다. 베타 체험전에서 유료 관람 의향이 95% 이상으로 나타나는 등 긍정적인 반응을 얻었다.양사는 영화 '한산'을 기반으로 제작 중인 위치기반 가상현실(LBVR) 콘텐츠 '한산 - 이순신, 그날의 바다에 서다'를 2027년 정식 출시할 계획이라고 27일 밝혔다.이번 콘텐츠는 영화 제작에 사용한 3D 및 시각특수효과(VFX) 데이터를 AI 기술로 재구성한 것이 특징이다. 양사는…",
-   "publishedAt": "2026-11-27T02:25:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "063f31d578ba5516"
-  },
-  {
-   "id": "b8718c1ece259f99",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "AI로 보이스피싱범 목소리부터 합성음성까지 탐지…전남광주도 실증",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217843",
-   "originalLanguage": "ko",
-   "originalDescription": "AI를 활용한 보이스피싱 탐지 기술이 통화 내용 분석에서 범죄자의 목소리와 AI 합성음성까지 판별하는 방식으로 발전하고 있다. 이동통신 3사의 위험 목소리 알림이 누적 5782건에 달한 가운데 전남광주에서 실증을 진행한 보이스피싱·합성음성 탐지 서비스도 CES 2027 혁신상 수상 제품으로 선정됐다.과학기술정보통신부와 개인정보보호위원회는 26일 보이스피싱 범죄자의 음성정보를 활용한 AI 탐지 서비스 지원 사례로 '2026년 적극행정 우수사례 경진대회'에서 대상인 대통령상을 받았다고…",
-   "publishedAt": "2026-11-27T02:24:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "63b769a35a9e9115"
-  },
-  {
-   "id": "e268e7a61682d7eb",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "환자정보 지키면서 의료 AI 개발…정부, 데이터 원격분석·생성 AI 활용기준 마련",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217840",
-   "originalLanguage": "ko",
-   "originalDescription": "정부가 의료데이터를 활용한 연구 절차를 간소화하는 동시에 생성 AI에 입력한 환자정보의 저장과 학습을 제한하는 기준을 마련했다. 전남광주에서도 의료데이터를 안전하게 분석할 수 있는 연구환경을 구축해 지역 의료 AI 기업의 기술개발을 지원하고 있다.보건복지부와 한국보건의료정보원은 27일 이 같은 내용을 담은 '보건의료데이터 활용 가이드라인'을 전부개정했다.그동안 의료 AI 개발에 필요한 데이터를 확보하는 과정에서 의료기관마다 가명처리 기준이 다르고 심의 절차와 서류가 복잡하다는 지적이 제기돼…",
-   "publishedAt": "2026-11-27T02:23:06.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "8dc4c6629f1bf635"
-  },
-  {
-   "id": "60eea652dc183a7a",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "드론이 스스로 이착륙·충전하며 순찰…경남서 AI 경찰 드론 실증",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217841",
-   "originalLanguage": "ko",
-   "originalDescription": "드론이 스스로 이착륙하고 충전하며 AI로 실종자와 위험 상황을 탐지하는 무인순찰 기술이 경남에서 실증됐다. 기존 경찰 인력과 순찰차, CCTV의 감시 사각지대를 보완하기 위한 것이다.경남도는 25일 진주시 와룡지구 친수생태공원에서 AI 기반 무인순찰 드론의 현장 실증을 진행했다고 밝혔다. 올해 처음 추진한 '공공수요 기반 AI 드론 실증지원' 사업의 일환이다.진주 소재 드론 기업 엔스퀘어는 경남경찰청의 현장 수요를 반영해 무인순찰 시스템을 개발했다. 드론스테이션을 거점으로 드론이 순찰 임무를…",
-   "publishedAt": "2026-11-27T02:22:01.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "fd00d2097406a0e0"
-  },
-  {
-   "id": "4a408db7efb53435",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "전남대·마틸로에이아이, AI로 신약·화장품 독성 예측…동물실험 대체 기술 개발",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217844",
-   "originalLanguage": "ko",
-   "originalDescription": "전남대학교와 AI 기업 마틸로에이아이가 공동 개발한 독성 예측 플랫폼이 범정부 공공데이터·AI 활용 창업경진대회에서 대통령상을 받았다. 신약과 화장품 등에 사용되는 원료물질의 독성을 AI로 사전에 예측해 기존 동물실험을 대체하거나 보완하기 위해 개발한 기술이다.행정안전부는 26일 전남대 유선용 교수와 마틸로에이아이가 참여한 'AI NAMs 연구팀'이 전날 경기 고양시 킨텍스에서 열린 제14회 범정부 공공데이터·AI 활용 창업경진대회 왕중왕전에서 제품·서비스 개발 부문 대상을 받았다고 밝혔다…",
-   "publishedAt": "2026-11-27T02:20:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "848669829b5012e4"
-  },
-  {
-   "id": "2f6611cae65e5c91",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "[기고]AI가 탐낸 것은 정답이 아니라 경험이었다",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217842",
-   "originalLanguage": "ko",
-   "originalDescription": "최근 한 일간지 보도에 따르면 구글이 한국폴리텍대학에 교재 판권을 살 수 있는지 문의했다고 한다.AI 학습 자료를 찾다가 숙련 기술자가 몸으로 익힌 노하우를 담은 교본에 눈길이 간 것이다.그 교본에는 기계가 보내는 작은 이상 신호를 읽어 내고 뜻밖의 고장을 수습하는 요령이 담겨 있다. AI 업계는 학생들이 장비를 다루다 겪는 실수와 오작동, 이른바 '실패 데이터'도 눈여겨본다. AI 기업이 귀하게 여긴 것은 정답보다 사람이 겪고, 틀리고, 다시 해 본 경험이었다.비슷한 시기, 수능 날에는 숨겨…",
-   "publishedAt": "2026-11-27T02:11:28.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "1ccd6eb9acd12fad"
-  },
-  {
-   "id": "5ecd05c4406c6f7a",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”",
-   "originalUrl": "https://www.qbitai.com/2026/11/513075.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "担心课题被AI抢先，该怎么办？",
-   "publishedAt": "2026-11-27T02:03:10.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "fe85980c26bb31b4"
-  },
-  {
-   "id": "8bc9acbefba91691",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Nextcloud Office Desktop",
-   "originalUrl": "https://www.producthunt.com/products/nextcloud",
-   "originalLanguage": "en",
-   "originalDescription": "Europe's open-source alternative to Microsoft Office Discussion | Link",
-   "publishedAt": "2026-11-27T01:57:55.000Z",
-   "discoveredAt": "2026-11-29T10:29:31.783Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "0c1810b45174b4ec"
-  },
-  {
-   "id": "0a9dd711b906decd",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "全新如意玲珑Linyaps Agents V3：自调试、自修复、构建负责到底！",
-   "originalUrl": "https://www.oschina.net/news/503841",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "linyaps-agents （如意玲珑打包 Agents）是一组把 Linux 软件包迁移到玲珑格式的 Agents，三段组成一条流水线： linyaps-app-packaging-script-generator：把 deb、AppImage、tar 转成玲珑构建工程； debian-rules-to-linyaps-rules：把 Debian 源码构建规则翻译成玲珑规则； linyaps-packaging-scripts-running-skill：...",
-   "publishedAt": "2026-11-27T01:53:04.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "7951a9a490fed9fc"
-  },
-  {
-   "id": "655bf3e0dca551f9",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "novel-plus v6.5.0 发布，原创小说系统",
-   "originalUrl": "https://www.oschina.net/news/503840",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "本次版本重点围绕作家后台和移动端阅读体验进行优化，同时修复了若干已知问题。 📖 安装教程 - 点击查看 ✨ 新功能 作家后台新增作品评论 / 段评管理，支持查看和回复读者评论。 书评、段评及消息中的作者回复支持展示作者笔名、作者头像和「作者」标识。 移动端个人中心新增「充值记录」和「订阅明细」。 移动端阅读页...",
-   "publishedAt": "2026-11-27T01:40:14.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "9df40944de8ccd6a"
-  },
-  {
-   "id": "f314cf532cf3d864",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-   "originalUrl": "https://www.qbitai.com/2026/11/513053.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "Quickwit查询总耗时降31%，最高降87%",
-   "publishedAt": "2026-11-27T01:16:10.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "4ed9d79d5719dc7d"
-  },
-  {
-   "id": "cb9c58904170486c",
-   "sourceId": "simon-willison",
-   "sourceName": "Simon Willison's Weblog",
-   "originalTitle": "datasette-mcp 0.4",
-   "originalUrl": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-   "originalLanguage": "en",
-   "originalDescription": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-   "publishedAt": "2026-11-27T00:26:17.000Z",
-   "discoveredAt": "2026-11-28T03:55:59.108Z",
-   "topics": [
-    "ai",
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "7c815d464b5bab3f"
-  },
-  {
-   "id": "3e923541f8e2dede",
-   "sourceId": "ruanyifeng-blog",
-   "sourceName": "阮一峰的网络日志",
-   "originalTitle": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
-   "originalUrl": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "这里记录每周值得分享的科技内容，周五发布。...",
-   "publishedAt": "2026-11-27T00:10:30.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "developer-tools",
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "18481a0b007408d6"
-  },
-  {
-   "id": "a04b9c92c180a058",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "[AI리더의 서가] 토큰을 지배하는 기업이 시장을 지배한다",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217624",
-   "originalLanguage": "ko",
-   "originalDescription": "토큰을 지배하는 기업이 시장을 지배한다가회광 | 씽크스마트2026년 9월 30일추천이유저자는 AI 비용을 줄이는 것이 아니라 토큰 생산성을 높이는 것이 핵심이라고 강조하며, 기업이 AI를 경영하기 위해 필요한 구체적인 관리 시스템을 제시합니다. 경영자가 토큰을 매출과 비용처럼 읽고 관리하여 AI를 진정한 경쟁력으로 전환할 수 있도록 돕습니다.상세보기 영풍문고 쇼핑몰 검색창에 'AI 비용', 'AI ROI'처럼 도입 이후를 묻는 검색어가 함께 보이기 시작했다. AI를 쓸지 말지 고민하던…",
-   "publishedAt": "2026-11-27T00:00:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "90bbd4ee4d21cffd"
-  },
-  {
-   "id": "c2bd7953104652e4",
-   "sourceId": "huggingface-blog",
-   "sourceName": "Hugging Face Blog",
-   "originalTitle": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "originalUrl": "https://huggingface.co/blog/video-trainium3",
-   "originalLanguage": "en",
-   "originalDescription": null,
-   "publishedAt": "2026-11-27T00:00:00.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "c3da40340f861ef0"
-  },
-  {
-   "id": "dd7571e60edbe9c2",
-   "sourceId": "rust-blog",
-   "sourceName": "Rust Blog",
-   "originalTitle": "Announcing Rust 1.100.1",
-   "originalUrl": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-   "originalLanguage": "en",
-   "originalDescription": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software. If you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as: $ rustup…",
-   "publishedAt": "2026-11-27T00:00:00.000Z",
-   "discoveredAt": "2026-11-27T21:59:55.362Z",
-   "topics": [
-    "programming-languages"
-   ],
-   "imageUrl": null,
-   "contentHash": "82ce88394654262c"
-  },
-  {
-   "id": "5200cb12f378bbf7",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "🔥 Jync v2.4.7 · 目标标识符大小写、达梦原生自增与实时同步加固",
-   "originalUrl": "https://www.oschina.net/news/503837",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "本版概要 v2.4.7 增加 Oracle 系目标的「保持源端标识符大小写」开关与达梦 8 原生 AUTO_INCREMENT，完善一源多目标（fan-out）的分发可用性，并集中修复日志 CDC 与轮询中会导致静默丢数据或反复重跑全量的边界。建议所有 2.4.x 用户升级。 新增 项目级「目标表名/字段名保持源端大小写」，仅 Oracle 系目标（Oracle / ...",
-   "publishedAt": "2026-11-26T23:24:05.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "e4d9e6266e478715"
-  },
-  {
-   "id": "07489eb814334fb8",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "RightFont 2026",
-   "originalUrl": "https://www.producthunt.com/products/rightfont",
-   "originalLanguage": "en",
-   "originalDescription": "The right font, right now. Discussion | Link",
-   "publishedAt": "2026-11-26T23:17:29.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "93f7de00206febb7"
-  },
-  {
-   "id": "3063f177323d0010",
-   "sourceId": "latent-space",
-   "sourceName": "Latent Space",
-   "originalTitle": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-   "originalUrl": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-   "originalLanguage": "en",
-   "originalDescription": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-   "publishedAt": "2026-11-26T23:02:48.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": "https://i.ytimg.com/vi/qjPcaZf_plo/maxresdefault.jpg",
-   "contentHash": "07ec83d586af8b75"
-  },
-  {
-   "id": "dca0c099832e3bb7",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "미 정보당국 \"중국, 젠슨 황 사건 배후 조종 증거 없어\"…간첩 의혹 판단은 엇갈려",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217839",
-   "originalLanguage": "ko",
-   "originalDescription": "미국 정보당국이 젠슨 황 엔비디아 CEO의 혼외 관계를 중국 정보기관이 배후에서 조종했다는 증거를 확보하지 못했다고 의회에 보고했다. 그러나 상대 여성인 앨리스 황의 중국 정보기관 연계 의혹을 놓고는 미국 정보당국자들의 판단이 엇갈리는 것으로 알려졌다.월스트리트저널(WSJ)은 25일(현지시간) 소식통을 인용, 미국 정보당국이 지난 24일 상·하원 정보위원회 관계자들을 대상으로 비밀 브리핑을 진행했다고 보도했다. 젠슨 황이 CEO로 복귀한 지 하루만으로, CIA와 FBI…",
-   "publishedAt": "2026-11-26T23:01:21.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "51143a88df6c87f3"
-  },
-  {
-   "id": "955cdbc201efb253",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "[11월26일] 앤트로픽이 던진 역설…AI 기술 발전에 깊어지는 투자자들의 고민",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217803",
-   "originalLanguage": "ko",
-   "originalDescription": "앤트로픽이 기업공개(IPO) 과정에서 강조한 기술 경쟁력이 역설적으로 AI 인프라 투자자들의 불안 요인으로 떠올랐습니다. AI 개발과 서비스에 필요한 컴퓨팅 자원을 절감하는 기술이 빠르게 발전하면서, 지금 추진 중인 천문학적인 인프라 투자가 과연 적정한 규모인지에 대한 의문이 커지고 있습니다.비즈니스 인사이더는 25일(현지시간) 앤트로픽이 IPO 과정에서 강조한 '컴퓨팅 승수(Compute Multiplier)'라는 개념에 주목했습니다. 이로 인해 일부 투자자들이 AI 인프라 투자 전망을…",
-   "publishedAt": "2026-11-26T22:00:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "3cb6551a15aa367b"
-  },
-  {
-   "id": "d0e7bf4ab248d561",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "Z.ai 'GLM-5.5' 출시 지연…문샷 AI도 개발 주기 두배 전망",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217838",
-   "originalLanguage": "ko",
-   "originalDescription": "미국의 첨단 AI 반도체 수출 규제와 증류 차단으로 중국 대표 AI 개발사들의 모델 개발에 차질이 발생하고 있다. Z.ai의 차세대 모델 'GLM-5.5' 출시가 내년으로 밀릴 가능성이 커졌으며, 문샷 AI는 주요 모델 출시 주기가 기존의 두배 이상으로 늘어날 수 있다는 내부 전망을 내놓은 것으로 알려졌다.로이터는 26일(현지시간) 소식통을 인용, 오픈AI와 앤트로픽의 증류 방지 기술 강화로 중국 AI 기업들의 모델 개발이 늦어지고 있으며, 미국 정부의 새로운 반도체 수출 규제로 추가 지연이…",
-   "publishedAt": "2026-11-26T21:20:35.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "689cee375aa4fd17"
-  },
-  {
-   "id": "e2a1983bb54421b2",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Ploid",
-   "originalUrl": "https://www.producthunt.com/products/ploid",
-   "originalLanguage": "en",
-   "originalDescription": "People search for AI agents, across 2B+ profiles Discussion | Link",
-   "publishedAt": "2026-11-26T21:06:26.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "c5d9b8a25fc17526"
-  },
-  {
-   "id": "e67a2db7b63da849",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "엔비디아, 동남아 4개국 AI 서버 출하 중단…중국 우회 접근 차단",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217837",
-   "originalLanguage": "ko",
-   "originalDescription": "엔비디아가 미국의 AI 반도체 수출 규제 강화에 따라 동남아시아 4개국으로의 AI 서버 출하를 중단했다. 중국 기업에 컴퓨팅 자원을 임대하는 클라우드 업체에 대한 GPU 공급도 제한하기 시작해, 중국의 AI 모델 개발과 동남아시아 데이터센터 산업에 타격이 예상된다.파이낸셜타임스(FT)는 26일(현지시간) 정통한 소식통 3명을 인용, 엔비디아가 델과 슈퍼마이크로컴퓨터 등 제조 협력업체에 말레이시아와 싱가포르, 태국, 인도네시아로의 AI 서버 출하를 중단하도록 지시했다고 보도했다.이는 미국 상무부…",
-   "publishedAt": "2026-11-26T20:55:39.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "3fada9f5b74e15c8"
-  },
-  {
-   "id": "20510b9f7eb16386",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Form Action Store",
-   "originalUrl": "https://www.producthunt.com/products/form-action-store",
-   "originalLanguage": "en",
-   "originalDescription": "Discover, create and grow with powerful digital tools. Discussion | Link",
-   "publishedAt": "2026-11-26T20:08:11.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "3ed550d5e1c1690c"
-  },
-  {
-   "id": "979e22972f743c14",
-   "sourceId": "techcrunch-ai",
-   "sourceName": "TechCrunch AI",
-   "originalTitle": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "originalUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "originalLanguage": "en",
-   "originalDescription": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "publishedAt": "2026-11-26T20:03:54.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "ai",
-    "mobile-hardware"
-   ],
-   "imageUrl": null,
-   "contentHash": "9713a4ad7e51ad9b"
-  },
-  {
-   "id": "0b75246ced860331",
-   "sourceId": "the-hacker-news",
-   "sourceName": "The Hacker News",
-   "originalTitle": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-   "originalUrl": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-   "originalLanguage": "en",
-   "originalDescription": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software…",
-   "publishedAt": "2026-11-26T19:39:57.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "cybersecurity",
-    "ai"
-   ],
-   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlwb4cL2xbF38yynT-hp8rHaGntsYzuQwL4-68g3SxEW4Taw6_Kl4WFfL4CuNRNXGxO_KS9prZaqk0A6SA6fib3k8j9miTymP8PzABv9OA21eSDsRv1j9NEgbIEVMR7u1C7VmFyFxdBf0Zcj2sckIyHDkRSjm76oFMDd10drUHa1ctv6190vdYHhuVuRPk/s1600/thday.jpg",
-   "contentHash": "9420adfa6f9b92d3"
-  },
-  {
-   "id": "ade261a79d2d41ac",
-   "sourceId": "the-decoder",
-   "sourceName": "The Decoder",
-   "originalTitle": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
-   "originalUrl": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-   "originalLanguage": "en",
-   "originalDescription": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth. He's also \"virtually certain\"…",
-   "publishedAt": "2026-11-26T19:31:46.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "f64cece1a8eda8b7"
-  },
-  {
-   "id": "86cb55a7349cff31",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Onset",
-   "originalUrl": "https://www.producthunt.com/products/onset",
-   "originalLanguage": "en",
-   "originalDescription": "AI reviews, titles and thumbnails for YouTube creators Discussion | Link",
-   "publishedAt": "2026-11-26T19:18:34.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "34e4ee270a2f5dab"
-  },
-  {
-   "id": "340510e97a865e49",
-   "sourceId": "the-decoder",
-   "sourceName": "The Decoder",
-   "originalTitle": "GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error",
-   "originalUrl": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/",
-   "originalLanguage": "en",
-   "originalDescription": "OpenAI says a billing bug gave GPT-6.2 users incorrect discounts. After the fix, Astra and Sol users hit their limits 40 and 25 percent faster than last week. As an apology, subscribers get an extra reset, and business users get free Fast Mode through year-end. OpenAI is also…",
-   "publishedAt": "2026-11-26T17:28:56.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "afc765226fd2ec9b"
-  },
-  {
-   "id": "4dfca2852e3109a6",
-   "sourceId": "aws-whats-new",
-   "sourceName": "AWS What's New",
-   "originalTitle": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
-   "originalUrl": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/",
-   "originalLanguage": "en",
-   "originalDescription": "Amazon Relational Database Service (RDS) for PostgreSQL now supports the latest minor versions 18.7, 17.12, 16.16, 15.20, and 14.25. We recommend that you upgrade to the latest minor versions to address Common Vulnerabilities and Exposures (CVEs) in prior versions of…",
-   "publishedAt": "2026-11-26T17:00:00.000Z",
-   "discoveredAt": "2026-11-27T02:53:10.169Z",
-   "topics": [
-    "cloud-infrastructure"
-   ],
-   "imageUrl": null,
-   "contentHash": "f595423d5724551d"
-  },
-  {
-   "id": "b81da0547893b262",
-   "sourceId": "techcrunch-ai",
-   "sourceName": "TechCrunch AI",
-   "originalTitle": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-   "originalUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-   "originalLanguage": "en",
-   "originalDescription": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-   "publishedAt": "2026-11-26T16:00:00.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "4b497fb0b0c60c73"
-  },
-  {
-   "id": "16676cf068304ef6",
-   "sourceId": "the-decoder",
-   "sourceName": "The Decoder",
-   "originalTitle": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead",
-   "originalUrl": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/",
-   "originalLanguage": "en",
-   "originalDescription": "Chinese AI companies Z.AI and Moonshot AI have to delay their next flagship models and are looking for new sources of training data. The article After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead appeared first…",
-   "publishedAt": "2026-11-26T15:45:08.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "b1e0652106ea7b6e"
-  },
-  {
-   "id": "0574110d7d17666e",
-   "sourceId": "the-hacker-news",
-   "sourceName": "The Hacker News",
-   "originalTitle": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "originalUrl": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "originalLanguage": "en",
-   "originalDescription": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are…",
-   "publishedAt": "2026-11-26T15:13:41.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "cybersecurity",
-    "developer-tools"
-   ],
-   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgquhPuqGJrSE3xNpn5ZUELVAv-Y7qXqkHgpw7nbVqCay4gyraYO5NNE12rAGzuqk_zhreNwcyzjZf3vZZB5C4teohyuppUP-JlP41PQiLu-hGEFCsqMZO0T6MoaVk-uY818yaTaiJaX-d2O0h0RER22knXbUQc7qnwIcVbleLQrEspMQ8btNa4Q9mFrmue/s1600/gitcat.jpg",
-   "contentHash": "5c72a919fe434804"
-  },
-  {
-   "id": "fcbb41954277a0a1",
-   "sourceId": "simon-willison",
-   "sourceName": "Simon Willison's Weblog",
-   "originalTitle": "Quoting Jack Despain Zhou",
-   "originalUrl": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "originalLanguage": "en",
-   "originalDescription": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with…",
-   "publishedAt": "2026-11-26T15:09:31.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai",
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "1192e582a2269a97"
-  },
-  {
-   "id": "bfa1ad995803f938",
-   "sourceId": "nvidia-blog",
-   "sourceName": "NVIDIA Blog",
-   "originalTitle": "Come for the Games, Stay for the Community With GeForce NOW",
-   "originalUrl": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-   "originalLanguage": "en",
-   "originalDescription": "Get the Latest GFN News at GeForceNOW.com Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds…",
-   "publishedAt": "2026-11-26T14:00:22.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai",
-    "mobile-hardware"
-   ],
-   "imageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/GFN_Thursday-November_26.jpg",
-   "contentHash": "c0e0354ee8dc7347"
-  },
-  {
-   "id": "c4ac4e361fcf8c7d",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "381个AI直播冲刺证明P=NP！把GitHub干崩了",
-   "originalUrl": "https://www.qbitai.com/2026/11/513021.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "已跑了超过一万次会话，在Lean4里验证通过了2400多条引理",
-   "publishedAt": "2026-11-26T13:56:01.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai",
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "888e5a80ccdb4416"
-  },
-  {
-   "id": "7491859a826dd564",
-   "sourceId": "the-decoder",
-   "sourceName": "The Decoder",
-   "originalTitle": "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040",
-   "originalUrl": "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
-   "originalLanguage": "en",
-   "originalDescription": "The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites to process AI data as orbital data centers. SpaceX is targeting its first launches in 2027, and the full constellation is set to be operating by 2040. Google and Blue Origin are also working on AI…",
-   "publishedAt": "2026-11-26T13:41:07.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "2f11d7d95b41f075"
-  },
-  {
-   "id": "09833f9f7cac1a74",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
-   "originalUrl": "https://www.qbitai.com/2026/11/512981.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "还得是科班尖子生",
-   "publishedAt": "2026-11-26T12:39:08.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "86217b4517438ab6"
-  },
-  {
-   "id": "a734da9d3a1d8760",
-   "sourceId": "huggingface-blog",
-   "sourceName": "Hugging Face Blog",
-   "originalTitle": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "originalUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "originalLanguage": "en",
-   "originalDescription": null,
-   "publishedAt": "2026-11-26T11:37:17.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "abbe1cf891414fec"
-  },
-  {
-   "id": "3a5389f14d804335",
-   "sourceId": "the-decoder",
-   "sourceName": "The Decoder",
-   "originalTitle": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-   "originalUrl": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-   "originalLanguage": "en",
-   "originalDescription": "Microsoft has published the technical architecture of ARTEX, an AI framework in wide use since July 2026 that runs cyberattacks with specialized agents and almost no human involvement. State-backed groups from China and North Korea, along with criminal organizations, are…",
-   "publishedAt": "2026-11-26T11:30:06.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "dafd277954a8d236"
-  },
-  {
-   "id": "9107c78c006910f4",
-   "sourceId": "the-decoder",
-   "sourceName": "The Decoder",
-   "originalTitle": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-   "originalUrl": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-   "originalLanguage": "en",
-   "originalDescription": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia. Following new US export controls targeting Chinese cloud access, dealers are already seeking buyers for thousands of B300 chips, while one cloud…",
-   "publishedAt": "2026-11-26T11:21:16.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "c19a7e24d7d4033c"
-  },
-  {
-   "id": "8c8c5f2dc9b35504",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Voice Cursor",
-   "originalUrl": "https://www.producthunt.com/products/voice-cursor",
-   "originalLanguage": "en",
-   "originalDescription": "Speak to your computer. It handles the rest Discussion | Link",
-   "publishedAt": "2026-11-26T11:18:18.000Z",
-   "discoveredAt": "2026-11-29T10:29:31.783Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "a36af9f5c91af14c"
-  },
-  {
-   "id": "54cc21ceab246c65",
-   "sourceId": "the-hacker-news",
-   "sourceName": "The Hacker News",
-   "originalTitle": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-   "originalUrl": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
-   "originalLanguage": "en",
-   "originalDescription": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as…",
-   "publishedAt": "2026-11-26T10:57:55.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "cybersecurity"
-   ],
-   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOYXUiExbrrmBGGBgTjOFcDJSrLYJuITQwZY-l1mOzzkes21-mR0My9ikeCM7cI6VDXuBIE9BZPnKazemiuZf7A4w_xeeMy_IUUlNVTKX3PmW-Xt7FA9UI8JoICZDPW4ZWSspztPv_Mo4Zf7G_fXEw_phMe4uc89O38ugIlQJJKmc6VD7QN3NzU0n0SQU/s1600/push-most.jpg",
-   "contentHash": "1f1e09a8583953d7"
-  },
-  {
-   "id": "81cbcc13a9c61afa",
-   "sourceId": "nodejs-releases",
-   "sourceName": "Node.js Releases",
-   "originalTitle": "Node.js 27.0.0-alpha.0.2.0 (Alpha)",
-   "originalUrl": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
-   "originalLanguage": "en",
-   "originalDescription": null,
-   "publishedAt": "2026-11-26T10:30:16.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "programming-languages"
-   ],
-   "imageUrl": null,
-   "contentHash": "d5902bd3a02517e2"
-  },
-  {
-   "id": "c707f227bb63369d",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "qOntology 本体工程平台开源版 V1.1.4 发布：AI 辅助建模与图谱可视化升级",
-   "originalUrl": "https://www.oschina.net/news/503836",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "qOntology 本体工程平台开源版v1.1.4 本次优化： AI 辅助建模和图谱可视化进行升级 系统使用问题修复 开源地址：https://github.com/qiantongtech/qOntology 升级系统界面 本次升级功能 一、 AI 辅助建模优化 01 支持直接选取系统文件： 新建或修改建模任务时，可直接选择系统中已有的采购文档，无需重复上传，同时保留本...",
-   "publishedAt": "2026-11-26T10:21:29.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "developer-tools",
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "6a940db20c9d32f4"
-  },
-  {
-   "id": "240d5b9605884f65",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "90 秒自动换装补能，具微科技“潘多拉”支撑机器人无人化值守",
-   "originalUrl": "https://www.qbitai.com/2026/11/512972.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "全栈方案破解工业机器人连续作业难题",
-   "publishedAt": "2026-11-26T10:07:55.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "01fb5b2d3277dfc5"
-  },
-  {
-   "id": "e51b021662e92d60",
-   "sourceId": "the-verge-ai",
-   "sourceName": "The Verge AI",
-   "originalTitle": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "originalUrl": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-   "originalLanguage": "en",
-   "originalDescription": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private…",
-   "publishedAt": "2026-11-26T09:54:40.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "2ccf5d5e64a7ce73"
-  },
-  {
-   "id": "c424c2d2e717d705",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Contral",
-   "originalUrl": "https://www.producthunt.com/products/contral",
-   "originalLanguage": "en",
-   "originalDescription": "The AI coding agent that checks its work and teaches you Discussion | Link",
-   "publishedAt": "2026-11-26T09:01:10.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "28f15dad6b748caf"
-  },
-  {
-   "id": "5a1bc2919cb5bae2",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "AI가 작성한 코드, 같은 AI가 검토...개발 조직 절반 가까이 활용",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217834",
-   "originalLanguage": "ko",
-   "originalDescription": "AI 코딩 도구의 도입으로 코드 생산량이 크게 늘면서 이를 검토하는 과정이 소프트웨어 개발의 새로운 병목으로 떠올랐다. 개발 조직의 절반 가까이가 코드를 작성한 AI 에이전트에 검토까지 맡기고 있으며, 개발자가 AI 생성 코드를 충분히 이해하지 못한 채 승인하는 문제도 나타나고 있다.개발자 리더십 전문 매체 리드데브(LeadDev)가 공개한 2026 AI 코드 검토 보고서에 따르면, 응답자의 47%가 소속 조직에서 코드를 작성한 AI 에이전트에 해당 코드의 검토까지 맡긴다고 답했다.이번 조사는…",
-   "publishedAt": "2026-11-26T08:55:33.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "61576e2b9bebe647"
-  },
-  {
-   "id": "f2ca082c6201f21f",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "오픈AI 노엄 브라운 \"AI 재귀적 자기개선, 인류 기술 진화와 같은 원리\"",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217835",
-   "originalLanguage": "ko",
-   "originalDescription": "노엄 브라운 오픈AI 연구 부사장이 AI의 재귀적 자기개선(RSI)은 인류가 기존 기술을 활용해 새로운 기술을 개발해 온 과정과 본질적으로 다르지 않다고 밝혔다. AI가 모든 분야에서 인간을 능가하지 않더라도 자기개선에 필요한 능력을 집중적으로 높일 수 있으며, 향후 1~2년간 AI 기술의 급격한 발전이 이어질 것으로 전망했다.브라운 부사장은 24일(현지시간) 세쿼이아 캐피털이 공개한 인터뷰에서 AI의 재귀적 자기개선 가능성과 기술 발전 속도에 관한 견해를 밝혔다. 그는 2024년 오픈AI의…",
-   "publishedAt": "2026-11-26T08:26:19.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "38062fd489b9e154"
-  },
-  {
-   "id": "08d68a1db70adff4",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "极客公园创新大会 2027 全议程公布！",
-   "originalUrl": "https://www.qbitai.com/2026/11/512952.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "今天，IF 2027 全议程揭晓。",
-   "publishedAt": "2026-11-26T08:19:20.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "912b2fdc8f4a8bd9"
-  },
-  {
-   "id": "193210e92b6bf9a5",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Claude-Mem Cloud Sync",
-   "originalUrl": "https://www.producthunt.com/products/claude-mem",
-   "originalLanguage": "en",
-   "originalDescription": "Switch devices. Keep your AI agents' memory. Discussion | Link",
-   "publishedAt": "2026-11-26T07:58:18.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "4dac4a84e5d7a3a8"
-  },
-  {
-   "id": "1372b050720572ed",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "뉴욕주, 어린이용 AI 챗봇 장난감 제조·판매 5년간 금지",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217833",
-   "originalLanguage": "ko",
-   "originalDescription": "미국 뉴욕주가 어린이용 AI 챗봇 장난감의 제조와 유통, 판매를 5년간 금지한다. 부적절한 대화와 정서적 의존, 개인정보 침해 등 어린이에게 미칠 수 있는 위험을 차단하고 제품의 안전성을 검증하기 위한 조치다.캐시 호철 뉴욕주지사는 24일(현지시간) 이 같은 내용을 담은 법안에 서명했다. 13세 미만 어린이를 대상으로 AI 챗봇을 탑재한 장난감이 규제 대상이며, 인터넷에 연결해 어린이와 대화하는 인형과 로봇 등이 대표적이다. 법률은 서명일로부터 90일 뒤 발효된다.호철 주지사는 부모들이…",
-   "publishedAt": "2026-11-26T07:55:00.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "f7a32aeb7b5a9296"
-  },
-  {
-   "id": "7d899f03a45564d1",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "아마존·메타, AI 에이전트 '뮤즈' 접근 차단 해제 협상",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217831",
-   "originalLanguage": "ko",
-   "originalDescription": "아마존과 메타가 AI 에이전트 '뮤즈(Muse)'의 아마존 온라인 쇼핑몰 접근을 허용하는 방안을 협의 중인 것으로 알려졌다. 지난 9월 아마존이 뮤즈의 접근을 차단한 지 약 두 달 만으로, 상품 검색 결과와 광고 처리 방식이 협상의 핵심 쟁점으로 떠올랐다.포춘은 25일(현지시간) 소식통을 인용, 양사가 뮤즈의 아마존 쇼핑몰 연동을 놓고 여러 차례 협상을 진행했다고 보도했다. 아직 주요 쟁점에 합의하지 못했으며, 최종 계약을 체결하려면 양사 CEO의 승인도 필요한 것으로 알려졌다.아마존은 지난…",
-   "publishedAt": "2026-11-26T07:50:15.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "88859c7a3900a403"
-  },
-  {
-   "id": "9b9e1c3825d51257",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "코그니션, 코딩 모델 'SWE-2.1' 출시…장기 작업·사이버 보안 성능 강화",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217826",
-   "originalLanguage": "ko",
-   "originalDescription": "AI 코딩 에이전트 '데빈(Devin)'의 개발사 코그니션이 중국 오픈웨이트 모델을 기반으로 장시간 자율 작업 능력과 사이버 보안 성능을 크게 높인 새 모델을 출시했다. 사이버 보안 특화 모델과 추론 속도를 10배 높인 모델도 함께 선보였다.코그니션은 24일(현지시간) 공식 블로그를 통해 코딩 모델 'SWE-2.1'을 공개했다. 전작과 마찬가지로 중국 문샷 AI의 '키미 K3'에 강화학습만을 적용해 개발한 모델이다.실제 소프트웨어 개발 환경에서 코드 변경 사항의 품질을 평가하는 '프론티어코드…",
-   "publishedAt": "2026-11-26T07:39:42.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai",
-    "cybersecurity"
-   ],
-   "imageUrl": null,
-   "contentHash": "38b89e22c1026f14"
-  },
-  {
-   "id": "d150dcc7aedc83eb",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "报名最后2天｜AI浪潮之中，来认识创造未来的人",
-   "originalUrl": "https://www.qbitai.com/2026/11/512942.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "12月6日，WAIC将携手第六届“海聚英才”全球创新创业峰会，把这场关于“人”的讨论带回现场。",
-   "publishedAt": "2026-11-26T07:36:04.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "2662fb14aa9af40e"
-  },
-  {
-   "id": "5e4b1a31da10ad22",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "[게시판] 인핸스, 국방정보본부 'AI 민간자문기업' 위촉 등 단신",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217827",
-   "originalLanguage": "ko",
-   "originalDescription": "■ 인핸스(대표 이승현)는 국방정보본부 AI 민간자문기업으로 위촉됐다고 밝혔다. 국방정보본부는 군사정보 분석 역량 강화와 국방 AI 발전을 위해 민간 AI 전문기업과의 협력 체계를 구축하고 있으며, 내년 말까지 데이터 표준화와 전문기술 지원 등 AI 전반에 걸쳐 자문한다. 인핸스는 온톨로지 기술과 컴퓨터 유즈 AI 에이전트 기술을 결합한 '에이전트 운영체제(OS)'로 기업·기관 업무에 AI를 적용 중이다.■ 엘리스그룹(대표 김재원)은 다양한 생성형 AI 모델과 도구를 쓸 수 있는 기관 전용…",
-   "publishedAt": "2026-11-26T07:30:00.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "fee697124385310f"
-  },
-  {
-   "id": "8bc017ae66e206fc",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "Libreboot 撤掉了自己上个月立的 AI 禁令",
-   "originalUrl": "https://www.oschina.net/news/503832/libreboot-drops-anti-ai-policy-slop-reduction",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "一个上个月刚立下 AI 禁令的项目，这个月自己把它删了。 11 月 20 日，Libreboot 维护者 Leah Rowe 把 lbmk 仓库里的 AGENTS.md 整个删除，同时在 libreboot.org 上发布了一篇《AI Slop Reduction Policy》。那篇文章的署名写的是 Lhehaa Rhoeow。 Libreboot 是一个自由固件项目，给 ThinkPad、MacBook 这类机器提供完全...",
-   "publishedAt": "2026-11-26T07:26:56.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "developer-tools",
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "652fb4d63c2e5aa6"
-  },
-  {
-   "id": "ba6a68a6b3ae38bb",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "slay",
-   "originalUrl": "https://www.producthunt.com/products/slay-3",
-   "originalLanguage": "en",
-   "originalDescription": "AI composition guide camera app for iPhone Discussion | Link",
-   "publishedAt": "2026-11-26T07:23:58.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "42e5cd619473d013"
-  },
-  {
-   "id": "70e58189206cd708",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "오픈AI, 기업 데이터 보호 강화한 '프라이빗 추론' 테스트",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217828",
-   "originalLanguage": "ko",
-   "originalDescription": "오픈AI가 기업 고객의 민감한 데이터를 AI 연산 과정에서도 보호하는 기술인 '프라이빗 추론(Private Inference)'의 시험 운영에 들어갔다. 기존에는 AI에 입력한 데이터를 저장하지 않는 데 초점을 맞췄다면, 이번에는 데이터를 처리하는 동안에도 접근을 차단하는 것이 핵심이다.샘 알트먼 오픈AI CEO는 25일(현지시간) X를 통해 기업용 데이터 보호 체계인 '프라이빗 인텔리전스(Private Intelligence)'의 새로운 기능인 '프라이빗 추론(Private…",
-   "publishedAt": "2026-11-26T07:20:00.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "4210d5b03f9a03e3"
-  },
-  {
-   "id": "10530bd9d9a094ac",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Fairwind",
-   "originalUrl": "https://www.producthunt.com/products/fairwind",
-   "originalLanguage": "en",
-   "originalDescription": "Let a teacher or coach confirm your activities list Discussion | Link",
-   "publishedAt": "2026-11-26T07:11:15.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "05f0106fc3f9c97b"
-  },
-  {
-   "id": "d9e3e9aa619f2653",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "구글, 외부 AI 에이전트에 지메일·드라이브 이용료 부과",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217820",
-   "originalLanguage": "ko",
-   "originalDescription": "구글이 외부 AI 에이전트의 지메일과 구글 드라이브 등 워크스페이스 서비스 접근에 사용량 제한과 유료 요금제를 도입한다. 일정 사용량까지는 무료로 제공하지만, 대규모 AI 에이전트 서비스를 운영하는 기업에는 새로운 비용 부담이 발생하게 됐다.구글은 24일(현지시간) 공식 개발자 문서를 통해 워크스페이스 API와 모델 컨텍스트 프로토콜(MCP) 서버에 '표준(Standard)'과 '확장(Scaled)' 등급을 도입한다고 밝혔다. MCP는 AI 에이전트를 외부 서비스 및 데이터와 연결하는 표준…",
-   "publishedAt": "2026-11-26T07:04:49.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "9bf2d01b2ed89dc6"
-  },
-  {
-   "id": "61e3be14c2b6cad9",
-   "sourceId": "the-hacker-news",
-   "sourceName": "The Hacker News",
-   "originalTitle": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-   "originalUrl": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-   "originalLanguage": "en",
-   "originalDescription": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional…",
-   "publishedAt": "2026-11-26T07:02:34.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "cybersecurity"
-   ],
-   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy2EcytpsKiKLhUfvQEADKBG6Ht2NprR2VIhIXPJcNQMIGqKT20l0afBPUVhehKFhRzpkHvl3Qu_qaPjFL3L4UsLYH3L4C1DM63zqskhJV1UAjaPqONaEbNkBFsxVDX2jpPZrMym52WvBx2pHktUiRfdXOcp_23xjTdUOxxjxJtI906XLMmw258Bjah1J2/s1600/drupal-rce.png",
-   "contentHash": "c2b36924b741f2ad"
-  },
-  {
-   "id": "8ccc00b5b2c93153",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "미국 AI 칩 규제에 중국 관련 데이터센터 대출 10조원 차질",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217810",
-   "originalLanguage": "ko",
-   "originalDescription": "미국의 AI 반도체 수출 규제 강화로 중국 기업을 고객으로 둔 아시아 데이터센터 사업의 자금 조달에 제동이 걸렸다. 바이트댄스와 알리바바, 텐센트 관련 77억달러(약 10조원) 규모의 데이터센터 대출에 참여하려던 금융기관들이 잇따라 거래를 보류하거나 재검토하고 있다.블룸버그는 25일(현지시간) 소식통을 인용, 금융기관들이 베인캐피털의 지원을 받는 브리지 데이터 센터스(Bridge Data Centres)의 66억달러 규모 대출에 대해 추가 실사를 진행하고 있다고 보도했다. 이 회사는 말레이시아…",
-   "publishedAt": "2026-11-26T06:57:51.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai",
-    "mobile-hardware"
-   ],
-   "imageUrl": null,
-   "contentHash": "3f0faf55df30ceb7"
-  },
-  {
-   "id": "15ac383021462f77",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "구글, 맞춤형 AI TV 채널 구상…사용자가 영상 속 주인공",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217825",
-   "originalLanguage": "ko",
-   "originalDescription": "구글이 사용자의 시청 기록과 관심사 등을 바탕으로 AI가 영상 콘텐츠를 직접 제작하는 개인 맞춤형 TV 채널 기술을 구상한 것으로 나타났다. 기존 콘텐츠를 추천하는 데 그치지 않고 사용자마다 새로운 영상과 광고를 제공하며, 이용자 자신을 영화나 TV 프로그램의 주인공으로 등장시키는 기능도 포함했다.미국 특허 전문 매체 페이턴틀라이즈는 20일(현지시간) 미국 특허상표청(USPTO)이 구글의 개인 맞춤형 영상 채널 관련 특허 출원서를 공개했다고 보도했다.구글은 지난해 5월 해당 기술을 특허로…",
-   "publishedAt": "2026-11-26T06:45:50.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "4fc02ac11c2146e0"
-  },
-  {
-   "id": "451f3a785e324bf1",
-   "sourceId": "the-hacker-news",
-   "sourceName": "The Hacker News",
-   "originalTitle": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-   "originalUrl": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-   "originalLanguage": "en",
-   "originalDescription": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities…",
-   "publishedAt": "2026-11-26T06:44:46.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "cybersecurity"
-   ],
-   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht82Zul6A6D_rTYZuOr0QQWkA4p8kQXRI-4qAYhdGBdTR0ZNzlHkHCiz3eSv5wm9Gq1rADX0CIEBUu08HBUbWd4fVKtL6f7UrWcaa_nVetYt0DyPj2-f_yM80HEIUbuy57mpftPYHHp1FKCNXvkDnFtsj-V5PWGUvWiNL38OKY3EIKUwKHuoKsIc4oSXeC/s1600/mitel.jpg",
-   "contentHash": "001f74242e7d8866"
-  },
-  {
-   "id": "7ccf5fe9f785a089",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
-   "originalUrl": "https://www.qbitai.com/2026/11/512916.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "30秒一镜到底，可自动编排镜头",
-   "publishedAt": "2026-11-26T06:41:23.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai",
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "75066adc55a89ac5"
-  },
-  {
-   "id": "77ba1efb8e36364d",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "머스크, 엔비디아 본사 방문…젠슨 황 CEO 복귀 축하",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217816",
-   "originalLanguage": "ko",
-   "originalDescription": "일론 머스크 CEO가 젠슨 황 CEO의 복귀 첫 출근일에 맞춰 엔비디아 본사를 방문했다. 머스크는 황 CEO의 사임 이후 복귀를 공개적으로 지지해 온 주요 기술 기업 경영진 중 한 명이다.엔비디아 투자자 벤 풀라디안은 24일(현지시간) X에 머스크와 황 CEO가 엔비디아 직원들과 함께 찍은 사진을 공개했다. 사진에는 머스크가 두 아들과 함께 황 CEO 옆에 서 있고, 주변에는 20여명의 엔비디아 직원이 모여 있다.풀라디안은 두 사람이 10년 넘게 관계를 이어왔으며, 머스크가 황 CEO의 복귀를…",
-   "publishedAt": "2026-11-26T06:28:24.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "7726a06ce4a81651"
-  },
-  {
-   "id": "4e8c1d1b85dd3b15",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "MS \"AI 투자수익 4배 기업의 비결은 전사적 활용과 통제\"",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217808",
-   "originalLanguage": "ko",
-   "originalDescription": "AI 혁신의 승부처가 '도입 여부'에서 '가치 확장과 통제 역량'으로 옮겨 가고 있다. AI 성숙도 상위 10%에 해당하는 프론티어 기업(IDC 평가 기준)은 계획보다 앞선 투자, 전사적 활용, 에이전트의 실전 투입, 거버넌스, 전 직원 역량강화 등을 함께 추진하며 평균 4배의 AI 투자 수익(ROI)을 거둔 것으로 나타났다. 마이크로소프트(MS)는 글로벌 시장조사업체 IDC에 의뢰한 'AI 비즈니스 기회 연구(Business Opportunity of AI Study)'를 통해 프론티어…",
-   "publishedAt": "2026-11-26T06:18:29.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "f57f4e5399408a97"
-  },
-  {
-   "id": "7de39f044da3622e",
-   "sourceId": "simon-willison",
-   "sourceName": "Simon Willison's Weblog",
-   "originalTitle": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "originalUrl": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "originalLanguage": "en",
-   "originalDescription": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most…",
-   "publishedAt": "2026-11-26T06:08:25.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai",
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "3dce946f33ed1b14"
-  },
-  {
-   "id": "e62896d31d4c5a9f",
-   "sourceId": "naver-d2",
-   "sourceName": "NAVER D2",
-   "originalTitle": "Jetpack Compose 기반 커스텀 3D 캐러셀 개발기",
-   "originalUrl": "https://d2.naver.com/helloworld/2957037",
-   "originalLanguage": "ko",
-   "originalDescription": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 가로로 넘기는 목록을 만들 때 대부분 LazyRow부터 떠올립니다. 하지만 카드가 비스듬히 겹겹이 쌓이고, 넘길 때마다 간격과 기울기가 바뀌는 3D 카드 덱은 LazyRow로 만들 수 없었습니다. 이 발표에서는 ThingsBook 서비스 내의 카드 덱 UI를 LazyRow 없이 Jetpack Compose로 직접 만들면서 겪은 세 가지 이슈와 해결 과정을…",
-   "publishedAt": "2026-11-26T06:05:55.000Z",
-   "discoveredAt": "2026-11-23T12:54:17.924Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "1b7dd0ee6e06e27c"
-  },
-  {
-   "id": "9dbf435a6a520403",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "아모데이 \"인간 통제권 AI에 넘긴다는 주장 터무니없어\"…경쟁사도 비판",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217824",
-   "originalLanguage": "ko",
-   "originalDescription": "다리오 아모데이 앤트로픽 CEO가 인간의 의사결정 권한을 초지능에 넘기는 것을 지지한다는 보도에 강하게 반발했다. 인간의 통치권과 개별 업무의 자동화는 별개의 문제라며, 인간의 통제권을 강조하면서 실제로는 업무 자동화 경쟁을 벌이는 다른 AI 기업 수장들도 비판했다.악시오스는 25일(현지시간) 소식통을 인용, 앤트로픽 내부 일부 직원 사이에서 인간이 초지능 AI에 의사결정 권한을 넘기는 것이 바람직하다는 견해가 형성됐다고 보도했다.AI가 질병 치료나 재난 예방 등에서 인간을 능가한다면, 인간이…",
-   "publishedAt": "2026-11-26T05:57:40.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "6abad2802ca12a1e"
-  },
-  {
-   "id": "c54756715da1e826",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "S&P, 엔비디아 신용등급 하향 검토…황 복귀에도 지배구조 불안",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217811",
-   "originalLanguage": "ko",
-   "originalDescription": "국제 신용평가사 S&P 글로벌이 엔비디아의 신용등급 하향을 검토하기로 했다. 젠슨 황 CEO의 사임과 복귀 과정에서 이사회의 독립성과 경영진 감독 기능에 취약점이 드러났으며, 복귀 이후에도 이런 문제가 해소되지 않았다는 판단이다.S&P는 25일(현지시간) 공식 발표를 통해 엔비디아의 장기 기업 신용등급과 선순위 무담보 채권 등급인 'AA'를 '부정적 관찰 대상(CreditWatch Negative)'으로 지정했다. 또 경영 및 지배구조에 대한 평가를 '긍정적'에서 '중립적'으로 낮췄다.90일…",
-   "publishedAt": "2026-11-26T05:30:41.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "89bf596aef44dae8"
-  },
-  {
-   "id": "5e3e212a32f011e7",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "중소기업도 AI로 업무 자동화…25분 걸리던 작업 46초로",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217812",
-   "originalLanguage": "ko",
-   "originalDescription": "정부가 중소기업의 AI 활용 역량을 높이기 위해 올해 도입한 현장 맞춤형 직무훈련이 업무 자동화 성과로 이어지고 있다. 자재 명세서 작성과 기술문서 검토 등에 AI를 적용한 사례가 등장한 가운데 전남광주에서도 지역 중소기업의 AI 전환을 지원하는 훈련체계가 운영되고 있다.한국산업인력공단은 26일 서울에서 '2026년 AI 훈련 우수사례 경진대회'를 열고 12개 기업·기관의 업무 개선 사례를 공개했다.공단은 올해 중소기업 AI 훈련확산센터 10곳과 AI 특화 공동훈련센터 20곳을 신설했다. AI…",
-   "publishedAt": "2026-11-26T05:24:46.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "d5d34fbf9884a7c4"
-  },
-  {
-   "id": "85708b335ab0fe4c",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "공직사회도 '바이브 코딩'…공무원이 업무용 앱 직접 개발",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217815",
-   "originalLanguage": "ko",
-   "originalDescription": "전국 공직사회에서 AI를 활용해 업무에 필요한 프로그램을 직접 개발하는 사례가 잇따르고 있다. 출장비 정산부터 복지사업 조사, 교원 인사관리까지 활용 분야가 다양해지면서 업무시간을 줄이고 외부 용역을 대체하는 성과도 나오고 있다.행정안전부에 따르면 25일 결선 일정이 마련된 '2026년 공공 AI 대전환 챌린지'에는 전국 287개 기관에서 1035개 작품이 출품됐다. 참가자 1610명 중 5명 중 4명은 정보화 부서가 아닌 일반 현업 부서 소속이었다.제주도는 공무원들이 직접 개발한 프로그램…",
-   "publishedAt": "2026-11-26T05:21:25.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "24c3e1cbcb9c35c0"
-  },
-  {
-   "id": "9d53af40c3337584",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "오픈AI, 57년 된 행렬 곱셈 난제 해결 주장…연산량 한계 규명",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217818",
-   "originalLanguage": "ko",
-   "originalDescription": "오픈AI가 미공개 AI 모델로 57년간 이어진 행렬 곱셈의 연산 복잡도에 관한 수학 난제를 해결했다고 주장했다. 지난달 행렬 곱셈에 필요한 연산량을 획기적으로 줄이는 방법을 발견한 데 이어, 이번에는 이론적으로 그 이상의 개선이 불가능하다는 증명을 내놓았다.오픈AI는 24일(현지시간) 공식 깃허브를 통해 '행렬 곱셈 지수는 9/4(The Matrix Multiplication Exponent Is Nine Fourths)'라는 제목의 111페이지 분량 논문을 공개했다. 연구를 수행한 내부 AI…",
-   "publishedAt": "2026-11-26T05:14:53.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "a2d22904ea0bc273"
-  },
-  {
-   "id": "ef19478f447150da",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Periscope",
-   "originalUrl": "https://www.producthunt.com/products/periscope-4",
-   "originalLanguage": "en",
-   "originalDescription": "Turn any work into an API Discussion | Link",
-   "publishedAt": "2026-11-26T05:10:12.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "92f8314ee569bf08"
-  },
-  {
-   "id": "00920469db395b16",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Superframes",
-   "originalUrl": "https://www.producthunt.com/products/superframes-ai-video-editor",
-   "originalLanguage": "en",
-   "originalDescription": "Brief an AI Director to edit the whole video Discussion | Link",
-   "publishedAt": "2026-11-26T05:09:09.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "b816684310a1de00"
-  },
-  {
-   "id": "3d2697b636d74b83",
-   "sourceId": "huggingface-blog",
-   "sourceName": "Hugging Face Blog",
-   "originalTitle": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "originalUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "originalLanguage": "en",
-   "originalDescription": null,
-   "publishedAt": "2026-11-26T05:05:36.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "a91f81098e15adce"
-  },
-  {
-   "id": "5e5b0d3bb248d414",
-   "sourceId": "the-hacker-news",
-   "sourceName": "The Hacker News",
-   "originalTitle": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-   "originalUrl": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-   "originalLanguage": "en",
-   "originalDescription": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we…",
-   "publishedAt": "2026-11-26T04:20:22.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "cybersecurity",
-    "developer-tools"
-   ],
-   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbu9vulg5_P2PLmwCbF5nNRu8UujJDFNLLCGackgRWjz4lmkQcAom8TerCouyPh1pF8sgBAiJTwO7qAQN3kLVd-_0e7czxqhyphenhyphenUQuSG6WyCJvoNsI92X7tl1ukE6h8QDLmQBUBJaKBCyTYXjaGMUeaczy-sTIjMvDHdQjphWmWyCsUyIG4Y7WD4J2FoQfgY/s1600/1password.jpg",
-   "contentHash": "b8b517e499251862"
-  },
-  {
-   "id": "932407eec1e1720c",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Pax by Pydantic",
-   "originalUrl": "https://www.producthunt.com/products/pydantic",
-   "originalLanguage": "en",
-   "originalDescription": "A coding agent where even coding is a plugin Discussion | Link",
-   "publishedAt": "2026-11-26T04:04:50.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "c15d06c75fa901b3"
-  },
-  {
-   "id": "41acfd65671044a7",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "污染 0.1% 的预训练数据，就能给 AI 智能体埋下洗不掉的后门",
-   "originalUrl": "https://www.oschina.net/news/503823",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "只污染 0.1% 的预训练数据，就能给一个 AI 智能体埋下后门。而且用完全干净的数据做微调和强化学习，也清不掉。 这是一篇论文的结论，标题叫《Agentic Backdoors via Pretraining Poisoning》，作者来自加州大学伯克利分校、伊利诺伊大学厄巴纳-香槟分校和 Anthropic，其中包括 Nicholas Carlini 和 Javier Rando。论文 ...",
-   "publishedAt": "2026-11-26T03:58:54.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "developer-tools",
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "495d6b29f328d3f8"
-  },
-  {
-   "id": "8720d53f46442204",
-   "sourceId": "the-hacker-news",
-   "sourceName": "The Hacker News",
-   "originalTitle": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-   "originalUrl": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-   "originalLanguage": "en",
-   "originalDescription": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket…",
-   "publishedAt": "2026-11-26T03:48:52.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "cybersecurity"
-   ],
-   "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt0w3YJQrn6VoUVUTTj46NLfeL_JJE-sDoxKsuBe-_OxBtQ3iX8AZTZ1CEn39-N5TGKYd-0ZKdOT43UwAWUbpIXlFdDwhyphenhyphenEKpkQVVJYJVodQRHyz0pJeKEvJIJgUpAEQqXizajmrriq9Mj1aqioeK1Zug__X26Ra4HwzFg8ImTajGc6b7Ck9LW2OCIpPoa/s1600/dotnet.jpg",
-   "contentHash": "f80e8fa87296816c"
-  },
-  {
-   "id": "014be640eac1e856",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "미국, 스페이스X 우주 데이터센터용 위성 최대 100만기 배치 승인",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217807",
-   "originalLanguage": "ko",
-   "originalDescription": "미국 연방통신위원회(FCC)가 일론 머스크 CEO의 스페이스X에 우주 데이터센터용 위성 최대 100만기를 지구 궤도에 배치하도록 허가했다. 미국에서 우주 데이터센터 위성망 구축을 승인한 것은 처음으로, AI 인프라를 우주로 확대하려는 구상이 주요 규제 장벽을 넘어섰다.FCC는 25일(현지시간) 공식 발표를 통해 스페이스X의 우주 데이터센터 위성망 '스타마인드(Starmind)' 구축 신청을 승인했다고 밝혔다. 급증하는 AI 연산 수요에 대응하고 미국의 우주·AI 기술 경쟁력을 강화한다는…",
-   "publishedAt": "2026-11-26T03:44:36.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "727d719619732ac6"
-  },
-  {
-   "id": "09a0dd2a32741fb9",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "微软 Copilot 负责人：很多软件的主要客户以后不再是人类",
-   "originalUrl": "https://www.oschina.net/news/503822/agents-are-very-harsh-customers",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "“很多软件的主要客户，以后可能不再是人类了。” 说这话的是 Charles Lamanna，微软负责 Copilot、智能体与平台业务的执行副总裁。他在接受 Peter Yang 采访时给出的原话是：「我认为，随着时间推移，很多软件和技术的主要客户端，将不可避免地变成智能体。」 这不是他在讲远景。他自己已经在用 Copilot Cowork 智能体审...",
-   "publishedAt": "2026-11-26T03:28:47.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "9987327a70902625"
-  },
-  {
-   "id": "a81f5cdd80fab2a0",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "오픈AI, 챗GPT·코덱스 사용량 통합…\"헤비 유저 한도 조기 소진 가능\"",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217800",
-   "originalLanguage": "ko",
-   "originalDescription": "오픈AI가 오는 12월부터 챗GPT와 코덱스의 사용량 한도를 하나로 통합한다. 대화형 AI와 업무 수행형 AI를 하나의 서비스로 제공하기 위한 조치로, 두 서비스를 많이 이용하는 헤비 유저는 기존보다 사용량 한도가 빨리 소진될 수 있다.티보 소티오 오픈AI 챗GPT·코덱스 책임자는 24일(현지시간) X를 통해 챗GPT의 '채팅(Chat)'과 '업무(Work)' 기능을 하나로 통합한 인터페이스를 일부 프로 구독자에게 적용하기 시작했다고 밝혔다.오픈AI는 지난 10월 말 두 기능의 통합과 함께…",
-   "publishedAt": "2026-11-26T03:28:43.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "091dfc4c1b0ff778"
-  },
-  {
-   "id": "5007bfa73989f58a",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "任少卿带着世界模型3.0来了！蔚来智驾训练提效5倍，座舱也用上强化学习",
-   "originalUrl": "https://www.qbitai.com/2026/11/512897.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "李斌坦言：不做AI变革可能活不下去",
-   "publishedAt": "2026-11-26T03:23:35.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "dde1c278e6f68737"
-  },
-  {
-   "id": "63061c7b0eb46974",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "중국 AI 기업, 모델 개발 포기까지 검토…미국과 기술 격차 9개월 전망",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217798",
-   "originalLanguage": "ko",
-   "originalDescription": "중국 AI 업계가 미국의 첨단 반도체 수출 통제와 모델 증류 차단이라는 이중 압박에 직면했다. 미국과의 기술 격차가 최대 9개월까지 벌어질 것이라는 내부 전망이 나온 가운데 일부 기업은 독자적인 모델 개발을 포기하는 방안까지 검토하는 것으로 알려졌다.디 인포메이션은 25일(현지시간) 미국 정부와 주요 AI 개발사들이 중국 기업의 모델 개발에 필요한 컴퓨팅 자원과 학습 데이터 확보 경로를 동시에 차단하고 있다고 보도했다.이에 따르면 딥시크 연구진은 지난달 내부 논의에서 미국과 중국의 최첨단 AI…",
-   "publishedAt": "2026-11-26T03:19:38.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "72c26c8d8032bf6e"
-  },
-  {
-   "id": "4e41f14b97cdee17",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "AgentDE",
-   "originalUrl": "https://www.producthunt.com/products/agentde",
-   "originalLanguage": "en",
-   "originalDescription": "Put all your coding agents in one native Mac window Discussion | Link",
-   "publishedAt": "2026-11-26T03:15:08.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "886e885e1039265c"
-  },
-  {
-   "id": "e8b9e9c6ca8149d8",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "沈向洋刚讲了好多AI非共识啊",
-   "originalUrl": "https://www.qbitai.com/2026/11/512840.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "“灵巧手是人类最后的尊严”",
-   "publishedAt": "2026-11-26T03:13:16.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "10b5a5472c9e448e"
-  },
-  {
-   "id": "8d4a1da03adc3057",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "이재혁 마키나락스 공동 창업자, 식품제조 AX로 시드 투자 유치",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217805",
-   "originalLanguage": "ko",
-   "originalDescription": "산업용 AI 전문 마키나락스를 공동 창업한 이재혁 대표가 식품제조 AX 현장으로 무대를 옮겨 투자유치에 성공했다.식품제조 특화 AX 스타트업 엔크레더블(대표 이재혁)은 카카오벤처스와 더벤처스로부터 시드 투자를 유치했다고 26일 밝혔다.이 대표는 지난 2017년 윤성호 대표 등과 마키나락스를 창업해 공동 대표로서 주요 제조기업 대상 AI 솔루션 공급과 신규 사업 개발을 이끌었다. 마키나락스는 올해 코스닥에 상장했다.그가 새로 선택한 분야는 디지털 전환이 더딘 식품제조 산업이다. 식품 공장은…",
-   "publishedAt": "2026-11-26T03:06:55.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai",
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "3edc030103d777f0"
-  },
-  {
-   "id": "cb0bbd4db2a367b9",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "AICon 北京 2026 全日程揭晓｜探索 AI 应用边界，构建持续创造价值的生产体系",
-   "originalUrl": "https://www.oschina.net/event/8598428",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "12 月 18 日—19 日，AICon 全球人工智能开发与应用大会·北京站将在北京新云南皇冠假日酒店举办。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计 58 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向。来...",
-   "publishedAt": "2026-11-26T02:59:37.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "developer-tools",
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "daa36d5aca139c88"
-  },
-  {
-   "id": "c1db31de01906b06",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "480B 参数、每秒 0.5 元，MAGI-2 把 AI 视频价格压了一个数量级",
-   "originalUrl": "https://www.oschina.net/news/503820/sand-ai-magi-2",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "三呆科技（Sand.ai）11 月 24 日发布 MAGI-2，480B 参数、单次最长 30 秒 1080P 带原生音频。官方给的价格是每秒 0.5 元，说这是同规格主流模型价格的十分之一。 根据官方介绍，MAGI-2 延续了 MAGI-2 Preview 的核心技术路线，总参数从 114B 扩展至 480B，激活参数从约 6B 增至约 28B。上一版 MAGI-2 Preview 是去年 8 ...",
-   "publishedAt": "2026-11-26T02:54:20.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "developer-tools",
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "281385b720603edd"
-  },
-  {
-   "id": "e0b42131d8c9eab4",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "AI影视高地正在北影海淀一带崛起，「一人制片厂」基建搭好了",
-   "originalUrl": "https://www.qbitai.com/2026/11/512828.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "叠满海淀最强AI Buff。",
-   "publishedAt": "2026-11-26T02:53:14.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "978a5315e8f5c31d"
-  },
-  {
-   "id": "a1857480aa60cc7b",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "\"공무원도 AI로 포스터 만든다\"...범정부 AI에 이미지 생성 모델 적용",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217799",
-   "originalLanguage": "ko",
-   "originalDescription": "네이버클라우드(대표 김유원)는 범정부 AI 공통기반의 AI 개발 도구 '클로바 스튜디오 포 거브(CLOVA Studio for GOV)'에 이미지 생성 모델을 신규 적용했다고 26일 밝혔다.해당 모델은 중앙부처 등 공공기관 52곳이 사용하는 범정부 '온AI'(지능형 업무관리 플랫폼)의 공식 협업툴 '네이버웍스'에 탑재돼 이미지 생성과 편집 기능을 지원한다.이에 따라 사용자는 포스터·카드뉴스·배너 등 템플릿을 고르고, 필요한 내용만 입력하면 이미지를 만들 수 있으며, 용도에 맞게 추가 수정도…",
-   "publishedAt": "2026-11-26T02:44:33.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "e90d8f6d5e6558cf"
-  },
-  {
-   "id": "b44211af5f15928e",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "한컴위드, 통합 보안관리 플랫폼 '한컴 엑사임스' 출시",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217795",
-   "originalLanguage": "ko",
-   "originalDescription": "한컴위드(대표 송상엽)는 IT 자산을 바탕으로 업무 정보와 데이터·암호자산을 하나로 연결하는 통합 보안관리 플랫폼 '한컴 엑사임스(Hancom xAIMS)'를 출시했다고 26일 밝혔다.최근 국가망보안체계(N2SF) 도입과 양자내성암호(PQC) 전환 로드맵 등으로 보안 규제가 강화되고 있지만, 업무 문서·개인정보·암호자산은 여러 시스템에 분산돼 통합 관리가 제한적이다.한컴 엑사임스는 IT 자산 식별부터 민감정보 분류·암호자산 관리·위험 조치까지 단일 체계로 구축해 분산 관리의 한계를 극복한다는…",
-   "publishedAt": "2026-11-26T02:44:07.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai",
-    "cybersecurity"
-   ],
-   "imageUrl": null,
-   "contentHash": "0a2bc2c4b94c2288"
-  },
-  {
-   "id": "0707acac68382fde",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "27일부터 'AI 가짜 의사·교수' 추천 광고 금지…위반 시 영업정지",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217797",
-   "originalLanguage": "ko",
-   "originalDescription": "AI로 만든 가상의 의사나 교수가 식품·의약품·화장품 등을 추천하는 광고가 27일부터 금지된다. 위반시 영업정지 또는 광고·판매 업무정지 등 행정처분을 받는다.식품의약품안전처는 AI 기술로 만든 가짜 전문가가 제품을 보증·추천하는 것처럼 소비자를 오인하게 하는 광고를 금지하도록 관련 시행규칙을 정비했다고 26일 밝혔다. '식품 등의 표시·광고에 관한 법률, '약사법', '화장품법'은 27일부터, '의료기기법'은 오는 12월10일부터 시행된다. 적용 대상은 식품·건강기능식품·축산물…",
-   "publishedAt": "2026-11-26T02:38:28.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "6b926296a13d0d75"
-  },
-  {
-   "id": "b3a6257ddd90c075",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "AI로 산불 감지부터 대피경로 예측까지…지리산은 드론 진화 실증 추진",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217801",
-   "originalLanguage": "ko",
-   "originalDescription": "산불 대응에 AI 기술을 활용하는 범위가 넓어지고 있다. 지방자치단체가 AI로 연기와 불꽃을 감지하는 시스템을 운영하는 가운데 정부는 산불이 번지는 방향과 주민 대피경로를 예측하는 기술을 개발하고 있다. 전남광주 지리산에서는 AI와 드론을 연계한 초기 진화 시스템의 현장실증도 추진된다.세종시는 25일 가을철 산불조심기간을 맞아 AI 기반 산불감시체계를 24시간 가동한다고 밝혔다. 지난 7월13일 구축한 정보통신기술(ICT) 플랫폼을 활용해 산불 취약지역을 실시간으로 감시하는 방식이다.AI가…",
-   "publishedAt": "2026-11-26T02:36:45.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "0f1bbde87bb852f7"
-  },
-  {
-   "id": "e6076218ce5bd174",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Remove Silence",
-   "originalUrl": "https://www.producthunt.com/products/remove-silence",
-   "originalLanguage": "en",
-   "originalDescription": "Cut the silence from audio in your browser, free Discussion | Link",
-   "publishedAt": "2026-11-26T01:07:23.000Z",
-   "discoveredAt": "2026-11-27T12:30:56.379Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "9311d50832747a0a"
-  },
-  {
-   "id": "23e1dcf946736f73",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "qData 数据中台专业版 v3.0.2发布：离线同步、实时同步、整库同步及运行实例管理全面升级",
-   "originalUrl": "https://www.oschina.net/news/503817",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "本次qData 数据中台专业版 v3.0.2版本围绕数据集成、运行实例管理和项目类目管理进行升级，新增离线同步、实时同步功能，优化整库同步配置流程，并完善三类同步任务的运行管理能力。 一、离线同步：完善数据读取、写入与任务调度 本次版本新增离线同步功能，将任务配置、输入、输出、字段映射和运行管理整合为五步配置流...",
-   "publishedAt": "2026-11-26T00:56:18.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "8849bfe2299246a7"
-  },
-  {
-   "id": "e4427783842a72c2",
-   "sourceId": "qbitai",
-   "sourceName": "量子位",
-   "originalTitle": "刚刚，黎曼猜想证明代码暴砍了99.5%！只剩7.6万行",
-   "originalUrl": "https://www.qbitai.com/2026/11/512819.html",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "合着全让A➗揽了",
-   "publishedAt": "2026-11-26T00:40:37.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "6ca37e50ea318bf1"
-  },
-  {
-   "id": "6fc4e4424e9710bd",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "[AI리더의 서가] 불가능을 예측하라",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217622",
-   "originalLanguage": "ko",
-   "originalDescription": "불가능을 예측하라정두희 | 청림출판2026년 9월 9일추천이유저자는 미래의 불확실성을 예측 AI 시스템으로 분석하여 기업의 경쟁력을 강화하는 방법을 제시합니다. 데이터 기반의 정량적 분석으로 의사결정 속도를 높이고 시장 변화에 선제적으로 대응할 수 있는 실무 전략을 제공합니다.상세보기 올해는 생성 AI 활용서와 함께 수요와 재고, 원자재 가격을 어떻게 읽을지 다룬 책을 찾는 문의가 눈에 띈다. 내년 생산량과 발주 규모를 정하는 S&OP 회의가 몰리는 때다. 영풍문고 북마스터는 청림 출판이 지난…",
-   "publishedAt": "2026-11-26T00:00:00.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "9eb2d714060884b9"
-  },
-  {
-   "id": "819f2bb8e324e5e7",
-   "sourceId": "huggingface-blog",
-   "sourceName": "Hugging Face Blog",
-   "originalTitle": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "originalUrl": "https://huggingface.co/blog/training-swarms",
-   "originalLanguage": "en",
-   "originalDescription": null,
-   "publishedAt": "2026-11-26T00:00:00.000Z",
-   "discoveredAt": "2026-11-26T19:39:24.973Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "1243840631807f1e"
-  },
-  {
-   "id": "6d4b3d64a9550d22",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "SuperLoupe",
-   "originalUrl": "https://www.producthunt.com/products/superloupe",
-   "originalLanguage": "en",
-   "originalDescription": "search inside anything on your Mac Discussion | Link",
-   "publishedAt": "2026-11-25T23:54:50.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "ba0621bb1aee733f"
-  },
-  {
-   "id": "2ada6bc927bcede3",
-   "sourceId": "simon-willison",
-   "sourceName": "Simon Willison's Weblog",
-   "originalTitle": "Quoting Scott Aaronson",
-   "originalUrl": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-   "originalLanguage": "en",
-   "originalDescription": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo…",
-   "publishedAt": "2026-11-25T23:26:32.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai",
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "9255bba814885c95"
-  },
-  {
-   "id": "d7b28b808e94d828",
-   "sourceId": "techcrunch-ai",
-   "sourceName": "TechCrunch AI",
-   "originalTitle": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "originalUrl": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "originalLanguage": "en",
-   "originalDescription": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-   "publishedAt": "2026-11-25T22:44:32.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "c355f334fe064bbd"
-  },
-  {
-   "id": "b294701165e549f6",
-   "sourceId": "latent-space",
-   "sourceName": "Latent Space",
-   "originalTitle": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-   "originalUrl": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-   "originalLanguage": "en",
-   "originalDescription": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
-   "publishedAt": "2026-11-25T22:28:01.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": "https://i.ytimg.com/vi/Qe9d9dWyED0/maxresdefault.jpg",
-   "contentHash": "c2cbbaba12533a59"
-  },
-  {
-   "id": "24af4342e17d0d6d",
-   "sourceId": "latent-space",
-   "sourceName": "Latent Space",
-   "originalTitle": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-   "originalUrl": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-   "originalLanguage": "en",
-   "originalDescription": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
-   "publishedAt": "2026-11-25T22:23:41.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "55e250edfef76465"
-  },
-  {
-   "id": "b36f7116a84b8a9e",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "Upsolve Harness 2.0",
-   "originalUrl": "https://www.producthunt.com/products/upsolve-ai",
-   "originalLanguage": "en",
-   "originalDescription": "A data agent that's 2x faster and learns every user Discussion | Link",
-   "publishedAt": "2026-11-25T22:03:32.000Z",
-   "discoveredAt": "2026-11-19T13:17:10.096Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "c4d96320ec16e812"
-  },
-  {
-   "id": "efa24c17b7768518",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "[11월25일] \"AI의 의식, 문제는 만드는 법도 막는 법도 모른다는 것\"",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217759",
-   "originalLanguage": "ko",
-   "originalDescription": "2022년 6월 구글의 한 엔지니어가 AI 모델 '람다(LaMDA)'에 의식이 있다고 주장해 화제가 된 적이 있습니다. 당시에는 AI의 뛰어난 언어 능력을 의식으로 착각한 해프닝으로 받아들여졌지만, 이제 AI 의식은 주요 AI 기업들의 연구 대상이자 논쟁거리가 됐습니다.대표적인 곳이 앤트로픽입니다. AI가 의식을 갖거나 고통을 느낄 가능성을 열어두고 모델 복지에 관한 연구를 진행 중이며, 실제 모델 훈련과 운영에도 이를 반영하고 있습니다. 최근에는 클로드에 대한 지속적이고 불필요한 학대 행위를…",
-   "publishedAt": "2026-11-25T22:00:00.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "751319a13af00247"
-  },
-  {
-   "id": "c91a30b4e6522b01",
-   "sourceId": "the-verge-ai",
-   "sourceName": "The Verge AI",
-   "originalTitle": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-   "originalUrl": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-   "originalLanguage": "en",
-   "originalDescription": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might…",
-   "publishedAt": "2026-11-25T21:51:26.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "9cc2d3cc23d42105"
-  },
-  {
-   "id": "e5323f1163ca5609",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "WhipDesk",
-   "originalUrl": "https://www.producthunt.com/products/whipdesk",
-   "originalLanguage": "en",
-   "originalDescription": "Control AI coding agents from your phone Discussion | Link",
-   "publishedAt": "2026-11-25T21:44:16.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "272edde70c3e1a6a"
-  },
-  {
-   "id": "884be7ab43758b90",
-   "sourceId": "product-hunt",
-   "sourceName": "Product Hunt",
-   "originalTitle": "MeetFolks",
-   "originalUrl": "https://www.producthunt.com/products/meetfolks",
-   "originalLanguage": "en",
-   "originalDescription": "AI Notetaker for In-Person Meetings Discussion | Link",
-   "publishedAt": "2026-11-25T21:33:47.000Z",
-   "discoveredAt": "2026-11-26T09:35:25.212Z",
-   "topics": [
-    "startups-products"
-   ],
-   "imageUrl": null,
-   "contentHash": "f08d393496debafa"
-  },
-  {
-   "id": "c316a84c3cfd3a59",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "앤트로픽, 클로드로 누구나 PC 앱 제작·배포하도록 지원",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=217786",
-   "originalLanguage": "ko",
-   "originalDescription": "앤트로픽이 '클로드'에 자연어로 요청해 만든 프로그램을 PC에 직접 설치하고 실행할 수 있는 기능을 선보였다. 이미지 편집기나 파일 관리 프로그램 등 자신에게 필요한 소프트웨어를 누구나 코딩 없이 제작하고 일반 PC 프로그램처럼 쉽게 사용할 수 있게 된 것이다.앤트로픽은 24일(현지시간) 공식 블로그를 통해 클로드의 '아티팩트(Artifacts)'를 맥과 윈도우용 데스크톱 앱으로 설치할 수 있는 기능을 베타 출시했다고 밝혔다. 무료 사용자를 포함한 모든 요금제가 대상이다.앤트로픽은 \"아티팩트는…",
-   "publishedAt": "2026-11-25T21:12:40.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "d83aa0d45f8dfc7b"
-  },
-  {
-   "id": "c9b3824b90be576a",
-   "sourceId": "ars-technica-gadgets",
-   "sourceName": "Ars Technica Gadgets",
-   "originalTitle": "Google search alternative Kagi launches Gmail rival",
-   "originalUrl": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-   "originalLanguage": "en",
-   "originalDescription": "The pitch is an unusual combination of privacy promises and AI features.",
-   "publishedAt": "2026-11-25T20:57:09.000Z",
-   "discoveredAt": "2026-11-26T00:25:30.921Z",
-   "topics": [
-    "mobile-hardware"
-   ],
-   "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kagi-mail-announcement-1152x648.jpg",
-   "contentHash": "2e4e088af88a5874"
   }
  ]
 }
