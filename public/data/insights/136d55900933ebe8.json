@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "136d55900933ebe8",
+ "contentHash": "7e1247ecc15a103a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-08T02:10:14.926Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Let us organize agents from the basics: workflows, harnesses, and tools",
+   "summary": "This article discusses the terminology around AI agents, distinguishing between predefined workflows and autonomous agents. Workflows follow a fixed code path where execution order is owned by code, while agents allow the model to dynamically choose the next steps in a loop to achieve a goal. The author also explores the execution harness that wraps the model and the use of tools, including MCP and A2A, referencing examples from Claude Code and Anthropic guidance.",
+   "impact": "Understanding the clear boundary between workflows and agents could help developers design more reliable AI applications, better estimate costs, and improve debugging. Security teams and developers may also benefit from recognizing how execution harnesses and loops manage model boundaries and prevent runaway loops.",
+   "keyPoints": [
+    "Workflows use predefined code paths to link LLM calls and tool execution, whereas agents let the model dynamically choose actions in a loop.",
+    "The core structure of an agent is a while loop that runs until a termination condition or safety limit is met.",
+    "Modern agents use native tool calling instead of the text-based protocol used in the classic 2022 ReAct pattern."
+   ]
+  },
+  "km": {
+   "title": "តោះស្វែងយល់ពីភ្នាក់ងារពីមូលដ្ឋាន៖ workflows, harnesses និង tools",
+   "summary": "អត្ថបទនេះពិភាក្សាអំពីវាក្យស័ព្ទជុំវិញ AI agents ដោយបែងចែករវាង workflows ដែលបានកំណត់ទុកជាមុន និង agents ដែលមានស្វ័យភាព។ Workflows ដើរតាមផ្លូវកូដដែលបានកំណត់ ខណៈដែល agents អនុញ្ញាតឱ្យម៉ូដែលជ្រើសរើសជំហានបន្ទាប់ដោយស្វ័យប្រវត្តិដើម្បីសម្រេចគោលដៅ។ អ្នកនិពន្ធក៏បានរុករកអំពី execution harness ដែលព័ទ្ធជុំវិញម៉ូដែល និងការប្រើប្រាស់ tools រួមទាំង MCP និង A2A ផងដែរ។",
+   "impact": "ការយល់ដឹងពីព្រំដែនច្បាស់លាស់រវាង workflows និង agents អាចជួយឱ្យអ្នកអភិវឌ្ឍន៍រចនាកម្មវិធី AI ប្រកបដោយភាពជឿជាក់ខ្ពស់ កំណត់ការចំណាយបានល្អ និងងាយស្រួលក្នុងការបំបាត់កំហុស។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ក៏អាចទទួលបានផលប្រយោជន៍ពីការគ្រប់គ្រង loop និងព្រំដែនម៉ូដែលផងដែរ។",
+   "keyPoints": [
+    "Workflows ប្រើប្រាស់ផ្លូវកូដដែលបានកំណត់ទុកជាមុន ខណៈដែល agents អនុញ្ញាតឱ្យម៉ូដែលជ្រើសរើសសកម្មភាពក្នុង loop។",
+    "រចនាសម្ព័ន្ធស្នូលនៃ agent គឺ loop មួយដែលដំណើរការរហូតដល់លក្ខខណ្ឌបញ្ចប់ត្រូវបានបំពេញ។",
+    "Agents សម័យថ្មីប្រើប្រាស់ native tool calling ជំនួសឱ្យពិធីការផ្អែកលើអត្ថបទនៃគំរូ ReAct ឆ្នាំ 2022។"
+   ]
+  },
+  "zh-CN": {
+   "title": "从基础一起梳理智能体：工作流、Harness 与工具",
+   "summary": "本文探讨了人工智能智能体相关的术语，区分了预定义的工作流与自主智能体。工作流遵循由代码控制的固定执行路径，而智能体则允许模型在循环中根据观察结果自行决定下一步行动以达成目标。作者还探讨了包裹模型的执行框架 Harness 以及工具的使用，包括 MCP 和 A2A，并参考了 Claude Code 的实际示例。",
+   "impact": "理解工作流与智能体之间的清晰界限可以帮助开发人员设计更可靠的应用程序、更好地估算成本并改进调试。开发人员和安全团队也可能从了解执行框架和循环如何管理模型边界中受益。",
+   "keyPoints": [
+    "工作流使用预定义的代码路径来组织调用，而智能体让模型在循环中动态选择下一步行动。",
+    "智能体的核心结构是一个持续运行直到达到终止条件的 while 循环。",
+    "现代智能体使用原生工具调用，取代了 2022 年经典 ReAct 模式中使用的文本协议。"
+   ]
+  },
+  "ko": {
+   "title": "에이전트, 개념부터 같이 정리해봐요 — 워크플로와 하네스, 도구",
+   "summary": "이 글은 인공지능 에이전트와 관련된 용어를 정리하며, 미리 정의된 워크플로와 자율적인 에이전트의 차이를 다룹니다. 워크플로는 코드가 실행 순서를 소유하는 고정된 경로를 따르는 반면, 에이전트는 모델이 목표를 달성하기 위해 루프 안에서 다음 행동을 스스로 선택합니다. 또한 저자는 모델을 감싸는 실행 골격인 하네스와 MCP, A2A 등을 포함한 도구의 개념을 Claude Code 등의 예시를 통해 설명합니다.",
+   "impact": "워크플로와 에이전트의 명확한 경계를 이해하면 개발자가 더 신뢰할 수 있는 AI 애플리케이션을 설계하고, 비용을 예측하며, 디버깅을 개선하는 데 도움이 될 수 있습니다. 보안 팀과 개발자는 실행 하네스와 루프가 모델의 경계를 관리하고 무한 루프를 방지하는 방식을 파악하는 데 도움을 받을 수 있습니다.",
+   "keyPoints": [
+    "워크플로는 미리 정해진 코드 경로를 사용하는 반면 에이전트는 모델이 루프 안에서 다음 행동을 스스로 선택합니다.",
+    "에이전트의 핵심 구조는 종료 조건까지 도는 while 루프 형태입니다.",
+    "현대 에이전트는 2022년의 고전적인 ReAct 패턴에서 쓰이던 텍스트 규약 대신 네이티브 도구 호출 방식을 사용합니다."
+   ]
+  }
+ }
+}

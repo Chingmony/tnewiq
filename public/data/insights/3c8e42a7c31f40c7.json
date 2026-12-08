@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3c8e42a7c31f40c7",
+ "contentHash": "c2dc4e905a942bc6",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-08T02:12:13.730Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "summary": "Simon Willison highlighted updates to the LLM CLI tool as part of the Datasette ecosystem advent calendar. The demonstration focused on two main features from LLM 0.32: reasoning support that displays reasoning tokens as grey text, and the llm openai endpoint command for querying any OpenAI-compatible API. Additionally, a new interface in datasette-llm was demonstrated for managing model availability.",
+   "impact": "Users and developers could benefit from running prompts against any OpenAI-compatible API directly using uvx without a prior installation, and manage local or remote models more efficiently.",
+   "keyPoints": [
+    "LLM 0.32 introduced reasoning support to display and log reasoning tokens.",
+    "The llm openai endpoint command allows running prompts against OpenAI-compatible APIs.",
+    "The tool can be run instantly without prior installation using uvx.",
+    "A new interface in datasette-llm helps manage model availability for different purposes."
+   ]
+  },
+  "km": {
+   "title": "ឧបករណ៍ CLI របស់ LLM ដែលមានសមត្ថភាពហេតុផល កន្លែងបញ្ចប់ OpenAI និងការរួមបញ្ចូលជាមួយ Datasette (Datasette Advent ថ្ងៃទី 7)",
+   "summary": "Simon Willison បានពន្យល់អំពីការអាប់ដេតនៅលើឧបករណ៍ LLM CLI ជាផ្នែកមួយនៃស៊េរីប្រតិទិន Advent របស់ប្រព័ន្ធអេកូឡូស៊ី Datasette ។ ការបង្ហាញនេះបានផ្តោតលើមុខងារធំៗពីរពី LLM 0.32 ដែលរួមមានការគាំទ្រការហេតុផល និងពាក្យបញ្ជា llm openai endpoint ។ លើសពីនេះ មុខងារថ្មីនៅក្នុង datasette-llm ក៏ត្រូវបានបង្ហាញផងដែរសម្រាប់ការគ្រប់គ្រងម៉ូដែលដែលមាន។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់អាចដំណើរការសំណួរប្រឆាំងនឹង API ដែលត្រូវគ្នាជាមួយ OpenAI បានយ៉ាងងាយស្រួលដោយមិនចាំបាច់ដំឡើង LLM ជាមុន ដោយសារការប្រើប្រាស់ uvx ។",
+   "keyPoints": [
+    "LLM 0.32 បានណែនាំការគាំទ្រការហេតុផលដែលអាចបង្ហាញ និងកត់ត្រាសញ្ញាសម្គាល់ការហេតុផល។",
+    "ពាក្យបញ្ជា llm openai endpoint អនុញ្ញាតឱ្យដំណើរការសំណួរនៅលើ API ណាដែលត្រូវគ្នាជាមួយ OpenAI ។",
+    "អាចប្រើប្រាស់ uvx ដើម្បីដំណើរការឧបករណ៍នេះដោយមិនបាច់ដំឡើងវាជាមុន។",
+    "ចំណុចប្រទាក់ថ្មីនៅក្នុង datasette-llm ជួយក្នុងការគ្រប់គ្រងភាពអាចរកបានរបស់ម៉ូដែល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "带有推理功能、OpenAI 端点以及与 Datasette 集成的 LLM CLI 工具（Datasette Advent 第 7 天）",
+   "summary": "Simon Willison 在 Datasette 生态系统日历系列中介绍了 LLM CLI 工具的更新。演示重点介绍了 LLM 0.32 中的两大新功能：可以显示推理 token 的推理支持，以及用于针对任何兼容 OpenAI 的 API 运行提示词的 llm openai endpoint 命令。此外，视频还演示了 datasette-llm 中用于管理可用模型的新界面。",
+   "impact": "开发者和技术用户可以利用 uvx 工具无需预先安装即可直接调用 OpenAI 兼容的 API 端点，并能更方便地管理可用模型。",
+   "keyPoints": [
+    "LLM 0.32 引入了推理支持，可显示并记录推理 token。",
+    "llm openai endpoint 命令允许针对任何兼容 OpenAI 的 API 运行提示词。",
+    "借助 uvx，用户甚至无需预先安装 LLM 即可运行命令。",
+    "datasette-llm 中新增了用于管理模型用途和可用性的界面。"
+   ]
+  },
+  "ko": {
+   "title": "추론 기능, OpenAI 엔드포인트, Datasette 통합을 갖춘 LLM CLI 도구 (Datasette 어드벤트 7일차)",
+   "summary": "Simon Willison은 Datasette 생태계 어드벤트 캘린더 시리즈의 일환으로 LLM CLI 도구의 업데이트를 소개했다. 이번 시연은 LLM 0.32의 두 가지 주요 기능인 추론 토큰을 표시하는 추론 지원 기능과 모든 OpenAI 호환 API 엔드포인트에서 프롬프트를 실행할 수 있는 llm openai endpoint 명령에 초점을 맞추었다. 또한, 사용 가능한 모델을 관리하기 위한 datasette-llm의 새로운 인터페이스도 함께 시연되었다.",
+   "impact": "개발자와 사용자는 uvx를 통해 사전 설치 과정 없이도 OpenAI 호환 API를 대상으로 프롬프트를 실행할 수 있으며, 모델 가용성을 더 쉽게 관리할 수 있다.",
+   "keyPoints": [
+    "LLM 0.32 버전에는 추론 토큰을 회색 텍스트로 표시하고 기록하는 추론 지원 기능이 추가되었다.",
+    "llm openai endpoint 명령을 통해 OpenAI 호환 API 엔드포인트에서 단일 명령으로 프롬프트를 실행할 수 있다.",
+    "uvx 덕분에 LLM을 미리 설치할 필요 없이 바로 명령을 실행할 수 있다.",
+    "datasette-llm에 추가된 인터페이스를 통해 어떤 목적에 어떤 모델을 사용할 수 있는지 관리할 수 있다."
+   ]
+  }
+ }
+}
