@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f5302ee43cd844ac",
+ "contentHash": "a51e49b37f3aa99d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T12:59:08.179Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Chrome Is Rendering Pages Before You Even Press Enter",
+   "summary": "When typing in the Chrome address bar, the browser may load the top suggested item in the background before the user presses Enter. This process involves full rendering of the page, including executing JavaScript and modifying localStorage, even if the user never visits the page. Tom Bennet stated that this is not a bug, but a documented behavior designed to make navigation feel instantaneous.",
+   "impact": "Developers may need to be aware that side effects from JavaScript execution and localStorage modifications can occur before a user explicitly navigates to a page. This behavior could impact site analytics and client-side data persistence.",
+   "keyPoints": [
+    "Chrome can load and render the top suggested address bar item in the background before Enter is pressed.",
+    "The process executes JavaScript and writes to localStorage without a formal page visit.",
+    "Tom Bennet confirmed this is documented behavior rather than a bug, aimed at faster navigation."
+   ]
+  },
+  "km": {
+   "title": "Chrome កំពុង റെនដឺទំព័រមុនពេលអ្នកចុច Enter ទៅទៀត",
+   "summary": "នៅពេលវាយបញ្ចូលក្នុងប្រអប់អាសយដ្ឋាន Chrome វាអាចផ្ទុកធាតុដែលបានស្នើឡើងកំពូលនៅក្នុងផ្ទៃខាងក្រោយមុនពេលអ្នកប្រើប្រាស់ចុច Enter ។ ដំណើរការនេះពាក់ព័ន្ធនឹងការបង្ហាញទំព័រពេញលេញ រួមទាំងការប្រតិបត្តិ JavaScript និងការកែប្រែ localStorage សូម្បីតែអ្នកប្រើប្រាស់មិនដែលចូលមើលទំព័រក៏ដោយ។ Tom Bennet បានបញ្ជាក់ថា នេះមិនមែនជាកំហុសឆ្គងនោះទេ ប៉ុន្តែជាឥរិយាបថដែលមានឯកសារយោង។",
+   "impact": "អ្នកអភិវឌ្ឍន៍អាចត្រូវដឹងថាផលប៉ះពាល់ពីការប្រតិបត្តិ JavaScript និងការកែប្រែ localStorage អាចកើតឡើងមុនពេលអ្នកប្រើប្រាស់ចូលទៅកាន់ទំព័រណាមួយ។ ឥរិយាបថនេះអាចប៉ះពាល់ដល់ការវិភាគគេហទំព័រ។",
+   "keyPoints": [
+    "Chrome អាចផ្ទុក និងបង្ហាញធាតុដែលបានស្នើឡើងនៅលើប្រអប់អាសយដ្ឋានមុនពេលចុច Enter ។",
+    "ដំណើរការនេះប្រតិបត្តិ JavaScript និងសរសេរទៅកាន់ localStorage ។",
+    "Tom Bennet បានបញ្ជាក់ថាវាជាឥរិយាបថដែលមានឯកសារយោង និងត្រូវបានរចនាឡើងដើម្បីបង្កើនល្បឿននៃការរុករក។"
+   ]
+  },
+  "zh-CN": {
+   "title": "你还没按回车，Chrome 就已经提前渲染页面了",
+   "summary": "在 Chrome 地址栏里输入时，浏览器可能会在用户按下回车之前，在后台加载排在第一位的建议项。整个页面会被完整渲染，包括运行 JavaScript 并将其写入 localStorage，即使用户从未真正访问过该页面。Tom Bennet 表示这不是漏洞，而是有据可查的行为，旨在让导航感觉瞬间完成。",
+   "impact": "开发者可能需要注意，在用户明确访问页面之前，JavaScript 的执行和 localStorage 的修改等副作用就已经发生。这种行为可能会影响网站的统计数据和客户端行为预期。",
+   "keyPoints": [
+    "Chrome 在用户按回车之前就可能在后台加载并渲染地址栏首个建议项。",
+    "该过程会运行 JavaScript 并在 localStorage 中留存数据，而无需实际访问页面。",
+    "Tom Bennet 确认这不是 bug 而是有文档记录的设计行为，旨在加速导航。"
+   ]
+  },
+  "ko": {
+   "title": "엔터를 누르기도 전에 Chrome이 페이지를 미리 렌더링하고 있습니다",
+   "summary": "Chrome 주소창에 입력할 때, 사용자가 엔터를 누르기 전에 브라우저가 백그라운드에서 첫 번째 추천 항목을 미리 로드할 수 있습니다. 이 과정은 JavaScript 실행과 localStorage 쓰기를 포함하여 페이지를 실제로 완전히 렌더링하며, 사용자가 해당 페이지를 방문한 적이 없어도 발생합니다. Tom Bennet은 이것이 버그가 아니며 탐색을 즉각적으로 느끼게 하도록 설계된 문서화된 동작이라고 밝혔습니다.",
+   "impact": "개발자는 사용자가 페이지를 명시적으로 방문하기 전에 JavaScript 실행 및 localStorage 수정과 같은 부작용이 발생할 수 있음을 인지해야 할 수 있습니다. 이 동작은 사이트 분석 및 클라이언트 측 데이터에 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "Chrome은 엔터를 누르기 전에 주소창의 상단 추천 항목을 백그라운드에서 로드하고 렌더링할 수 있습니다.",
+    "이 과정에서 페이지 방문 없이 JavaScript가 실행되고 localStorage에 데이터가 기록됩니다.",
+    "Tom Bennet은 이것이 버그가 아니라 더 빠른 탐색을 위해 설계된 문서화된 동작임을 확인했습니다."
+   ]
+  }
+ }
+}

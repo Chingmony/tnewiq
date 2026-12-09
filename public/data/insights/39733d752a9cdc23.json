@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "39733d752a9cdc23",
+ "contentHash": "1bea8db928d497e0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T12:57:49.590Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "summary": "A critical security flaw impacting classic ASP.NET has encountered active exploitation attempts in the wild within 24 hours of its public disclosure. The vulnerability, tracked as CVE-2026-142748 with a CVSS score of 9.8, is an unauthenticated remote code execution issue affecting Microsoft Internet Information Services servers with ASP.NET enabled. It impacts .NET 5+ and .NET Core.",
+   "impact": "This critical vulnerability could allow attackers to achieve unauthenticated remote code execution on affected servers. Security teams managing Microsoft Internet Information Services and ASP.NET environments may need to prioritize applying the patch immediately to prevent potential compromises.",
+   "keyPoints": [
+    "A critical security flaw affecting classic ASP.NET is seeing active exploitation in the wild.",
+    "The vulnerability is tracked as CVE-2026-142748 with a CVSS score of 9.8.",
+    "It is an unauthenticated remote code execution issue affecting Microsoft Internet Information Services servers with ASP.NET enabled, impacting .NET 5+ and .NET Core."
+   ]
+  },
+  "km": {
+   "title": "ពិការភាពខ្លាំង ASP.NET NemesIIS ត្រូវគេព្យាយាមវាយប្រហារភ្លាមៗបន្ទាប់ពីការទម្លាយ",
+   "summary": "ពិការភាពសុវត្ថិភាពដ៏ធ្ងន់ធ្ងរមួយដែលប៉ះពាល់ដល់ classic ASP.NET កំពុងតែប្រឈមមុខនឹងការខិតខំប្រឹងប្រែងវាយប្រហារយ៉ាងសកម្មក្នុងរយៈពេលមិនដល់ ២៤ ម៉ោងក្រោយពីការទម្លាយជាសាធារណៈ។ ចន្លោះប្រហោងនេះត្រូវបានគេស្គាល់ថា CVE-2026-142748 ដែលមានពិន្ទុ CVSS 9.8 ជាករណីប្រតិបត្តិូកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ ដែលប៉ះពាល់ដល់ម៉ាស៊ីនបម្រើ Microsoft Internet Information Services ដែលបានបើកដំណើរការ ASP.NET ក៏ដូចជា .NET 5+ និង .NET Core។",
+   "impact": "ភាពងាយរងគ្រោះដ៏ធ្ងន់ធ្ងរនេះអាចអនុញ្ញាតឱ្យពួកattacker សម្រេចបាននូវការប្រតិបត្តិូកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់លើម៉ាស៊ីនបម្រើដែលងាយរងគ្រោះ។ ក្រុមសន្តិសុខដែលគ្រប់គ្រងបរិយាកាស Microsoft Internet Information Services និង ASP.NET អាចត្រូវផ្តល់អាទិភាពក្នុងការដាក់ពង្រាយបំណះជាបន្ទាន់ ដើម្បីការពារការខូចខាតដែលអាចកើតមាន។",
+   "keyPoints": [
+    "ពិការភាពសុវត្ថិភាពដ៏ធ្ងន់ធ្ងរដែលប៉ះពាល់ដល់ classic ASP.NET កំពុងរងការវាយប្រហារយ៉ាងសកម្ម។",
+    "ចន្លោះប្រហោងនេះត្រូវបានតាមដានក្រោមឈ្មោះ CVE-2026-142748 ដែលមានពិន្ទុ CVSS 9.8។",
+    "វាគឺជាបញ្ហាប្រតិបត្តិូកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់ ដែលប៉ះពាល់ដល់ Microsoft Internet Information Services និង .NET 5+ រួមទាំង .NET Core។"
+   ]
+  },
+  "zh-CN": {
+   "title": "严重的 ASP.NET NemesIIS 漏洞在披露数小时内即遭利用尝试",
+   "summary": "一个影响经典 ASP.NET 的严重安全漏洞在公开披露后不到 24 小时内，就已经在野外遭遇了积极的利用尝试。该漏洞被编号为 CVE-2026-142748（CVSS 评分：9.8），是一个未经身份验证的远程代码执行漏洞，影响启用了 ASP.NET 的 Microsoft Internet Information Services 服务器，并涉及 .NET 5+ 和 .NET Core。",
+   "impact": "这个严重的漏洞可能会允许攻击者在受影响的服务器上实现未经身份验证的远程代码执行。管理 Microsoft Internet Information Services 和 ASP.NET 环境的安全团队可能需要优先立即应用修补程序，以防止潜在的入侵。",
+   "keyPoints": [
+    "影响经典 ASP.NET 的严重安全漏洞正在野外遭到积极利用。",
+    "该漏洞的编号为 CVE-2026-142748，CVSS 评分高达 9.8。",
+    "这是一个影响启用了 ASP.NET 的 Microsoft Internet Information Services 服务器的远程代码执行漏洞，涉及 .NET 5+ 和 .NET Core。"
+   ]
+  },
+  "ko": {
+   "title": "공개 몇 시간 만에 공격 시도에 직면한 심각한 ASP.NET NemesIIS 취약점",
+   "summary": "클래식 ASP.NET에 영향을 미치는 새로 패치된 심각한 보안 결함이 공개Disclosure 후 24시간도 채 되지 않아 실제 환경에서 활발한 악성 공격 시도의 대상이 되고 있습니다. 해당 취약점은 CVSS 점수 9.8점의 CVE-2026-142748로 추적되며, ASP.NET이 활성화된 Microsoft Internet Information Services 서버에 영향을 미치는 인증되지 않은 원격 코드 실행 문제로 .NET 5+ 및 .NET Core와 관련이 있습니다.",
+   "impact": "이 심각한 취약점으로 인해 공격자가 영향을 받는 서버에서 인증되지 않은 원격 코드 실행을 달성할 수 있습니다. Microsoft Internet Information Services 및 ASP.NET 환경을 관리하는 보안 팀은 잠재적인 침해를 방지하기 위해 즉시 패치를 적용하는 것을 우선시해야 할 수 있습니다.",
+   "keyPoints": [
+    "클래식 ASP.NET에 영향을 미치는 심각한 보안 결함이 실제 환경에서 활발히 악용되고 있습니다.",
+    "해당 취약점은 CVSS 점수 9.8점인 CVE-2026-142748로 추적됩니다.",
+    "이 문제는 ASP.NET이 활성화된 Microsoft Internet Information Services 서버에 영향을 미치는 인증되지 않은 원격 코드 실행 결함으로 .NET 5+ 및 .NET Core를 포함합니다."
+   ]
+  }
+ }
+}
