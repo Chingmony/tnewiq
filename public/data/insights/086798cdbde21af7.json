@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "086798cdbde21af7",
+ "contentHash": "723bf1d783757275",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T00:50:09.403Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+   "summary": "Odyssey partnered with AWS Forward Deployed Engineering to optimize the inference performance of their Odyssey-2 Max world model on Amazon EC2 P6-B200 instances powered by NVIDIA B200 GPUs. A direct migration from NVIDIA H100 GPUs achieved 10.0 FPS, falling short of the target 16 FPS SLA and the theoretical hardware speedup. Through profiling and applying both GPU-agnostic fixes and Blackwell-specific optimizations during Phase 1, performance reached 13.3 FPS, with Phase 2 later bridging the remaining gap using optimized MXFP8 kernels.",
+   "impact": "Technology users and developers working with real-time generative models may experience that a direct hardware upgrade does not automatically deliver full performance gains without deliberate optimization. Teams can use profiling and targeted fixes to unlock hardware capabilities, which could reduce serving costs and latency for interactive applications.",
+   "keyPoints": [
+    "Odyssey-2 Max requires 6x more FLOPs per generation step than Odyssey-2 Pro, achieving only 6.3 FPS on NVIDIA H100 GPUs.",
+    "A direct migration of Odyssey-2 Max to Amazon EC2 P6-B200 instances reached 10.0 FPS, falling short of the theoretical 2.3x speedup.",
+    "Phase 1 optimizations improved performance to 13.3 FPS by addressing performance bottlenecks and applying Blackwell-specific fixes.",
+    "Odyssey achieved their 16 FPS target SLA by implementing Phase 2 optimizations using optimized MXFP8 kernels."
+   ]
+  },
+  "km": {
+   "title": "ដំណើររបស់ Odyssey ឆ្ពោះទៅរកការសន្និដ្ឋានគំរូពិភពលោកពេលជាក់ស្តែងនៅលើ Amazon EC2 P6-B200",
+   "summary": "ក្រុមហ៊ុន Odyssey បានសហការជាមួយ AWS Forward Deployed Engineering ដើម្បីបង្កើនប្រសិទ្ធភាពការសន្និដ្ឋាននៃគំរូពិភពលោក Odyssey-2 Max នៅលើឧប្បត្តិហេតុ Amazon EC2 P6-B200 ដែលដំណើរការដោយ NVIDIA B200 GPUs។ ការ移行ផ្ទាល់ពី NVIDIA H100 GPUs សម្រេចបាន 10.0 FPS ដែលទាបជាងគោលដៅ 16 FPS SLA និងល្បឿនទ្រឹស្តីរបស់ផ្នែករឹង។ តាមរយៈការវិភាគ និងការអនុវត្តការកែតម្រូវជាក់លាក់ក្នុងដំណាក់កាលទី 1 ប្រសិទ្ធភាពបានកើនឡើងដល់ 13.3 FPS ហើយដំណាក់កាលទី 2 បានបិទគម្លាតដែលនៅសល់ដោយប្រើប្រាស់ kernels MXFP8 ដែលបានប្រសើរឡើង។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលធ្វើការជាមួយម៉ូដែលជំនាន់ពេលជាក់ស្តែងអាចនឹងជួបប្រទះថាការ nâng cấp ផ្នែករឹងផ្ទាល់មិនផ្តល់នូវការបង្កើនល្បឿនពេញលេញដោយស្វ័យប្រវត្តិនោះទេ ដោយគ្មានការបង្កើនប្រសិទ្ធភាពដោយចេតនា។ ក្រុមការងារអាចប្រើប្រាស់ការវិភាគ និងការកែតម្រូវគោលដៅដើម្បីដោះសោសមត្ថភាពផ្នែករឹង ដែលអាចកាត់បន្ថយថ្លៃដើម និងភាពយឺតយ៉ាវសម្រាប់កម្មវិធីអន្តរកម្ម។",
+   "keyPoints": [
+    "Odyssey-2 Max ទាមទារ FLOPs ច្រើនជាង 6 ដងក្នុងមួយជំហានជំនាន់ជាង Odyssey-2 Pro ដោយសម្រេចបានត្រឹមតែ 6.3 FPS នៅលើ NVIDIA H100 GPUs។",
+    "ការផ្ទេរផ្ទាល់នៃ Odyssey-2 Max ទៅកាន់ Amazon EC2 P6-B200 សម្រេចបាន 10.0 FPS ដែលខុសពីល្បឿនទ្រឹស្តី 2.3 ដង។",
+    "ការបង្កើនប្រសិទ្ធភាពដំណាក់កាលទី 1 បានកែលម្អដំណើរការដល់ 13.3 FPS ដោយដោះស្រាយបញ្ហាស្ទះដំណើរការ និងការកែតម្រូវជាក់លាក់របស់ Blackwell។",
+    "Odyssey សម្រេចបានគោលដៅ 16 FPS SLA ដោយអនុវត្តដំណាក់កាលទី 2 ប្រើប្រាស់ MXFP8 kernels ដែលបានប្រសើរឡើង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Odyssey 在 Amazon EC2 P6-B200 上实现实时世界模型推理的历程",
+   "summary": "Odyssey 与 AWS Forward Deployed Engineering 合作，优化了其 Odyssey-2 Max 世界模型在搭载 NVIDIA B200 GPU 的 Amazon EC2 P6-B200 实例上的推理性能。从 NVIDIA H100 GPU 直接迁移达到了 10.0 FPS，未达到 16 FPS 的目标 SLA 以及理论硬件速度提升。通过在第一阶段进行性能剖析并应用与 GPU 无关的修复及 Blackwell 专有优化，性能提升至 13.3 FPS，随后第二阶段通过采用优化的 MXFP8 内核弥补了剩余的差距。",
+   "impact": "处理实时生成模型的开发人员和技术用户可能会发现，在没有进行刻意优化的前提下，直接升级硬件并不能自动带来全部的性能提升。团队可以使用性能剖析和针对性修复来释放硬件能力，这可能会降低交互式应用的运营成本和延迟。",
+   "keyPoints": [
+    "Odyssey-2 Max 在每个生成步骤中需要的 FLOPs 比 Odyssey-2 Pro 多 6 倍，在 NVIDIA H100 GPU 上仅达到 6.3 FPS。",
+    "将 Odyssey-2 Max 直接迁移到 Amazon EC2 P6-B200 实例上达到了 10.0 FPS，远低于理论上的 2.3 倍速度提升。",
+    "第一阶段优化通过解决性能瓶颈并应用 Blackwell 专项修复，将性能从 1.6 倍提升至 13.3 FPS。",
+    "Odyssey 团队通过实施第二阶段的方法，使用优化的 MXFP8 内核弥补了剩余的 FPS 差距。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon EC2 P6-B200에서의 실시간 월드 모델 추론을 향한 Odyssey의 여정",
+   "summary": "Odyssey는 AWS Forward Deployed Engineering과 협력하여 NVIDIA B200 GPU로 구동되는 Amazon EC2 P6-B200 인스턴스에서 Odyssey-2 Max 월드 모델의 추론 성능을 최적화했습니다. NVIDIA H100 GPU에서 직접 마이그레이션한 결과 10.0 FPS를 기록하여 목표 16 FPS SLA 및 이론적 하드웨어 속도 향상에 미치지 못했습니다. 1단계 동안 프로파일링을 수행하고 GPU에 독립적인 수정 사항과 Blackwell 전용 최적화를 적용하여 성능을 13.3 FPS로 끌어올렸으며, 2단계에서는 최적화된 MXFP8 커널을 사용하여 남은 격차를 해소했습니다.",
+   "impact": "실시간 생성 모델을 다루는 개발자와 기술 사용자는 신중한 최적화 없이 하드웨어만 직접 업그레이드할 경우 기대했던 성능 향상을 온전히 얻지 못할 수 있음을 알 수 있습니다. 팀은 프로파일링과 목표 지향적 수정을 통해 하드웨어 기능을 최대한 활용할 수 있으며, 이를 통해 대화형 애플리케이션의 서비스 비용과 지연 시간을 줄일 수 있습니다.",
+   "keyPoints": [
+    "Odyssey-2 Max는 생성 단계마다 Odyssey-2 Pro보다 6배 더 많은 FLOPs가 필요하며, NVIDIA H100 GPU에서 6.3 FPS를 기록했습니다.",
+    "Odyssey-2 Max를 Amazon EC2 P6-B200 인스턴스로 직접 마이그레이션한 결과 10.0 FPS를 달성하여 이론상의 2.3배 속도 향상에 미치지 못했습니다.",
+    "1단계 최적화는 성능 병목 현상을 파악하고 Blackwell 전용 수정 사항을 적용하여 성능을 13.3 FPS로 향상시켰습니다.",
+    "Odyssey는 최적화된 MXFP8 커널을 사용하는 2단계 접근 방식을 구현하여 남은 FPS 격차를 극복했습니다."
+   ]
+  }
+ }
+}

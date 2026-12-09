@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0b39f61a8fbb2848",
+ "contentHash": "a8f89809b20d142e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T00:54:50.768Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+   "summary": "Kueue v0.21 introduces an alpha CapacityBuffer admission check that allows Kueue to integrate with Karpenter for capacity-aware admission. Previously, Kueue could admit jobs before nodes were actually provisioned by Karpenter, holding up quotas and resources while pods sat pending. With this new feature, Kueue asks Karpenter for capacity through the CapacityBuffer API and waits until room is available before admitting the workload.",
+   "impact": "This feature helps technology teams and developers running batch and AI/ML workloads on elastic clusters avoid idle resources and tied-up quotas by ensuring nodes are ready before jobs start. Security and platform engineering teams should note that it requires specific alpha feature gates and version upgrades for both Kueue and Karpenter.",
+   "keyPoints": [
+    "Kueue v0.21 adds an alpha CapacityBuffer admission check to support Karpenter.",
+    "Quota represents a budget, whereas capacity refers to existing nodes, creating a gap when clusters scale on demand.",
+    "The CapacityBuffer API allows Kueue to wait for Karpenter to provision room before admitting a workload.",
+    "Requires Kueue v0.21+ with CapacityBufferACC enabled and Karpenter v1.14+ with CapacityBuffer enabled."
+   ]
+  },
+  "km": {
+   "title": "Kueue ឥឡូវនេះដំណើរការជាមួយ Karpenter៖ ការទទួលយកដោយស្គាល់សមត្ថភាពជាមួយ CapacityBuffers",
+   "summary": "Kueue v0.21 ដាក់ឱ្យដំណើរការនូវមុខងារពិនិត្យការចូលរៀន CapacityBuffer ប្រភេទ alpha ដែលអនុញ្ញាតឱ្យ Kueue រួមបញ្ចូលគ្នាជាមួយ Karpenter សម្រាប់ការទទួលស្គាល់សមត្ថភាព។ ពីមុន Kueue អាចអនុញ្ញាតការងារមុនពេល nodes ត្រូវបានបង្កើតឡើងដោយ Karpenter ដែលបណ្តាលឱ្យជាប់កូតា និងធនធាន។ ជាមួយនឹងមុខងារថ្មីនេះ Kueue សុំសមត្ថភាពពី Karpenter តាមរយៈ CapacityBuffer API និងរង់ចាំរហូតទាល់តែមានកន្លែងទំនេរ មុនពេលអនុញ្ញាតឱ្យការងារដំណើរការ។",
+   "impact": "មុខងារនេះជួយដល់ក្រុមបច្ចេកវិទ្យា និងអ្នកអភិវឌ្ឍន៍ដែលដំណើរការកិច្ចការ batch និង AI/ML នៅលើ clusters បត់បែន ដើម្បីជៀសវាងធនធានទំនេរ និងការជាប់គាំងកូតា ដោយធានាថា nodes រួចរាល់មុនពេលការងារចាប់ផ្តើម។ ក្រុមការងារផ្នែកសុវត្ថិភាព និងប្រព័ន្ធគួរតែដឹងថាវាទាមទារនូវ feature gates បែប alpha និងការអាប់ដេតកំណែសម្រាប់ទាំង Kueue និង Karpenter។",
+   "keyPoints": [
+    "Kueue v0.21 បន្ថែមការពិនិត្យការចូលរៀន CapacityBuffer ប្រភេទ alpha ដើម្បីគាំទ្រ Karpenter។",
+    "កូតាគឺជាងវិការ ខណៈដែលសមត្ថភាពសំដៅលើ nodes ដែលមានស្រាប់ ដែលបង្កើតគម្លាតនៅពេល clusters រីកធំតាមតម្រូវការ។",
+    "CapacityBuffer API អនុញ្ញាតឱ្យ Kueue រង់ចាំ Karpenter រៀបចំកន្លែងទំនេរមុនពេលអនុញ្ញាតការងារ។",
+    "ទាមទារ Kueue v0.21+ ដែលបើក CapacityBufferACC និង Karpenter v1.14+ ដែលបើក CapacityBuffer។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Kueue 现已支持 Karpenter：通过 CapacityBuffers 实现容量感知准入",
+   "summary": "Kueue v0.21 引入了一项 alpha 级别的 CapacityBuffer 准入检查功能，使 Kueue 能够与 Karpenter 集成以实现容量感知准入。在此之前，Kueue 可能会在 Karpenter 准备好节点之前就准入作业，从而在 Pod 处于挂起状态时占用配额和资源。借助这项新功能，Kueue 通过 CapacityBuffers API 向自动扩缩器请求容量，并在 Karpenter 报告有可用空间后才准入工作负载。",
+   "impact": "此功能帮助在弹性集群上运行批处理和 AI/ML 工作负载的技术团队和开发人员避免资源闲置和配额占用，确保节点准备就绪后再启动作业。平台与安全团队需要注意，该功能需要 Kueue 和 Karpenter 满足特定版本要求并启用对应的 alpha 功能开关。",
+   "keyPoints": [
+    "Kueue v0.21 添加了用于支持 Karpenter 的 alpha 级别 CapacityBuffer 准入检查。",
+    "配额是一个预算概念，而容量是指实际存在的节点，在按需扩展的集群中会导致时间差。",
+    "CapacityBuffer API 允许 Kueue 请求容量并在准入工作负载前等待 Karpenter 腾出空间。",
+    "需要 Kueue v0.21 或更高版本并启用 CapacityBufferACC，以及 Karpenter v1.14 或更高版本并启用 CapacityBuffer。"
+   ]
+  },
+  "ko": {
+   "title": "Kueue, 이제 Karpenter 지원: CapacityBuffers를 이용한 용량 인식 허용",
+   "summary": "Kueue v0.21은 Kueue가 Karpenter와 통합되어 용량 인식을 통한 작업 허용을 수행할 수 있도록 지원하는 알파 기능인 CapacityBuffer 승인 검사를 도입합니다. 이전에는 Kueue가 Karpenter의 노드가 준비되기 전에 작업을 허용할 수 있었기 때문에, 파드가 대기하는 동안 할당량과 자원이 묶여 있었습니다. 이 새로운 기능을 통해 Kueue는 CapacityBuffer API를 통해 Karpenter에 용량을 요청하고 작업 부하를 허용하기 전에 공간이 마련될 때까지 대기합니다.",
+   "impact": "이 기능은 탄력적 클러스터에서 배치 및 AI/ML 워크로드를 실행하는 개발자와 기술 팀이 작업 시작 전에 노드가 준비되도록 보장함으로써 유휴 자원과 묶인 할당량을 방지하는 데 도움을 줍니다. 보안 및 플랫폼 엔지니어링 팀은 Kueue와 Karpenter 모두에 대해 특정 알파 기능 게이트와 버전 업그레이드가 필요하다는 점을 유의해야 합니다.",
+   "keyPoints": [
+    "Kueue v0.21은 Karpenter를 지원하기 위한 알파 CapacityBuffer 승인 검사를 추가합니다.",
+    "할당량은 예산인 반면 용량은 실제 노드를 의미하므로 수요에 따라 확장되는 클러스터에서 간극이 발생합니다.",
+    "CapacityBuffer API를 통해 Kueue는 Karpenter에 용량을 요청하고 워크로드를 허용하기 전에 공간을 기다릴 수 있습니다.",
+    "CapacityBufferACC가 활성화된 Kueue v0.21 이상과 CapacityBuffer가 활성화된 Karpenter v1.14 이상이 필요합니다."
+   ]
+  }
+ }
+}

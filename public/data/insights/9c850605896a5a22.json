@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9c850605896a5a22",
+ "contentHash": "7d0f69e221937579",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T00:49:04.159Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+   "summary": "Amazon S3 Tables has increased its support to 100,000 tables per table bucket, up from the previous limit of 10,000. Combined with a quota of 100 table buckets per AWS Region, accounts can now create up to 10 million tables per Region. This higher quota applies by default to all accounts at no additional cost.",
+   "impact": "This change could help developers and organizations scale data lakes that rely on numerous tables without needing to split them across multiple buckets. Security teams may find it easier to manage bucket-level settings like encryption and access policies across larger collections of related tables.",
+   "keyPoints": [
+    "Support increased to 100,000 tables per table bucket.",
+    "Allows up to 10 million tables per AWS Region per account.",
+    "The quota applies by default at no extra cost.",
+    "Available in all AWS Regions where S3 Tables is supported."
+   ]
+  },
+  "km": {
+   "title": "Amazon S3 Tables ឥឡូវនេះគាំទ្រតារាងរហូតដល់ ១០០,០០០ ក្នុងមួយធុងតារាង",
+   "summary": "Amazon S3 Tables បានដំឡើងការគាំទ្ររហូតដល់ ១០០,០០០ តារាងក្នុងមួយធុងតារាង ដែលកើនឡើងពីចំនួន ១០,០០០ មុន។ ជាមួយនឹងកូតាធុងតារាងចំនួន ១០០ ក្នុងមួយ AWS Region ឥឡូវនេះអ្នកអាចបង្កើតតារាងរហូតដល់ ១០ លានក្នុងមួយ Region ក្នុងមួយគណនី AWS។ កូតាដែលបានកើនឡើងនេះត្រូវបានអនុវត្តតាមលំនាំដើមសម្រាប់គណនីទាំងអស់ដោយឥតគិតថ្លៃបន្ថែម។",
+   "impact": "ការផ្លាស់ប្តូរនេះអាចជួយអ្នកអភិវឌ្ឍន៍និងអង្គភាពនានាក្នុងការពង្រីកទំហំទិន្នន័យដែលប្រើប្រាស់តារាងច្រើន។ វាក៏អាចធ្វើឱ្យការអនុវត្តការកំណត់កម្រិតធុងកាន់តែងាយស្រួលផងដែរ។",
+   "keyPoints": [
+    "គាំទ្ររហូតដល់ ១០០,០០០ តារាងក្នុងមួយធុងតារាង។",
+    "អនុញ្ញាតឱ្យបង្កើតតារាងរហូតដល់ ១០ លានក្នុងមួយ Region។",
+    "កូតាខ្ពស់ជាងមុនត្រូវបានអនុវត្តដោយស្វ័យប្រវត្តិដោយឥតគិតថ្លៃ។",
+    "មាននៅលើគ្រប់ AWS Regions ដែល S3 Tables ដំណើរការ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon S3 Tables 现在每个表存储桶支持多达 100,000 个表",
+   "summary": "Amazon S3 Tables 现在每个表存储桶支持的表数量从 10,000 个增加到 100,000 个。结合每个 AWS Region 100 个表存储桶的配额，用户现在每个 AWS 账户每个 Region 最多可以创建 1000 万个表。更高的配额默认适用于所有账户且不收取额外费用。",
+   "impact": "此更改可以帮助开发人员和技术用户扩展使用大量表的数据湖，而无需将它们拆分到多个存储桶中。安全团队还可以更轻松地对大量相关的表应用存储桶级别的设置，例如加密和访问策略。",
+   "keyPoints": [
+    "每个表存储桶支持高达 100,000 个表。",
+    "每个账户每个 Region 最多可创建 1000 万个表。",
+    "更高的配额默认应用于所有账户，无需额外费用。",
+    "在支持 S3 Tables 的所有 AWS Regions 提供。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon S3 Tables, 이제 테이블 버킷당 최대 10만 개의 테이블 지원",
+   "summary": "Amazon S3 Tables는 테이블 버킷당 지원하는 테이블 수를 기존 1만 개에서 최대 10만 개로 늘렸습니다. AWS Region당 100개의 테이블 버킷 할당량과 결합하여, 이제 AWS 계정당 Region별로 최대 1,000만 개의 테이블을 생성할 수 있습니다. 이 더 높은 할당량은 추가 비용 없이 모든 계정에 기본적으로 적용됩니다.",
+   "impact": "이번 변경을 통해 개발자와 기술 사용자는 여러 버킷으로 분할하지 않고도 많은 테이블을 사용하는 데이터 레이크를 확장할 수 있습니다. 보안 팀은 더 많은 관련 테이블 모음에 대해 암호화 및 액세스 정책과 같은 버킷 수준 설정을 더 쉽게 적용할 수 있습니다.",
+   "keyPoints": [
+    "테이블 버킷당 최대 10만 개의 테이블 지원.",
+    "AWS 계정당 Region별 최대 1,000만 개의 테이블 생성 가능.",
+    "추가 비용 없이 모든 계정에 기본 적용.",
+    "S3 Tables가 지원되는 모든 AWS Regions에서 이용 가능."
+   ]
+  }
+ }
+}

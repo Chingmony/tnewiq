@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "eab6ba44a45043ec",
+ "contentHash": "c543aac41860811d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T00:48:23.206Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+   "summary": "Amazon RDS for Oracle now supports the October 2026 Release Update for Oracle Database versions 19c, 21c, and 26ai, along with a Supplemental Patch Bundle for versions 19c and 26ai. The update includes 14 new security patches and the updated Oracle time zone file DST version 47. Users can apply these updates via the Amazon RDS Management Console, AWS SDK, or CLI, or use automatic upgrade options.",
+   "impact": "Database administrators and security teams can apply these updates to secure their Oracle databases and ensure proper time zone handling for specific Canadian regions. Using upgrade rollout policies may help teams safely stagger updates from non-production to production environments.",
+   "keyPoints": [
+    "Supports October 2026 Release Update for Oracle Database versions 19c, 21c, and 26ai.",
+    "Includes a Supplemental Patch Bundle for versions 19c and 26ai for specific use cases like Oracle Spatial and Oracle Data Pump.",
+    "Contains 14 new security patches and the updated DST version 47 time zone file.",
+    "Updates can be applied via the AWS Console, CLI, SDK, or automatic minor version upgrades."
+   ]
+  },
+  "km": {
+   "title": "Amazon RDS for Oracle ឥឡូវនេះគាំទ្រការអាប់ដេតការចេញផ្សាយខែតុលា ឆ្នាំ 2026 និងកញ្ចប់បំណះបន្ថែម",
+   "summary": "Amazon RDS for Oracle ឥឡូវនេះគាំទ្រការអាប់ដេតការចេញផ្សាយខែតុលា ឆ្នាំ 2026 សម្រាប់ Oracle Database កំណែ 19c, 21c និង 26ai និងកញ្ចប់បំណះបន្ថែមសម្រាប់កំណែ 19c និង 26ai។ ការអាប់ដេតនេះរួមបញ្ចូលបំណះសុវត្ថិភាពថ្មីចំនួន 14 និងឯកសារតំបន់ពេលវេលា DST កំណែ 47 ។ អ្នកប្រើប្រាស់អាចអនុវត្តបំណះទាំងនេះតាមរយៈ Amazon RDS Management Console, AWS SDK ឬ CLI ។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យាអាចធ្វើបច្ចុប្បន្នភាពមូលដ្ឋានទិន្នន័យដើម្បីរក្សាសុវត្ថិភាព និងធានាឱ្យមានការកែតម្រូវតំបន់ពេលវេលាឱ្យបានត្រឹមត្រូវ។ គោលនយោបាយដាក់ឱ្យប្រើប្រាស់ការអាប់ដេតអាចជួយផ្ទៀងផ្ទាត់ការអាប់ដេតនៅលើបរិយាកាសផ្សេងៗគ្នាដោយសុវត្ថិភាព។",
+   "keyPoints": [
+    "គាំទ្រការអាប់ដេតខែតុលា ឆ្នាំ 2026 សម្រាប់ Oracle Database កំណែ 19c, 21c និង 26ai ។",
+    "រួមបញ្ចូលកញ្ចប់បំណះបន្ថែមសម្រាប់កំណែ 19c និង 26ai ។",
+    "មានបំណះសុវត្ថិភាពថ្មីចំនួន 14 និងឯកសារតំបន់ពេលវេលា DST កំណែ 47 ។",
+    "អាចអនុវត្តការអាប់ដេតតាមរយៈ AWS Console, SDK, CLI ឬដោយស្វ័យប្រវត្តិ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon RDS for Oracle 现已支持 2026 年 10 月发布更新和补充补丁包",
+   "summary": "Amazon RDS for Oracle 现已支持针对 Oracle Database 19c、21c 和 26ai 版本的 2026 年 10 月发布更新，以及针对 19c 和 26ai 版本的相应补充补丁包。该发布包含 14 个新的安全补丁以及更新后的 Oracle 时区文件（DST 47 版本）。用户可以通过 Amazon RDS 管理控制台、AWS SDK 或 CLI 应用这些更新。",
+   "impact": "数据库管理员和安全团队可以通过这些更新来增强数据库安全性并确保时区数据的准确性。使用升级推出策略可以帮助团队在非生产环境验证更新后，再自动将其应用到生产环境中。",
+   "keyPoints": [
+    "支持 Oracle Database 19c、21c 和 26ai 版本的 2026 年 10 月发布更新。",
+    "为 19c 和 26ai 版本提供补充补丁包，适用于特定用例。",
+    "包含 14 个新的安全补丁和更新的时区文件 DST 47 版本。",
+    "可通过 AWS 控制台、SDK、CLI 或启用自动次要版本升级来应用更新。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon RDS for Oracle, 2026년 10월 릴리스 업데이트 및 보충 패치 번들 지원 개시",
+   "summary": "Amazon RDS for Oracle은 이제 Oracle Database 버전 19c, 21c, 26ai용 2026년 10월 릴리스 업데이트와 버전 19c, 26ai용 보충 패치 번들을 지원합니다. 이번 업데이트에는 14개의 새로운 보안 패치와 업데이트된 Oracle 시간대 파일(DST 버전 47)이 포함되어 있습니다. 사용자는 Amazon RDS 관리 콘솔, AWS SDK 또는 CLI를 통해 업데이트를 적용할 수 있습니다.",
+   "impact": "데이터베이스 관리자와 보안 팀은 이 업데이트를 적용하여 데이터베이스를 보호하고 시간대 데이터를 올바르게 유지할 수 있습니다. 업그레이드 롤아웃 정책을 사용하면 비생산 환경에서 먼저 업데이트를 검증한 후 생산 환경에 적용하는 방식을 자동화할 수 있습니다.",
+   "keyPoints": [
+    "Oracle Database 19c, 21c, 26ai용 2026년 10월 릴리스 업데이트 지원.",
+    "버전 19c 및 26ai를 위한 보충 패치 번들 포함.",
+    "14개의 새로운 보안 패치 및 DST 버전 47 시간대 파일 포함.",
+    "AWS 콘솔, CLI, SDK 또는 자동 마이너 버전 업그레이드를 통해 적용 가능."
+   ]
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8882e17e5281daf1",
+ "contentHash": "374e57237fbd0395",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T00:53:47.509Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "summary": "AWS announced a new capability at re:Invent 2026 to deploy Strands Box on Amazon Bedrock AgentCore runtime using the AgentCore CLI. This system pairs operating-system containment with fine-grained policies written in Dogwood to control agent actions. The solution provides defense in depth by combining runtime microVMs, Strands Box kernel confinement, and credential management through an Amazon Bedrock AgentCore gateway.",
+   "impact": "Security teams and developers could benefit from this layered isolation approach to safely run autonomous AI agents that require powerful capabilities like shell execution and API access. By keeping credentials outside the microVM and enforcing strict policy boundaries, it may reduce the risk of unauthorized data exfiltration or credential theft.",
+   "keyPoints": [
+    "Strands Box is an open source sandbox pairing OS containment with Dogwood policy governance.",
+    "The new AgentCore CLI allows deploying Strands Box directly onto Amazon Bedrock AgentCore runtime.",
+    "Tool credentials remain securely in the AgentCore gateway outside the microVM so agents do not hold secrets.",
+    "An optional private VPC and kernel-level policy checks provide additional layers of isolation."
+   ]
+  },
+  "km": {
+   "title": "ដាក់ឱ្យដំណើរការភ្នាក់ងារ AI ជាមួយនឹងការញែកស្រទាប់ដែលមានគោលការណ៍គ្រប់គ្រងដោយប្រើប្រាស់ Strands Box នៅលើ Amazon Bedrock AgentCore runtime",
+   "summary": "AWS បានប្រកាសពីសមត្ថភាពថ្មីមួយក្នុងការដាក់ឱ្យដំណើរការ Strands Box នៅលើ Amazon Bedrock AgentCore runtime ដោយប្រើប្រាស់ AgentCore CLI។ ប្រព័ន្ធនេះរួមបញ្ចូលគ្នានូវការកំណត់ប្រព័ន្ធប្រតិបត្តិការជាមួយគោលការណ៍លម្អិតដែលសរសេរជា Dogwood ដើម្បីគ្រប់គ្រងសកម្មភាពរបស់ភ្នាក់ងារ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់វិធីសាស្ត្រញែកស្រទាប់នេះ ដើម្បីដំណើរការភ្នាក់ងារ AI ដោយសុវត្ថិភាព និងកាត់បន្ថយហានិភ័យនៃការលួចទិន្នន័យ។",
+   "keyPoints": [
+    "Strands Box គឺជាប្រអប់ខ្សាច់ប្រភពបើកចំហដែលរួមបញ្ចូលការកំណត់ប្រព័ន្ធជាមួយគោលការណ៍ Dogwood។",
+    "AgentCore CLI ថ្មីអនុញ្ញាតឱ្យដាក់ឱ្យដំណើរការ Strands Box លើ Amazon Bedrock AgentCore runtime។",
+    "លិខិតសម្គាល់ឧបករណ៍ត្រូវបានរក្សាទុកក្នុង AgentCore gateway ខាងក្រៅ microVM។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Amazon Bedrock AgentCore 运行时上使用 Strands Box 部署具有分层策略管控隔离功能的 AI 智能体",
+   "summary": "AWS 在 re:Invent 2026 上宣布了一项新功能，可使用 AgentCore CLI 在 Amazon Bedrock AgentCore 运行时上部署 Strands Box。该系统将操作系统容器化与用 Dogwood 编写的细粒度策略配对，以控制智能体的操作。通过结合运行时 microVM、Strands Box 内核限制以及通过 Amazon Bedrock AgentCore 网关进行的凭据管理，该解决方案提供了纵深防御。",
+   "impact": "安全团队和开发人员可以利用这种分层隔离方法安全地运行需要 shell 执行和 API 访问等强大功能的自主 AI 智能体。通过将凭据保留在 microVM 之外并强制执行严格的策略边界，它可能会降低未经授权的数据泄露或凭据被盗的风险。",
+   "keyPoints": [
+    "Strands Box 是一个开源沙箱，将操作系统容器化与 Dogwood 策略治理结合在一起。",
+    "新的 AgentCore CLI 允许直接在 Amazon Bedrock AgentCore 运行时上部署 Strands Box。",
+    "工具凭据安全地保存在 microVM 之外的 AgentCore 网关中，因此智能体不会持有密钥。",
+    "可选的专用 VPC 和内核级策略检查提供了额外的隔离层。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock AgentCore 런타임에서 Strands Box를 사용하여 계층화되고 정책이 적용된 격리로 AI 에이전트 배포",
+   "summary": "AWS는 re:Invent 2026에서 AgentCore CLI를 사용하여 Amazon Bedrock AgentCore 런타임에 Strands Box를 배포하는 새로운 기능을 발표했습니다. 이 시스템은 OS 컨테이너화와 Dogwood로 작성된 세분화된 정책을 결합하여 에이전트 동작을 제어합니다. 런타임 microVM, Strands Box 커널 격리, Amazon Bedrock AgentCore 게이트웨이를 통한 자격 증명 관리를 결합하여 심층 방어를 제공합니다.",
+   "impact": "보안 팀과 개발자는 이 계층화된 격리 접근 방식을 통해 셸 실행 및 API 액세스와 같은 강력한 기능이 필요한 자율 AI 에이전트를 안전하게 실행할 수 있습니다. 자격 증명을 microVM 외부에 유지하고 엄격한 정책 경계를 시행함으로써 무단 데이터 유출이나 자격 증명 도난 위험을 줄일 수 있습니다.",
+   "keyPoints": [
+    "Strands Box는 OS 컨테이너화와 Dogwood 정책 거버넌스를 결합한 오픈 소스 샌드박스입니다.",
+    "새로운 AgentCore CLI를 사용하면 Strands Box를 Amazon Bedrock AgentCore 런타임에 직접 배포할 수 있습니다.",
+    "도구 자격 증명은 microVM 외부의 AgentCore 게이트웨이에 안전하게 유지되어 에이전트가 비밀 정보를 보유하지 않습니다.",
+    "선택 사항인 비공개 VPC 및 커널 수준 정책 검사를 통해 추가 격리 계층이 제공됩니다."
+   ]
+  }
+ }
+}

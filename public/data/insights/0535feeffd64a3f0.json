@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0535feeffd64a3f0",
+ "contentHash": "d0c381913faf4c5a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T00:50:19.821Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "summary": "Amazon has introduced the Amazon Transcribe synchronous API, known as TranscribeAudio, which allows users to send a complete audio file in one request and receive the full transcript in a single response within seconds. It bridges the gap between batch and streaming transcription for interactive applications that already possess the entire file. The new API supports audio files up to 1 hour long and includes features like smart formatting, language identification, speaker diarization, and custom vocabulary.",
+   "impact": "Developers building interactive applications such as voice assistants, voicemail transcription, and agent-assist tools could use this synchronous API to deliver transcripts immediately while a user is waiting, without needing to poll jobs or manage persistent connections.",
+   "keyPoints": [
+    "The synchronous API TranscribeAudio was introduced on November 20, 2026.",
+    "It allows users to send a complete audio file in one request and get the full transcript back in seconds.",
+    "It supports audio files up to 1 hour in length.",
+    "Supported features include smart formatting, speaker diarization, channel identification, and custom vocabulary."
+   ]
+  },
+  "km": {
+   "title": "ទទួលបានអត្ថបទប្រតិចារិកក្នុងរយៈពេលប៉ុន្មានវិនាទីជាមួយ API សមកាលកម្ម Amazon Transcribe ថ្មី",
+   "summary": "Amazon បានដាក់ឱ្យប្រើប្រាស់ Amazon Transcribe synchronous API ដែលមានឈ្មោះថា TranscribeAudio ដែលអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ផ្ញើឯកសារអូឌីយ៉ូពេញលេញក្នុងសំណើតែមួយ និងទទួលបានអត្ថបទប្រតិចារិកពេញលេញក្នុងការពន្យល់តែមួយក្នុងរយៈពេលប៉ុន្មានវិនាទី។ វាបំពេញចន្លោះប្រហោងរវាងការប្រតិចារិកជាបាច់ និងការបញ្ជូនផ្ទាល់សម្រាប់កម្មវិធីអន្តរកម្មដែលរួចជាស្រេចនូវឯកសារទាំងមូល។ API ថ្មីនេះគាំទ្រឯកសារអូឌីយ៉ូរហូតដល់ ១ ម៉ោង និងរួមបញ្ចូលទាំងមុខងារដូចជាការធ្វើទម្រង់ឆ្លាតវៃ ការកំណត់អត្តសញ្ញាណភាសា ការបែងចែកវាគ្មិន និងវាក្យសັບផ្ទាល់ខ្លួន។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ដែលបង្កើតកម្មវិធីអន្តរកម្មដូចជាជំនួយការសំឡេង ការប្រតិចារិកសារជាសំឡេង និងឧបករណ៍ជំនួយភ្នាក់ងារអាចប្រើប្រាស់ API សមកាលកម្មនេះដើម្បីផ្តល់អត្ថបទប្រតិចារិកភ្លាមៗខណៈពេលដែលអ្នកប្រើប្រាស់កំពុងរង់ចាំ ដោយមិនចាំបាច់ពិនិត្យការងារ ឬគ្រប់គ្រងការតភ្ជាប់ជាប់លាប់នោះទេ។",
+   "keyPoints": [
+    "API សមកាលកម្ម TranscribeAudio ត្រូវបានដាក់ឱ្យប្រើប្រាស់នៅថ្ងៃទី ២០ ខែវិច្ឆិកា ឆ្នាំ ២០២៦។",
+    "វាអនុញ្ញាតឱ្យផ្ញើឯកសារអូឌីយ៉ូពេញលេញក្នុងសំណើតែមួយ និងទទួលបានអត្ថបទត្រឡប់មកវិញក្នុងរយៈពេលប៉ុន្មានវិនាទី។",
+    "វាគាំទ្រឯកសារអូឌីយ៉ូរហូតដល់ ១ ម៉ោង។",
+    "មុខងារដែលគាំទ្ររួមមានការធ្វើទម្រង់ឆ្លាតវៃ ការបែងចែកវាគ្មិន និងវាក្យសព្ទផ្ទាល់ខ្លួន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用新的 Amazon Transcribe 同步 API 在几秒钟内获取转录文本",
+   "summary": "亚马逊推出了名为 TranscribeAudio 的 Amazon Transcribe 同步 API，允许用户在单个请求中发送完整的音频文件，并在几秒钟内在单个响应中获取完整的转录文本。它填补了批处理和流式转录之间的空白，适用于已经拥有完整文件的交互式应用程序。该新 API 支持长达 1 小时的音频文件，并包含智能格式化、语言识别、说话人分离和自定义词汇等功能。",
+   "impact": "构建语音助手、语音信箱转录和客服辅助工具等交互式应用程序的开发人员可以利用此同步 API 在用户等待时立即提供转录文本，而无需轮询作业或维护持久连接。",
+   "keyPoints": [
+    "同步 API TranscribeAudio 于 2026 年 11 月 20 日推出。",
+    "它允许用户在一次请求中发送完整的音频文件，并在几秒钟内获得完整的转录。",
+    "它支持长达 1 小时的音频文件。",
+    "支持的功能包括智能格式化、说话人分离、通道识别和自定义词汇。"
+   ]
+  },
+  "ko": {
+   "title": "새로운 Amazon Transcribe 동기식 API로 몇 초 만에 전사 텍스트 받기",
+   "summary": "아마존은 TranscribeAudio라는 Amazon Transcribe 동기식 API를 도입하여 사용자가 단일 요청으로 전체 오디오 파일을 전송하고 몇 초 만에 단일 응답으로 전체 전사 텍스트를 받을 수 있도록 했습니다. 이는 전체 파일을 이미 보유하고 있는 대화형 애플리케이션을 위해 일괄 처리 및 스트리밍 전사 사이의 간격을 메워줍니다. 이 새로운 API는 최대 1시간 길이의 오디오 파일을 지원하며 스마트 서식, 언어 식별, 화자 분리, 사용자 지정 어휘 등의 기능을 포함합니다.",
+   "impact": "음성 비서, 음성 사서함 전사 및 상담원 지원 도구와 같은 대화형 애플리케이션을 구축하는 개발자는 작업 폴링이나 지속적인 연결 관리 없이 사용자가 기다리는 동안 즉시 전사 텍스트를 제공하기 위해 이 동기식 API를 사용할 수 있습니다.",
+   "keyPoints": [
+    "동기식 API TranscribeAudio는 2026년 11월 20일에 도입되었습니다.",
+    "단일 요청으로 전체 오디오 파일을 보내고 몇 초 안에 전체 전사 텍스트를 다시 받을 수 있습니다.",
+    "최대 1시간 길이의 오디오 파일을 지원합니다.",
+    "지원되는 기능에는 스마트 서식, 화자 분리, 채널 식별 및 사용자 지정 어휘가 포함됩니다."
+   ]
+  }
+ }
+}

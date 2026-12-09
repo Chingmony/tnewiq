@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "de77ce4ef05a038f",
+ "contentHash": "ddb0687fa20826e8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-09T00:49:36.200Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Earshot: speech to text that stays on your device",
+   "summary": "Robert Wittams ported the Cohere Transcript 2 Nano model to ONNX and quantized it to 4 bits using Opus 5.5. This reduction brought the model size down to approximately 290 MB from 933 MB. The smaller size allowed it to run successfully for real time speech-to-text transcription in a browser, including Mobile Safari on an iPhone.",
+   "impact": "Developers and technology users may find that smaller, quantized models running locally via WebAssembly open up new possibilities for browser-based speech-to-text features without relying on cloud services. This approach could improve privacy and performance for mobile applications.",
+   "keyPoints": [
+    "The Cohere Transcript 2 Nano model was reduced from 933MB to ~290MB.",
+    "Robert Wittams used Opus 5.5 to port the model to ONNX and quantize it to 4 bits.",
+    "The optimized model successfully runs real-time transcription in a browser via WebAssembly.",
+    "A Hugging Face Spaces demo showed it working in Mobile Safari on an iPhone."
+   ]
+  },
+  "km": {
+   "title": "Earshot៖ ការបម្លែងការនិយាយទៅជាអត្ថបទដែលដំណើរការនៅលើឧបករណ៍របស់អ្នក",
+   "summary": "Robert Wittams បានកែសម្រួលគំរូ Cohere Transcript 2 Nano ទៅជា ONNX និងបានធ្វើបរិមាណវាត្រឹម 4 ប៊ីតដោយប្រើ Opus 5.5។ ការកាត់បន្ថយនេះបានធ្វើឱ្យទំហំគំរូធ្លាក់ចុះមកសល់ប្រហែល 290 មេកាបៃ។ ទំហំតូចជាងនេះបានអនុញ្ញាតឱ្យវាដំណើរការដោយជោគជ័យសម្រាប់ការបម្លែងការនិយាយទៅជាអត្ថបទក្នុងពេលជាក់ស្តែងនៅក្នុងកម្មវិធីរុករកតាមអ៊ីនធឺណិត។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងឃើញថាគំរូដែលមានទំហំតូចជាងមុនដែលដំណើរការក្នុងមូលដ្ឋានតាមរយៈ WebAssembly ផ្តល់នូវលទ្ធភាពថ្មីៗសម្រាប់មុខងារនិយាយទៅជាអត្ថបទ។",
+   "keyPoints": [
+    "គំរូ Cohere Transcript 2 Nano ត្រូវបានកាត់បន្ថយពី 933MB មកត្រឹម ~290MB។",
+    "Robert Wittams បានប្រើ Opus 5.5 ដើម្បីដាក់គំរូទៅជា ONNX។",
+    "គំរូនេះដំណើរការការបម្លែងការនិយាយទៅជាអត្ថបទក្នុងពេលជាក់ស្តែងនៅក្នុងកម្មវិធីរុករកតាមអ៊ីនធឺណិត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Earshot：保留在您设备上的语音转文字功能",
+   "summary": "Robert Wittams 使用 Opus 5.5 将 Cohere Transcript 2 Nano 模型移植到 ONNX 并将其量化为 4 位，使其体积从 933MB 缩小至约 290MB。缩小的体积使其能够在浏览器中通过 WebAssembly 成功运行实时语音转文字转录。",
+   "impact": "开发者和技术用户可能会发现，通过 WebAssembly 在本地运行的更小、量化后的模型为基于浏览器的语音转文字功能开辟了新可能，且无需依赖云服务，从而可能提升隐私性。",
+   "keyPoints": [
+    "Cohere Transcript 2 Nano 模型从 933MB 缩减至约 290MB。",
+    "Robert Wittams 使用 Opus 5.5 将模型移植到 ONNX 并量化至 4 位。",
+    "优化的模型成功在浏览器中通过 WebAssembly 运行实时转录。"
+   ]
+  },
+  "ko": {
+   "title": "Earshot: 기기에 머무는 음성 텍스트 변환",
+   "summary": "Robert Wittams는 Opus 5.5를 사용하여 Cohere Transcript 2 Nano 모델을 ONNX로 포팅하고 4비트로 양자화하여 모델 크기를 933MB에서 약 290MB로 줄였다. 작아진 크기 덕분에 브라우저 내 WebAssembly를 통해 실시간 음성 텍스트 변환을 성공적으로 실행할 수 있게 되었다.",
+   "impact": "개발자와 기술 사용자는 WebAssembly를 통해 로컬에서 실행되는 더 작고 양자화된 모델이 클라우드 서비스에 의존하지 않고도 브라우저 기반 음성 텍스트 변환 기능을 구현할 수 있는 새로운 가능성을 열어준다는 것을 알 수 있다.",
+   "keyPoints": [
+    "Cohere Transcript 2 Nano 모델이 933MB에서 약 290MB로 축소됨.",
+    "Robert Wittams가 Opus 5.5를 이용해 모델을 ONNX로 포팅하고 4비트로 양자화함.",
+    "최적화된 모델이 브라우저 내에서 실시간 전사를 성공적으로 실행함."
+   ]
+  }
+ }
+}
