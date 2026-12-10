@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "18b435340e53bd5a",
+ "contentHash": "ad607e054f0600d2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T20:01:34.123Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+   "summary": "GUESS created a virtual styling assistant powered by Amazon Bedrock to help shoppers instantly discover complete, shoppable looks from its live catalog. When a user enters a description like a date night outfit, the assistant translates the request, searches the catalog, and curates up to three suggested looks. The architecture utilizes Amazon Bedrock for intent parsing and outfit curation, alongside AWS Lambda, Amazon OpenSearch Serverless, and Amazon S3. Additionally, an indexing process uses Amazon Titan embeddings to prepare the continuous catalog of seasonal SKUs.",
+   "impact": "This architecture could demonstrate to developers how to implement multi-stage generative AI pipelines that separate intent parsing, retrieval, and curation. Technology teams may find the approach useful for building modular e-commerce search and recommendation systems on cloud infrastructure.",
+   "keyPoints": [
+    "GUESS built a virtual styling assistant using Amazon Bedrock.",
+    "The assistant translates natural language shopper prompts into search plans and curated outfit suggestions.",
+    "The solution uses Amazon OpenSearch Serverless for product retrieval and Amazon Titan embeddings for catalog indexing.",
+    "The workflow separates intent parsing, retrieval, and curation into distinct steps."
+   ]
+  },
+  "km": {
+   "title": "របៀបដែល GUESS បង្កើតឈុតទិញទំនិញជាមួយ Amazon Bedrock",
+   "summary": "ក្រុមហ៊ុន GUESS បានបង្កើតជំនួយការរចនាស្ទីលនិម្មិតមួយដែលដំណើរការដោយ Amazon Bedrock ដើម្បីជួយឱ្យអតិថិជនស្វែងរកឈុតសម្លៀកបំពាក់ពេញលេញភ្លាមៗពីកាតាឡុកផ្ទាល់របស់ខ្លួន។ នៅពេលអតិថិជនបញ្ចូលសំណើ ជំនួយការនេះបកប្រែសំណើ ស្វែងរកកាតាឡុក និងរៀបចំឈុតដែលបានណែនាំរហូតដល់បី។ ស្ថាបត្យកម្មនេះប្រើប្រាស់ Amazon Bedrock សម្រាប់ការញែកចេតនា និងការរៀបចំឈុត រួមជាមួយនឹង AWS Lambda, Amazon OpenSearch Serverless និង Amazon S3។ លើសពីនេះ ដំណើរការលិបិក្រមប្រើប្រាស់ Amazon Titan embeddings ដើម្បីរៀបចំកាតាឡុកតាមរដូវកាល។",
+   "impact": "ស្ថាបត្យកម្មនេះអាចបង្ហាញអ្នកអភិវឌ្ឍន៍ពីរបៀបអនុវត្តបំពង់បង្ហូរប្រេង AI ដែលបំបែកការញែកចេតនា ការទាញយក និងការរៀបចំ។ ក្រុមបច្ចេកវិទ្យាអាចយល់ថាវិធីសាស្ត្រនេះមានប្រយោជន៍សម្រាប់ការកសាងប្រព័ន្ធស្វែងរក និងណែនាំពាណិជ្ជកម្មអេឡិចត្រូនិក។",
+   "keyPoints": [
+    "GUESS បានបង្កើតជំនួយការរចនាស្ទីលដោយប្រើ Amazon Bedrock។",
+    "ជំនួយការបកប្រែសំណើអតិថិជនទៅជាគម្រោងស្វែងរក និងការណែនាំឈុត។",
+    "ដំណោះស្រាយប្រើប្រាស់ Amazon OpenSearch Serverless សម្រាប់ការទាញយកផលិតផល។",
+    "លំហូរការងារបំបែកការញែកចេតនា ការទាញយក និងការរៀបចំជាជំហានដាច់ដោយឡែកពីគ្នា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GUESS 如何使用 Amazon Bedrock 构建可直接购买的穿搭造型",
+   "summary": "GUESS 打造了一个由 Amazon Bedrock 驱动的虚拟造型助手，帮助消费者从其实时目录中即时发现完整的、可购买的穿搭造型。当消费者输入诸如约会之夜服装的描述时，助手会解析请求、搜索目录并策划最多三个建议造型。该架构利用 Amazon Bedrock 进行意图解析和造型策划，同时结合了 AWS Lambda、Amazon OpenSearch Serverless 和 Amazon S3。此外，索引流程使用 Amazon Titan 嵌入来准备季节性库存单位的持续目录。",
+   "impact": "该架构可以向开发人员展示如何实现将意图解析、检索和策划分离的多阶段生成式 AI 管道。技术团队可能会发现这种方法对于在云基础设施上构建模块化电商搜索和推荐系统很有用。",
+   "keyPoints": [
+    "GUESS 使用 Amazon Bedrock 构建了虚拟造型助手。",
+    "助手将自然语言消费者提示转换为搜索计划和策划的造型建议。",
+    "该解决方案使用 Amazon OpenSearch Serverless 进行产品检索，并使用 Amazon Titan 嵌入进行目录索引。",
+    "工作流将意图解析、检索和策划分为不同的步骤。"
+   ]
+  },
+  "ko": {
+   "title": "GUESS가 Amazon Bedrock을 사용하여 쇼핑 가능한 룩을 구축하는 방법",
+   "summary": "GUESS는 고객이 라이브 카탈로그에서 완벽하고 쇼핑 가능한 룩을 즉시 찾을 수 있도록 돕기 위해 Amazon Bedrock 기반의 가상 스타일링 어시스턴트를 구축했습니다. 고객이 데이트 나이트 의류와 같은 설명을 입력하면 어시스턴트는 요청을 해석하고, 카탈로그를 검색하며, 최대 세 가지 추천 룩을 선별합니다. 이 아키텍처는 의도 파싱 및 룩 선별을 위해 Amazon Bedrock을 사용하며 AWS Lambda, Amazon OpenSearch Serverless 및 Amazon S3와 결합되어 있습니다. 또한 인덱싱 프로세스는 Amazon Titan 임베딩을 사용하여 계절별 SKU의 지속적인 카탈로그를 준비합니다.",
+   "impact": "이 아키텍처는 개발자에게 의도 파싱, 검색 및 선별 단계를 분리하는 다단계 생성형 AI 파이프라인을 구현하는 방법을 보여줄 수 있습니다. 기술 팀은 클라우드 인프라에서 모듈식 전자 상거래 검색 및 추천 시스템을 구축하는 데 이 접근 방식이 유용하다고 판단할 수 있습니다.",
+   "keyPoints": [
+    "GUESS는 Amazon Bedrock을 사용하여 가상 스타일링 어시스턴트를 구축했습니다.",
+    "어시스턴트는 자연어 고객 프롬프트를 검색 계획 및 선별된 룩 추천으로 변환합니다.",
+    "이 솔루션은 제품 검색을 위해 Amazon OpenSearch Serverless를 사용하고 카탈로그 인덱싱을 위해 Amazon Titan 임베딩을 사용합니다.",
+    "워크플로는 의도 파싱, 검색, 선별을 별도의 단계로 분리합니다."
+   ]
+  }
+ }
+}

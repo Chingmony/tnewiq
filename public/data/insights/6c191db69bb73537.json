@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6c191db69bb73537",
+ "contentHash": "987366c8b94494db",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T20:02:07.663Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "summary": "Security researcher Hyunwoo Kim reported two flaws in the Linux kernel's TCP/IP code that allow an ordinary local user to gain root privileges on unpatched systems. The exploits successfully run without needing a user namespace, which is a kernel feature defenders frequently restrict to complicate attacks. Fixes for both vulnerabilities are already available in the main Linux branches.",
+   "impact": "These vulnerabilities could allow low-privileged local users to completely compromise unpatched Linux machines. Security teams may need to promptly apply the available kernel fixes to protect their infrastructure against these exploits.",
+   "keyPoints": [
+    "Two flaws exist in the Linux kernel's TCP/IP code.",
+    "An ordinary local user can gain root without requiring a user namespace.",
+    "Fixes are already available in the main Linux branches."
+   ]
+  },
+  "km": {
+   "title": "កំហុស TCP/IP ថ្មីពីរក្នុង Linux ផ្តល់សិទ្ធិ root ដល់គណនីមានសិទ្ធិទាបដោយគ្មាន user namespace",
+   "summary": "អ្នកស្រាវជ្រាវសន្តិសុខ Hyunwoo Kim បានរាយការណ៍អំពីកំហុសចំនួនពីរនៅក្នុងកូដ TCP/IP របស់ Linux kernel ដែលអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ក្នុងស្រុកធម្មតាម្នាក់ទទួលបានសិទ្ធិ root នៅលើម៉ាស៊ីនដែលមិនទាន់បានជួសជុល។ ការវាយប្រហារទាំងនេះមិនត្រូវការ user namespace នោះទេ ដែលជាមុខងារ kernel ដែលអ្នកការពារតែងតែដាក់កម្រិតដើម្បីធ្វើឱ្យការវាយប្រហារបែបនេះកាន់តែពិបាក។ ការជួសជុលសម្រាប់កំហុសទាំងពីរគឺមានរួចជាស្រេចនៅក្នុងសាខាหลัก Linux។",
+   "impact": "ភាពខ្សោយទាំងនេះអាចអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ក្នុងស្រុកដែលមានសិទ្ធិទាបអាចគ្រប់គ្រងម៉ាស៊ីន Linux ដែលមិនទាន់បានជួសជុលទាំងស្រុង។ ក្រុមសន្តិសុខប្រហែលជាត្រូវអនុវត្តការជួសជុល kernel ដែលមានស្រេចយ៉ាងឆាប់រហ័សដើម្បីការពារហេដ្ឋារចនាសម្ព័ន្ធរបស់ពួកគេ។",
+   "keyPoints": [
+    "មានកំហុសពីរនៅក្នុងកូដ TCP/IP របស់ Linux kernel។",
+    "អ្នកប្រើប្រាស់ក្នុងស្រុកធម្មតាអាចទទួលបានសិទ្ធិ root ដោយមិនចាំបាច់មាន user namespace ទេ។",
+    "ការជួសជុលមានរួចជាស្រេចនៅក្នុងសាខាหลัก Linux។"
+   ]
+  },
+  "zh-CN": {
+   "title": "两个新的 Linux TCP/IP 漏洞使低权限账户无需用户命名空间即可获取 root 权限",
+   "summary": "安全研究员 Hyunwoo Kim 昨天报告称，Linux 内核的 TCP/IP 代码中存在两个缺陷，可以让普通的本地用户在未打补丁的机器上获得 root 权限。他的漏洞利用不需要用户命名空间，而防御者通常会限制该内核功能来增加此类攻击的难度。这两个漏洞的修复程序已合并到 Linux 主分支中。",
+   "impact": "这些漏洞可能会允许低权限的本地用户完全控制未打补丁的 Linux 机器。安全团队可能需要迅速应用可用的内核修复程序，以保护其基础设施免受此类攻击。",
+   "keyPoints": [
+    "Linux 内核的 TCP/IP 代码中存在两个缺陷。",
+    "普通本地用户无需用户命名空间即可获取 root 权限。",
+    "Linux 主分支中已经提供了这两个漏洞的修复程序。"
+   ]
+  },
+  "ko": {
+   "title": "두 가지 새로운 Linux TCP/IP 취약점으로 인해 권한이 낮은 계정이 사용자 네임스페이스 없이 root 권한 획득",
+   "summary": "보안 연구원 Hyunwoo Kim은 패치되지 않은 시스템에서 일반 로컬 사용자가 root 권한을 얻을 수 있는 Linux 커널의 TCP/IP 코드 결함 두 가지를 보고했습니다. 그의 익스플로잇은 방어자들이 이러한 공격을 어렵게 만들기 위해 자주 제한하는 커널 기능인 사용자 네임스페이스가 필요하지 않습니다. 두 결함에 대한 수정 사항은 이미 주요 Linux 브랜치에 반영되어 있습니다.",
+   "impact": "이러한 취약점으로 인해 권한이 낮은 로컬 사용자가 패치되지 않은 Linux 시스템을 완전히 손상시킬 수 있습니다. 보안 팀은 이러한 익스플로잇으로부터 인프라를 보호하기 위해 사용 가능한 커널 수정 사항을 신속하게 적용해야 할 수 있습니다.",
+   "keyPoints": [
+    "Linux 커널의 TCP/IP 코드에 두 가지 결함이 존재합니다.",
+    "일반 로컬 사용자가 사용자 네임스페이스 없이 root 권한을 얻을 수 있습니다.",
+    "수정 사항은 이미 주요 Linux 브랜치에 포함되어 있습니다."
+   ]
+  }
+ }
+}

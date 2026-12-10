@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2ce398924a4d54d7",
+ "contentHash": "47fd732e3c5d291a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T19:59:13.405Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+   "summary": "Amazon SageMaker AI now features the SageMaker AI optimizer, an agent-guided experience designed to help machine learning engineers and data scientists find or build models meeting quality, latency, and cost goals. The tool connects data preparation, evaluation, customization, deployment, and monitoring into a single workflow within Amazon SageMaker Studio or coding agents like Claude, Codex, or Kiro. Focusing on data preparation, the optimizer helps teams overcome the bottleneck of building high-quality datasets for fine-tuning large language models without manual labeling of thousands of listings.",
+   "impact": "Machine learning engineers and data teams could streamline the creation of high-quality training datasets and reduce the time spent moving generative AI applications to production. Developers may find that using agent-guided workflows simplifies the process of fine-tuning smaller open models for specific tasks at lower costs.",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer is an agent-guided tool for ML engineers and data scientists.",
+    "It unifies data preparation, evaluation, model customization, deployment, and monitoring into one workflow.",
+    "The tool can be used in Amazon SageMaker Studio or coding agents like Claude, Codex, or Kiro.",
+    "It addresses the dataset creation bottleneck by having an agent generate realistic listings and labels."
+   ]
+  },
+  "km": {
+   "title": "បង្កើនល្បឿននៃការរៀបចំទិន្នន័យជាមួយ Amazon SageMaker AI optimizer",
+   "summary": "Amazon SageMaker AI ឥឡូវនេះផ្តល់ជូននូវ SageMaker AI optimizer ដែលជាបទពិសោធន៍ណែនាំដោយភ្នាក់ងារសម្រាប់វិស្វកររៀនម៉ាស៊ីននិងអ្នកវិទ្យាសាស្ត្រទិន្នន័យ។ វាជួយអ្នកស្វែងរក ឬបង្កើតម៉ូដែលដែលបំពេញតាមលក្ខណៈវិនិច្ឆ័យគុណភាព ភាពយឺតយ៉ាវ និងការចំណាយ។ វាភ្ជាប់ការរៀបចំទិន្នន័យ ការវាយតម្លៃ ការប្ដូរតាមបំណង ការដាក់ឱ្យប្រើប្រាស់ និងការត្រួតពិនិត្យទៅក្នុងលំហូរការងារតែមួយ។",
+   "impact": "ក្រុមការងារផ្នែកទិន្នន័យនិងវិស្វករអាចសម្រួលដល់ការបង្កើតชุดទិន្នន័យបណ្តុះបណ្តាលដែលមានគុណភាពខ្ពស់ និងកាត់បន្ថយពេលវេលាในการដាក់ឱ្យប្រើប្រាស់កម្មវិធី AI។",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer គឺជាឧបករណ៍ណែនាំដោយភ្នាក់ងារសម្រាប់វិស្វករ ML ។",
+    "វាគ្បញ្ជូលការរៀបចំទិន្នន័យ ការវាយតម្លៃ និងការដាក់ឱ្យប្រើប្រាស់ក្នុងលំហូរការងារតែមួយ។",
+    "អាចប្រើប្រាស់បាននៅក្នុង Amazon SageMaker Studio ឬភ្នាក់ងារកូដផ្សេងៗ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 Amazon SageMaker AI optimizer 加速数据准备",
+   "summary": "Amazon SageMaker AI 推出了 SageMaker AI optimizer，这是一个面向机器学习工程师和数据科学家的代理引导体验。它帮助用户查找或构建满足质量、延迟和成本标准模型。该工具将数据准备、评估、模型定制、部署和监控连接到一个工作流中。",
+   "impact": "机器学习工程师和数据团队可以简化高质量训练数据集的创建过程，并减少将生成式 AI 应用推向生产环境所需的时间。开发人员可能会发现，使用代理引导的工作流程降低了微调特定任务开源模型的成本。",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer 是一项面向 ML 工程师和数据科学家的代理引导体验。",
+    "它将数据准备、评估、模型定制、部署和监控整合在一个工作流中。",
+    "可在 Amazon SageMaker Studio 或 Claude、Codex、Kiro 等编码代理中使用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon SageMaker AI optimizer로 데이터 준비 가속화",
+   "summary": "Amazon SageMaker AI는 머신러닝 엔지니어와 데이터 과학자를 위한 에이전트 가이드 경험인 SageMaker AI optimizer를 제공합니다. 이를 통해 품질, 지연 시간, 비용 기준을 충족하는 모델을 찾거나 구축할 수 있습니다. 데이터 준비, 평가, 모델 커스텀, 배포 및 모니터링을 단일 워크플로로 연결합니다.",
+   "impact": "머신러닝 엔지니어와 데이터 팀은 고품질 학습 데이터셋 구축을 간소화하고 생성형 AI 애플리케이션의 프로덕션 배포 시간을 단축할 수 있습니다. 개발자는 에이전트 가이드 워크플로를 통해 특정 작업을 위한 소형 오픈 모델의 미세 조정 과정을 간소화할 수 있음을 확인하게 됩니다.",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer는 ML 엔지니어와 데이터 과학자를 위한 에이전트 가이드 도구입니다.",
+    "데이터 준비, 평가, 모델 커스텀, 배포, 모니터링을 하나의 워크플로로 통합합니다.",
+    "Amazon SageMaker Studio 또는 Claude, Codex, Kiro 같은 코딩 에이전트에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

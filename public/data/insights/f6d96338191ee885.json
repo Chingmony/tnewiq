@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f6d96338191ee885",
+ "contentHash": "89e538ba73e9c577",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T20:06:10.491Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "summary": "A study tested decision models acting as security guards for agent tool calls, evaluating Gemini, Jev, and Clef. Gemini performed the best overall, winning on JevBench and maintaining strength on hard test tiers, though it occasionally over-blocks. Jev is fast and cheap, but its default threshold lets through nearly half of attacks and its probability output can change between identical calls. Clef matched performance in certain areas but at an unjustifiable 2.5 times higher cost.",
+   "impact": "Security teams and developers using decision models for agent guardrails may need to weigh Gemini's higher accuracy against Jev's speed and cost advantages or Clef's expensive parity. The findings suggest that default thresholds and consistency issues in models like Jev require careful handling to avoid missed attacks.",
+   "keyPoints": [
+    "Gemini ranked first overall, performing strongly on JevBench and hard tier testing.",
+    "Jev is fast and cheap, but allowed nearly half of attacks through at its default threshold and produced varying probabilities on identical calls.",
+    "Clef matched Gemini on hard tier testing, but at a 2.5 times higher cost.",
+    "The study evaluated 1,135 legitimate or hijacked labeled tool calls across JevBench and When2Call parts."
+   ]
+  },
+  "km": {
+   "title": "ម៉ូដែលសម្រេចចិត្តសម្រាប់សុវត្ថិភាព៖ Gemini នាំមុខ Jev ធ្លាយ និង Clef ថ្លៃទ្វេដង",
+   "summary": "ការសិក្សាមួយបានធ្វើតេស្តម៉ូដែលសម្រេចចិត្តដែលដើរតួជាអ្នកយាមសុវត្ថិភាពសម្រាប់ការហៅឧបករណ៍របស់ភ្នាក់ងារ ដោយវាយតម្លៃលើ Gemini, Jev និង Clef។ Gemini បានបង្ហាញលទ្ធផលល្អជាងគេបំផុតដោយឈ្នះលើ JevBench និងរក្សាបានភាពរឹងមាំលើកម្រិតតេស្តពិបាក ទោះបីជាពេលខ្លះវាបិទរាំងខ្ទប់លើសកម្រិតក៏ដោយ។ Jev មានល្បឿនលឿន និងថោក ប៉ុន្តែដែនកំណត់លំនាំដើមរបស់វាអនុញ្ញាតឱ្យការវាយប្រហារជ្រុបចូលជិតពាក់កណ្តាល ហើយលទ្ធផលប្រូបាប៊ីលីតេរបស់វាអាចប្រែប្រួលរវាងការហៅដែលដូចគ្នា។ Clef អាចផ្ដល់លទ្ធផលប្រហាក់ប្រហែលគ្នាក្នុងវិស័យខ្លះ ប៉ុន្តែត្រូវចំណាយប្រាក់ខ្ពស់ជាង ២,៥ ដង ដែលជាការចំណាយមិនសមស្រប។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលប្រើប្រាស់ម៉ូដែលសម្រេចចិត្តសម្រាប់ការពារភ្នាក់ងារ អាចនឹងត្រូវថ្លឹងថ្លែងរវាងភាពត្រឹមត្រូវខ្ពស់របស់ Gemini និងអត្ថប្រយោជន៍ល្បឿននិងតម្លៃរបស់ Jev ឬការចំណាយខ្ពស់របស់ Clef។ ការរកឃើញនេះបង្ហាញថាដែនកំណត់លំនាំដើម និងបញ្ហាភាពស៊ីសង្វាក់គ្នាក្នុងម៉ូដែលដូចជា Jev ទាមទារឱ្យមានការគ្រប់គ្រងដោយប្រុងប្រយ័ត្នដើម្បីជៀសវាងការខកខានការវាយប្រហារ។",
+   "keyPoints": [
+    "Gemini ទទួលបានចំណាត់ថ្នាក់លេខមួយសរុប ដោយបានបង្ហាញទម្រង់ល្អយ៉ាងខ្លាំងលើ JevBench និងការធ្វើតេស្តកម្រិតពិបាក។",
+    "Jev លឿននិងថោក ប៉ុន្តែបានអនុញ្ញាតឱ្យការវាយប្រហារចូលជិតពាក់កណ្តាលនៅដែនកំណត់លំនាំដើមរបស់វា។",
+    "Clef អាចប្រកួតប្រជែងជាមួយ Gemini លើកម្រិតតេស្តពិបាក ប៉ុន្តែត្រូវចំណាយប្រាក់ខ្ពស់ជាង ២,៥ ដង។",
+    "ការសិក្សាបានវាយតម្លៃការហៅឧបករណ៍ដែលបានដាក់ស្លាកស្របច្បាប់ ឬត្រូវគេលួចបន្លំចំនួន ១១៣៥ លើ JevBench និង When2Call។"
+   ]
+  },
+  "zh-CN": {
+   "title": "安全决策模型：Gemini 领先，Jev 存在漏洞且 Clef 成本翻倍",
+   "summary": "一项研究测试了作为代理工具调用安全防护网的决策模型，评估了 Gemini、Jev 和 Clef。Gemini 总体表现最佳，在 JevBench 上拔得头筹，并在困难测试层中保持强劲，尽管有时会过度阻止。Jev 速度快且成本低，但其默认阈值放过了近一半的攻击，并且相同调用之间的概率会发生变化。Clef 在某些方面可以匹配性能，但成本却高出 2.5 倍且不合理。",
+   "impact": "使用决策模型作为代理防护网的安全团队和开发人员可能需要权衡 Gemini 更高的准确性与 Jev 的速度和成本优势，或是 Clef 高昂的费用。研究结果表明，像 Jev 这样的模型其默认阈值和一致性问题需要谨慎处理，以避免漏掉攻击。",
+   "keyPoints": [
+    "Gemini 总体排名第一，在 JevBench 和困难层测试中表现强劲。",
+    "Jev 速度快且便宜，但在默认阈值下放过了近一半的攻击，且重复调用时答案不一致。",
+    "Clef 在困难层测试中能够匹敌 Gemini，但成本增加了 2.5 倍。",
+    "该研究在 JevBench 和 When2Call 公开部分评估了 1,135 个合法或被劫持标记的工具调用。"
+   ]
+  },
+  "ko": {
+   "title": "보안을 위한 결정 모델: Gemini 선두, Jev는 유출 발생, Clef는 두 배의 비용",
+   "summary": "한 연구에서 에이전트 도구 호출의 보안 가드 역할을 하는 결정 모델인 Gemini, Jev, Clef를 테스트했습니다. Gemini는 전반적으로 가장 우수한 성적을 거두며 JevBench에서 1위를 차지하고 어려운 테스트 단계에서도 강세를 보였습니다. Jev는 빠르고 저렴하지만 기본 임계값에서 공격의 거의 절반을 통과시키고 동일한 호출 사이에서 확률이 변경되는 문제가 있었습니다. Clef는 특정 영역에서 성능을 맞출 수 있었지만 비용이 2.5배 더 높았습니다.",
+   "impact": "에이전트 보호를 위해 결정 모델을 사용하는 보안 팀과 개발자는 Gemini의 높은 정확도와 Jev의 속도 및 비용 이점 또는 Clef의 비싼 비용을 저울질해야 할 수 있습니다. 이번 결과는 Jev와 같은 모델의 기본 임계값과 일관성 문제를 신중하게 처리해야 공격 누락을 방지할 수 있음을 시사합니다.",
+   "keyPoints": [
+    "Gemini는 전반적으로 1위를 차지했으며 JevBench 및 고난도 테스트에서 강력한 성능을 보였습니다.",
+    "Jev는 빠르고 저렴하지만 기본 임계값에서 공격의 거의 절반을 허용하고 반복 호출 시 동일하지 않은 확률을 보였습니다.",
+    "Clef는 고난도 테스트에서 Gemini와 동등한 수준을 보였으나 비용이 2.5배 높았습니다.",
+    "이 연구는 JevBench와 When2Call의 공개된 부분에서 1,135개의 합법 또는 하이재킹된 도구 호출을 평가했습니다."
+   ]
+  }
+ }
+}

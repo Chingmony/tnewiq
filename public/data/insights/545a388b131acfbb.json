@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "545a388b131acfbb",
+ "contentHash": "0bd0e726ce911bb5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T19:59:57.899Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+   "summary": "Hyland and Amazon Web Services (AWS) collaborated to design, build, and test a prototype for AI agent governance using Amazon Bedrock AgentCore. The prototype introduces agent passports and enforcement points via AgentCore Gateway and Policy in AgentCore to verify approvals, manage pauses or revocations, and ensure rules match what was approved. This architecture aims to address the challenges of governing autonomous AI agents that act without human intervention at every step.",
+   "impact": "This governance pattern could help developers and security teams establish strict controls, version tracking, and verifiable compliance for autonomous AI agents. Organizations may be able to use these enforcement mechanisms to ensure that AI agents operate only within approved parameters.",
+   "keyPoints": [
+    "Hyland and AWS built a prototype using Amazon Bedrock AgentCore for AI agent governance.",
+    "Agents are given a signed passport that records their version, permitted actions, and approvals.",
+    "Two checkpoints outside the agent's code verify the passport before the agent starts and before it uses tools.",
+    "The system supports pausing, resuming, and revoking agent permissions permanently."
+   ]
+  },
+  "km": {
+   "title": "ពីការអនុម័តដល់ការអនុវត្ត៖ របៀបដែល Hyland និង AWS បានបង្កើតអភិបាលកិច្ចភ្នាក់ងារ AI ជាមួយ AgentCore",
+   "summary": "ក្រុមហ៊ុន Hyland និង Amazon Web Services (AWS) បានសហការគ្នាក្នុងការរចនា សាងសង់ និងសាកល្បងគំរូដើមសម្រាប់អភិបាលកិច្ចភ្នាក់ងារ AI ដោយប្រើប្រាស់ Amazon Bedrock AgentCore។ គំរូដើមនេះណែនាំលិខិតឆ្លងដែនរបស់ភ្នាក់ងារ និងចំណុចអនុវត្តតាមរយៈ AgentCore Gateway និង Policy in AgentCore ដើម្បីផ្ទៀងផ្ទាត់ការអនុម័ត គ្រប់គ្រងការផ្អាក ឬការដកហូត និងធានាថាច្បាប់ត្រូវគ្នាទៅនឹងអ្វីដែលបានអនុម័ត។ ស្ថាបត្យកម្មនេះមានគោលបំណងដោះស្រាយបញ្ហាប្រឈមនៃការគ្រប់គ្រងភ្នាក់ងារ AI ស្វយ័តដែលធ្វើសកម្មភាពដោយគ្មានមនុស្សពិនិត្យក្នុងគ្រប់ជំហរ។",
+   "impact": "គំរូអភិបាលកិច្ចនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការបង្កើតការគ្រប់គ្រងដ៏តឹងរឹង ការតាមដានកំណែ និងការអនុលោមតាមច្បាប់ដែលអាចផ្ទៀងផ្ទាត់បានសម្រាប់ភ្នាក់ងារ AI ស្វយ័ត។",
+   "keyPoints": [
+    "Hyland និង AWS បានសាងសង់គំរូដើមដោយប្រើប្រាស់ Amazon Bedrock AgentCore។",
+    "ភ្នាក់ងារទទួលបានលិខិតឆ្លងដែនដែលបានចុះហត្ថលេខាដើម្បីកត់ត្រាកំណែ សកម្មភាពដែលបានអនុញ្ញាត និងការអនុម័ត។",
+    "ចំណុចត្រួតពិនិត្យពីរនៅខាងក្រៅកូដរបស់ភ្នាក់ងារផ្ទៀងផ្ទាត់លិខិតឆ្លងដែនមុនពេលភ្នាក់ងារចាប់ផ្តើម និងមុនពេលវាប្រើប្រាស់ឧបករណ៍។"
+   ]
+  },
+  "zh-CN": {
+   "title": "从批准到执行：Hyland 与 AWS 如何使用 AgentCore 构建 AI 智能体治理",
+   "summary": "Hyland 与亚马逊云科技 (AWS) 合作设计、构建并测试了一个基于 Amazon Bedrock AgentCore 的 AI 智能体治理原型。该原型通过 AgentCore Gateway 和 Policy in AgentCore 引入了智能体通行证和执行点，以验证批准、管理暂停或撤销，并确保规则与获批内容保持一致。该架构旨在应对治理自主运行且并非每一步都有人工检查的 AI 智能体的挑战。",
+   "impact": "这种治理模式可以帮助开发者和安全团队为自主 AI 智能体建立严格的控制、版本跟踪和可验证的合规性。组织或许能够利用这些执行机制来确保 AI 智能体仅在批准的参数范围内运行。",
+   "keyPoints": [
+    "Hyland 与 AWS 使用 Amazon Bedrock AgentCore 构建了一个原型。",
+    "每个智能体都会获得一本签名的通行证，记录其版本、允许执行的操作以及批准人。",
+    "位于智能体代码之外的两个检查点会在智能体启动前及其使用工具前检查通行证。",
+    "该系统支持对智能体权限进行暂停、恢复以及永久撤销。"
+   ]
+  },
+  "ko": {
+   "title": "승인에서 집행까지: Hyland와 AWS가 AgentCore를 사용하여 AI 에이전트 거버넌스를 구축한 방법",
+   "summary": "Hyland와 아마존 웹서비스(AWS)는 Amazon Bedrock AgentCore를 사용하여 AI 에이전트 거버넌스 프로토타입을 설계, 구축 및 테스트하기 위해 협력했습니다. 이 프로토타입은 에이전트 패스포트와 AgentCore Gateway 및 Policy in AgentCore를 통한 집행 지점을 도입하여 승인을 확인하고, 일시 중지 또는 철회를 관리하며, 규칙이 승인된 내용과 일치하도록 보장합니다. 이 아키텍처는 모든 단계에서 사람이 확인하지 않고 작동하는 자율형 AI 에이전트를 관리하는 과제를 해결하는 것을 목표로 합니다.",
+   "impact": "이 거버넌스 패턴은 개발자와 보안 팀이 자율형 AI 에이전트를 위한 엄격한 제어, 버전 추적 및 검증 가능한 준수 체계를 구축하는 데 도움을 줄 수 있습니다. 조직은 이러한 집행 메커니즘을 사용하여 AI 에이전트가 승인된 매개변수 내에서만 작동하도록 보장할 수 있습니다.",
+   "keyPoints": [
+    "Hyland와 AWS는 Amazon Bedrock AgentCore를 사용하여 프로토타입을 구축했습니다.",
+    "에이전트에는 버전, 허용된 작업 및 승인자를 기록하는 서명된 패스포트가 부여됩니다.",
+    "에이전트 코드 외부에 있는 두 개의 검사점은 에이전트가 시작되기 전과 도구를 사용하기 전에 패스포트를 확인합니다.",
+    "이 시스템은 에이전트 권한의 일시 중지, 재개 및 영구 철회를 지원합니다."
+   ]
+  }
+ }
+}

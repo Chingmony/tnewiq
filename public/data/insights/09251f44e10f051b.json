@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "09251f44e10f051b",
+ "contentHash": "f504d701d788e9bd",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T20:04:57.198Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "What we learned from scaling Git to 40 million repos in 3 months",
+   "summary": "Cloudflare scaled its Artifacts platform to over 40 million repositories in 90 days, driven by platforms and agents spinning up repositories on demand. The service now handles more than 500,000 newly created repositories per day and serves roughly 1.5 billion operations per month, achieving General Availability for all customers including the free tier. Instead of using a massive monorepo approach, the architecture relies on creating separate repositories for every project, agent session, and task.",
+   "impact": "Technology users and developers working with agentic development could benefit from understanding how high-volume, on-demand repository creation and isolation are handled at scale. Security teams may find the implementation of repo-scoped, short-lived authentication tokens useful for mitigating risks associated with compromised sandboxes or autonomous agents.",
+   "keyPoints": [
+    "Cloudflare Artifacts grew 5x in 90 days to more than 40 million repositories.",
+    "The platform creates over 500,000 repositories a day, with a median size of about 120 KB.",
+    "Direct API and Workers binding reads grew over 200x since early September to over 30 million operations daily.",
+    "Every Artifacts repository is backed by its own Cloudflare Durable Object with an embedded SQLite database."
+   ]
+  },
+  "km": {
+   "title": "អ្វីដែលយើងបានរៀនពីការពង្រីកទំហំ Git ដល់ឃ្លាំងកូដចំនួន ៤០ លាន ក្នុងរយៈពេល ៣ ខែ",
+   "summary": "Cloudflare បានពង្រីកទំហំវេទិកា Artifacts របស់ខ្លួនដល់ជាង ៤០ លានឃ្លាំងកូដក្នុងរយៈពេល ៩០ ថ្ងៃ ដែលជំរុញដោយវេទិកា និងភ្នាក់ងារដែលបង្កើតឃ្លាំងកូដតាមតម្រូវការ។ សេវាកម្មនេះឥឡូវនេះគ្រប់គ្រងឃ្លាំងកូដថ្មីជាង ៥០០,០០០ ដែលបានបង្កើតក្នុងមួយថ្ងៃ និងដំណើរការប្រតិបត្តិការប្រហែល ១,៥ ប៊ឺដក្នុងមួយខែ ដោយបានដាក់ឱ្យប្រើប្រាស់ជាទូទៅសម្រាប់អតិថិជនទាំងអស់។ ស្ថាបត្យកម្មនេះពឹងផ្អែកលើការបង្កើតឃ្លាំងកូដដាច់ដោយឡែកសម្រាប់គម្រោងនីមួយៗ និងកិច្ចការនីមួយៗជំនួសឱ្យការប្រើប្រាស់ monorepo ធំតែមួយ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានការយល់ដឹងអំពីរបៀបដែលការបង្កើត និងឯកោឃ្លាំងកូដតាមតម្រូវការត្រូវបានគ្រប់គ្រងក្នុងទំហំធំ។ ក្រុមសន្តិសុខអាចយល់ឃើញថាការអនុវត្តថូខឹនផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវក្នុងកម្រិតឃ្លាំងកូដដែលមានអាយុកាលខ្លី មានប្រយោជន៍សម្រាប់ការកាត់បន្ថយហានិភ័យ។",
+   "keyPoints": [
+    "Cloudflare Artifacts បានកើនឡើង ៥ ដងក្នុងរយៈពេល ៩០ ថ្ងៃដល់ជាង ៤០ លានឃ្លាំងកូដ។",
+    "វេទិកានេះបង្កើតឃ្លាំងកូដជាង ៥០០,០០០ ក្នុងមួយថ្ងៃ ដែលមានទំហំមធ្យមប្រហែល ១២០ KB។",
+    "រាល់ឃ្លាំងកូដ Artifacts ត្រូវបានគាំទ្រដោយ Cloudflare Durable Object ផ្ទាល់ខ្លួន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "我们将 Git 扩展到 4000 万个代码库在 3 个月内学到了什么",
+   "summary": "在 90 天内，Cloudflare 的 Artifacts 平台规模扩大了约 5 倍，达到了超过 4000 万个代码库，这主要由按需创建代码库的平台和智能体驱动。该服务现在每天创建超过 50万个代码库，每月处理约 15 亿次操作，并已向所有客户（包括免费层用户）全面开放（GA）。该架构依靠为每个项目和任务单独创建代码库，而不是使用单一庞大的单体仓库。",
+   "impact": "从事智能体开发的开发人员和技术用户可以从中了解如何大规模处理按需创建和隔离的代码库。安全团队可能会发现，使用限定代码库作用域的短期身份验证令牌对于降低沙箱受损或智能体失控带来的风险非常有用。",
+   "keyPoints": [
+    "Cloudflare Artifacts 在 90 天内增长了 5 倍，达到 4000 多万个代码库。",
+    "该平台每天创建超过 50 万个代码库，中位大小约为 120 KB。",
+    "每个 Artifacts 代码库都由其自己的带有嵌入式 SQLite 数据库的 Cloudflare Durable Object 支持。"
+   ]
+  },
+  "ko": {
+   "title": "3개월 만에 Git을 4천만 개 리포지토리로 확장하면서 배운 점",
+   "summary": "클라우드플레어(Cloudflare)는 수요에 따라 리포지토리를 생성하는 플랫폼과 에이전트에 힘입어 90일 만에 Artifacts 플랫폼을 4천만 개 이상의 리포지토리로 확장했습니다. 이 서비스는 현재 하루에 50만 개 이상의 새로운 리포지토리를 생성하며 월 약 15억 건의 작업을 처리하고 무료 티어를 포함한 모든 고객에게 정식 출시(GA)되었습니다. 거대한 단일 리포지토리 방식 대신 각 프로젝트와 작업에 맞는 별도의 리포지토리를 생성하는 아키텍처를 채택했습니다.",
+   "impact": "에이전트 개발을 수행하는 개발자와 기술 사용자는 대규모 환경에서 필요에 따라 리포지토리를 생성하고 격리하는 방식을 파악하는 데 도움을 받을 수 있습니다. 보안 팀은 리포지토리 범위로 제한된 단기 인증 토큰을 구현하여 손상된 샌드박스나 에이전트와 관련된 위험을 줄이는 데 유용함을 확인할 수 있습니다.",
+   "keyPoints": [
+    "Cloudflare Artifacts는 90일 동안 약 5배 성장하여 4천만 개 이상의 리포지토리에 도달했습니다.",
+    "플랫폼은 하루에 50만 개가 넘는 리포지토리를 생성하며 중간 크기는 약 120 KB입니다.",
+    "모든 Artifacts 리포지토리는 내장된 SQLite 데이터베이스를 갖춘 자체 Cloudflare Durable Object로 백업됩니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "53b868b47d1e959c",
+ "contentHash": "b3fb2f330f561d7b",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-10T19:50:24.973Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+   "summary": "AWS has announced continuous insights, a new capability within Amazon Bedrock AgentCore optimization designed to monitor recurring AI agent problems over time. The feature continuously assigns new failures to existing insights while retaining consistent names and IDs, rather than generating separate labels for each batch. It also identifies when enough novel failures occur to generate a new insight, complete with root causes and suggested fixes.",
+   "impact": "Development teams can track failure frequencies across releases without manually matching issues between independent batch runs. This may help organizations identify emerging issues and verify if updates reduce intended failures while keeping tracing data within AWS.",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore introduced continuous insights to track recurring AI agent failures over time.",
+    "The tool maintains persistent IDs, names, and descriptions for insights as incoming sessions are evaluated.",
+    "Continuous insights groups similar failures, provides root causes with suggested fixes, and adds new insights when novel patterns emerge."
+   ]
+  },
+  "km": {
+   "title": "តាមដានបញ្ហាបរាជ័យរបស់ agent ជាមួយ continuous insights នៅក្នុង Amazon Bedrock AgentCore",
+   "summary": "AWS បានប្រកាសពី continuous insights ដែលជាសមត្ថភាពថ្មីមួយនៅក្នុងការបង្កើនប្រសិទ្ធភាព Amazon Bedrock AgentCore សម្រាប់តាមដានបញ្ហាកើតឡើងដដែលៗរបស់ AI agent តាមពេលវេលា។ មុខងារនេះចាត់ថ្នាក់ការបរាជ័យថ្មីៗចូលទៅក្នុង insights ដែលមានស្រាប់ជាបន្តបន្ទាប់ដោយរក្សាឈ្មោះ និង ID ឱ្យនៅដដែល ជំនួសឱ្យការបង្កើតឈ្មោះដាច់ដោយឡែកតាមបាច់នីមួយៗ។ វាក៏អាចកំណត់នៅពេលដែលមានការបរាជ័យថ្មីៗគ្រប់គ្រាន់ដើម្បីបង្កើត insight ថ្មី រួមជាមួយនឹងមូលហេតុចម្បង និងដំណោះស្រាយដែលបានណែនាំ។",
+   "impact": "ក្រុមការងារអភិវឌ្ឍន៍អាចតាមដានភាពញឹកញាប់នៃការបរាជ័យនៅគ្រប់កំណែចេញផ្សាយ ដោយមិនចាំបាច់ផ្ទៀងផ្ទាត់បញ្ហារវាងបាច់ដោយដៃនោះទេ។ វាក៏អាចជួយស្វែងរកបញ្ហាដែលទើបតែកើតឡើង និងផ្ទៀងផ្ទាត់ថាការកែសម្រួលបានកាត់បន្ថយបញ្ហាពិតប្រាកដឬយ៉ាងណា ខណៈពេលដែលទិន្នន័យរក្សាទុកនៅក្នុង AWS។",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore បានដាក់ដំណើរការ continuous insights ដើម្បីតាមដានការបរាជ័យរបស់ AI agent ដែលកើតឡើងដដែលៗ។",
+    "ប្រព័ន្ធនេះរក្សាទុក ID ឈ្មោះ និងការពិពណ៌នាអចិន្ត្រៃយ៍សម្រាប់ insights នៅពេលសម័យការថ្មីៗត្រូវបានវាយតម្លៃ។",
+    "Continuous insights ប្រមូលផ្តុំការបរាជ័យស្រដៀងគ្នា បង្ហាញមូលហេតុចម្បង និងដំណោះស្រាយ ហើយបង្កើត insight ថ្មីនៅពេលលេចឡើងទម្រង់បញ្ហាថ្មី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Amazon Bedrock AgentCore 中通过 continuous insights 跟踪智能体故障",
+   "summary": "AWS 宣布在 Amazon Bedrock AgentCore 优化中推出 continuous insights 功能，旨在长期跟踪 AI 智能体的周期性问题。该功能可在评估新会话时将新故障归类到现有深入分析中，并保持一致的名称和 ID，而无需在每个批次中重新独立命名。当出现足够多的同类新故障时，系统会自动建立新的深入分析，并提供根本原因和修复建议。",
+   "impact": "开发团队可以跨版本跟踪问题发生的频率，而无需手动匹配不同批次之间的分析结果。这有助于团队更快发现新出现的问题，并验证修复是否有效，同时让所有追踪数据保留在 AWS 内部。",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore 推出 continuous insights 以长期跟踪 AI 智能体的周期性故障。",
+    "该功能在评估会话时为深入分析维持固定的 ID、名称与描述。",
+    "系统会自动归类相似故障，指出根本原因并给出修复建议，且在新模式出现时生成新的深入分析。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock AgentCore의 continuous insights로 에이전트 오류 추적",
+   "summary": "AWS가 AI 에이전트의 반복적인 문제를 지속적으로 추적할 수 있는 Amazon Bedrock AgentCore 최적화의 새로운 기능인 continuous insights를 발표했습니다. 이 기능은 세션이 평가됨에 따라 새로운 오류를 기존 인사이트에 일관된 이름과 ID로 지속 할당하며, 배치마다 별도의 이름을 생성하지 않습니다. 또한 기존 분석 범위를 벗어나는 새로운 오류가 충분히 누적되면 근본 원인 및 제안된 해결책과 함께 새 인사이트를 생성합니다.",
+   "impact": "개발 팀은 각 배치 간 결과를 수동으로 대조하지 않고도 릴리스 전반에서 오류 빈도를 추적할 수 있습니다. 이를 통해 새로운 문제를 신속히 파악하고 수정 사항이 문제를 실제로 개선했는지 확인할 수 있으며, 모든 데이터 추적 흐름을 AWS 내에 유지할 수 있습니다.",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore에 반복적인 AI 에이전트 오류를 추적하는 continuous insights 기능이 추가되었습니다.",
+    "새 세션이 평가될 때 인사이트의 영구 ID, 이름 및 설명을 그대로 유지합니다.",
+    "유사한 오류를 그룹화하고 근본 원인과 해결책을 제공하며, 새로운 오류 패턴이 감지되면 새 인사이트를 생성합니다."
+   ]
+  }
+ }
+}

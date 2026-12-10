@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7439ef6d511e00b4",
+ "contentHash": "9a624737d6ce94bd",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T19:56:44.416Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "summary": "Palo Alto Networks disclosed a critical security flaw in PAN-OS software that is actively being exploited. Tracked as CVE-2026-0342 with a CVSS score of 8.3, the issue is an improper signature validation vulnerability in the SAML authentication feature.",
+   "impact": "This flaw could allow attackers to disrupt firewalls, making it important for security teams to review the advisory and apply necessary updates.",
+   "keyPoints": [
+    "Palo Alto Networks disclosed a critical security flaw in PAN-OS software.",
+    "The vulnerability is tracked as CVE-2026-0342 with a CVSS score of 8.3.",
+    "It involves improper signature validation in the SAML authentication feature.",
+    "The flaw has come under active exploitation in the wild."
+   ]
+  },
+  "km": {
+   "title": "Palo Alto Networks ព្រមានពីការកេងប្រវ័ញ្ចរន្ធប្រហោង PAN-OS SAML ដែលអាចរំខានដល់ Firewall",
+   "summary": "Palo Alto Networks បានបង្ហាញពីព័ត៌មានលម្អិតនៃរន្ធប្រហោងសុវត្ថិភាពដ៏ធ្ងន់ធ្ងរមួយនៅក្នុងកម្មវិធី PAN-OS ដែលកំពុងរងការកេងប្រវ័ញ្ចយ៉ាងសកម្ម។ ចន្លោះប្រហោងនេះត្រូវបានតាមដានក្រោមលេខ CVE-2026-0342 ដែលមានពិន្ទុ CVSS ៨,៣ និងត្រូវបានពិពណ៌នាថាជាបញ្ហា 유효성 ពិនិត្យហត្ថលេខាខុស។",
+   "impact": "បញ្ហានេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហាររំខានដល់ Firewall ដែលអាចទាមទារឱ្យក្រុមសន្តិសុខពិនិត្យមើល និងចាត់វិធានការ។",
+   "keyPoints": [
+    "Palo Alto Networks បានបង្ហាញពីកំហុសសុវត្ថិភាពដ៏ធ្ងន់ធ្ងរនៅក្នុង PAN-OS។",
+    "ចន្លោះប្រហោងនេះមានលេខសម្គាល់ CVE-2026-0342 និងពិន្ទុ CVSS ៨,៣។",
+    "វាពាក់ព័ន្ធនឹងការពិនិត្យហត្ថលេខាមិនត្រឹមត្រូវនៅក្នុងមុខងារផ្ទៀងផ្ទាត់ SAML។",
+    "រន្ធប្រហោងនេះស្ថិតក្រោមការកេងប្រវ័ញ្ចយ៉ាងសកម្មរួចទៅហើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Palo Alto Networks 警告 PAN-OS SAML 漏洞遭利用并可导致防火墙中断",
+   "summary": "Palo Alto Networks 公布了 PAN-OS 软件中一个严重安全漏洞的细节，该漏洞目前正遭到主动利用。该漏洞被追踪为 CVE-2026-0342（CVSS 评分为 8.3），被描述为签名验证不当漏洞。",
+   "impact": "该漏洞可能会导致防火墙中断，安全团队应当关注相关漏洞并采取防御措施。",
+   "keyPoints": [
+    "Palo Alto Networks 披露了 PAN-OS 软件中的一个严重安全漏洞。",
+    "该漏洞编号为 CVE-2026-0342，CVSS 评分为 8.3。",
+    "漏洞表现为 SAML 身份验证功能中的签名验证不当。",
+    "该漏洞已在野外遭到主动利用。"
+   ]
+  },
+  "ko": {
+   "title": "Palo Alto Networks, 방화벽을 중단시킬 수 있는 악용된 PAN-OS SAML 취약점 경고",
+   "summary": "Palo Alto Networks는 실제로 적극적으로 악용되고 있는 PAN-OS 소프트웨어의 치명적인 보안 결함에 대한 세부 정보를 공개했습니다. CVE-2026-0342(CVSS 점수 8.3)로 추적되는 이 취약점은 부적절한 서명 검증 결함으로 설명됩니다.",
+   "impact": "이 취약점은 방화벽을 중단시킬 수 있으며 보안 팀이 주의를 기울이고 관련 조치를 취해야 할 수 있습니다.",
+   "keyPoints": [
+    "Palo Alto Networks가 PAN-OS 소프트웨어의 치명적인 보안 결함을 공개했습니다.",
+    "해당 취약점은 CVE-2026-0342이며 CVSS 점수는 8.3입니다.",
+    "SAML 인증 기능의 부적절한 서명 검증 취약점과 관련이 있습니다.",
+    "이 결함은 실제로 활발히 악용되고 있습니다."
+   ]
+  }
+ }
+}

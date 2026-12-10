@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "299cadbfc45fb80e",
+ "contentHash": "eab5584f982a9306",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T20:05:25.194Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+   "summary": "Cloudflare has introduced Cloud Workload Security (CWS) in beta to evaluate cloud API calls before changes are deployed. The tool integrates Kivera’s technology and operates as a local proxy supporting AWS, Google Cloud, and Cloudflare APIs. By checking requests inline, it can block misconfigurations before resources go live.",
+   "impact": "This approach could help developers catch and fix configuration errors early in the deployment process, reducing retroactive remediation work. Security teams may benefit from stopping risky resource creation preemptively and forwarding event data to SIEMs for auditing.",
+   "keyPoints": [
+    "CWS evaluates API requests against defined guardrails before resources are created.",
+    "The tool is available in beta with support for AWS, Google Cloud, and Cloudflare APIs.",
+    "It operates as a local proxy to ensure data and log ownership.",
+    "Event data can be forwarded directly to SIEMs like Splunk for centralized auditing."
+   ]
+  },
+  "km": {
+   "title": "សូមណែនាំ Cloud Workload Security៖ ការត្រួតពិនិត្យគោលការណ៍មុនពេលមានការផ្លាស់ប្តូរលើពពក",
+   "summary": "Cloudflare បានដាក់ឱ្យដំណើរការ Cloud Workload Security (CWS) ក្នុងទម្រង់ជាបេតា ដើម្បីវាយតម្លៃការហៅ API លើពពកមុនពេលដាក់ពង្រាយការផ្លាស់ប្តូរ។ ឧបករណ៍នេះដំណើរការជាប្រូកស៊ីក្នុងស្រុក និងគាំទ្រដល់ API របស់ AWS, Google Cloud និង Cloudflare។ តាមរយៈការពិនិត្យសំណើភ្លាមៗ វាអាចបិទខ្ទប់ការកំណត់ខុសមុនពេលធនធានចាប់ផ្តើមដំណើរការ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍រកឃើញ និងកែតម្រូវកំហុសកំណត់រចនាសម្ព័ន្ធចាប់តាំងពីដើមទី ដែលជួយកាត់បន្ថយការងារជួសជុលបន្ទាប់ពីមានបញ្ហា។ ក្រុមសន្តិសុខអាចទទួលបានផលចំណេញពីការទប់ស្កាត់ការបង្កើតធនធានដែលមានហានិភ័យមុនពេលវាើតឡើង និងបញ្ជូនទិន្នន័យព្រឹត្តិការណ៍ទៅកាន់ SIEMs សម្រាប់ការផ្ទៀងផ្ទាត់។",
+   "keyPoints": [
+    "CWS វាយតម្លៃសំណើ API ប្រៀបធៀបជាមួយគោលការណ៍ដែលបានកំណត់មុនពេលបង្កើតធនធាន។",
+    "ឧបករណ៍នេះមានក្នុងទម្រង់បេតាជាមួយការគាំទ្រសម្រាប់ AWS, Google Cloud និង Cloudflare APIs។",
+    "វាដំណើរការជាប្រូកស៊ីក្នុងស្រុកដើម្បីធានាភាពជាម្ចាស់លើទិន្នន័យ និងកំណត់ហេតុ។",
+    "ទិន្នន័យព្រឹត្តិការណ៍អាចត្រូវបានបញ្ជូនបន្តទៅកាន់ SIEMs ដូចជា Splunk សម្រាប់ការផ្ទៀងផ្ទាត់កណ្តាល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "推出 Cloud Workload Security：在云端变更之前进行策略检查",
+   "summary": "Cloudflare 推出了 Cloud Workload Security (CWS) 的测试版，用于在部署更改之前评估云 API 调用。该工具融合了 Kivera 的技术，作为本地部署的代理运行，支持 AWS、Google Cloud 和 Cloudflare API。通过在内联检查请求，它可以在资源上线之前阻止错误配置。",
+   "impact": "这种方法可以帮助开发人员在部署过程的早期发现并修复配置错误，从而减少事后修补的工作量。安全团队可以受益于预先阻止有风险的资源创建，并将事件数据转发到 SIEM 以进行集中审计。",
+   "keyPoints": [
+    "CWS 在创建资源之前根据定义的防护措施评估 API 请求。",
+    "该工具推出测试版，支持 AWS、Google Cloud 和 Cloudflare API。",
+    "它作为本地代理运行，以确保持有数据和日志的所有权。",
+    "事件数据可以直接转发到诸如 Splunk 之类的 SIEM 进行集中审计。"
+   ]
+  },
+  "ko": {
+   "title": "클라우드 워크로드 보안 소개: 클라우드 변경 전 정책 검사",
+   "summary": "Cloudflare는 변경 사항이 배포되기 전에 클라우드 API 호출을 평가하는 Cloud Workload Security(CWS) 베타 버전을 발표했습니다. 이 도구는 Kivera의 기술을 활용하여 환경 내부에 로컬로 배포되는 프록시로 작동하며 AWS, Google Cloud, Cloudflare API를 지원합니다. 인라인으로 요청을 평가하여 리소스가 라이브 상태가 되기 전에 잘못된 설정을 차단할 수 있습니다.",
+   "impact": "이 접근 방식은 개발자가 배포 프로세스 초기에 구성 오류를 찾아 수정하도록 도와 사후 수정 작업을 줄일 수 있습니다. 보안 팀은 위험한 리소스 생성을 사전에 방지하고 이벤트 데이터를 SIEM으로 전달하여 중앙 집중식 감사를 수행하는 데 도움을 받을 수 있습니다.",
+   "keyPoints": [
+    "CWS는 리소스가 생성되기 전에 정의된 가이드라인에 따라 API 요청을 평가합니다.",
+    "이 도구는 AWS, Google Cloud 및 Cloudflare API를 지원하는 베타 버전으로 제공됩니다.",
+    "데이터와 로그의 소유권을 유지하기 위해 환경 내부에 로컬 프록시로 배포됩니다.",
+    "이벤트 데이터는 중앙 집중식 조회를 위해 Splunk와 같은 SIEM으로 직접 전달될 수 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1be0ebd93cc14111",
+ "contentHash": "84a17c7f3f68be86",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-10T19:48:02.329Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+   "summary": "Black Forest Labs has launched Flung 8B, representing its first language model. Developed using the company's Flux image-generation technique, the model shapes text from noise rather than generating one word at a time. It generates up to 6.5 tokens per pass while maintaining lower quality loss compared to equivalent diffusion models, supporting the company's objective to build a single model for both text and images.",
+   "impact": "The introduction of diffusion-based text generation may provide developers with an alternative architecture to standard autoregressive language models. It could also advance progress toward unified multimodal systems capable of handling both images and text natively.",
+   "keyPoints": [
+    "Flung 8B is the first language model released by Black Forest Labs.",
+    "The model constructs text from noise using the company's Flux image-generation technique instead of generating word by word.",
+    "It generates up to 6.5 tokens per pass with less quality loss than comparable diffusion models.",
+    "Black Forest Labs aims long-term to create a single model capable of processing both text and images."
+   ]
+  },
+  "km": {
+   "title": "Black Forest Labs បញ្ចេញ Flung 8B ដែលជាម៉ូដែលភាសាដំបូងរបស់ខ្លួនបង្កើតឡើងដោយបច្ចេកទេសបង្កើតរូបភាព Flux",
+   "summary": "ក្រុមហ៊ុន Black Forest Labs បានបញ្ចេញ Flung 8B ដែលជាម៉ូដែលភាសាដំបូងបង្អស់របស់ខ្លួន។ ជំនួសឱ្យការសរសេរពាក្យមួយម្តងៗ ម៉ូដែលនេះបង្កើតអត្ថបទចេញពី noise ដូចគ្នានឹងរបៀបដែលម៉ាស៊ីនបង្កើតរូបភាពដំណើរការ។ ម៉ូដែលរបស់ក្រុមហ៊ុនមានមូលដ្ឋាននៅ Freiburg នេះអាចផលិតបានរហូតដល់ 6.5 tokens ក្នុងមួយជុំ ដោយបាត់បង់គុណភាពតិចជាងម៉ូដែល diffusion ប្រហាក់ប្រហែលគ្នា។",
+   "impact": "ការប្រើប្រាស់វិធីសាស្ត្រ diffusion សម្រាប់ការបង្កើតអត្ថបទអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវជម្រើសស្ថាបត្យកម្មថ្មីក្រៅពីម៉ូដែលភាសាធម្មតា។ លើសពីនេះ វិធីសាស្ត្រនេះអាចជួយជំរុញការបង្កើតម៉ូដែលតែមួយដែលអាចគ្រប់គ្រងទាំងអត្ថបទ និងរូបភាពរួមគ្នា។",
+   "keyPoints": [
+    "Flung 8B គឺជាម៉ូដែលភាសាដំបូងគេរបស់ Black Forest Labs។",
+    "ម៉ូដែលនេះបង្កើតអត្ថបទចេញពី noise ដោយប្រើបច្ចេកទេសបង្កើតរូបភាព Flux ជំនួសឱ្យការសរសេរពាក្យម្តងមួយៗ។",
+    "វាផលិតបានរហូតដល់ 6.5 tokens ក្នុងមួយជុំដោយមានការបាត់បង់គុណភាពតិចជាងម៉ូដែល diffusion ស្រដៀងគ្នា។",
+    "គោលដៅរយៈពេលវែងគឺការបង្កើតម៉ូដែលតែមួយដែលអាចដំណើរការបានទាំងអត្ថបទ និងរូបភាព។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Black Forest Labs 发布 Flung 8B，这是其首款采用 Flux 图像生成技术构建的语言模型",
+   "summary": "Black Forest Labs 推出了其首款语言模型 Flung 8B。该模型并没有采用一次生成一个单词的方式，而是像图像生成器一样从噪声中生成文本。这款由弗莱堡公司研发的模型每次处理可生成多达 6.5 个 token，且质量损失低于同类扩散模型。",
+   "impact": "这种基于扩散技术的文本生成方法可能为开发人员提供替代传统自回归架构的新选择。它还可能有助于推动开发同时处理文本和图像的统一模型。",
+   "keyPoints": [
+    "Flung 8B 是 Black Forest Labs 发布的首款语言模型。",
+    "该模型采用 Flux 图像生成技术，通过噪声塑形文本，而非逐字输出。",
+    "它单次处理最多可生成 6.5 个 token，质量损失低于可对比的扩散模型。",
+    "该公司的长期目标是开发能够同时处理文本和图像的单一模型。"
+   ]
+  },
+  "ko": {
+   "title": "Black Forest Labs, 자사 Flux 이미지 생성 기법으로 구축된 최초의 언어 모델 Flung 8B 출시",
+   "summary": "Black Forest Labs가 자사 최초의 언어 모델인 Flung 8B를 출시했습니다. 이 모델은 한 번에 한 단어씩 작성하는 대신 이미지 생성기와 유사하게 노이즈로부터 텍스트를 형성합니다. 프라이부르크에 본사를 둔 이 회사의 모델은 유사한 확산 모델에 비해 품질 저하가 적으면서 패스당 최대 6.5개의 토큰을 생성합니다.",
+   "impact": "확산 기반 텍스트 생성 방식은 개발자에게 기존 언어 모델 방식에 대한 대안적 아키텍처를 제공할 수 있습니다. 또한 텍스트와 이미지를 모두 처리하는 통합 모델 개발을 촉진할 수 있습니다.",
+   "keyPoints": [
+    "Flung 8B는 Black Forest Labs가 출시한 최초의 언어 모델입니다.",
+    "이 모델은 단어를 하나씩 쓰는 대신 Flux 이미지 생성 기법을 이용해 노이즈로부터 텍스트를 생성합니다.",
+    "유사한 확산 모델보다 품질 손실이 적으면서 패스당 최대 6.5개의 토큰을 생성합니다.",
+    "회사의 장기적인 목표는 텍스트와 이미지를 모두 처리하는 단일 모델을 개발하는 것입니다."
+   ]
+  }
+ }
+}
