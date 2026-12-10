@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8e1f3261dca77971",
+ "contentHash": "006439c1b9e0eeaa",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T04:20:12.626Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "datasette-llama-server 0.1a0",
+   "summary": "Simon Willison released datasette-llama-server version 0.1a0, a new Datasette plugin that integrates the llama-server binary from llama.cpp. The plugin allows users to manage a llama-server subprocess directly from Datasette. It provides features such as selecting models to load and installing new models from Hugging Face.",
+   "impact": "This release could make it easier for developers and users to manage local language models within Datasette. The ability to load models and handle HTTP API endpoints directly through the interface may streamline workflows involving GGUF models.",
+   "keyPoints": [
+    "Released datasette-llama-server 0.1a0 by Simon Willison.",
+    "Integrates the llama-server binary from the llama.cpp project.",
+    "Adds a management page in Datasette for a llama-server subprocess.",
+    "Supports selecting and installing new models from Hugging Face."
+   ]
+  },
+  "km": {
+   "title": "datasette-llama-server 0.1a0",
+   "summary": "Simon Willison បានចេញផ្សាយ datasette-llama-server កំណែ 0.1a0 ដែលជា ප្លាហ្គីន Datasette ថ្មីមួយ រួមបញ្ចូលជាមួយប៊ីនែរី llama-server มาจากគម្រោង llama.cpp។ ਪ្លាហ្គីននេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់គ្រប់គ្រងដំណើរការរង llama-server ផ្ទាល់ពី Datasette។ វាផ្តល់នូវលក្ខណៈពិសេសដូចជាការជ្រើសរើសម៉ូដែលដែលត្រូវផ្ទុក និងការដំឡើងម៉ូដែលថ្មីៗពី Hugging Face។",
+   "impact": "ការចេញផ្សាយនេះអាចធ្វើឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់ងាយស្រួលក្នុងការគ្រប់គ្រងម៉ូដែលភាសា in-line ក្នុង Datasette។ សមត្ថភាពក្នុងការផ្ទុកម៉ូដែល និងគ្រប់គ្រងចំណុចបញ្ចប់ API អាចជួយសម្រួលដល់ដំណើរការការងារដែលពាក់ព័ន្ធនឹងម៉ូដែល GGUF។",
+   "keyPoints": [
+    "បានចេញផ្សាយ datasette-llama-server 0.1a0 ដោយ Simon Willison។",
+    "បញ្ចូលប៊ីនែរី llama-server ពីគម្រោង llama.cpp។",
+    "បន្ថែមទំព័រគ្រប់គ្រងក្នុង Datasette សម្រាប់ដំណើរការរង llama-server។",
+    "គាំទ្រការជ្រើសរើស និងដំឡើងម៉ូដែលថ្មីពី Hugging Face។"
+   ]
+  },
+  "zh-CN": {
+   "title": "datasette-llama-server 0.1a0",
+   "summary": "Simon Willison 发布了 datasette-llama-server 0.1a0 版本，这是一个全新的 Datasette 插件，集成了来自 llama.cpp 项目的 llama-server 二进制文件。该插件允许用户直接在 Datasette 中管理一个 llama-server 子进程。它提供了选择加载模型以及从 Hugging Face 安装新模型等功能。",
+   "impact": "该版本的发布可能使开发人员和用户能够更方便地在 Datasette 中管理本地语言模型。通过界面直接加载模型和处理 HTTP API 端点可能会简化涉及 GGUF 模型的工作流程。",
+   "keyPoints": [
+    "Simon Willison 发布了 datasette-llama-server 0.1a0。",
+    "集成了 llama.cpp 项目的 llama-server 二进制文件。",
+    "在 Datasette 中添加了用于管理 llama-server 子进程的新页面。",
+    "支持从 Hugging Face 选择和安装新模型。"
+   ]
+  },
+  "ko": {
+   "title": "datasette-llama-server 0.1a0",
+   "summary": "Simon Willison은 llama.cpp 프로젝트의 llama-server 바이너리를 통합하는 새로운 Datasette 플러그인인 datasette-llama-server 0.1a0을 출시했습니다. 이 플러그인을 사용하면 사용자가 Datasette 내에서 직접 llama-server 서브프로세스를 관리할 수 있습니다. 로드할 모델 선택 및 Hugging Face에서 새 모델 설치 등의 기능을 제공합니다.",
+   "impact": "이번 출시는 개발자와 사용자가 Datasette 내에서 로컬 언어 모델을 더 쉽게 관리할 수 있도록 도울 수 있습니다. 인터페이스를 통해 직접 모델을 로드하고 HTTP API 엔드포인트를 처리하는 기능은 GGUF 모델과 관련된 워크플로를 간소화할 수 있습니다.",
+   "keyPoints": [
+    "Simon Willison이 datasette-llama-server 0.1a0을 출시했습니다.",
+    "llama.cpp 프로젝트의 llama-server 바이너리를 통합합니다.",
+    "Datasette에 llama-server 서브프로세스를 관리하기 위한 새 페이지를 추가합니다.",
+    "Hugging Face에서 새 모델을 선택하고 설치하는 기능을 지원합니다."
+   ]
+  }
+ }
+}

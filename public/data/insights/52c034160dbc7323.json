@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "52c034160dbc7323",
+ "contentHash": "230f11e56e68eb84",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T04:22:33.848Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "summary": "OpenAI's textGrain detects watermarks in about 90 percent of unedited, watermarked GPT-5.4 samples. However, detection rates drop significantly when words are deleted or replaced with synonyms. OpenAI acknowledges that there is a trade-off between reliable detection and text quality.",
+   "impact": "These low detection rates suggest the current watermark may be insufficient for routine, everyday use cases. Developers and security teams relying on watermarks for content verification could find the current implementation unreliable.",
+   "keyPoints": [
+    "textGrain detects about 90 percent of unedited watermarked GPT-5.4 samples.",
+    "Randomly deleting 20 percent of words reduces detection to 47 percent.",
+    "Replacing 6 percent of words with synonyms drops detection to 80 percent.",
+    "OpenAI acknowledges a trade-off between reliable detection and text quality."
+   ]
+  },
+  "km": {
+   "title": "សញ្ញាសម្គាល់អត្ថបទ ChatGPT របស់ OpenAI គឺមិនគួរឱ្យទុកចិត្តពេកសម្រាប់ការប្រើប្រាស់ប្រចាំថ្ងៃ",
+   "summary": "ប្រព័ន្ធ textGrain របស់ OpenAI អាចរកឃើញសញ្ញាសម្គាល់នៅក្នុងគំរូ GPT-5.4 ដែលមិនបានកែសម្រួលប្រហែល 90 ភាគរយ។ ប៉ុន្តែ អត្រានៃការរកឃើញបានធ្លាក់ចុះយ៉ាងខ្លាំងនៅពេលដែលពាក្យត្រូវបានលុបចោល ឬជំនួសដោយពាក្យមានន័យដូចគ្នា។ OpenAI បានទទួលស្គាល់ថាមានការលៃលកគ្នារវាងការរកឃើញដែលអាចទុកចិត្តបាន និងគុណភាពអត្ថបទ។",
+   "impact": "អត្រារកឃើញទាបទាំងនេះអាចបង្ហាញថាសញ្ញាសម្គាល់បច្ចុប្បន្នមិនគ្រប់គ្រាន់សម្រាប់ការប្រើប្រាស់ជាប្រចាំថ្ងៃនោះទេ។ ក្រុមអភិវឌ្ឍន៍ និងសុវត្ថិភាពអាចនឹងយល់ថាការអនុវត្តបច្ចុប្បន្ននេះមិនមានភាពទុកចិត្តគ្រប់គ្រាន់សម្រាប់ការផ្ទៀងផ្ទាត់មាតិកា។",
+   "keyPoints": [
+    "ប្រព័ន្ធ textGrain រកឃើញគំរូ GPT-5.4 ដែលមានសញ្ញាសម្គាល់ប្រហែល 90 ភាគរយ។",
+    "ការលុបពាក្យ 20 ភាគរយដោយចៃដន្យធ្វើឱ្យការរកឃើញធ្លាក់ចុះដល់ 47 ភាគរយ។",
+    "ការជំនួសពាក្យ 6 ភាគរយដោយពាក្យមានន័យដូចគ្នាធ្វើឱ្យវាធ្លាក់ចុះដល់ 80 ភាគរយ។",
+    "OpenAI ទទួលស្គាល់ពីបញ្ហាលៃលកគ្នារវាងការរកឃើញ និងគុណភាពអត្ថបទ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OpenAI的ChatGPT文本水印对于日常使用来说过于不可靠",
+   "summary": "OpenAI的textGrain在未经编辑的带水印GPT-5.4样本中可以检测出大约90%的水印。然而，随机删除20%的单词会使检测率降至47%，而用同义词替换约6%的单词则会使其降至80%。OpenAI承认在可靠检测与文本质量之间存在权衡。",
+   "impact": "这些较低的检测率表明当前的水印可能不适合常规的日常使用。依赖水印进行内容验证的开发人员和安全团队可能会发现其实施效果不够可靠。",
+   "keyPoints": [
+    "textGrain可以检测约90%未经编辑的带水印GPT-5.4样本。",
+    "随机删除20%的单词会使检测率降至47%。",
+    "用同义词替换约6%的单词会将检测率降至80%。",
+    "OpenAI承认可靠检测与文本质量之间存在权衡。"
+   ]
+  },
+  "ko": {
+   "title": "OpenAI의 ChatGPT 텍스트 워터마크는 일상적으로 사용하기에는 너무 신뢰할 수 없습니다",
+   "summary": "OpenAI의 textGrain은 편집되지 않은 워터마크가 포함된 GPT-5.4 샘플의 약 90퍼센트에서 워터마크를 감지합니다. 그러나 단어의 20퍼센트를 무작위로 삭제하면 감지율이 47퍼센트로 떨어지고, 약 6퍼센트를 동의어로 교체하면 80퍼센트로 떨어집니다. OpenAI는 안정적인 감지와 텍스트 품질 사이에 절충안이 있음을 인정합니다.",
+   "impact": "이러한 낮은 감지율은 현재의 워터마크가 일상적인 용도에 충분하지 않을 수 있음을 시사합니다. 콘텐츠 검증을 위해 워터마크에 의존하는 개발자와 보안 팀은 현재 구현 방식이 신뢰할 수 없다고 판단할 수 있습니다.",
+   "keyPoints": [
+    "textGrain은 편집되지 않은 워터마크 포함 GPT-5.4 샘플의 약 90퍼센트를 감지합니다.",
+    "단어의 20퍼센트를 무작위로 삭제하면 감지율이 47퍼센트로 낮아집니다.",
+    "단어의 6퍼센트를 동의어로 교체하면 감지율이 80퍼센트로 낮아집니다.",
+    "OpenAI는 안정적인 감지와 텍스트 품질 간의 상충 관계를 인정합니다."
+   ]
+  }
+ }
+}

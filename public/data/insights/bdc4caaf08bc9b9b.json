@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bdc4caaf08bc9b9b",
+ "contentHash": "a7bb0a9aa499c90a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-10T04:19:34.458Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "summary": "Simon Willison demonstrated a new plugin called datasette-llama-server for Datasette, which uses a llama-server subprocess from llama.cpp to run local models like Qwen. In a video demonstration, models such as Qwen 3.5 4B and Qwen 4 35B-A3B were prompted through Datasette Agent to explore data, answer questions, and build custom dashboards using Datasette Apps. Because these are local models, the entire workflow can run offline after installation.",
+   "impact": "This setup could allow developers and technology users to analyze data and build custom apps locally and entirely offline using open-weights models. Security teams may find value in utilizing local LLMs to keep sensitive data isolated from external cloud services.",
+   "keyPoints": [
+    "datasette-llama-server is a new plugin that runs local models through a llama-server subprocess.",
+    "The plugin integrates with Datasette Agent to prompt models like Qwen 3.5 4B and Qwen 4 35B-A3B.",
+    "Users can explore data, answer questions, and build custom dashboards using Datasette Apps entirely offline."
+   ]
+  },
+  "km": {
+   "title": "ការដំណើរការ LLM មូលដ្ឋានដូចជា Qwen ខាងក្នុង Datasette ដើម្បីវិភាគទិន្នន័យ និងបង្កើតកម្មវិធីផ្ទាល់ខ្លួន",
+   "summary": "Simon Willison បានបង្ហាញពីកម្មវិធីជំនួយថ្មីមួយឈ្មោះថា datasette-llama-server សម្រាប់ Datasette ដែលប្រើប្រាស់ដំណើរការរង llama-server ពី llama.cpp ដើម្បីដំណើរការម៉ូដែលមូលដ្ឋាន។ នៅក្នុងការបង្ហាញវីដេអូ ម៉ូដែលដូចជា Qwen 3.5 4B និង Qwen 4 35B-A3B ត្រូវបានប្រើតាមរយៈ Datasette Agent ដើម្បីស្វែងរកទិន្នន័យ ឆ្លើយសំណួរ និងបង្កើតផ្ទាំងគ្រប់គ្រងផ្ទាល់ខ្លួនដោយប្រើ Datasette Apps។ ដោយសារទាំងនេះគឺជាម៉ូដែលមូលដ្ឋាន ការងារទាំងអស់នេះអាចដំណើរការក្រៅបណ្តាញទាំងស្រុង។",
+   "impact": "ការរៀបចំបែបនេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាវិភាគទិន្នន័យ និងបង្កើតកម្មវិធីក្នុងស្រុកដោយមិនចាំបាច់មានអ៊ីនធឺណិត។ ក្រុមសន្តិសុខអាចរកឃើញអត្ថប្រយោជន៍ក្នុងការប្រើប្រាស់ LLM មូលដ្ឋាន ដើម្បីរក្សាទិន្នន័យរសើបឱ្យនៅដាច់ដោយឡែកពីសេវាកម្មពពកខាងក្រៅ។",
+   "keyPoints": [
+    "datasette-llama-server គឺជាកម្មវិធីជំនួយថ្មីដែលដំណើរការម៉ូដែលមូលដ្ឋានតាមរយៈដំណើរការរង llama-server។",
+    "កម្មវិធីជំនួយនេះរួមបញ្ចូលគ្នាជាមួយ Datasette Agent ដើម្បីប្រើប្រាស់ម៉ូដែលដូចជា Qwen 3.5 4B និង Qwen 4 35B-A3B។",
+    "អ្នកប្រើប្រាស់អាចស្វែងរកទិន្នន័យ ឆ្លើយសំណួរ និងបង្កើតផ្ទាំងគ្រប់គ្រងដោយគ្មានអ៊ីនធឺណិត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Datasette 中运行本地大语言模型（如 Qwen）以分析数据并构建自定义应用",
+   "summary": "Simon Willison 演示了 Datasette 的一个全新插件 datasette-llama-server，该插件利用来自 llama.cpp 的 llama-server 子进程来提供本地模型。在视频演示中，通过 Datasette Agent 提示 Qwen 3.5 4B 和 Qwen 4 35B-A3B 等模型来探索 Datasette 中的数据、回答问题，甚至使用 Datasette Apps 构建自定义仪表板。由于这些是本地模型，安装模型后所有操作都可以完全离线运行。",
+   "impact": "这种设置可能使开发人员和技术用户能够完全离线使用本地模型来分析数据并构建自定义应用程序。安全团队可能会发现使用本地大语言模型有助于将敏感数据与外部云服务隔离。",
+   "keyPoints": [
+    "datasette-llama-server 是一个通过 llama-server 子进程运行本地模型的新插件。",
+    "该插件与 Datasette Agent 集成，以提示 Qwen 3.5 4B 和 Qwen 4 35B-A3B 等模型。",
+    "用户可以在完全离线的情况下探索数据、回答问题并构建自定义仪表板。"
+   ]
+  },
+  "ko": {
+   "title": "데이터를 분석하고 커스텀 앱을 구축하기 위해 Datasette 내에서 Qwen과 같은 로컬 LLM 실행하기",
+   "summary": "Simon Willison은 llama.cpp의 llama-server 하위 프로세스를 사용하여 로컬 모델을 지원하는 Datasette용 신규 플러그인인 datasette-llama-server를 시연했습니다. 비디오 시연에서는 Datasette Agent를 통해 Qwen 3.5 4B 및 Qwen 4 35B-A3B와 같은 모델을 프롬프트하여 Datasette 내에서 데이터를 탐색하고, 질문에 답하고, Datasette Apps를 사용하여 커스텀 대시보드를 구축하는 모습을 보여주었습니다. 로컬 모델이기 때문에 일단 모델을 설치하면 오프라인에서 전체 과정이 실행될 수 있습니다.",
+   "impact": "이러한 설정은 개발자와 기술 사용자가 외부 클라우드 서비스와 분리된 상태에서 로컬로 데이터를 분석하고 커스텀 앱을 구축할 수 있도록 지원할 수 있습니다. 보안 팀은 민감한 데이터를 외부 서비스로부터 격리하기 위해 로컬 LLM을 활용하는 데 이점을 찾을 수 있습니다.",
+   "keyPoints": [
+    "datasette-llama-server는 llama-server 하위 프로세스를 통해 로컬 모델을 실행하는 새로운 플러그인입니다.",
+    "이 플러그인은 Datasette Agent와 통합되어 Qwen 3.5 4B 및 Qwen 4 35B-A3B 같은 모델에 프롬프트를 제공합니다.",
+    "사용자는 모델 설치 후 완전한 오프라인 상태에서 데이터를 탐색하고 질문에 답하며 커스텀 대시보드를 구축할 수 있습니다."
+   ]
+  }
+ }
+}
