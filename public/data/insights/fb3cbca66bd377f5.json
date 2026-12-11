@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "fb3cbca66bd377f5",
+ "contentHash": "9ed87f7f162c3067",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-11T10:23:51.460Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "summary": "Trail of Bits discovered critical vulnerabilities in the orjson Python/C JSON parsing library. The maintainer has not released a patched version to fix these issues. Users handling JSON from untrusted sources are advised to take immediate action.",
+   "impact": "Security teams and developers relying on orjson could be exposed to risks if handling untrusted data, as no official patch is available. Teams may need to remove the library entirely, switch to the meteorjson fork, or check their software dependencies.",
+   "keyPoints": [
+    "Critical vulnerabilities were found in the orjson library by Trail of Bits.",
+    "The maintainer failed to release a patched version.",
+    "orjson is the 155th most popular package on PyPI with 227 million monthly downloads.",
+    "Dependents include popular projects like vLLM, AutoGPT, Streamlit, and DSPy."
+   ]
+  },
+  "km": {
+   "title": "ช่องโหว่ critical ที่ยังไม่ได้รับการแก้ไขใน orjson",
+   "summary": "Trail of Bits បានរកឃើញช่องโหว่ critical នៅក្នុងไลบรารีแยกวิเคราะห์ JSON orjson Python/C ហើយមិនអាចឱ្យអ្នកថែទាំបញ្ចេញកំណែដែលបានជួសជុលនោះទេ។ ប្រសិនបើអ្នកប្រើវាដើម្បីจัดการ JSON ពីប្រភពที่ไม่น่าเชื่อถือ អ្នកควรดำเนินการឥឡូវនេះ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចនឹងប្រឈមមុខនឹងហានិភ័យ ដោយសារគ្មានកច្ចាក់បَញចេញសម្រាប់កែកំហុស។ ជម្រើសរួមមានការលុបបំបាត់ចោល ឬប្តូរទៅប្រើ fork meteorjson ថ្មី។",
+   "keyPoints": [
+    "Trail of Bits រកឃើញช่องโหว่ critical នៅក្នុង orjson",
+    "អ្នកថែទាំមិនបានបញ្ចេញកំណែបَញចេញកំណែដែលបានជួសជុលទេ",
+    "orjson មានការទាញយក ២២៧ លានដងក្នុងមួយខែនៅលើ PyPI",
+    "កម្មវិធីពាក់ព័ន្ធរួមមាន vLLM, AutoGPT, Streamlit និង DSPy"
+   ]
+  },
+  "zh-CN": {
+   "title": "orjson 中存在未修补的严重漏洞",
+   "summary": "Trail of Bits 在 orjson Python/C JSON 解析库中发现了严重漏洞，但未能促使维护人员发布修补版本。如果您使用该库来处理来自不可信来源的 JSON，您应该立即采取行动。完全移除该库或切换到新的 meteorjson 分支是两个好的选择。",
+   "impact": "由于没有官方补丁，使用 orjson 处理不可信数据的开发者和安全团队可能会面临安全风险。团队可能需要检查其依赖项并考虑替换该库。",
+   "keyPoints": [
+    "Trail of Bits 在 orjson 中发现了严重漏洞。",
+    "维护人员未能发布修补版本。",
+    "orjson 是 PyPI 上排名第 155 位的热门软件包，每月下载量达 2.27 亿次。",
+    "受影响的依赖项包括 vLLM、AutoGPT、Streamlit 和 DSPy 等。"
+   ]
+  },
+  "ko": {
+   "title": "orjson의 패치되지 않은 치명적인 취약점",
+   "summary": "Trail of Bits가 orjson Python/C JSON 파싱 라이브러리에서 치명적인 취약점을 발견했으며, 메인테이너가 패치된 버전을 출시하지 못했습니다. 신뢰할 수 없는 소스의 JSON을 처리하기 위해 이를 사용하는 경우 지금 조치를 취해야 합니다.",
+   "impact": "공식 패치가 없는 상태이므로 개발자와 보안 팀은 신뢰할 수 없는 데이터를 처리할 때 위험에 노출될 수 있습니다. 팀은 라이브러리를 완전히 제거하거나 meteorjson 포크로 전환하는 방안을 검토해야 할 수 있습니다.",
+   "keyPoints": [
+    "Trail of Bits가 orjson에서 치명적인 취약점을 발견함.",
+    "메인테이너가 패치 버전을 출시하지 않음.",
+    "orjson은 PyPI에서 월 2억 2,700만 회 다운로드되는 인기 패키지임.",
+    "의존 프로젝트에는 vLLM, AutoGPT, Streamlit, DSPy 등이 포함됨."
+   ]
+  }
+ }
+}
