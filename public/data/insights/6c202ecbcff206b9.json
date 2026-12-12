@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6c202ecbcff206b9",
+ "contentHash": "29e7429efb823b01",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-12T19:51:01.190Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+   "summary": "OpenAI has shared details on Codex's Persistent Mode, which is designed to enable GPT-6.3 Astra to work on multistep projects without needing repeated prompts. The capability allows Codex to continuously refine its work on tasks ranging from app migrations to 3D scenes. Additionally, the system consumes no tokens while remaining in its Resting state.",
+   "impact": "Developers handling multistep workflows may see improved autonomous task execution without repeated prompting. However, users could reach their usage limits sooner on certain tasks.",
+   "keyPoints": [
+    "Codex's Persistent Mode allows GPT-6.3 Astra to handle multistep tasks without repeated prompts.",
+    "It can continuously refine work on projects like application migrations and 3D scenes.",
+    "The model uses no tokens while in the Resting state, though users may reach usage limits faster on some tasks."
+   ]
+  },
+  "km": {
+   "title": "OpenAI បង្ហាញព័ត៌មានលម្អិតអំពី Persistent Mode របស់ Codex ដើម្បីរក្សា GPT-6.3 Astra ឱ្យដំណើរការដោយមិនបាច់ប្រើប្រអប់បញ្ចូលដដែលៗ",
+   "summary": "OpenAI បានពន្យល់ពីរបៀបដែល Persistent Mode របស់ Codex ត្រូវបានរចនាឡើងដើម្បីអនុញ្ញាតឱ្យ GPT-6.3 Astra ដោះស្រាយគម្រោងដែលមានច្រើនជំហានដោយមិនចាំបាច់មានការបញ្ចូលពាក្យបញ្ជាដដែលៗ។ ចាប់ពីការផ្លាស់ប្តូរកម្មវិធីរហូតដល់ការបង្កើតទិដ្ឋភាព 3D Codex អាចបន្តកែលម្អការងាររបស់ខ្លួនដោយស្វ័យប្រវត្តិ។ លើសពីនេះ ប្រព័ន្ធមិនប្រើប្រាស់ token នោះទេនៅពេលស្ថិតក្នុងស្ថានភាព Resting។",
+   "impact": "អ្នកអភិវឌ្ឍន៍អាចដំណើរការគម្រោងស្មុគស្មាញដោយមិនចាំបាច់បញ្ជាច្រើនដង។ ទោះជាយ៉ាងណា អ្នកប្រើប្រាស់អាចនឹងឈានដល់កម្រិតកំណត់នៃការប្រើប្រាស់លឿនជាងមុនលើកិច្ចការមួយចំនួន។",
+   "keyPoints": [
+    "Persistent Mode របស់ Codex ជួយឱ្យ GPT-6.3 Astra អនុវត្តការងារច្រើនជំហានដោយមិនចាំបាច់បញ្ជាដដែលៗ។",
+    "ប្រព័ន្ធអាចបន្តកែលម្អការងារដោយខ្លួនឯងលើការផ្លាស់ប្តូរកម្មវិធី និងទិដ្ឋភាព 3D។",
+    "វាមិនប្រើ token នៅក្នុងស្ថានភាព Resting ឡើយ ប៉ុន្តែអ្នកប្រើប្រាស់អាចអស់កូតាកម្រិតប្រើប្រាស់លឿនជាងមុនលើការងារមួយចំនួន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OpenAI 详解 Codex 的 Persistent Mode，可让 GPT-6.3 Astra 无需重复提示即可持续工作",
+   "summary": "OpenAI 详细介绍了 Codex 的 Persistent Mode，该模式旨在让 GPT-6.3 Astra 无需重复提示即可处理多步骤项目。从应用程序迁移到 3D 场景，Codex 能够自主持续改进其工作成果。此外，系统在处于 Resting 状态时不会消耗任何 token。",
+   "impact": "开发人员在处理多步骤任务时可能无需反复发出提示指令。但相应地，用户在某些任务中可能会更快达到使用额度上限。",
+   "keyPoints": [
+    "Codex 的 Persistent Mode 允许 GPT-6.3 Astra 无需重复提示即可处理多步骤项目。",
+    "系统能在应用迁移和 3D 场景等任务中自主进行优化。",
+    "处于 Resting 状态时不消耗 token，但某些任务可能会让用户更快达到使用限制。"
+   ]
+  },
+  "ko": {
+   "title": "OpenAI, 반복 프롬프트 없이 GPT-6.3 Astra를 작동시키는 Codex의 Persistent Mode 상세 정보 공개",
+   "summary": "OpenAI는 GPT-6.3 Astra가 반복적인 프롬프트 입력 없이 다단계 프로젝트를 처리할 수 있도록 설계된 Codex의 Persistent Mode에 대해 설명했습니다. 앱 이전부터 3D 장면에 이르기까지 Codex는 자체적으로 작업을 지속적으로 개선할 수 있습니다. 또한 Resting 상태에 있는 동안에는 토큰을 소비하지 않습니다.",
+   "impact": "개발자는 반복적인 프롬프트 없이 다단계 작업을 수행할 수 있을 것으로 보입니다. 다만 일부 작업에서는 사용자가 사용량 한도에 더 빨리 도달할 수 있습니다.",
+   "keyPoints": [
+    "Codex의 Persistent Mode는 반복 프롬프트 없이 GPT-6.3 Astra가 다단계 작업을 수행할 수 있도록 지원합니다.",
+    "앱 마이그레이션부터 3D 장면 작업에 이르기까지 자체적으로 결과물을 개선합니다.",
+    "Resting 상태에서는 토큰이 소모되지 않지만, 일부 작업에서는 사용량 한도에 더 빨리 도달할 수 있습니다."
+   ]
+  }
+ }
+}
