@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "136ecec649a432d2",
+ "contentHash": "5ab94294795710aa",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-12T04:23:14.847Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+   "summary": "Cloudflare is sharing guidance and new features to help migrate sites to post-quantum cryptography following recent disclosures of mathematical weaknesses in classical cryptography. The US government and other organizations have urged a rapid transition to post-quantum cryptography after AI discovered weaknesses that can be exploited without a quantum computer. Cloudflare is reissuing managed certificates by January 15, 2027, ahead of browser and Windows deadlines, while users with uploaded certificates may need to replace them by February 23, 2027.",
+   "impact": "Technology users and security teams should review certificate management and origin server configurations to prepare for upcoming browser and operating system deadlines regarding classical elliptic curve trust. Developers may need to upgrade origin servers to support post-quantum encryption and signatures to ensure uninterrupted connectivity.",
+   "keyPoints": [
+    "The US government urged an expedited upgrade to post-quantum cryptography after the discovery of mathematical weaknesses in classical cryptography.",
+    "Cloudflare is reissuing managed certificates on visitor-to-Cloudflare connections by January 15, 2027.",
+    "Windows will distrust P-256 CA certificates on February 23, 2027, and Chrome and Edge will reject them on March 15, 2027.",
+    "Cloudflare has fully supported post-quantum encryption and certificates for Cloudflare-to-origin connections since June 2026."
+   ]
+  },
+  "km": {
+   "title": "មុនកាលកំណត់៖ របៀបដែល Cloudflare កំពុងធ្វើឱ្យគ្រីបតូសាស្ត្រនៃដែនរបស់អ្នកប្រសើរឡើង",
+   "summary": "Cloudflare កំពុងចែករំលែកការណែនាំ និងមុខងារថ្មីៗដើម្បីជួយផ្ទេរគេហទំព័រទៅកាន់គ្រីបតូសាស្ត្រក្រោយសម័យកوانតូម បន្ទាប់ពីមានការទម្លាយពីចំណុចខ្សោយគណិតវិទ្យាffected ក្នុងគ្រីបតូសាស្ត្របុរាណ។ រដ្ឋាភិបាលសហរដ្ឋអាមេរិក និងអង្គការផ្សេងទៀតបានជំរុញឱ្យមានការផ្លាស់ប្តូរយ៉ាងឆាប់រហ័ស បន្ទាប់ពីបញ្ញាសិប្បនិម្មិតបានរកឃើញចំណុចខ្សោយដែលត្រូវបានកេងប្រវ័ញ្ចដោយមិនបាច់ប្រើកុំព្យូទ័រ ក្វាន់តូម។ Cloudflare កំពុងចេញវិញ្ញាបនបត្រថ្មីដែលគ្រប់គ្រងដោយខ្លួនឯងត្រឹមថ្ងៃទី ១៥ ខែមករា ឆ្នាំ ២០២៧ មុនពេលកាលកំណត់របស់កម្មវិធីរុករក និង Windows។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍គួរតែពិនិត្យមើលការគ្រប់គ្រងវិញ្ញាបនបត្រ និងការកំណត់ម៉ាស៊ីនមេដើម ដើម្បីត្រៀមខ្លួនសម្រាប់កាលកំណត់របស់កម្មវិធីរុករក និងប្រព័ន្ធប្រតិបត្តិការ។ អ្នកអភិវឌ្ឍន៍ប្រហែលជាត្រូវធ្វើបច្ចុប្បន្នភាពម៉ាស៊ីនមេដើម ដើម្បីគាំទ្រដល់ការអ៊ិនគ្រីប និងហត្ថលេខាក្រោយសម័យក្វាន់តូម។",
+   "keyPoints": [
+    "រដ្ឋាភិបាលសហរដ្ឋអាមេរិកបានជំរុញឱ្យមានការអាប់ដេតគ្រីបតូសាស្ត្រក្រោយសម័យក្វាន់តូមយ៉ាងឆាប់រហ័ស។",
+    "Cloudflare នឹងចេញវិញ្ញាបនបត្រថ្មីនៅលើការតភ្ជាប់អ្នកទស្សនាទៅកាន់ Cloudflare ត្រឹមថ្ងៃទី ១៥ ខែមករា ឆ្នាំ ២០២៧។",
+    "Windows នឹងមិនទុកចិត្តវិញ្ញាបនបត្រ CA ប្រភេទ P-256 នៅថ្ងៃទី ២៣ ខែកុម្ភៈ ឆ្នាំ ២០២៧។",
+    "Cloudflare បានគាំទ្រការអ៊ិនគ្រីប និងវិញ្ញាបនបត្រក្រោយសម័យក្វាន់តូមពេញលេញចាប់តាំងពីខែមិថុនា ឆ្នាំ ២០២៦។"
+   ]
+  },
+  "zh-CN": {
+   "title": "临近最后期限：Cloudflare 如何升级您域名的密码学",
+   "summary": "在古典密码学中发现数学弱点后，Cloudflare 正在分享指导意见和新功能，以帮助网站迁移到后量子密码学。美国政府和其他组织敦促迅速转向后量子密码学，此前人工智能发现了无需量子计算机即可利用的弱点。Cloudflare 将在 2027 年 1 月 15 日之前重新签发由 Cloudflare 管理的证书，早于浏览器和 Windows 的截止日期，而上传自己证书的用户可能需要在 2027 年 2 月 23 日之前进行替换。",
+   "impact": "安全团队和技术用户应检查证书管理和源服务器配置，以准备迎接即将到来的浏览器和操作系统关于经典椭圆曲线信任的截止日期。开发人员可能需要升级源服务器以支持后量子加密和签名，以确保连接不会中断。",
+   "keyPoints": [
+    "在美国政府呼吁迅速升级到后量子密码学之后，Cloudflare 正在推出相关保护措施。",
+    "Cloudflare 将在 2027 年 1 月 15 日之前重新签发访客到 Cloudflare 连接上的托管证书。",
+    "Windows 将于 2027 年 2 月 23 日不再信任 P-256 CA 证书，Chrome 和 Edge 将于 2027 年 3 月 15 日采取同样措施。",
+    "Cloudflare 自 2026 年 6 月起已全面支持后量子加密和证书。"
+   ]
+  },
+  "ko": {
+   "title": "마감일 전: Cloudflare가 도메인의 암호화를 업그레이드하는 방법",
+   "summary": "클래식 암호화의 수학적 취약점이 새롭게 공개됨에 따라, Cloudflare는 사이트를 포스트 퀀텀 암호화로 마이그레이션하는 데 도움을 주기 위한 지침과 새로운 기능을 공유하고 있습니다. 미국 정부와 기타 조직들은 인공지능이 양자 컴퓨터 없이도 악용될 수 있는 취약점을 발견한 후 포스트 퀀텀 암호화로의 신속한 전환을 촉구했습니다. Cloudflare는 브라우저 및 Windows 마감일보다 앞선 2027년 1월 15일까지 Cloudflare가 관리하는 인증서를 재발행할 예정입니다.",
+   "impact": "보안 팀과 기술 사용자는 다가오는 브라우저 및 운영 체제 마감일에 대비하여 인증서 관리 및 원본 서버 구성을 검토해야 합니다. 개발자는 중단 없는 연결을 보장하기 위해 포스트 퀀텀 암호화 및 서명을 지원하도록 원본 서버를 업그레이드해야 할 수 있습니다.",
+   "keyPoints": [
+    "미국 정부는 클래식 암호화의 수학적 취약점 발견에 대응하여 포스트 퀀텀 암호화로의 신속한 업그레이드를 촉구했습니다.",
+    "Cloudflare는 2027년 1월 15일까지 방문자와 Cloudflare 간 연결의 관리형 인증서를 재발행합니다.",
+    "Windows는 2027년 2월 23일에 P-256 CA 인증서에 대한 신뢰를 중단할 예정입니다.",
+    "Cloudflare는 2026년 6부터 포스트 퀀텀 암호화와 인증서를 전적으로 지원해 왔습니다."
+   ]
+  }
+ }
+}

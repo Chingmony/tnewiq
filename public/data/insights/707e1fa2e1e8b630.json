@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "707e1fa2e1e8b630",
+ "contentHash": "1d845ddcddcfe19a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-12T04:22:19.112Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+   "summary": "AWS announced the preview of Claude Managed Agents for Amazon Bedrock, allowing customers to build and run long-running autonomous agents as a managed service. The service handles the agent loop and session state management, while tools run within the user's controlled environment and AWS account controls. Users can steer or interrupt running agents, use built-in prompt caching, and manage permissions through IAM.",
+   "impact": "Development and security teams could save time by offloading the agent loop and infrastructure management to a managed AWS service while retaining control over tools, session history, and security boundaries through IAM and AWS PrivateLink.",
+   "keyPoints": [
+    "Claude Managed Agents for Amazon Bedrock launched in preview on December 1st.",
+    "AWS operates the agent service and processes data, while tools run in the user's controlled environment.",
+    "The service includes built-in prompt caching and allows developers to steer or interrupt agents while running.",
+    "Building blocks include Agent definitions, Environments, Sessions, and Events."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់ឱ្យស្គាល់ Claude Managed Agents សម្រាប់ Amazon Bedrock (មើលជាមុន)",
+   "summary": "AWS បានប្រកាសពីការមើលជាមុននៃ Claude Managed Agents សម្រាប់ Amazon Bedrock ដែលអនុញ្ញាតឱ្យអតិថិជនបង្កើត និងដំណើរការភ្នាក់ងារស្វយ័តរយៈពេលវែងជាសេវាកម្មគ្រប់គ្រង។ សេវាកម្មនេះគ្រប់គ្រងរង្វិលជុំភ្នាក់ងារ និងការគ្រប់គ្រងស្ថានភាពវគ្គ ខណៈពេលដែលឧបករណ៍ដំណើរការនៅក្នុងបរិយាកាសគ្រប់គ្រងរបស់អ្នកប្រើប្រាស់។ អ្នកប្រើប្រាស់អាចដឹកនាំ ឬរំខានភ្នាក់ងារដែលកំពុងដំណើរការ និងប្រើប្រាស់ការឃ្លាំងសម្ងាត់ភ្លាមៗដែលភ្ជាប់មកជាមួយ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខអាចចំណេញពេលវេលាដោយផ្ទេរការគ្រប់គ្រងរង្វិលជុំភ្នាក់ងារ និងហេដ្ឋារចនាសម្ព័ន្ធទៅឱ្យសេវាកម្ម AWS ខណៈពេលដែលនៅតែរក្សាការគ្រប់គ្រងលើឧបករណ៍ និងព្រំដែនសុវត្ថិភាព។",
+   "keyPoints": [
+    "Claude Managed Agents សម្រាប់ Amazon Bedrock បានដាក់ឱ្យមើលជាមុនកាលពីថ្ងៃទី១ ខែធ្នូ។",
+    "AWS ដំណើរការសេវាកម្មភ្នាក់ងារ និងដំណើរការទិន្នន័យ ខណៈពេលដែលឧបករណ៍ដំណើរការក្នុងបរិយាកាសរបស់អ្នកប្រើ។",
+    "សេវាកម្មនេះរួមបញ្ចូលទាំងការឃ្លាំងសម្ងាត់ភ្លាមៗដែលភ្ជាប់មកជាមួយ។",
+    "ប្លុកអគាររួមមាននិយមន័យភ្នាក់ងារ បរិយាកាស វគ្គ និងព្រឹត្តិការណ៍។"
+   ]
+  },
+  "zh-CN": {
+   "title": "推出适用于 Amazon Bedrock 的 Claude Managed Agents（预览版）",
+   "summary": "AWS 宣布推出适用于 Amazon Bedrock 的 Claude Managed Agents 预览版，允许客户构建和运行长期运行的自主代理作为托管服务。该服务负责处理代理循环和会话状态管理，同时工具在用户控制的环境中运行。用户可以在代理运行时对其进行引导或中断，并使用内置提示词缓存。",
+   "impact": "开发和安全团队可以通过将代理循环和基础设施管理卸载到托管的 AWS 服务来节省时间，同时通过 IAM 和 AWS PrivateLink 保留对工具和安全边界的控制。",
+   "keyPoints": [
+    "适用于 Amazon Bedrock 的 Claude Managed Agents 于 12 月 1 日推出预览版。",
+    "AWS 运营代理服务并处理数据，而工具在用户控制的环境中运行。",
+    "该服务包含内置提示词缓存，并允许开发人员在运行时引导或中断代理。",
+    "核心构建块包括代理定义、环境、会话和事件。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock용 Claude Managed Agents 소개(미리 보기)",
+   "summary": "AWS는 고객이 관리형 서비스로 장기 실행 자율 에이전트를 빌드하고 실행할 수 있는 Amazon Bedrock용 Claude Managed Agents의 미리 보기를 발표했습니다. 이 서비스는 에이전트 루프와 세션 상태 관리를 처리하며, 도구는 사용자가 제어하는 환경에서 실행됩니다. 사용자는 실행 중인 에이전트를 제어하거나 중단할 수 있으며 기본 제공 프롬프트 캐싱을 사용할 수 있습니다.",
+   "impact": "개발 및 보안 팀은 에이전트 루프와 인프라 관리를 관리형 AWS 서비스에 오프로드하여 시간을 절약할 수 있으며, IAM과 AWS PrivateLink를 통해 도구와 보안 경계에 대한 제어 권한을 유지할 수 있습니다.",
+   "keyPoints": [
+    "Amazon Bedrock용 Claude Managed Agents가 12월 1일에 미리 보기로 출시되었습니다.",
+    "AWS는 에이전트 서비스를 운영하고 데이터를 처리하며 도구는 사용자가 제어하는 환경에서 실행됩니다.",
+    "이 서비스에는 기본 제공 프롬프트 캐싱이 포함되어 있으며 실행 중인 에이전트 제어가 가능합니다.",
+    "구성 요소에는 에이전트 정의, 환경, 세션, 이벤트가 포함됩니다."
+   ]
+  }
+ }
+}

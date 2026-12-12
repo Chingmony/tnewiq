@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3e47f191cb7d0ee4",
+ "contentHash": "5a0e2794b941faf5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-12T04:23:34.116Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+   "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for database instances using additional storage volumes. This feature allows automated snapshots and transaction logs to be replicated to a target AWS Region. Users can configure backup replication between source and target regions in a few steps.",
+   "impact": "This feature could help security teams and developers improve disaster recovery capabilities for Amazon RDS databases. It may enable point-in-time recovery within minutes in the event of a source region failure.",
+   "keyPoints": [
+    "Cross-Region automated backups are now supported for instances using additional storage volumes.",
+    "Additional storage volumes allow adding up to three volumes for up to 256 TiB of capacity.",
+    "Automated snapshots and transaction logs are copied to the target region automatically.",
+    "Available in all commercial AWS Regions and AWS GovCloud (US) Regions where the feature is supported."
+   ]
+  },
+  "km": {
+   "title": "Amazon RDS សម្រាប់ SQL Server និង Oracle ឥឡូវនេះគាំទ្រការបម្រុងទុកដោយស្វ័យប្រវត្តិឆ្លងតំបន់នៅលើបរិមាណផ្ទុកបន្ថែម",
+   "summary": "Amazon RDS សម្រាប់ SQL Server និង Amazon RDS សម្រាប់ Oracle ឥឡូវនេះគាំទ្រការបម្រុងទុកដោយស្វ័យប្រវត្តិឆ្លងតំបន់សម្រាប់គំរូមូលដ្ឋានទិន្នន័យដែលប្រើបរិមាណផ្ទុកបន្ថែម។ លក្ខណៈពិសេសនេះអនុញ្ញាតឱ្យចម្លងរូបភាពថតចម្លងនិងកំណត់ហេតុប្រតិបត្តិការទៅកាន់តំបន់ AWS គោលដៅ។ អ្នកប្រើប្រាស់អាចរៀបចំការចម្លងការបម្រុងទុករវាងតំបន់ប្រភពនិងគោលដៅដោយមានជំហានងាយៗ។",
+   "impact": "មុខងារនេះអាចជួយក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ពង្រឹងសមត្ថភាពសង្គ្រោះបន្ទាន់ពីគ្រោះមហន្តរាយសម្រាប់មូលដ្ឋានទិន្នន័យ Amazon RDS ។ វាអាចអនុញ្ញាតឱ្យស្តារឡើងវិញនូវចំណុចពេលវេលាក្នុងរយៈពេលប៉ុន្មាននាទីក្នុងករណីមានការបរាជ័យក្នុងតំបន់ប្រភព។",
+   "keyPoints": [
+    "ការបម្រុងទុកដោយស្វ័យប្រវត្តិឆ្លងតំបន់ឥឡូវនេះត្រូវបានគាំទ្រសម្រាប់គំរូដែលប្រើបរិមាណផ្ទុកបន្ថែម។",
+    "បរិមាណផ្ទុកបន្ថែមអនុញ្ញាតឱ្យបន្ថែមបរិមាណរហូតដល់បីដើម្បីបង្កើនសមត្ថភាពផ្ទុករហូតដល់ 256 TiB ។",
+    "រូបភាពថតចម្លងនិងកំណត់ហេតុប្រតិបត្តិការត្រូវបានចម្លងទៅកាន់តំបន់គោលដៅដោយស្វ័យប្រវត្តិ។",
+    "មាននៅក្នុងតំបន់ពាណិជ្ជកម្ម AWS និងតំបន់ AWS GovCloud (US) ទាំងអស់ដែលគាំទ្រមុខងារនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon RDS for SQL Server 和 Oracle 现已支持在附加存储卷上进行跨区域自动备份",
+   "summary": "Amazon RDS for SQL Server 和 Amazon RDS for Oracle 现在为使用附加存储卷的数据库实例支持跨区域自动备份。该功能允许将自动快照和事务日志复制到目标 AWS 区域。用户只需通过几个步骤即可设置源 AWS 区域与目标 AWS 区域之间的备份复制。",
+   "impact": "此功能可以帮助开发人员和安全团队改善 Amazon RDS 数据库的灾难恢复能力。在源区域发生故障的情况下，它可能在几分钟内实现时间点恢复，从而将数据损失降至最低。",
+   "keyPoints": [
+    "支持使用附加存储卷的数据库实例进行跨区域自动备份。",
+    "附加存储卷允许添加多达三个附加卷，将存储容量提升至最高 256 TiB。",
+    "自动快照和事务日志在准备就绪后会立即复制到目标区域。",
+    "适用于所有支持跨区域自动备份的商用 AWS 区域和 AWS GovCloud (US) 区域。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon RDS for SQL Server 및 Oracle, 추가 스토리지 볼륨에서 교차 리전 자동 백업 지원",
+   "summary": "Amazon RDS for SQL Server 및 Amazon RDS for Oracle이 추가 스토리지 볼륨을 사용하는 데이터베이스 인스턴스에 대한 교차 리전 자동 백업을 지원합니다. 이 기능을 사용하면 자동 스냅샷과 트랜잭션 로그를 대상 AWS 리전으로 복제할 수 있습니다. 사용자는 몇 가지 단계만으로 소스 AWS 리전과 대상 AWS 리전 간의 백업 복제를 설정할 수 있습니다.",
+   "impact": "이 기능은 개발자와 보안 팀이 Amazon RDS 데이터베이스의 재해 복구 기능을 향상시키는 데 도움을 줄 수 있습니다. 소스 리전 장애 발생 시 몇 분 안에 시점 복구를 수행하여 데이터 손실을 최소화할 수 있습니다.",
+   "keyPoints": [
+    "추가 스토리지 볼륨을 사용하는 인스턴스에 대해 교차 리전 자동 백업이 지원됩니다.",
+    "추가 스토리지 볼륨을 사용하여 최대 3개의 볼륨을 추가하고 스토리지 용량을 최대 256 TiB까지 늘릴 수 있습니다.",
+    "자동 스냅샷과 트랜잭션 로그가 준비되는 즉시 대상 리전으로 복사됩니다.",
+    "교차 리전 자동 백업이 지원되는 모든 상용 AWS 리전 및 AWS GovCloud (US) 리전에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

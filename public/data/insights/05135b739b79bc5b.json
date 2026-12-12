@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "05135b739b79bc5b",
+ "contentHash": "53dcbf6f16b99e4e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-12T04:22:00.019Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "summary": "Threat actors are exploiting a critical security flaw in Vite, identified as CVE-2026-140097 with a CVSS score of 9.1, which is an improper escaping vulnerability. Attackers are using this vulnerability to deliver a Rust-based shellcode loader. This loader is designed to deploy the Havoc command-and-control framework on compromised hosts.",
+   "impact": "This critical vulnerability could allow attackers to compromise hosts and deploy command-and-control frameworks. Security teams and developers using Vite should review their systems for exploitation related to CVE-2026-140097.",
+   "keyPoints": [
+    "Threat actors are exploiting CVE-2026-140097 in Vite.",
+    "The vulnerability has a CVSS score of 9.1 and involves improper escaping.",
+    "Attackers deliver a Rust-based shellcode loader.",
+    "The payload deploys the Havoc command-and-control framework on compromised hosts."
+   ]
+  },
+  "km": {
+   "title": "ពួក ह्याគ័រ កេងប្រវ័ញ្ចការខ្វះចន្លោះដ៏គ្រោះថ្នាក់ក្នុង Vite ដើម្បីដាក់ពង្រាយ Havoc តាមរយៈ shellcode",
+   "summary": "ក្រុមជនខិលខូចបានធ្វើការកេងប្រវ័ញ្ចទៅលើការខ្វះចន្លោះសន្តិសុខដ៏គ្រោះថ្នាក់មួយនៅក្នុង Vite ដែលជាឧបករណ៍សាងសង់ផ្នែកខាងមុខនិងម៉ាស៊ីនបម្រើអភិវឌ្ឍន៍។ ការខ្វះចន្លោះនេះត្រូវបានកំណត់សម្គាល់ថា CVE-2026-140097 មានពិន្ទុ CVSS 9.1 ដែលជាបញ្ហាខ្សោះខ្សោយក្នុងការគេចចេញ។ វាត្រូវបានប្រើប្រាស់ដើម្បីបញ្ជូនឧបករណ៍ផ្ទុក shellcode ដែលសរសេរដោយភាសា Rust សម្រាប់ដាក់ពង្រាយប្រព័ន្ធបញ្ជា និងបញ្ជា Havoc នៅលើម៉ាស៊ីនរងគ្រោះ។",
+   "impact": "ភាពខ្វះចន្លោះនេះអាចអនុញ្ញាតឱ្យពួក ह्याគ័រ ចូលគ្រប់គ្រងម៉ាស៊ីន និងដាក់ពង្រាយប្រព័ន្ធបញ្ជា និងបញ្ជា។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍គួរតែពិនិត្យមើលប្រព័ន្ធរបស់ពួកគេចំពោះការកេងប្រវ័ញ្ចនេះ។",
+   "keyPoints": [
+    "ពួក ह्याគ័រ កេងប្រវ័ញ្ចភាពខ្វះចន្លោះ CVE-2026-140097 ក្នុង Vite។",
+    "ភាពខ្វះចន្លោះនេះមានពិន្ទុ CVSS 9.1។",
+    "មានការបញ្ជូនឧបករណ៍ផ្ទុក shellcode ដែលបង្កើតឡើងដោយ Rust។",
+    "ការវាយប្រហារនេះដាក់ពង្រាយប្រព័ន្ធបញ្ជា និងបញ្ជា Havoc។"
+   ]
+  },
+  "zh-CN": {
+   "title": "黑客利用 Vite 严重漏洞通过隐藏在电池化学数据中的 shellcode 部署 Havoc",
+   "summary": "威胁行为者正在利用前端构建工具和开发服务器 Vite 中的一个严重安全漏洞来投递基于 Rust 的 shellcode 加载器。该漏洞被编号为 CVE-2026-140097（CVSS 评分：9.1），是一个不当转义漏洞。攻击者利用该漏洞在受害主机上部署 Havoc 命令与控制框架。",
+   "impact": "该严重漏洞可能会使攻击者能够危害主机并部署命令与控制框架。使用 Vite 的安全团队和开发人员应检查其系统是否存在与 CVE-2026-140097 相关的利用活动。",
+   "keyPoints": [
+    "威胁行为者正在利用 Vite 中的 CVE-2026-140097 漏洞。",
+    "该漏洞的 CVSS 评分高达 9.1，属于不当转义漏洞。",
+    "攻击活动投递了基于 Rust 的 shellcode 加载器。",
+    "受害主机上被部署了 Havoc 命令与控制框架。"
+   ]
+  },
+  "ko": {
+   "title": "해커, 배터리 화학 데이터에 숨겨진 셸코드를 통해 Havoc을 배포하기 위해 치명적인 Vite 취약점 악용",
+   "summary": "위협 행위자들이 프론트엔드 빌드 도구이자 개발 서버인 Vite의 치명적인 보안 취약점을 악용하고 있는 것으로 관측되었습니다. 해당 취약점은 CVE-2026-140097이며 CVSS 점수 9.1점의 부적절한 이스케이프 취약점입니다. 공격자들은 이를 통해 감염된 호스트에 Havoc 명령 및 제어 프레임워크를 배포하도록 설계된 Rust 기반 셸코드 로더를 전달하고 있습니다.",
+   "impact": "이 치명적인 취약점으로 인해 공격자가 호스트를 손상시키고 명령 및 제어 프레임워크를 배포할 수 있습니다. Vite를 사용하는 개발자와 보안 팀은 시스템에 대한 악용 여부를 점검해야 합니다.",
+   "keyPoints": [
+    "위협 행위자들이 Vite의 CVE-2026-140097 취약점을 악용하고 있습니다.",
+    "해당 취약점의 CVSS 점수는 9.1점입니다.",
+    "공격자들은 Rust 기반 셸코드 로더를 전달합니다.",
+    "감염된 호스트에 Havoc 명령 및 제어 프레임워크가 배포됩니다."
+   ]
+  }
+ }
+}

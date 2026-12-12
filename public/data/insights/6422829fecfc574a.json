@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6422829fecfc574a",
+ "contentHash": "e90972e9092ae3cb",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-12T04:21:46.481Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+   "summary": "Amazon Aurora DSQL now supports AWS CloudFormation for change data capture streams through the new AWS::DSQL::Stream resource. This allows users to manage CDC streams as code within the same stack as their cluster and Kinesis target. The feature enables passing stream ARNs and IDs to other resources, updating stream tags in place, and capturing multi-Region cluster changes from a single stream.",
+   "impact": "Developers and infrastructure teams could benefit from simplified management of Aurora DSQL CDC streams using infrastructure-as-code templates. This may streamline the setup and integration of clusters with Kinesis targets across supported AWS Regions.",
+   "keyPoints": [
+    "Added support for AWS CloudFormation for Amazon Aurora DSQL CDC streams using the AWS::DSQL::Stream resource.",
+    "Enables managing CDC streams as code alongside clusters and Kinesis targets.",
+    "Supports updating stream tags in place and capturing multi-Region cluster changes from a single stream.",
+    "Available in all AWS Regions where Aurora DSQL is offered."
+   ]
+  },
+  "km": {
+   "title": "Amazon Aurora DSQL ឥឡូវនេះគាំទ្រ AWS CloudFormation សម្រាប់ CDC streams",
+   "summary": "Amazon Aurora DSQL ឥឡូវនេះគាំទ្រ AWS CloudFormation សម្រាប់ streaming ការចាប់យកទិន្នន័យផ្លាស់ប្តូរតាមរយៈធនធាន AWS::DSQL::Stream ថ្មី។ នេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់គ្រប់គ្រង CDC streams ជាកូដនៅក្នុង stack ដូចគ្នាទៅនឹង cluster និង Kinesis target របស់ពួកគេ។ លក្ខណៈពិសេសនេះជួយសម្រួលដល់ការគ្រប់គ្រងហេដ្ឋារចនាសម្ព័ន្ធ និងការរួមបញ្ចូលគ្នាជាមួយ Kinesis data streams ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍និងក្រុមសន្តិសុខអាចទទួលបានអត្ថប្រយោជន៍ពីការគ្រប់គ្រងកាន់តែងាយស្រួលនៃ Aurora DSQL CDC streams តាមរយៈកូដហេដ្ឋារចនាសម្ព័ន្ធ។ វាក៏អាចជួយសម្រួលដល់ការកំណត់រចនាសម្ព័ន្ធនិងការ 통합 ផងដែរ។",
+   "keyPoints": [
+    "បានបន្ថែមការគាំទ្រ AWS CloudFormation សម្រាប់ Amazon Aurora DSQL CDC streams ។",
+    "ប្រើប្រាស់ធនធាន AWS::DSQL::Stream ដើម្បីគ្រប់គ្រង CDC streams ជាកូដ។",
+    "អាចធ្វើបច្ចុប្បន្នភាពស្លាក stream និងចាប់យកការផ្លាស់ប្តូរ cluster ច្រើនតំបន់។",
+    "មាននៅក្នុងគ្រប់តំបន់ AWS ដែល Aurora DSQL គាំទ្រ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Aurora DSQL 现已支持将 AWS CloudFormation 用于 CDC 流",
+   "summary": "Amazon Aurora DSQL 现已通过新增的 AWS::DSQL::Stream 资源支持将 AWS CloudFormation 用于变更数据捕获流。利用此功能，用户可以像管理代码一样，在与集群和 Kinesis 目标相同的堆栈中管理 CDC 流。它允许在模板中传递流 ARN 和 ID、就地更新流标签，并通过多区域集群中的单个流捕获所有区域提交的变更。",
+   "impact": "开发人员和运维团队可以通过基础设施即代码的方式更简便地管理 Aurora DSQL CDC 流。这可能会提高跨区域集群与 Kinesis 目标集成时的部署效率和一致性。",
+   "keyPoints": [
+    "新增了对 Amazon Aurora DSQL CDC 流的 AWS CloudFormation 支持。",
+    "引入了 AWS::DSQL::Stream 资源以便将 CDC 流作为代码进行管理。",
+    "支持就地更新流标签以及通过单流捕获多区域集群的变更。",
+    "在 Aurora DSQL 可用的所有 AWS 区域中均可使用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Aurora DSQL, CDC 스트림에 대한 AWS CloudFormation 지원 추가",
+   "summary": "Amazon Aurora DSQL이 새로운 AWS::DSQL::Stream 리소스를 통해 변경 데이터 캡처 스트림에 대한 AWS CloudFormation 지원을 시작합니다. 이를 통해 사용자는 클러스터 및 Kinesis 대상과 동일한 스택에서 CDC 스트림을 코드로 관리할 수 있습니다. 템플릿을 통해 스트림 ARN과 ID를 전달하고, 스트림 태그를 인플레이스로 업데이트하며, 멀티 리전 클러스터의 변경 사항을 단일 스트림으로 캡처할 수 있습니다.",
+   "impact": "개발자와 인프라 팀은 인프라 코드 방식을 통해 Aurora DSQL CDC 스트림을 더욱 쉽게 관리할 수 있습니다. 이를 통해 Kinesis 대상과의 통합 및 배포 프로세스가 간소화될 수 있습니다.",
+   "keyPoints": [
+    "Amazon Aurora DSQL CDC 스트림을 위한 AWS CloudFormation 지원 추가",
+    "AWS::DSQL::Stream 리소스를 통해 CDC 스트림을 코드로 관리 가능",
+    "스트림 태그 인플레이스 업데이트 및 멀티 리전 클러스터 변경 사항 캡처 지원",
+    "Aurora DSQL이 지원되는 모든 AWS 리전에서 사용 가능"
+   ]
+  }
+ }
+}
