@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2facd0b0efac0786",
+ "contentHash": "2e5ef78a06faf4a8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-13T08:50:02.859Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+   "summary": "Cloudflare is open-sourcing Infire, a high-performance inference engine built in Rust to improve AI efficiency and GPU throughput. Developed as a research project, Infire allowed the team to gain deeper control over batching, memory use, and CUDA kernels. Although a generation behind popular production engines, it is now released as a reference implementation. The project evolved to support newer models and GPUs, including multi-GPU support for Llama 4 Scout and advanced architectures like Kimi K2.5.",
+   "impact": "Developers and security teams working on high-performance AI inference could use Infire as a reference implementation to study memory-safe and type-safe engine design in Rust. Technology users may benefit from the open-source release as insights into GPU kernel tuning, KV cache management, and multi-GPU tensor distribution are shared with the broader community.",
+   "keyPoints": [
+    "Infire was built in Rust to provide better control over batching, memory use, and CUDA kernels.",
+    "The engine is now open-sourced as a reference implementation at github.com/cloudflareresearch/infire.",
+    "Development included adding support for multi-GPU setups, Llama 4 Scout, and Kimi K2.5.",
+    "Optimizations involved tuning GPU kernels and improving pipeline parallelism for prefill stages."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់ឱ្យប្រើប្រាស់ជាសាធារណៈនូវ Infire៖ មេរៀនពីការកសាងម៉ាស៊ីនសន្និដ្ឋានក្នុង Rust",
+   "summary": "Cloudflare កំពុងបើកកូដប្រភព Infire ដែលជាម៉ាស៊ីនសន្និដ្ឋានដំណើរការខ្ពស់សាងសង់ឡើងដោយប្រើ Rust ដើម្បីកែលម្អប្រសិទ្ធភាព AI និងការប្រើប្រាស់ GPU។ បង្កើតឡើងជាគម្រោងស្រាវជ្រាវ Infire បានអនុញ្ញាតឱ្យក្រុមការងារទទួលបានការគ្រប់គ្រងកាន់តែប្រសើរលើការដាក់បាច់ ការប្រើប្រាស់អង្គចងចាំ និង CUDA kernels។ ទោះបីជាវាជាជំនាន់ក្រោយម៉ាស៊ីនផលិតកម្មដ៏ទៃទៀតក៏ដោយ ក៏វាត្រូវបានចេញផ្សាយជាការអនុវត្តោងស៊ាំដើម្បីចែករំលែកបទពិសោធន៍។ គម្រោងនេះបានវិវត្តដើម្បីគាំទ្រម៉ូដែលនិង GPU ថ្មីៗ រួមទាំងការគាំទ្រ GPU ច្រើនសម្រាប់ Llama 4 Scout និងស្ថាបត្យកម្មកម្រិតខ្ពស់ដូចជា Kimi K2.5។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខដែលធ្វើការលើការសន្និដ្ឋាន AI ប្រសិទ្ធភាពខ្ពស់អាចប្រើប្រាស់ Infire ជាឯកសារយោងដើម្បីសិក្សាពីការរចនាម៉ាស៊ីនដែលមានសុវត្ថិភាពអង្គចងចាំនៅក្នុង Rust។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានផលប្រយោជន៍ពីការបញ្ចេញកូដប្រភពបើកចំហនេះ តាមរយៈការយល់ដឹងពីការលៃតម្រូវ GPU kernel និងការគ្រប់គ្រង KV cache។",
+   "keyPoints": [
+    "Infire ត្រូវបានបង្កើតឡើងក្នុង Rust ដើម្បីផ្តល់នូវការគ្រប់គ្រងកាន់តែប្រសើរលើការដាក់បាច់ អង្គចងចាំ និង CUDA kernels។",
+    "ម៉ាស៊ីននេះត្រូវបានដាក់ឱ្យប្រើប្រាស់ជាប្រភពបើកចំហនៅ github.com/cloudflareresearch/infire។",
+    "ការអភិវឌ្ឍរួមបញ្ចូលទាំងការគាំទ្រសម្រាប់កន្លែងដាក់ GPU ច្រើន Llama 4 Scout និង Kimi K2.5។",
+    "ការបង្កើនប្រសិទ្ធភាពពាក់ព័ន្ធនឹងការលៃតម្រូវ GPU kernels និងការកែលម្អ pipeline parallelism។"
+   ]
+  },
+  "zh-CN": {
+   "title": "开源 Infire：使用 Rust 构建推理引擎的经验教训",
+   "summary": "Cloudflare 正在开源其用 Rust 构建的高性能推理引擎 Infire，旨在提高 AI 效率和 GPU 吞吐量。作为一项研究项目，Infire 让团队能够更好地控制批处理、内存使用和 CUDA 内核。虽然它在支持更新的模型和服务器功能方面落后于其他流行的推理引擎，但它作为研究项目实现了其目的，现在作为参考实现开源。该项目不断发展，支持了包括 Llama 4 Scout 多 GPU 支持以及 Kimi K2.5 在内的更新模型和 GPU。",
+   "impact": "致力于高性能 AI 推理的开发人员和安全团队可以利用 Infire 作为参考实现，研究 Rust 中的内存安全和类型安全引擎设计。技术用户也可能从中受益，因为该项目向更广泛的社区分享了 GPU 内核调优、KV 缓存管理以及多 GPU 分布方面的见解。",
+   "keyPoints": [
+    "Infire 使用 Rust 构建，以便更好地控制批处理、内存使用和 CUDA 内核。",
+    "该引擎现已在 github.com/cloudflareresearch/infire 作为参考实现开源。",
+    "开发工作包括增加对多 GPU 设置、Llama 4 Scout 和 Kimi K2.5 的支持。",
+    "优化工作涉及指导 AI 代理调优 GPU 内核并改进预填充的流水线并行性。"
+   ]
+  },
+  "ko": {
+   "title": "Infire 오픈소스화: Rust로 추론 엔진을 구축하면서 얻은 교훈",
+   "summary": "Cloudflare는 AI 효율성과 GPU 처리량을 개선하기 위해 Rust로 구축된 고성능 추론 엔진인 Infire를 오픈소스화하고 있습니다. 연구 프로젝트로 시작된 Infire는 팀이 배치 처리, 메모리 사용량, CUDA 커널을 더 세밀하게 제어할 수 있도록 도왔습니다. 인기 있는 다른 추론 엔진에 비해 기능 지원 측면에서는 한 세대 뒤쳐져 있지만, 연구 프로젝트로서의 목적을 달성하고 이제 참조 구현으로 공개되었습니다. 이 프로젝트는 Llama 4 Scout에 대한 멀티 GPU 지원과 Kimi K2.5 같은 고급 아키텍처를 포함하여 최신 모델과 GPU를 지원하도록 발전했습니다.",
+   "impact": "고성능 AI 추론을 다루는 개발자와 보안 팀은 Infire를 참조 구현으로 사용하여 Rust에서의 메모리 안전 및 타입 안전 엔진 설계를 연구할 수 있습니다. 기술 사용자들은 GPU 커널 튜닝, KV 캐시 관리, 멀티 GPU 분산에 대한 통찰력이 커뮤니티와 공유됨에 따라 혜택을 얻을 수 있습니다.",
+   "keyPoints": [
+    "Infire는 배치 처리, 메모리 사용량, CUDA 커널을 더 잘 제어하기 위해 Rust로 구축되었습니다.",
+    "이 엔진은 현재 github.com/cloudflareresearch/infire에서 참조 구현으로 오픈소스화되었습니다.",
+    "개발 과정에는 멀티 GPU 설정, Llama 4 Scout, Kimi K2.5에 대한 지원 추가가 포함되었습니다.",
+    "최적화 작업에는 GPU 커널 튜닝 및 프리필 단계를 위한 파이프라인 병렬성 개선이 포함되었습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7b22c9709350255a",
+ "contentHash": "ffcca2b03514e4ff",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-13T08:50:13.686Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon S3 Vectors now supports server access logging",
+   "summary": "Amazon S3 Vectors has introduced support for server access logging to provide detailed records of requests made to vector buckets. Users can track requests such as vector writes and queries to support security audits, access analysis, and cost attribution. Log delivery comes at no extra cost, though standard storage charges apply for the log files.",
+   "impact": "Security teams and developers could use these detailed access logs to conduct audits, analyze access patterns, and handle cost attribution for their vector buckets. Because the logs use the same format as standard S3 server access logs, teams may be able to reuse existing workflows and query engines like Amazon Athena or DuckDB.",
+   "keyPoints": [
+    "Amazon S3 Vectors now supports server access logging for vector buckets and indexes.",
+    "Log delivery is free of charge, with standard storage fees applying only to the stored log files.",
+    "Records capture details including the requester, operation, vector bucket, response status, and request timing.",
+    "Query request logs show whether a request included a query vector, query text, metadata filter, or pagination token."
+   ]
+  },
+  "km": {
+   "title": "Amazon S3 Vectors ឥឡូវនេះគាំទ្រការ记录សាវតារម៉ាស៊ីនបម្រើ (server access logging)",
+   "summary": "Amazon S3 Vectors ឥឡូវនេះគាំទ្រការកត់ត្រាការចូលប្រើម៉ាស៊ីនបម្រើ ដោយផ្តល់នូវកំណត់ត្រាលម្អិតនៃការស្នើសុំដែលបានធ្វើឡើងចំពោះបាកែតវេចទ័ររបស់អ្នក។ អ្នកអាចតាមដានសំណើទៅកាន់បាកែតនិងលិបិក្រមវេចទ័ររបស់អ្នក រួមទាំងការសរសេរនិងសំណួរវេចទ័រ ដើម្បីគាំទ្រដល់ការសវនកម្មសុវត្ថិភាព ការវិភាគការចូលប្រើ និងការកំណត់តម្លៃចំណាយ។ ការបញ្ជូនកំណត់ត្រាអាចរកបានដោយគ្មានការចំណាយបន្ថែម ដែលអ្នកបង់ប្រាក់សម្រាប់តែការផ្ទុកឯកសារកំណត់ត្រាប៉ុណ្ណោះ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់កំណត់ត្រាទាំងនេះ ដើម្បីធ្វើការសវនកម្មសុវត្ថិភាព វិភាគការចូលប្រើប្រាស់ និងគ្រប់គ្រងការចំណាយ។ ការប្រើប្រាស់ទម្រង់ដូចគ្នាទៅនឹងកំណត់ត្រា S3 ទូទៅអនុញ្ញាតឱ្យប្រើប្រាស់ដំណើរការវិភាគដែលមានស្រាប់ឡើងវិញ។",
+   "keyPoints": [
+    "Amazon S3 Vectors ឥឡូវនេះគាំទ្រការកត់ត្រាការចូលប្រើម៉ាស៊ីនបម្រើសម្រាប់បាកែតវេចទ័រ និងលិបិក្រម។",
+    "ការបញ្ជូនកំណត់ត្រាគឺមិនគិតថ្លៃបន្ថែមទេ បង់ប្រាក់សម្រាប់តែការផ្ទុកឯកសារកំណត់ត្រាប៉ុណ្ណោះ។",
+    "កំណត់ត្រាចាប់យកព័ត៌មានលម្អិតដូចជាអ្នកស្នើសុំ ប្រតិបត្តិការ ស្ថានភាពឆ្លើយតប និងពេលវេលាសំណើ។",
+    "មុខងារនេះមាននៅក្នុងតំបន់ AWS ទាំងអស់ លើកលែងតែតំបន់ AWS GovCloud (US)។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon S3 Vectors 现已支持服务器访问日志记录",
+   "summary": "Amazon S3 Vectors 现已支持服务器访问日志记录，可提供对向量存储桶所做请求的详细记录。用户可以跟踪对向量存储桶和索引的请求（包括向量写入和查询），以支持安全审计、访问分析和成本归因。日志传输不收取额外费用，用户只需支付日志文件的存储费用。",
+   "impact": "开发人员和安全团队可以使用这些详细的访问日志来进行安全审计、分析访问情况以及进行成本归因。由于日志使用了与通用 S3 服务器访问日志相同的格式，团队可以利用现有的日志分析工作流程，通过 Amazon Athena 或 DuckDB 等查询引擎进行查询。",
+   "keyPoints": [
+    "Amazon S3 Vectors 现在支持向量存储桶和索引的服务器访问日志记录。",
+    "日志交付免费，仅需支付日志文件本身的存储费用。",
+    "每条记录捕获请求者、操作、向量存储桶、响应状态和请求时间等信息。",
+    "该功能已在除 AWS GovCloud (US) 区域之外的所有 AWS 区域推出。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon S3 Vectors, 서버 액세스 로깅 지원 개시",
+   "summary": "Amazon S3 Vectors가 서버 액세스 로깅을 지원하여 벡터 버킷에 이루어진 요청에 대한 상세한 기록을 제공합니다. 사용자는 보안 감사, 액세스 분석, 비용 귀속을 지원하기 위해 벡터 쓰기 및 쿼리를 포함한 벡터 버킷 및 인덱스 요청을 추적할 수 있습니다. 로그 전달은 추가 비용 없이 제공되며, 로그 파일 저장 비용만 지불하면 됩니다.",
+   "impact": "개발자와 보안 팀은 이 상세한 액세스 로그를 사용하여 보안 감사를 수행하고, 액세스 패턴을 분석하며, 비용을 귀속시키는 데 활용할 수 있습니다. 범용 S3 서버 액세스 로그와 동일한 형식을 사용하므로 기존 로그 분석 워크플로를 재사용하여 Amazon Athena나 DuckDB 등의 쿼리 엔진으로 로그를 조회할 수 있습니다.",
+   "keyPoints": [
+    "Amazon S3 Vectors가 벡터 버킷 및 인덱스에 대한 서버 액세스 로깅을 지원합니다.",
+    "로그 전달은 추가 비용 없이 제공되며 로그 파일 저장소 비용만 부과됩니다.",
+    "각 기록은 요청자, 작업, 벡터 버킷, 응답 상태 및 요청 타이밍을 캡처합니다.",
+    "AWS GovCloud (US) 리전을 제외한 모든 AWS 리전에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}
