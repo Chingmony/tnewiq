@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6bd71504f51cfe55",
+ "contentHash": "e13cb6db5e235c51",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-14T01:10:43.534Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+   "summary": "AWS Identity and Access Management (IAM) is providing every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer. The no-cost period has been extended from 90 days to 120 days. This benefit is now available once per account to all accounts that disable role manager, rather than only to accounts created using the new AWS experience.",
+   "impact": "Developers and security teams could use this tool to identify unused permissions and scope down roles toward the principle of least privilege without incurring extra costs during the 120-day period. Existing accounts with an active no-cost analyzer will also have their period extended to 120 days from creation.",
+   "keyPoints": [
+    "The no-cost unused access analyzer period is extended from 90 to 120 days.",
+    "The feature is available once per account for accounts that disable role manager.",
+    "Existing accounts with a no-cost analyzer automatically have their period extended to 120 days from creation date.",
+    "After the period ends, the analyzer and findings are removed without altering roles, permissions, or charges."
+   ]
+  },
+  "km": {
+   "title": "AWS IAM ពង្រីកការប្រើប្រាស់កម្មវិធីវិភាគការចូលប្រើដែលไม่ได้ប្រើប្រាស់ដោយឥតគិតថ្លៃដល់គ្រប់គណនីដែលបិទ role manager",
+   "summary": "AWS Identity and Access Management (IAM) កំពុងផ្ដល់ជូននូវកម្មវិធីវិភាគការចូលប្រើដែលមិនបានប្រើប្រាស់ដោយឥតគិតថ្លៃនៅក្នុង IAM Access Analyzer រយៈពេល ១២០ថ្ងៃ ដល់គ្រប់គណនីដែលបិទ role manager។ រយៈពេលឥតគិតថ្លៃនេះត្រូវបានពង្រីកពី ៩០ថ្ងៃ ទៅ ១២០ថ្ងៃ ហើយអាចប្រើបានម្ដងក្នុងមួយគណនី។ កម្មវិធីវិភាគនេះរាយការណ៍អំពីសិទ្ធិដែលមិនបានប្រើប្រាស់ដោយមិនផ្លាស់ប្ដូរតួនាទី ឬសិទ្ធិរបស់អ្នកឡើយ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់មុខងារនេះដើម្បីកំណត់អត្តសញ្ញាណសិទ្ធិដែលមិនប្រើប្រាស់ និងកាត់បន្ថយសិទ្ធិរបស់តួនាទីដោយមិនគិតថ្លៃបន្ថែមក្នុងអំឡុងពេល ១២០ថ្ងៃ។",
+   "keyPoints": [
+    "រយៈពេលឥតគិតថ្លៃនៃកម្មវិធីវិភាគត្រូវបានពង្រីកពី ៩០ថ្ងៃ ទៅ ១២០ថ្ងៃ។",
+    "វាអាចប្រើបានម្ដងក្នុងមួយគណនីសម្រាប់គណនីដែលបិទ role manager។",
+    "គណនីដែលមានស្រាប់រួចហើយក៏ត្រូវបានពង្រីករយៈពេលដល់ ១២០ថ្ងៃ ចាប់ពីថ្ងៃបង្កើតផងដែរ។",
+    "បន្ទាប់ពីផុតកំណត់ កម្មវិធីវិភាគនឹងត្រូវលុបចេញដោយមិនប៉ះពាល់ដល់តួនាទី សិទ្ធិ ឬការគិតថ្លៃនោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS IAM 将免费的未使用访问分析器扩展至所有禁用 role manager 的账户",
+   "summary": "AWS Identity and Access Management (IAM) 为每个禁用 role manager 的账户在 IAM Access Analyzer 中提供为期 120 天的免费未使用访问分析器，每个账户限一次。免费期从以前的 90 天延长至 120 天，并且不再仅限于通过新 AWS 体验创建的账户。分析器会报告未使用的权限，但不会更改任何角色或权限。",
+   "impact": "开发人员和安全团队可以利用此工具识别未使用的权限，并在 120 天内免费将角色范围缩小至最小权限。现有账户的免费期也将自动从创建之日起延长至 120 天。",
+   "keyPoints": [
+    "免费未使用访问分析器的期限从 90 天延长至 120 天。",
+    "所有禁用 role manager 的账户均可享受每个账户一次的免费期限。",
+    "已拥有免费分析器的账户，其期限会从 AWS 创建该分析器之日起自动延长至 120 天。",
+    "免费期结束后，AWS 会移除该分析器及其发现结果，且不会影响角色、权限或产生费用。"
+   ]
+  },
+  "ko": {
+   "title": "AWS IAM, role manager를 비활성화하는 모든 계정에 비용 없는 미사용 액세스 분석기 제공 확대",
+   "summary": "AWS Identity and Access Management (IAM)은 role manager를 비활성화하는 모든 계정에 계정당 한 번씩 120일 동안 IAM Access Analyzer에서 비용이 청구되지 않는 미사용 액세스 분석기를 제공합니다. 기존 90일이었던 무료 기간은 120일로 연장되었으며, 새로운 AWS 환경을 사용하여 생성된 계정뿐만 아니라 모든 관련 계정으로 대상이 확대되었습니다. 분석기는 역할이나 권한을 변경하지 않고 미사용 권한을 보고합니다.",
+   "impact": "개발자와 보안 팀은 이 기능을 활용하여 추가 비용 없이 120일 동안 미사용 권한을 식별하고 최소 권한 원칙에 따라 역할을 축소할 수 있습니다. 이미 무료 분석기를 보유한 계정의 경우에도 생성일 기준으로 기간이 120일로 연장됩니다.",
+   "keyPoints": [
+    "비용 없는 미사용 액세스 분석기 기간이 90일에서 120일로 연장됨.",
+    "role manager를 비활성화하는 계정에서 계정당 한 번씩 이용 가능함.",
+    "기존에 무료 분석기가 있던 계정은 AWS가 분석기를 생성한 날짜부터 120일로 기간이 연장됨.",
+    "무료 기간이 끝나면 분석기와 결과가 삭제되며 역할, 권한, 요금에는 영향을 주지 않음."
+   ]
+  }
+ }
+}

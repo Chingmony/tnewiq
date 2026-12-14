@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4067968b891924be",
+ "contentHash": "ab3930f55026f48e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-14T01:09:11.007Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+   "summary": "AWS Network Load Balancer now supports QUIC Connection ID Encryption to protect session privacy. It encrypts routing information in QUIC Connection IDs to prevent external observers from tracking connections or mapping backend infrastructure. The feature uses keys stored in an ELB-managed secret in AWS Secrets Manager, rotating automatically every 7 days.",
+   "impact": "This feature could help developers and security teams enhance session privacy and protect backend infrastructure from external tracking. Technology users may benefit from improved security for QUIC traffic without additional NLB charges.",
+   "keyPoints": [
+    "Protects session privacy by encrypting routing information in QUIC Connection IDs.",
+    "Keys rotate automatically every 7 days by default.",
+    "Available at no additional charge in all AWS commercial, AWS GovCloud, and China Regions supporting QUIC."
+   ]
+  },
+  "km": {
+   "title": "AWS Network Load Balancer ឥឡូវនេះគាំទ្រការអ៊ិនគ្រីប QUIC Connection ID",
+   "summary": "AWS Network Load Balancer ឥឡូវនេះគាំទ្រការអ៊ិនគ្រីប QUIC Connection ID ដែលការពារភាពឯកជននៃវគ្គដោយអ៊ិនគ្រីបព័ត៌មានបញ្ជូនបន្តនៅក្នុង QUIC Connection IDs ។ លក្ខណៈពិសេសនេះការពារអ្នកសង្កេតការណ៍ខាងក្រៅពីការតាមដានការតភ្ជាប់ ឬការគូសវាសហេដ្ឋារចនាសម្ព័ន្ធបាក់អែនរបស់អ្នក។ កូនសោអ៊ិនគ្រីបត្រូវបានគ្រប់គ្រងនៅក្នុង AWS Secrets Manager និងបង្វិលដោយស្វ័យប្រវត្តិរៀងរាល់ 7 ថ្ងៃ។",
+   "impact": "មុខងារនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខពង្រឹងភាពឯកជននៃវគ្គ និងការពារហេដ្ឋារចនាសម្ព័ន្ធពីការតាមដានខាងក្រៅ។",
+   "keyPoints": [
+    "ការពារភាពឯកជននៃវគ្គដោយអ៊ិនគ្រីបព័ត៌មានបញ្ជូនបន្តក្នុង QUIC Connection IDs ។",
+    "កូនសោបង្វិលដោយស្វ័យប្រវត្តិរៀងរាល់ 7 ថ្ងៃតាមលំនាំដើម។",
+    "មានដោយមិនគិតថ្លៃបន្ថែមនៅក្នុងតំបន់ AWS ទាំងអស់ដែលគាំទ្រ QUIC ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Network Load Balancer 现已支持 QUIC 连接 ID 加密",
+   "summary": "AWS Network Load Balancer 现已支持 QUIC 连接 ID 加密，通过加密 QUIC 连接 ID 中承载的路由信息来保护会话隐私。该功能可防止外部观察者跟踪连接或映射后端基础设施。密钥默认每 7 天自动轮换一次，并存储在 AWS Secrets Manager 中。",
+   "impact": "此功能可以帮助开发人员和安全团队增强会话隐私，防止外部观察者跟踪连接。技术用户可以在支持 QUIC 的区域免费使用该功能，但标准 Secrets Manager 定价适用。",
+   "keyPoints": [
+    "通过加密 QUIC 连接 ID 中的路由信息来保护会话隐私。",
+    "密钥默认每 7 天自动轮换一次。",
+    "在支持 QUIC 的所有 AWS 商业、AWS GovCloud 和中国区域提供，不收取额外费用。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Network Load Balancer, 이제 QUIC Connection ID 암호화 지원",
+   "summary": "AWS Network Load Balancer가 세션 프라이버시를 보호하기 위해 QUIC Connection ID 암호화 지원을 시작합니다. 외부 관찰자가 연결을 추적하거나 백엔드 인프라를 매핑하는 것을 방지하기 위해 QUIC Connection ID에 포함된 라우팅 정보를 암호화합니다. 키는 기본적으로 7일마다 자동으로 순환됩니다.",
+   "impact": "이 기능은 개발자와 보안 팀이 세션 프라이버시를 강화하고 백엔드 인프라를 외부 추적도로부터 보호하는 데 도움을 줄 수 있습니다. 기술 사용자는 추가 요금 없이 향상된 보안의 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "QUIC Connection ID의 라우팅 정보를 암호화하여 세션 프라이버시 보호.",
+    "기본적으로 7일마다 키가 자동 순환됨.",
+    "QUIC을 지원하는 모든 AWS 상용, AWS GovCloud 및 중국 리전에서 추가 비용 없이 제공됨."
+   ]
+  }
+ }
+}
