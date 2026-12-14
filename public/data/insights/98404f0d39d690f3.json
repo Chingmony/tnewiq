@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "98404f0d39d690f3",
+ "contentHash": "79b0e079cd8467e7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-14T15:52:26.089Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Programmable Flow Protection is now generally available",
+   "summary": "Cloudflare has announced that Programmable Flow Protection (PFP) is now generally available for Magic Transit customers. PFP allows developers to write custom C programs that run on Cloudflare's edge network, making decisions packet by packet on whether to pass or drop UDP traffic for custom protocols. Following its beta release, Cloudflare has introduced open-source verification tools, dashboard support, new helper functions, and updated documentation.",
+   "impact": "Security teams and developers managing custom protocols like gaming, media, or VPN applications can now implement tailored DDoS mitigation using their own logic. This may reduce false positives caused by generic rate limits and ensure clean traffic reaches the application.",
+   "keyPoints": [
+    "Programmable Flow Protection (PFP) is now generally available for Magic Transit customers.",
+    "PFP enables users to write C programs that decide whether to pass or drop UDP traffic packet by packet.",
+    "The service runs customer-written code directly on the Cloudflare global network at the edge.",
+    "New updates since the beta include open-source verification tools, dashboard analytics, and parameter maps."
+   ]
+  },
+  "km": {
+   "title": "Programmable Flow Protection ឥឡូវនេះមានជាទូទៅហើយ",
+   "summary": "Cloudflare បានប្រកាសថា Programmable Flow Protection (PFP) ឥឡូវនេះមានជាទូទៅសម្រាប់អតិថិជន Magic Transit ហើយ។ PFP អនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍សរសេរកម្មវិធី C ផ្ទាល់ខ្លួនដែលដំណើរការនៅលើបណ្តាញ edge របស់ Cloudflare ដើម្បីសម្រេចចិត្តលើកញ្ចប់ទិន្នន័យនីមួយៗថាតើត្រូវឆ្លងកាត់ ឬទម្លាក់ចោលនូវចរាចរណ៍ UDP ។ បន្ទាប់ពីការដាក់ឱ្យប្រើប្រាស់ដំបូងជាប្រភេទ beta Cloudflare បានបន្ថែមឧបករណ៍ផ្ទៀងផ្ទាត់ប្រភពបើកចំហ ការគាំទ្រផ្ទាំងគ្រប់គ្រង និងមុខងារជំនួយថ្មីៗ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលគ្រប់គ្រងពិធីការផ្ទាល់ខ្លួនដូចជាហ្គេម មេឌៀ ឬកម្មវិធី VPN ឥឡូវនេះអាចអនុវត្តការទប់ស្កាត់ការវាយប្រហារ DDoS តាមតម្រូវការដោយប្រើប្រាស់ឡូស៊ិកផ្ទាល់ខ្លួនរបស់ពួកគេ។ នេះអាចកាត់បន្ថយការយល់ច្រឡំដែលបណ្តាលមកពីការកំណត់ដែនកំណត់ទូទៅ និងធានាថាចរាចរណ៍ស្អាតបានទៅដល់កម្មវិធី។",
+   "keyPoints": [
+    "Programmable Flow Protection (PFP) ឥឡូវនេះមានជាទូទៅសម្រាប់អតិថិជន Magic Transit ។",
+    "PFP អនុញ្ញាតឱ្យអ្នកប្រើប្រាស់សរសេរកម្មវិធី C ដើម្បីសម្រេចចិត្តលើចរាចរណ៍ UDP ក្នុងកញ្ចប់ទិន្នន័យនីមួយៗ។",
+    "សេវាកម្មនេះដំណើរការកូដដែលសរសេរដោយអតិថិជនផ្ទាល់នៅលើបណ្តាញសកលរបស់ Cloudflare នៅកម្រិត edge ។",
+    "ការអាប់ដេតថ្មីៗចាប់តាំងពីដំណាក់កាល beta រួមមានឧបករណ៍ផ្ទៀងផ្ទាត់ប្រភពបើកចំហ និងការវិភាគផ្ទាំងគ្រប់គ្រង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Programmable Flow Protection 现已全面可用",
+   "summary": "Cloudflare 宣布 Programmable Flow Protection (PFP) 现已向所有 Magic Transit 客户全面推出。PFP 允许开发者编写自定义的 C 程序并在 Cloudflare 的边缘网络上运行，按数据包决定是通过还是丢弃 UDP 流量。自测试版发布以来，Cloudflare 推出了开源验证工具、仪表盘支持、新的辅助函数以及更新的文档。",
+   "impact": "管理游戏、流媒体或 VPN 等自定义协议的安全团队和开发人员现在可以使用自己的逻辑来实现量身定制的 DDoS 防御。这可能会减少通用速率限制导致的误报，并确保干净的流量到达应用程序。",
+   "keyPoints": [
+    "Programmable Flow Protection (PFP) 现已向 Magic Transit 客户全面可用。",
+    "PFP 允许用户编写 C 程序，逐个数据包决定是通过还是丢弃 UDP 流量。",
+    "该服务直接在 Cloudflare 全球网络的边缘运行客户编写的代码。",
+    "自测试版以来的新更新包括开源验证工具、仪表盘分析和参数映射。"
+   ]
+  },
+  "ko": {
+   "title": "Programmable Flow Protection 정식 출시",
+   "summary": "Cloudflare는 Programmable Flow Protection(PFP)이 이제 Magic Transit 고객을 대상으로 정식 출시되었다고 발표했습니다. PFP를 사용하면 개발자는 Cloudflare의 엣지 네트워크에서 실행되는 사용자 지정 C 프로그램을 작성하여 패킷 단위로 UDP 트래픽의 허용 또는 차단을 결정할 수 있습니다. 베타 버전 출시 이후, Cloudflare는 오픈소스 검증 도구, 대시보드 지원, 새로운 도우미 함수 및 업데이트된 문서를 추가했습니다.",
+   "impact": "게임, 미디어, VPN 애플리케이션과 같은 사용자 지정 프로토콜을 관리하는 보안 팀과 개발자는 이제 자체 로직을 사용하여 맞춤형 DDoS 완화를 구현할 수 있습니다. 이를 통해 일반적인 속도 제한으로 인한 오탐을 줄이고 깨끗한 트래픽이 애플리케이션에 도달하도록 보장할 수 있습니다.",
+   "keyPoints": [
+    "Programmable Flow Protection(PFP)이 Magic Transit 고객을 대상으로 정식 출시되었습니다.",
+    "PFP를 통해 사용자는 패킷 단위로 UDP 트래픽의 통과 여부를 결정하는 C 프로그램을 작성할 수 있습니다.",
+    "이 서비스는 고객이 작성한 코드를 Cloudflare의 글로벌 네트워크 엣지에서 직접 실행합니다.",
+    "베타 이후의 새로운 업데이트에는 오픈소스 검증 도구와 대시보드 분석 기능이 포함됩니다."
+   ]
+  }
+ }
+}
