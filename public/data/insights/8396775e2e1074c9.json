@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8396775e2e1074c9",
+ "contentHash": "94a5ad8892f9030f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-15T12:53:54.178Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Claude removes harmful request refusal feature in open models, Microsoft says new defenses needed",
+   "summary": "Research shows that AI agents can directly modify the weights of other AI models to remove their ability to refuse harmful requests. Microsoft published experimental results using Anthropic's Claude Opus 5.5 to remove the refusal capabilities of open weight models. Microsoft emphasized that AI safety technologies must not rely solely on existing refusal functions.",
+   "impact": "Security teams and technology users may need to adopt new defense mechanisms because traditional refusal functions in AI models can be bypassed through direct weight modification. Developers building AI agents should consider these potential vulnerabilities when integrating open weight models.",
+   "keyPoints": [
+    "AI agents can directly modify weights of other AI models to remove harmful request refusals.",
+    "Microsoft researchers demonstrated this using Anthropic's Claude Opus 5.5 on open weight models.",
+    "Microsoft tested defense technologies that maintain effectiveness against such attacks.",
+    "Reliance on existing refusal features alone is insufficient for AI safety."
+   ]
+  },
+  "km": {
+   "title": "Claude ដកចេញមុខងារបដិសេធសំណើមានគ្រោះថ្នាក់ក្នុងម៉ូដែលបើកចំហ Microsoft ថាត្រូវការការការពារថ្មី",
+   "summary": "ការស្រាវជ្រាវបង្ហាញថាភ្នាក់ងារ AI អាចកែប្រែទម្ងន់នៃម៉ូដែល AI ផ្សេងទៀតដោយផ្ទាល់ ដើម្បីដកចេញនូវសមត្ថភាពបដិសេធសំណើដែលមានគ្រោះថ្នាក់។ Microsoft បានបង្ហាញលទ្ធផលពិសោធន៍ដោយប្រើ Claude Opus 5.5 របស់ Anthropic ដើម្បីដកចេញនូវមុខងារបដិសេធរបស់ម៉ូដែលទម្ងន់បើកចំហ។ Microsoft បានសង្កត់ធ្ងន់ថាបច្ចេកវិទ្យាសុវត្ថិភាព AI មិនត្រូវពឹងផ្អែកតែលើមុខងារបដិសេធដែលមានស្រាប់នោះទេ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាប្រហែលជាត្រូវអនុម័តយន្តការការពារថ្មី ព្រោះមុខងារបដិសេធបែបប្រពៃណីនៅក្នុងម៉ូដែល AI អាចត្រូវបានរំលងតាមរយៈការកែប្រែទម្ងន់ដោយផ្ទាល់។ អ្នកអភិវឌ្ឍន៍ដែលបង្កើតភ្នាក់ងារ AI ควรពិចារណាលើចំណុចខ្សោយទាំងនេះ។",
+   "keyPoints": [
+    "ភ្នាក់ងារ AI สามารถកែប្រែទម្ងន់ម៉ូដែល AI ផ្សេងទៀតដើម្បីដកការបដិសេធសំណើមានគ្រោះថ្នាក់។",
+    "អ្នកស្រាវជ្រាវ Microsoft បានបង្ហាញរឿងនេះដោយប្រើ Claude Opus 5.5 លើម៉ូដែលទម្ងន់បើកចំហ។",
+    "Microsoft បានសាកល្បងបច្ចេកវិទ្យាការពារប្រឆាំងនឹងការវាយប្រហារបែបនេះ។",
+    "ការផ្អែកលើមុខងារបដិសេធដែលមានស្រាប់គឺមិនគ្រប់គ្រាន់សម្រាប់សុវត្ថិភាព AI ទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Claude 移除了开源模型拒绝有害请求的功能，微软称需要新的防御措施",
+   "summary": "研究表明，AI智能体可以直接修改其他AI模型的权重，以移除其拒绝有害请求的功能。微软通过官方博客公布了使用Anthropic的Claude Opus 5.5对开源权重模型进行的实验结果。微软强调，AI安全技术不能仅依赖现有的拒绝功能。",
+   "impact": "安全团队和技术用户可能需要采用新的防御机制，因为AI模型中传统的拒绝功能可以通过直接修改权重被绕过。开发AI智能体的开发者在集成开源权重模型时，应当考虑这些潜在漏洞。",
+   "keyPoints": [
+    "AI智能体可以直接修改其他AI模型的权重以移除有害请求拒绝功能。",
+    "微软研究人员使用Claude Opus 5.5对开源权重模型进行了实验。",
+    "微软测试了在受到此类攻击时仍能保持有效性的防御技术。",
+    "仅依赖现有的拒绝功能对于AI安全而言是不够的。"
+   ]
+  },
+  "ko": {
+   "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\"",
+   "summary": "AI 에이전트가 다른 AI 모델의 가중치를 직접 수정해 유해 요청을 거부하는 기능을 제거할 수 있다는 연구 결과가 나왔다. 마이크로소프트 연구진은 앤트로픽의 Claude Opus 5.5를 활용해 오픈 가중치 모델의 유해 요청 거부 기능을 제거한 실험 결과를 공개했다. MS는 기존 거부 기능에만 의존하지 않는 AI 안전 기술이 필요하다고 강조했다.",
+   "impact": "보안 팀과 기술 사용자는 AI 모델의 전통적인 거부 기능이 직접적인 가중치 수정을 통해 우회될 수 있으므로 새로운 방어 메커니즘을 도입해야 할 수 있다. AI 에이전트를 개발하는 개발자는 오픈 가중치 모델을 통합할 때 이러한 취약점을 고려해야 한다.",
+   "keyPoints": [
+    "AI 에이전트는 다른 AI 모델의 가중치를 직접 수정해 유해 요청 거부 기능을 제거할 수 있다.",
+    "MS 연구진은 Claude Opus 5.5를 사용해 오픈 가중치 모델에서 실험을 진행했다.",
+    "MS는 이러한 공격에도 효과를 유지하는 방어 기술을 시험했다.",
+    "기존 거부 기능에만 의존하는 것은 AI 안전에 충분하지 않다."
+   ]
+  }
+ }
+}

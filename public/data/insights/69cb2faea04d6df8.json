@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "69cb2faea04d6df8",
+ "contentHash": "2288e5917373ace7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-15T12:54:20.847Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that targets Microsoft IIS servers by exploiting a newly patched critical ASP.NET vulnerability. According to ESET, the worm exploits CVE-2026-142748, a flaw carrying a CVSS score of 9.8 that is also known as NemesIIS. This vulnerability allows unauthenticated remote code execution on vulnerable systems.",
+   "impact": "Security teams and system administrators managing Microsoft IIS servers could face severe risks from unauthenticated remote code execution if updates are not applied. The self-spreading nature of the worm means vulnerable systems may be actively targeted and infected by automated threats.",
+   "keyPoints": [
+    "A self-spreading worm targets Microsoft IIS servers using a critical ASP.NET flaw.",
+    "The vulnerability is tracked as CVE-2026-142748 with a CVSS score of 9.8.",
+    "The flaw is also known as NemesIIS and allows unauthenticated remote code execution."
+   ]
+  },
+  "km": {
+   "title": "ពពួក Worm រីករាលដាលដោយខ្លួនឯង បញ្ឆោតប្រើប្រាស់កំហុសឆ្គង ASP.NET RCE ដ៏គ្រោះថ្នាក់ដើម្បីឆ្លងមេរោគលើម៉ាស៊ីនមេ Microsoft IIS",
+   "summary": "អ្នកស្រាវជ្រាវផ្នែកសន្តិសុខាយបឺរបានបង្ហាញលម្អិតអំពីពពួក worm រីករាលដាលដោយខ្លួនឯង ដែលកំណត់គោលដៅលើម៉ាស៊ីនមេ Microsoft IIS តាមរយៈការបញ្ឆោតប្រើប្រាស់កំហុសឆ្គង ASP.NET ដ៏គ្រោះថ្នាក់ដែលទើបតែត្រូវបានជួសជុល។ យោងតាម ESET បានឱ្យដឹងថា worm នេះប្រើប្រាស់ CVE-2026-142748 ដែលមានពិន្ទុ CVSS 9.8 ហើយត្រូវបានគេស្គាល់ថាជា NemesIIS។ កំហុសឆ្គងនេះអនុញ្ញាតឱ្យមានការប្រតិបត្តិលេខកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកគ្រប់គ្រងប្រព័ន្ធអាចប្រឈមមុខនឹងហានិភ័យធ្ងន់ធ្ងរពីការប្រតិបត្តិលេខកូដពីចម្ងាយ ប្រសិនបើបច្ចុប្បន្នភាពមិនត្រូវបានអនុវត្ត។ ធម្មជាតិរីករាលដាលដោយខ្លួនឯងរបស់ worm នេះមានន័យថាប្រព័ន្ធដែលមានភាពងាយរងគ្រោះអាចនឹងត្រូវរងការគំរាមកំហែងដោយស្វ័យប្រវត្តិ។",
+   "keyPoints": [
+    "ពពួក worm ដែលរីករាលដាលដោយខ្លួនឯងកំណត់គោលដៅលើម៉ាស៊ីនមេ Microsoft IIS ដោយប្រើប្រាស់កំហុសឆ្គង ASP.NET ។",
+    "ភាពងាយរងគ្រោះនេះត្រូវបានតាមដានក្រោមឈ្មោះ CVE-2026-142748 ជាមួយពិន្ទុ CVSS 9.8 ។",
+    "កំហុសឆ្គងនេះក៏ត្រូវបានគេស្គាល់ថាជា NemesIIS និងអនុញ្ញាតឱ្យមានការប្រតិបត្តិលេខកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "自我传播蠕虫利用关键 ASP.NET RCE 漏洞感染 Microsoft IIS 服务器",
+   "summary": "网络安全研究人员披露了一种自我传播蠕虫的详细信息，该蠕虫通过利用新修补的关键 Microsoft ASP.NET 漏洞来攻击脆弱的服务器。根据 ESET 的说法，该蠕虫利用了 CVE-2026-142748（CVSS 评分为 9.8），也被称为 NemesIIS，它允许未经身份验证的远程代码 execution。",
+   "impact": "如果未应用更新，管理 Microsoft IIS 服务器的安全团队和系统管理员可能会面临来自未经身份验证的远程代码执行的严重风险。该蠕虫的自我传播性质意味着脆弱系统可能会成为自动威胁主动攻击和感染的目标。",
+   "keyPoints": [
+    "一种自我传播蠕虫利用关键的 ASP.NET 漏洞攻击 Microsoft IIS 服务器。",
+    "该漏洞被跟踪为 CVE-2026-142748，CVSS 评分为 9.8。",
+    "该漏洞也被称为 NemesIIS，允许未经身份验证的远程代码执行。"
+   ]
+  },
+  "ko": {
+   "title": "자가 전파 웜, 치명적인 ASP.NET RCE 취약점을 악용하여 Microsoft IIS 서버 감염",
+   "summary": "사이버 보안 연구원들이 새로 패치된 치명적인 Microsoft IIS 서버의 ASP.NET 취약점을 악용하는 자가 전파 웜에 대한 세부 정보를 공개했습니다. ESET에 따르면 이 웜은 NemesIIS로도 알려진 CVSS 점수 9.8점의 취약점인 CVE-2026-142748을 악용합니다. 이 취약점은 인증되지 않은 원격 코드 실행을 허용합니다.",
+   "impact": "업데이트가 적용되지 않을 경우 Microsoft IIS 서버를 관리하는 보안 팀과 시스템 관리자는 인증되지 않은 원격 코드 실행으로 인한 심각한 위험에 직면할 수 있습니다. 웜의 자가 전파 특성으로 인해 취약한 시스템이 자동화된 위협의 표적이 되어 감염될 수 있습니다.",
+   "keyPoints": [
+    "자가 전파 웜이 치명적인 ASP.NET 결함을 사용하여 Microsoft IIS 서버를 공격합니다.",
+    "해당 취약점은 CVSS 점수 9.8점의 CVE-2026-142748로 추적됩니다.",
+    "이 결함은 NemesIIS로도 알려져 있으며 인증되지 않은 원격 코드 실행을 허용합니다."
+   ]
+  }
+ }
+}
