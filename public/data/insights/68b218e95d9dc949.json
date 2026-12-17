@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "68b218e95d9dc949",
+ "contentHash": "6172a23904ec9e14",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T00:16:38.330Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+   "summary": "Amazon FSx for OpenZFS has increased its service limits, now supporting up to 1,600 volumes per file system, which is up to 16x more than before. Additionally, the service now supports up to 2,000 user and group quotas per volume, representing a 20x increase. These higher limits are available now for new and existing file systems using the SSD storage class across all AWS Regions where the service is offered.",
+   "impact": "These increased limits could help administrators run more workloads on a single file system, potentially simplifying administration and optimizing costs. Developers and teams managing shared storage may find it easier to scale their environments without immediately needing to provision additional file systems.",
+   "keyPoints": [
+    "File systems can now support up to 1,600 volumes, depending on throughput capacity.",
+    "Volumes can now support up to 2,000 user and group quotas.",
+    "Previous limits were 100 volumes per file system and 100 quotas per volume.",
+    "The updates apply to new and existing SSD-based file systems in all supported AWS Regions."
+   ]
+  },
+  "km": {
+   "title": "Amazon FSx for OpenZFS ឥឡូវនេះគាំទ្របរិមាណរហូតដល់ 16 ដងច្រើនជាងមុនក្នុងមួយប្រព័ន្ធឯកសារ និងកូតាអ្នកប្រើប្រាស់និងក្រុមរហូតដល់ 20 ដងច្រើនជាងមុនក្នុងមួយបរិមាណ",
+   "summary": "Amazon FSx for OpenZFS បានដំឡើងកម្រិតកំណត់សេវាកម្មរបស់ខ្លួន ដោយឥឡូវនេះគាំទ្របរិមាណរហូតដល់ 1,600 ក្នុងមួយប្រព័ន្ធឯកសារ និងកូតាអ្នកប្រើប្រាស់និងក្រុមរហូតដល់ 2,000 ក្នុងមួយបរិមាណ។ ការកើនឡើងនេះអនុញ្ញាតឱ្យដំណើរការការងារកាន់តែច្រើននៅលើប្រព័ន្ធឯកសារដើម្បីជួយសម្រួលដល់ការគ្រប់គ្រង។ កម្រិតដែនកំណត់ថ្មីទាំងនេះមាននៅលើប្រព័ន្ធឯកសារ SSD ថ្មីនិងដែលមានស្រាប់នៅគ្រប់តំបន់ AWS ។",
+   "impact": "ការកើនឡើងដែនកំណត់ទាំងនេះអាចជួយដល់អ្នកគ្រប់គ្រងប្រព័ន្ធក្នុងការដំណើរការការងារកាន់តែច្រើន និងបង្កើនប្រសិទ្ធភាពចំណាយ។ ក្រុមការងារផ្នែកបច្ចេកវិទ្យាអាចនឹងឃើញថាវាមានភាពងាយស្រួលជាងមុនក្នុងការគ្រប់គ្រងការផ្ទុកទិន្នន័យរួមគ្នា។",
+   "keyPoints": [
+    "គាំទ្របរិមាណរហូតដល់ 1,600 ក្នុងមួយប្រព័ន្ធឯកសារ។",
+    "គាំទ្រកូតាអ្នកប្រើប្រាស់និងក្រុមរហូតដល់ 2,000 ក្នុងមួយបរិមាណ។",
+    "ដែនកំណត់ពីមុនគឺ 100 បរិមាណ និង 100 កូតា។",
+    "អាចប្រើប្រាស់បាននៅលើប្រព័ន្ធឯកសារ SSD ក្នុងគ្រប់តំបន់ AWS ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon FSx for OpenZFS 现在每个文件系统支持多达 16 倍的卷，每个卷支持多达 20 倍的用户和组配额",
+   "summary": "Amazon FSx for OpenZFS 提高了其服务限制，每个文件系统现在最多支持 1,600 个卷，每个卷最多支持 2,000 个用户和组配额。此前，每个文件系统支持最多 100 个卷，每个卷支持最多 100 个配额。这些更高的限制适用于所有提供该服务的 AWS 区域中使用 SSD 存储类的新文件系统和现有文件系统。",
+   "impact": "这些提升的限制可以帮助管理员在文件系统上运行更多工作负载，从而简化管理并优化成本。开发人员和技术团队可以更灵活地隔离数据和管理存储配额，而无需频繁创建新的文件系统。",
+   "keyPoints": [
+    "每个文件系统最多支持 1,600 个卷，具体取决于吞吐量容量。",
+    "每个卷最多支持 2,000 个用户和组配额。",
+    "先前的限制为每个文件系统 100 个卷，每个卷 100 个配额。",
+    "适用于所有 AWS 区域中使用 SSD 存储类的新文件系统和现有文件系统。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon FSx for OpenZFS, 파일系统당 볼륨 최대 16배 및 볼륨당 사용자 및 그룹 할당량 최대 20배 지원",
+   "summary": "Amazon FSx for OpenZFS는 파일 시스템당 최대 1,600개의 볼륨과 볼륨당 최대 2,000개의 사용자 및 그룹 할당량을 지원하도록 서비스 한도를 상향 조정했습니다. 이전에는 파일 시스템당 최대 100개의 볼륨과 볼륨당 최대 100개의 할당량을 지원했습니다. 이러한 향상된 한도는 SSD 스토리지 클래스를 사용하는 신규 및 기존 FSx for OpenZFS 파일 시스템에 적용됩니다.",
+   "impact": "이번 한도 상향을 통해 관리자는 파일 시스템에서 더 많은 워크로드를 실행하여 관리를 단순화하고 비용을 최적화할 수 있습니다. 기술 사용자 및 보안 팀은 공유 스토리지 환경을 더욱 유연하게 확장하고 관리할 수 있게 됩니다.",
+   "keyPoints": [
+    "처리량 용량에 따라 파일 시스템당 최대 1,600개의 볼륨 생성 가능.",
+    "볼륨당 최대 2,000개의 사용자 및 그룹 할당량 생성 가능.",
+    "이전 한도는 파일 시스템당 100개 볼륨, 볼륨당 100개 할당량이었음.",
+    "FSx for OpenZFS가 제공되는 모든 AWS 리전의 SSD 기반 파일 시스템에 적용."
+   ]
+  }
+ }
+}

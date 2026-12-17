@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c6c0d459a275516c",
+ "contentHash": "829ff782c0b5ab93",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T00:17:07.025Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "summary": "Sevii developed an Autonomous Defense and Remediation platform on AWS using Amazon Bedrock to run autonomous cyber defense agents called Cyber Warriors. The platform addresses the challenge of high alert volumes outpacing traditional security operations centers by using cyber intelligence to investigate and remediate threats. Customers can define which actions agents perform autonomously versus those requiring human approval.",
+   "impact": "Security teams and technology users may benefit from exploring how autonomous remediation platforms leverage foundation models to handle increasing alert volumes and shrinking threat breakout times. Developers building similar systems could consider a model-agnostic architecture using managed inference to maintain consistent platform operations.",
+   "keyPoints": [
+    "Sevii uses Amazon Bedrock to power autonomous agents known as Cyber Warriors.",
+    "The platform operates at Level 6 autonomy, identifying, investigating, and remediating confirmed threats.",
+    "AWS services like Amazon MSK, AWS Lambda, and Amazon EC2 form the foundation of the ADR workflow.",
+    "Amazon Bedrock AgentCore Web Search Tool retrieves current documentation on vulnerabilities and procedures."
+   ]
+  },
+  "km": {
+   "title": "របៀបដែល Sevii បង្កើតភ្នាក់ងារការពារស៊ីនធឺណិតស្វយ័តជាមួយ Amazon Bedrock",
+   "summary": "ក្រុមហ៊ុន Sevii បានបង្កើតវេទិកាការពារ និងកែតម្រូវស្វយ័តនៅលើ AWS ដោយប្រើប្រាស់ Amazon Bedrock ដើម្បីដំណើរការភ្នាក់ងារការពារស៊ីនធឺណិតស្វយ័តដែលមានឈ្មោះថា Cyber Warriors។ វេទិកានេះដោះស្រាយបញ្ហាប្រឈមនៃបរិមាណការជូនដំណឹងខ្ពស់ដែលលើសពីល្បឿន និងមាត្រដ្ឋានរបស់មជ្ឈមណ្ឌលប្រតិបត្តិការសុវត្ថិភាពបែបប្រពៃណី។ អតិថិជនអាចកំណត់សកម្មភាពណាដែលភ្នាក់ងារអាចអនុវត្តដោយស្វយ័ត និងសកម្មភាពណាដែលត្រូវការការអនុម័តពីមនុស្ស។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានផលប្រយោជន៍ពីការស្វែងយល់ពីរបៀបដែលវេទិកាកែតម្រូវស្វយ័តប្រើប្រាស់ម៉ូដែលមូលដ្ឋានដើម្បីគ្រប់គ្រងបរិមាណការជូនដំណឹងដែលកំពុងកើនឡើង។ អ្នកអភិវឌ្ឍន៍ដែលបង្កើតប្រព័ន្ធស្រដៀងគ្នាអាចពិចារណាស្ថាបត្យកម្មដែលមិនអាស្រ័យលើម៉ូដែលជាក់លាក់ណាមួយ ដើម្បីរក្សាប្រតិបត្តិការវេទិកាឱ្យមានស្ថេរភាព។",
+   "keyPoints": [
+    "Sevii ប្រើប្រាស់ Amazon Bedrock ដើម្បីផ្តល់ថាមពលដល់ភ្នាក់ងារស្វយ័តដែលហៅថា Cyber Warriors។",
+    "វេទិកានេះដំណើរការនៅកម្រិតស្វយ័តភាពទី 6 ដោយកំណត់អត្តសញ្ញាណ ស្រាវជ្រាវ និងកែតម្រូវការគំរាមកំហែងដែលបានបញ្ជាក់។",
+    "សេវាកម្ម AWS ដូចជា Amazon MSK, AWS Lambda និង Amazon EC2 បង្កើតជាគ្រឹះសម្រាប់ដំណើរការរបស់ ADR។",
+    "ឧបករណ៍ស្វែងរកតាមເວប Amazon Bedrock AgentCore ទាញយកឯកសារបច្ចុប្បន្នស្តីពីភាពងាយរងគ្រោះ និងនីតិវិធីកែតម្រូវ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Sevii 如何使用 Amazon Bedrock 构建自主网络防御代理",
+   "summary": "Sevii 在 AWS 上构建了一个自主防御与修复平台，利用 Amazon Bedrock 运行被称为“网络战士”的自主代理。该平台使用网络情报来调查和修复威胁，以解决警报量过大而传统安全运营中心难以应对的挑战。客户可以定义哪些操作可由代理自主执行，哪些操作需要人工批准。",
+   "impact": "安全团队和技术人员可以借此了解自主修复平台如何利用基础模型来处理不断增长的警报量以及缩短的威胁突破时间。构建类似系统的开发人员可以考虑采用模型无关的架构，利用托管推理来维持稳定的一致性平台操作。",
+   "keyPoints": [
+    "Sevii 使用 Amazon Bedrock 来为被称为 Cyber Warriors 的自主代理提供动力。",
+    "该平台在自主级别上达到第 6 级，能够识别、调查并修复已确认的威胁。",
+    "Amazon MSK、AWS Lambda 和 Amazon EC2 等 AWS 服务构成了 ADR 工作流的基础。",
+    "Amazon Bedrock AgentCore 网络搜索工具可检索关于漏洞、软件升级和修复程序的最新文档。"
+   ]
+  },
+  "ko": {
+   "title": "Sevii가 Amazon Bedrock을 사용하여 자율 사이버 방어 에이전트를 구축하는 방법",
+   "summary": "Sevii는 Amazon Bedrock을 활용하여 Cyber Warriors라는 자율 에이전트를 실행하는 자율 방어 및 조치 플랫폼을 AWS 상에 구축했습니다. 이 플랫폼은 전통적인 보안 운영 센터의 속도와 규모를 뛰어넘는 방대한 경고 볼륨 문제를 해결하기 위해 사이버 인텔리전스를 사용하여 위협을 조사하고 조치합니다. 고객은 에이전트가 자율적으로 수행할 수 있는 작업과 사람이 승인해야 하는 작업을 정의할 수 있습니다.",
+   "impact": "보안 팀과 기술 사용자는 자율 조치 플랫폼이 증가하는 경고 볼륨과 단축되는 위협 돌파 시간에 대응하기 위해 기반 모델을 어떻게 활용하는지 살펴봄으로써 이점을 얻을 수 있습니다. 유사한 시스템을 구축하는 개발자는 관리형 추론을 사용하는 모델 독립적 아키텍처를 고려할 수 있습니다.",
+   "keyPoints": [
+    "Sevii는 Amazon Bedrock을 사용하여 Cyber Warriors로 알려진 자율 에이전트를 구동합니다.",
+    "이 플랫폼은 확인된 위협을 식별, 조사 및 조치하는 자율성 6단계에서 작동합니다.",
+    "Amazon MSK, AWS Lambda 및 Amazon EC2와 같은 AWS 서비스가 ADR 워크플로의 기반을 형성합니다.",
+    "Amazon Bedrock AgentCore 웹 검색 도구는 취약점, 소프트웨어 업그레이드 및 조치 절차에 대한 최신 문서를 검색합니다."
+   ]
+  }
+ }
+}
