@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "af1fcb95c075e132",
+ "contentHash": "1ccd0a245cdcc2fa",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T22:58:19.479Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "summary": "A critical vulnerability in the JSON.parse function of Node.js 26 allows unauthenticated attackers to crash applications by sending crafted JSON. Additionally, a privately reported exploit reproduced by the Node.js security team demonstrated that remote code execution on the server is possible. The Node.js project disclosed the issue and urges users to upgrade to version 26.15.1 and restart.",
+   "impact": "This flaw could allow remote attackers to compromise vulnerable servers without authentication, posing severe security risks. Developers and security teams should immediately upgrade Node.js 26 instances to version 26.15.1 and restart their applications to mitigate the threat.",
+   "keyPoints": [
+    "A critical flaw exists in the JSON.parse() function of Node.js 26.",
+    "Unauthenticated attackers can crash applications or potentially achieve remote code execution.",
+    "The Node.js security team successfully reproduced the server code execution exploit.",
+    "Users on the Node.js 26 line must upgrade to version 26.15.1 and restart."
+   ]
+  },
+  "km": {
+   "title": "ពិការភាព JSON.parse ដ៏ធ្ងន់ធ្ងរនៅក្នុង Node.js 26 អាចអនុញ្ញាតឱ្យមានការប្រតិបត្តិកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ",
+   "summary": "ពិការភាពដ៏ធ្ងន់ធ្ងរមួយនៅក្នុងមុខងារ JSON.parse() របស់ Node.js 26 អនុញ្ញាតឱ្យអ្នកវាយប្រហារពីចម្ងាយដែលមិនបានផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ ធ្វើឱ្យកម្មវិធីគាំងដោយគ្រាន់តែផ្ញើទិន្នន័យ JSON ។ ក្រុមសន្តិសុខរបស់ Node.js បានផ្ទៀងផ្ទាត់ការកេងប្រវ័ញ្ចដែលបង្ហាញថាវាអាចរត់កូដនៅលើម៉ាស៊ីនមេបាន។ គម្រោងនេះបានបញ្ចេញព័ត៌មានលម្អិត និងជំរុញឱ្យអ្នកប្រើប្រាស់ទាំងអស់នៅលើកំណែ 26 ធ្វើបច្ចុប្បន្នភាពទៅកំណែ 26.15.1 និងចាប់ផ្ដើមឡើងវិញ។",
+   "impact": "ភាពខ្សោយនេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារពីចម្ងាយធ្វើអន្តរាគមន៍លើម៉ាស៊ីនមេដោយគ្មានការផ្ទៀងផ្ទាត់ ដែលបង្កហានិភ័យសន្តិសុខធ្ងន់ធ្ងរ។ ក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខគួរតែធ្វើបច្ចុប្បន្នភាព Node.js 26 ទៅកំណែ 26.15.1 ជាបន្ទាន់ និងចាប់ផ្ដើមកម្មវិធីឡើងវិញ។",
+   "keyPoints": [
+    "មានពិការភាពដ៏ធ្ងន់ធ្ងរនៅក្នុងមុខងារ JSON.parse() នៃ Node.js 26 ។",
+    "អ្នកវាយប្រហារអាចធ្វើឱ្យកម្មវិធីគាំង ឬប្រតិបត្តិកូដពីចម្ងាយដោយមិនបាច់ចូលគណនី។",
+    "ក្រុមសន្តិសុខរបស់ Node.js បានផ្ទៀងផ្ទាត់ការវាយប្រហារដែលរត់កូដនៅលើម៉ាស៊ីនមេ។",
+    "អ្នកប្រើប្រាស់ Node.js 26 ត្រូវតែអាប់ដេតទៅកំណែ 26.15.1 និងចាប់ផ្ដើមឡើងវិញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Node.js 26 中存在可导致未经身份验证的远程代码执行的严重 JSON.parse 漏洞",
+   "summary": "Node.js 26 内置的 JSON.parse() 函数中存在一个严重漏洞，允许能够向应用程序发送 JSON 的远程攻击者在无需登录的情况下使其崩溃。Node.js 项目的安全团队复现了一个私下报告的漏洞利用程序，该程序甚至进一步在服务器上运行了代码。该项目于昨天披露了此漏洞，并敦促所有使用 26 系列的用户升级到版本 26.15.1 并重新启动。",
+   "impact": "该漏洞可能会允许未经身份验证的远程攻击者危及易受攻击的服务器，从而带来严重的安全性风险。开发人员和安全团队应立即将 Node.js 26 升级到 26.15.1 版本并重新启动应用程序，以减轻潜在威胁。",
+   "keyPoints": [
+    "Node.js 26 的 JSON.parse() 函数中存在严重漏洞。",
+    "未经身份验证的攻击者可以使应用程序崩溃或在服务器上执行代码。",
+    "Node.js 安全团队已成功复现该服务器代码执行漏洞。",
+    "所有 Node.js 26 用户需升级至 26.15.1 版本并重新启动。"
+   ]
+  },
+  "ko": {
+   "title": "인증되지 않은 원격 코드 실행을 허용할 수 있는 심각한 Node.js 26 JSON.parse 취약점",
+   "summary": "Node.js 26에 내장된 JSON.parse() 함수의 심각한 결함으로 인해, 애플리케이션에 JSON을 전송할 수 있는 원격 공격자가 로그인 없이도 애플리케이션을 충돌시킬 수 있습니다. Node.js 프로젝트 보안 팀이 재현한 비공개 제보 익스플로잇은 더 나아가 서버에서 코드를 실행하기도 했습니다. 프로젝트 측은 어제 이 결함을 공개했으며 26 라인 사용자 모두 버전 26.15.1로 업그레이드하고 재시작할 것을 촉구했습니다.",
+   "impact": "이 취약점으로 인해 인증 없는 원격 공격자가 취약한 서버를 손상시킬 수 있으며 심각한 보안 위험을 초래할 수 있습니다. 개발자와 보안 팀은 위협을 완화하기 위해 즉시 Node.js 26 인스턴스를 버전 26.15.1로 업그레이드하고 애플리케이션을 재시작해야 합니다.",
+   "keyPoints": [
+    "Node.js 26의 JSON.parse() 함수에 심각한 결함이 존재합니다.",
+    "인증되지 않은 공격자가 애플리케이션을 중단시키거나 원격 코드를 실행할 수 있습니다.",
+    "Node.js 보안 팀은 서버 코드 실행 익스플로잇을 성공적으로 재현했습니다.",
+    "Node.js 26 사용자들은 버전 26.15.1로 업그레이드하고 재시작해야 합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ac09c0cdcee745b2",
+ "contentHash": "48ac4259e6a64a9d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T23:01:33.591Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Where to split large models across GPU nodes, Part 1: Training",
+   "summary": "This post explains how network latency affects multi-node GPU training and outlines a five-step workflow to optimize model layout and placement. Internal tests on p5en.48xlarge nodes showed that poor layout choices and a fallback from Elastic Fabric Adapter to TCP sockets severely reduced throughput. The workflow is designed for Amazon EKS, SageMaker HyperPod, Slurm, and AWS ParallelCluster.",
+   "impact": "Technology users and developers managing large-scale AI training could use these strategies to prevent severe throughput degradation caused by suboptimal network configurations. Security and infrastructure teams may benefit from monitoring hardware counters and transport fallbacks like EFA to TCP to ensure optimal performance.",
+   "keyPoints": [
+    "A silent fallback from EFA to TCP sockets cost 64 percent of model throughput in internal tests.",
+    "Layout decisions affected multi-node training performance significantly more than node placement.",
+    "The five-step solution includes verifying transport, reading topology, choosing layout, ordering ranks, and scheduling for placement."
+   ]
+  },
+  "km": {
+   "title": "កន្លែងដែលត្រូវបែងចែកម៉ូដែលធំៗឆ្លងកាត់ノード GPU ផ្នែកទី ១៖ ការបណ្តុះបណ្តាល",
+   "summary": "អត្ថបទនេះពន្យល់ពីរបៀបដែលភាពយឺតយ៉ាវនៃបណ្តាញប៉ះពាល់ដល់ការបណ្តុះបណ្តាល GPU ច្រើនノード ហើយបង្ហាញពីលំហូរការងារប្រាំជំហាន ដើម្បីបង្កើនប្រសិទ្ធភាពនៃការរៀបចំម៉ូដែល។ ការធ្វើតេស្តផ្ទៃក្នុងនៅលើノード p5en.48xlarge បានបង្ហាញថាការជ្រើសរើសប្លង់មិនល្អ និងការធ្លាក់ចុះដោយស្ងាត់ស្ងៀមពី Elastic Fabric Adapter ទៅជា TCP sockets បានកាត់បន្ថយលំហូរទិន្នន័យយ៉ាងខ្លាំង។ លំហូរការងារនេះត្រូវបានរចនាឡើងសម្រាប់ Amazon EKS, SageMaker HyperPod, Slurm និង AWS ParallelCluster ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមបច្ចេកវិទ្យាដែលគ្រប់គ្រងការបណ្តុះបណ្តាល AI ទំហំធំអាចប្រើប្រាស់យុទ្ធសាស្ត្រទាំងនេះ ដើម្បីការពារការធ្លាក់ចុះលំហូរទិន្នន័យដែលបណ្តាលមកពីការកំណត់បណ្តាញមិនល្អ។ ក្រុមសុវត្ថិភាព និងហេដ្ឋារចនាសម្ព័ន្ធក៏អាចទទួលបានអត្ថប្រយោជន៍ពីការត្រួតពិនិត្យឧបករណ៍បណ្តាញផងដែរ។",
+   "keyPoints": [
+    "ការធ្លាក់ចុះពី EFA ទៅ TCP sockets បានកាត់បន្ថយលំហូរទិន្នន័យរបស់ម៉ូដែលចំនួន ៦៤ភាគរយ ក្នុងការធ្វើតេស្តផ្ទៃក្នុង។",
+    "ការសម្រេចចិត្តលើប្លង់មានឥទ្ធិពលលើដំណើរការបណ្តុះបណ្តាលច្រើនノードជាងការដាក់ノード។",
+    "ដំណោះស្រាយប្រាំជំហានរួមមានការផ្ទៀងផ្ទាត់ការបញ្ជូន ការអានថបូបូឡូស៊ី ការជ្រើសរើសប្លង់ ការ ترتیبរៀបចំ និងការកំណត់កាលវិភាគសម្រាប់ការដាក់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在哪里跨 GPU 节点拆分大模型，第 1 部分：训练",
+   "summary": "本文介绍了网络延迟如何影响多节点 GPU 训练，并概述了一个包含五个步骤的工作流，以优化模型布局和放置。在 p5en.48xlarge 节点上的内部测试表明，糟糕的布局选择以及从 Elastic Fabric Adapter 降级到 TCP 套接字会导致吞吐量大幅下降。该工作流适用于 Amazon EKS、SageMaker HyperPod、Slurm 和 AWS ParallelCluster。",
+   "impact": "管理大规模人工智能训练的开发人员和技术用户可以利用这些策略来防止因次优网络配置导致的吞吐量严重下降。安全和基础设施团队也可以通过监控硬件计数器和传输回退来确保最佳性能。",
+   "keyPoints": [
+    "在内部测试中，从 EFA 隐式回退到 TCP 套接字损失了 64% 的模型吞吐量。",
+    "布局决策对多节点训练性能的影响明显大于节点放置决策。",
+    "五步解决方案包括验证传输、读取拓扑、选择布局、排序 ranks 以及为放置进行调度。"
+   ]
+  },
+  "ko": {
+   "title": "GPU 노드 간에 대형 모델을 분할하는 방법, 1부: 학습",
+   "summary": "이 게시글은 네트워크 지연이 다중 노드 GPU 학습에 미치는 영향을 설명하고 모델 레이아웃 및 배치를 최적화하기 위한 5단계 워크플로를 제시합니다. p5en.48xlarge 노드에 대한 내부 테스트에서 잘못된 레이아웃 선택과 Elastic Fabric Adapter에서 TCP 소켓으로의 예기치 않은 전환이 처리량을 심각하게 저하시키는 것으로 나타났습니다. 이 워크플로는 Amazon EKS, SageMaker HyperPod, Slurm 및 AWS ParallelCluster용으로 설계되었습니다.",
+   "impact": "대규모 AI 학습을 관리하는 개발자와 기술 사용자는 이러한 전략을 사용하여 최적화되지 않은 네트워크 구성으로 인한 심각한 처리량 저하를 방지할 수 있습니다. 보안 및 인프라 팀은 하드웨어 카운터와 전송 폴백을 모니터링하여 최적의 성능을 보장할 수 있습니다.",
+   "keyPoints": [
+    "내부 테스트에서 EFA에서 TCP 소켓으로의 무음 폴백으로 인해 모델 처리량의 64퍼센트가 손실되었습니다.",
+    "레이아웃 결정이 노드 배치보다 다중 노드 학습 성능에 훨씬 더 큰 영향을 미쳤습니다.",
+    "5단계 솔루션에는 전송 확인, 토폴로지 읽기, 레이아웃 선택, 랭크 순서 지정, 배치를 위한 스케줄링이 포함됩니다."
+   ]
+  }
+ }
+}

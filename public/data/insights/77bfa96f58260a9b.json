@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "77bfa96f58260a9b",
+ "contentHash": "87f1865d1785fff8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T23:01:56.077Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+   "summary": "Amazon SageMaker AI now offers Amazon SageMaker AI optimizer, an agent-guided experience designed to help machine learning engineers and data scientists customize and host foundation models. By describing a task and quality bar, users work with an AI agent that proposes plans, tests off-the-shelf models from Amazon Bedrock and Amazon SageMaker JumpStart, and runs experiments from prompt optimization to fine-tuning. Users approve each step that creates resources or incurs costs. The tool is available in Amazon SageMaker Studio, through the SageMaker Python SDK, and via SageMaker Agent Skills in coding agents like Claude or Codex.",
+   "impact": "This tool could simplify the process of fine-tuning and hosting models by automating plan creation, experiment tracking, and metric evaluation. Developers and data scientists may save time when selecting appropriate techniques and deploying top-performing models to managed endpoints.",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer is an agent-guided experience for machine learning engineers and data scientists.",
+    "The AI agent proposes plans, tests off-the-shelf models, and runs prompt optimization or fine-tuning experiments based on user requirements.",
+    "Users must approve each step that creates resources or costs money.",
+    "Available via Amazon SageMaker Studio, the SageMaker Python SDK, and SageMaker Agent Skills in coding agents such as Claude or Codex."
+   ]
+  },
+  "km": {
+   "title": "ពីមូលដ្ឋានទៅម៉ូដែលល្អបំផុត៖ ការប្ដូរតាមបំណង និងការបង្ហោះម៉ូដែលជាមួយ SageMaker AI optimizer",
+   "summary": "Amazon SageMaker AI ឥឡូវនេះផ្តល់ជូននូវ Amazon SageMaker AI optimizer ដែលជាបទពិសោធន៍ដឹកនាំដោយភ្នាក់ងារ AI ដើម្បីជួយវិស្វកររៀនម៉ាស៊ីន និងអ្នកវិទ្យាសាស្ត្រទិន្នន័យក្នុងការប្ដូរតាមបំណង និងបង្ហោះម៉ូដែលមូលដ្ឋាន។ អ្នកប្រើប្រាស់អាចពិពណ៌នាអំពីកិច្ចការ និងកម្រិតគុណភាពរបស់ពួកគេ ហើយភ្នាក់ងារ AI នឹងស្នើផែនការ សាកល្បងម៉ូដែលស្រាប់ពី Amazon Bedrock និង Amazon SageMaker JumpStart និងធ្វើការពិសោធន៍។ អ្នកប្រើប្រាស់ត្រូវอนุมัติរាល់ជំហានដែលបង្កើតធនធាន ឬ خرចប្រាក់។ មុខងារនេះមាននៅលើ Amazon SageMaker Studio, SageMaker Python SDK និងតាមរយៈ SageMaker Agent Skills ក្នុង coding agents ដូចជា Claude ឬ Codex ។",
+   "impact": "ឧបករណ៍នេះអាចជួយសម្រួលដល់ដំណើរការនៃការកែច្នៃ និងបង្ហោះម៉ូដែលដោយស្វ័យប្រវត្តិនូវការបង្កើតផែនការ និងការតាមដានការពិសោធន៍។ អ្នកអភិវឌ្ឍន៍អាចចំណេញពេលវេលាក្នុងការជ្រើសរើសបច្ចេកទេសត្រឹមត្រូវ និងដាក់ពង្រាយម៉ូដែលដែលដំណើរការល្អបំផុត។",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer គឺជាបទពិសោធន៍ដឹកនាំដោយភ្នាក់ងារ AI សម្រាប់វិស្វកររៀនម៉ាស៊ីន និងអ្នកវិទ្យាសាស្ត្រទិន្នន័យ។",
+    "ភ្នាក់ងារ AI ស្នើផែនការ សាកល្បងម៉ូដែលស្រាប់ និងដំណើរការពិសោធន៍បង្កើនប្រសិទ្ធភាពតាមតម្រូវការរបស់អ្នកប្រើប្រាស់។",
+    "អ្នកប្រើប្រាស់ត្រូវอนุมัติគ្រប់ជំហានដែលបង្កើតធនធាន ឬចំណាយប្រាក់។",
+    "មាននៅលើ Amazon SageMaker Studio, SageMaker Python SDK និង SageMaker Agent Skills ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "从基准到最佳模型：使用 SageMaker AI optimizer 定制和托管模型",
+   "summary": "Amazon SageMaker AI 推出了 Amazon SageMaker AI optimizer，这是一项由智能体引导的体验，旨在帮助机器学习工程师和数据科学家定制和托管基础模型。用户通过描述任务和质量标准，与 AI 智能体合作生成方案，测试来自 Amazon Bedrock 和 Amazon SageMaker JumpStart 的现成模型，并进行从提示词优化到微调的实验。用户可以批准每一个创建资源或产生费用的步骤。该体验可在 Amazon SageMaker Studio、SageMaker Python SDK 以及 Claude 或 Codex 等编码智能体中的 SageMaker Agent Skills 中使用。",
+   "impact": "该工具可以通过自动化方案创建、实验跟踪和指标评估，简化模型微调和托管流程。开发人员和数据科学家在选择合适的技术并将表现最佳的模型部署到托管端点时可能会节省时间。",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer 是一项面向机器学习工程师和数据科学家的智能体引导体验。",
+    "AI 智能体会根据用户需求提出方案、测试现成模型并运行提示词优化或微调实验。",
+    "用户必须批准每一个创建资源或产生费用的步骤。",
+    "可通过 Amazon SageMaker Studio、SageMaker Python SDK 以及 Claude 或 Codex 等编码智能体访问。"
+   ]
+  },
+  "ko": {
+   "title": "기준 모델에서 최고의 모델까지: SageMaker AI optimizer로 모델 커스터마이징 및 호스팅",
+   "summary": "Amazon SageMaker AI는 머신러닝 엔지니어와 데이터 과학자가 파운데이션 모델을 커스터마이징하고 호스팅할 수 있도록 지원하는 에이전트 기반 경험인 Amazon SageMaker AI optimizer를 제공합니다. 사용자가 작업과 품질 기준을 설명하면 AI 에이전트가 계획을 제안하고, Amazon Bedrock 및 Amazon SageMaker JumpStart의 기성 모델을 테스트하며, 프롬프트 최적화부터 파인튜닝까지 실험을 실행합니다. 사용자는 리소스를 생성하거나 비용이 발생하는 각 단계를 직접 승인합니다. 이 기능은 Amazon SageMaker Studio, SageMaker Python SDK, 그리고 Claude나 Codex 같은 코딩 에이전트의 SageMaker Agent Skills를 통해 사용할 수 있습니다.",
+   "impact": "이 도구는 계획 생성, 실험 추적, 지표 평가를 자동화하여 모델 파인튜닝 및 호스팅 과정을 단순화할 수 있습니다. 개발자와 데이터 과학자는 적절한 기술을 선택하고 최고 성능의 모델을 관리형 엔드포인트에 배포할 때 시간을 절약할 수 있습니다.",
+   "keyPoints": [
+    "Amazon SageMaker AI optimizer는 머신러닝 엔지니어와 data scientist를 위한 에이전트 기반 경험입니다.",
+    "AI 에이전트는 사용자의 요구사항에 따라 계획을 제안하고, 기성 모델을 테스트하며, 프롬프트 최적화나 파인튜닝 실험을 실행합니다.",
+    "사용자는 리소스를 생성하거나 비용이 발생하는 모든 단계를 승인해야 합니다.",
+    "Amazon SageMaker Studio, SageMaker Python SDK, Claude나 Codex 등의 코딩 에이전트에서 이용 가능합니다."
+   ]
+  }
+ }
+}

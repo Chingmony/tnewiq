@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "85036cfe373b9faf",
+ "contentHash": "56515d352a873865",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T23:02:16.546Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+   "summary": "Diffusion models power many generative visual applications like text-to-image, image editing, and video restoration on RTX machines. Running these workloads requires numerous sequential forward passes through multi-billion-parameter transformers. Consequently, inference latency heavily influences the user experience of the application.",
+   "impact": "Developers and technology users working with generative visual AI could experience improved application responsiveness. Reducing inference latency may enhance the usability of tools performing text-to-image generation, image editing, and video restoration on RTX GPUs.",
+   "keyPoints": [
+    "Diffusion models drive generative visual AI tasks such as text-to-image, image editing, and video restoration.",
+    "Workloads on RTX machines involve sequential forward passes through multi-billion-parameter transformers.",
+    "Inference latency is the primary factor affecting the user experience of diffusion-based applications."
+   ]
+  },
+  "km": {
+   "title": "កាត់បន្ថយភាពយឺតយ៉ាវរបស់ Diffusion Model លើ RTX GPUs ជាមួយ Torch-TensorRT-RTX",
+   "summary": "ម៉ូដែល Diffusion ដើរតួជាគ្រឹះសម្រាប់កម្មវិធី AI បង្កើតរូបភាពផ្សេងៗដូចជា ការបម្លែងអត្ថបទទៅជារូបភាព ការកែសម្រួលរូបភាព និងការស្តារវីដេអូឡើងវិញនៅលើម៉ាស៊ីន RTX។ ការដំណើរការកិច្ចការទាំងនេះទាមទារឱ្យមានដំណើរការបញ្ជូនបន្តជាបន្តបន្ទាប់តាមរយៈម៉ូដែល transformer ដែលមានប៉ារ៉ាម៉ែត្ររាប់ពាន់លាន។ ហេតុនេះ ភាពយឺតយ៉ាវនៃការសន្និដ្ឋានគឺជាកត្តាចម្បងដែលកំណត់ពីអារម្មណ៍ក្នុងការប្រើប្រាស់កម្មវិធី។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលធ្វើការជាមួយ AI បង្កើតរូបភាពអាចទទួលបាននូវភាពឆ្លើយតបរបស់កម្មវិធីកាន់តែល្អប្រសើរ។ ការកាត់បន្ថយភាពយឺតយ៉ាវអាចជួយលើកកម្ពស់ការប្រើប្រាស់ឧបករណ៍បង្កើតរូបភាពពីអត្ថបទ ការកែសម្រួលរូបភាព និងការស្តារវីដេអូនៅលើ RTX GPUs។",
+   "keyPoints": [
+    "ម៉ូដែល Diffusion ជំរុញកិច្ចការ AI បង្កើតរូបភាពដូចជាការបម្លែងអត្ថបទទៅជារូបភាព ការកែសម្រួលរូបភាព និងការស្តារវីដេអូឡើងវិញ។",
+    "កិច្ចការនៅលើម៉ាស៊ីន RTX ពាក់ព័ន្ធនឹងដំណើរការបញ្ជូនបន្តជាបន្តបន្ទាប់តាមរយៈ transformers ដែលមានប៉ារ៉ាម៉ែត្ររាប់ពាន់លាន។",
+    "ភាពយឺតយ៉ាវនៃការសន្និដ្ឋានគឺជាកត្តាសំខាន់បំផុតដែលប៉ះពាល់ដល់បទពិសោធន៍អ្នកប្រើប្រាស់នៃកម្មវិធី diffusion។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 Torch-TensorRT-RTX 在 RTX GPU 上降低 Diffusion Model 延迟",
+   "summary": "Diffusion model 驱动了许多生成式视觉 AI 应用，包括文生图、图像编辑和视频恢复。当在 RTX 机器上运行工作负载时，每次生成的图像都需要通过具有数十亿参数的 transformer 进行几十次连续前向传递。这使得推理延迟成为决定应用程序使用体验的关键因素。",
+   "impact": "从事生成式视觉 AI 的开发者和技术用户可能会体验到更好的应用程序响应速度。减少推理延迟可能会提高在 RTX GPU 上执行文生图、图像编辑和视频恢复等工具的可用性。",
+   "keyPoints": [
+    "Diffusion model 驱动生成式视觉 AI 任务，如文生图、图像编辑和视频恢复。",
+    "RTX 机器上的工作负载涉及通过数十亿参数的 transformer 进行连续前向传递。",
+    "推理延迟是影响基于 diffusion 的应用程序用户体验的关键因素。"
+   ]
+  },
+  "ko": {
+   "title": "Torch-TensorRT-RTX를 사용하여 RTX GPU에서 Diffusion Model 지연 시간 단축",
+   "summary": "Diffusion model은 텍스트 생성, 이미지 편집, 비디오 복원을 포함한 많은 생성형 시각 AI 응용 프로그램을 지원합니다. RTX 머신에서 워크로드가 실행될 때, 생성된 이미지마다 수십억 개의 매개변수가 있는 transformer를 통한 수십 번의 순차적 순방향 패스가 필요합니다. 이로 인해 추론 지연 시간은 애플리케이션 사용감을 결정하는 핵심 요소가 됩니다.",
+   "impact": "생성형 시각 AI를 다루는 개발자와 기술 사용자는 향상된 응용 프로그램 응답성을 경험할 수 있습니다. 추론 지연 시간이 줄어들면 RTX GPU에서 텍스트-이미지 생성, 이미지 편집 및 비디오 복원을 수행하는 도구의 사용성이 향상될 수 있습니다.",
+   "keyPoints": [
+    "Diffusion model은 텍스트-이미지, 이미지 편집, 비디오 복원과 같은 생성형 시각 AI 작업을 구동합니다.",
+    "RTX 머신의 워크로드는 수십억 개의 매개변수를 가진 transformer를 통한 순차적인 순방향 패스를 포함합니다.",
+    "추론 지연 시간은 diffusion 기반 애플리케이션의 사용자 경험에 영향을 미치는 주요 요인입니다."
+   ]
+  }
+ }
+}

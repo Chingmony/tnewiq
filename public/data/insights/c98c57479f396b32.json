@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c98c57479f396b32",
+ "contentHash": "23e95d46d9926fd8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T22:58:39.266Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How to Use Docker Sandboxes with Cline",
+   "summary": "An article on the Docker Blog explains how to run Cline inside Docker Sandboxes by setting up a Shell sandbox, installing the Cline CLI, and utilizing auto-approve mode. By using clone mode, developers can keep Cline's edits in a private Git copy within a microVM. This allows the coding agent to edit files, install dependencies, and run tests without directly modifying host working files until the commit is reviewed and retrieved.",
+   "impact": "Developers can safely grant coding agents the permissions needed to complete complex tasks without risking unintended changes to their local systems. This setup provides an isolated environment for AI-driven development while maintaining strict control over code integration.",
+   "keyPoints": [
+    "Cline's auto-approve mode removes repeated prompts, while Docker sandboxes control resource access.",
+    "Clone mode keeps Cline's edits in a private checkout inside the sandbox.",
+    "Developers can fetch and review commits before applying changes to local working files.",
+    "Docker sandboxes run agent commands in a separate Linux environment using a microVM."
+   ]
+  },
+  "km": {
+   "title": "របៀបប្រើប្រាស់ Docker Sandboxes ជាមួយ Cline",
+   "summary": "អត្ថបទនៅលើប្លុក Docker បានពន្យល់ពីវិធីដំណើរការ Cline នៅក្នុង Docker Sandboxes តាមរយៈការបង្កើត Shell sandbox ការដំឡើង Cline CLI និងការប្រើប្រាស់មុខងារអនុម័តស្វ័យប្រវត្តិ។ តាមរយៈការប្រើប្រាស់ clone mode អ្នកអភិវឌ្ឍន៍អាចរក្សាកំណែប្រែរបស់ Cline នៅក្នុងច្បាប់ចម្លង Git ដាច់ដោយឡែកមួយ។ នេះអនុញ្ញាតឱ្យភ្នាក់ងារសរសេរកូដអាចកែសម្រួលឯកសារ ដំឡើងបណ្ណាល័យ និងដំណើរការការធ្វើតេស្តដោយសុវត្ថិភាព។",
+   "impact": "អ្នកអភិវឌ្ឍន៍អាចផ្ដល់សិទ្ធិដល់ភ្នាក់ងារសរសេរកូដយ៉ាងមានសុវត្ថិភាព ដើម្បីបំពេញភារកិច្ចស្មុគស្មាញដោយមិនខ្លាចមានការប៉ះពាល់ដល់ប្រព័ន្ធក្នុងម៉ាស៊ីនផ្ទាល់ខ្លួន។ ការរៀបចំនេះផ្ដល់នូវបរិយាកាសដាច់ដោយឡែកសម្រាប់ការអភិវឌ្ឍដោយជំនួយពី AI។",
+   "keyPoints": [
+    "មុខងារអនុម័តស្វ័យប្រវត្តិនៃ Cline ជួយកាត់បន្ថយសំណួរដដែលៗ ចំណែក Docker sandbox គ្រប់គ្រងការចូលប្រើប្រាស់ធនធាន។",
+    "Clone mode រក្សាកំណែប្រែរបស់ Cline នៅក្នុងកន្លែងពិនិត្យដាច់ដោយឡែកមួយ។",
+    "អ្នកអភិវឌ្ឍន៍អាចទាញយក និងពិនិត្យមើលការcommit មុនពេលអនុវត្តការផ្លាស់ប្ដូរលើឯកសារក្នុងម៉ាស៊ីន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "如何将 Docker Sandboxes 与 Cline 结合使用",
+   "summary": "Docker 博客上的一篇文章介绍了如何在 Docker Sandboxes 中运行 Cline，具体方法是创建一个 Shell 沙箱、在其中安装 Cline CLI 并使用其默认的自动批准模式。通过使用克隆模式，开发者可以将 Cline 的修改保留在 Git 仓库的独立副本中。这样编码代理就可以编辑文件、安装依赖项并运行测试，而在提交被审查和取回之前不会修改宿主机的工作文件。",
+   "impact": "开发者可以安全地授予编码代理完成复杂任务所需的权限，而不必承担本地系统受到意外更改的风险。这种设置在为人工智能驱动的开发提供隔离环境的同时，还能对代码集成保持严格控制。",
+   "keyPoints": [
+    "Cline 的自动批准设置消除了重复的工具提示，而 Docker 沙箱配置控制了资源访问权限。",
+    "克隆模式将 Cline 的修改保存在一个私有的检出版本中。",
+    "开发者在将提交应用到 Mac 的工作文件之前可以先获取并审查这些提交。"
+   ]
+  },
+  "ko": {
+   "title": "Cline과 함께 Docker Sandboxes를 사용하는 방법",
+   "summary": "Docker 블로그의 게시글에서는 셸 샌드박스를 생성하고, 그 안에 Cline CLI를 설치하며, 기본 자동 승인 모드를 사용하여 Docker Sandboxes 내에서 Cline을 실행하는 방법을 설명합니다. 복제 모드를 사용하면 개발자는 Git 저장소의 별도 복사본에 Cline의 수정 사항을 유지할 수 있습니다. 이를 통해 코딩 에이전트는 커밋을 검토하고 가져오기 전까지 호스트 작업 파일을 직접 변경하지 않고도 파일을 편집하고, 의존성을 설치하고, 테스트를 실행할 수 있습니다.",
+   "impact": "개발자는 로컬 시스템의 의도치 않은 변경 위험 없이 복잡한 작업을 완료하는 데 필요한 권한을 코딩 에이전트에 안전하게 부여할 수 있습니다. 이 설정은 코드 통합에 대한 엄격한 통제를 유지하면서 AI 기반 개발을 위한 격리된 환경을 제공합니다.",
+   "keyPoints": [
+    "Cline의 자동 승인 설정은 반복되는 도구 프롬프트를 제거하고, Docker 샌드박스 설정은 리소스 접근을 제어합니다.",
+    "복제 모드는 Cline의 수정 사항을 프라이빗 체크아웃 상태로 유지합니다.",
+    "개발자는 커밋을 Mac의 작업 파일에 적용하기 전에 가져와서 검토할 수 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "63218c0a6031bd3f",
+ "contentHash": "e01a6eeeda056fe9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T23:01:00.866Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
+   "summary": "AWS has announced the preview of database cluster groups for Amazon Aurora PostgreSQL, allowing users to manage multiple database clusters as a single group. This new feature simplifies operations and scaling while maintaining independent cluster control. It provides coordinated maintenance, a serverless routing layer for partitioned data, and managed data movement between clusters.",
+   "impact": "This capability could help developers and administrators simplify operations for partitioned databases by reducing custom routing logic and enabling seamless data movement. Technology users may benefit from easier rolling upgrades, backups, and cost reduction through cluster consolidation.",
+   "keyPoints": [
+    "Manage multiple database clusters as a group to simplify operations and scaling.",
+    "Coordinate operations like rolling minor version upgrades, maintenance, monitoring, and consistent point-in-time backups.",
+    "Includes a serverless routing layer with a single routing endpoint supporting multiple partitioning strategies.",
+    "Managed data movement allows moving tables or databases between clusters while traffic continues to be served."
+   ]
+  },
+  "km": {
+   "title": "ប្រកាសអំពីក្រុមចង្កោមមូលដ្ឋានទិន្នន័យសម្រាប់ Amazon Aurora PostgreSQL (ការមើលជាមុន)",
+   "summary": "AWS បានប្រកាសពីការមើលជាមុននៃក្រុមចង្កោមមូលដ្ឋានទិន្នន័យសម្រាប់ Amazon Aurora PostgreSQL ដែលជាសមត្ថភាពថ្មីក្នុងការគ្រប់គ្រងចង្កោមមូលដ្ឋានទិន្នន័យច្រើនជាក្រុម។ វាជួយសម្រួលដល់ប្រតិបត្តិការ និងការធ្វើមាត្រដ្ឋាន ខណៈពេលដែលរក្សាបាននូវភាពបត់បែន និងការគ្រប់គ្រងដាច់ដោយឡែក។ វាផ្តល់នូវស្រទាប់បញ្ជូនបន្តគ្មានម៉ាស៊ីនបម្រើសម្រាប់ទិន្នន័យដែលបានបែងចែក និងការផ្លាស់ទីទិន្នន័យដែលបានគ្រប់គ្រង។",
+   "impact": "មុខងារនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខសម្រួលប្រតិបត្តិការមូលដ្ឋានទិន្នន័យ និងកាត់បន្ថយតក្កវិជ្ជាបញ្ជូនបន្តផ្ទាល់ខ្លួន។ វាអាចធ្វើឱ្យការធ្វើបច្ចុប្បន្នភាព និងការបម្រុងទុកមានភាពងាយស្រួលជាងមុន។",
+   "keyPoints": [
+    "គ្រប់គ្រងចង្កោមមូលដ្ឋានទិន្នន័យច្រើនជាក្រុម ដើម្បីសម្រួលប្រតិបត្តិការ។",
+    "សម្របសម្រួលការដំឡើងកំណែ ការថែទាំ ការត្រួតពិនិត្យ និងការបម្រុងទុក។",
+    "ផ្តល់ស្រទាប់បញ្ជូនបន្តគ្មានម៉ាស៊ីនបម្រើជាមួយចំណុចបញ្ចប់តែមួយ។",
+    "អនុញ្ញាតឱ្យផ្លាស់ទីតារាង ឬមូលដ្ឋានទិន្នន័យរវាងចង្កោមដោយមិនរំខានចរាចរណ៍។"
+   ]
+  },
+  "zh-CN": {
+   "title": "宣布推出适用于 Amazon Aurora PostgreSQL 的数据库集群组（预览版）",
+   "summary": "AWS 宣布推出适用于 Amazon Aurora PostgreSQL 的数据库集群组预览版，这是一项将多个数据库集群作为一组进行管理的新功能。该功能在保留独立数据库集群的灵活性和控制力的同时，简化了操作和扩展。它支持协调维护、针对分区数据的无服务器路由层以及集群之间受管的数据移动。",
+   "impact": "此功能可以帮助开发人员和技术团队通过减少自定义路由逻辑来简化分布式数据库的操作。它还可能通过集群整合使技术用户受益于更简便的升级、备份和成本降低。",
+   "keyPoints": [
+    "将多个数据库集群作为一组进行管理以简化操作和扩展。",
+    "协调各项操作，包括滚动次版本升级、维护、监控和一致的时间点备份。",
+    "提供带有单一路由端点的无服务器路由层，支持现有的分区策略。",
+    "通过受管的数据移动在集群之间移动表或数据库，同时源集群继续提供流量。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Aurora PostgreSQL용 데이터베이스 클러스터 그룹 발표(미리 보기)",
+   "summary": "AWS는 여러 데이터베이스 클러스터를 그룹으로 관리할 수 있는 Amazon Aurora PostgreSQL용 데이터베이스 클러스터 그룹의 미리 보기를 발표했습니다. 이 새로운 기능은 독립적인 데이터베이스 클러스터의 유연성과 제어 기능을 유지하면서 운영 및 확장을 단순화합니다. 조정된 유지 관리, 파티셔닝된 데이터를 위한 서버리스 라우팅 레이어, 관리형 데이터 이동 기능을 제공합니다.",
+   "impact": "이 기능은 개발자와 보안 팀이 사용자 정의 라우팅 로직을 줄이고 파티셔닝된 데이터베이스의 운영을 단순화하는 데 도움을 줄 수 있습니다. 기술 사용자는 더 쉬운 업그레이드, 백업 및 클러스터 통합을 통한 비용 절감의 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "여러 데이터베이스 클러스터를 그룹으로 관리하여 운영 및 확장 단순화.",
+    "마이너 버전 업그레이드, 유지 관리, 모니터링, 일관된 시점 백업 등의 작업 조정.",
+    "단일 라우팅 엔드포인트를 제공하는 서버리스 라우팅 레이어 포함.",
+    "소스 클러스터가 트래픽을 처리하는 동안 클러스터 간에 테이블이나 데이터베이스 이동 가능."
+   ]
+  }
+ }
+}

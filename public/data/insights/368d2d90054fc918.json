@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "368d2d90054fc918",
+ "contentHash": "e4dedf30ab647f37",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T23:00:08.466Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+   "summary": "GS Caltex and GS Neotek streamlined machine learning operations for models built in Amazon SageMaker AI by using a standard template, a single Jenkins pipeline, and an agent built on Claude Code. The agent handles varying project tasks and uses read-only Model Context Protocol servers hosted in Amazon Bedrock AgentCore runtime to look up internal AWS resources, while humans retain control over production deployments. This setup reduced the median time to onboard a new model from a week to 4.3 hours across 11 projects.",
+   "impact": "Development and MLOps teams could reduce repetitive operational overhead by implementing standard templates and restricted AI agents to manage multiple projects. Security teams may note the use of read-only tools and permission settings rather than prompt wording to enforce strict operational boundaries.",
+   "keyPoints": [
+    "GS Caltex predicts product quality and yield using machine learning models on Amazon SageMaker AI.",
+    "A standard template and single Jenkins pipeline replaced manual code syncing and refactoring.",
+    "An agent built on Claude Code via Amazon Bedrock handles judgment calls and interacts with AWS resources through read-only Model Context Protocol servers.",
+    "Onboarding a new model dropped from a week of work to a median of 4.3 hours."
+   ]
+  },
+  "km": {
+   "title": "ប្រតិបត្តិការ MLOps ដែលជំរុញដោយភ្នាក់ងារនៅ GS Caltex ជាមួយ Amazon SageMaker AI ផ្នែកទី 2",
+   "summary": "ក្រុមហ៊ុន GS Caltex និង GS Neotek បានសម្រួលប្រតិបត្តិការរៀនស៊ីជម្រៅសម្រាប់ម៉ូដែលដែលបានបង្កើតនៅលើ Amazon SageMaker AI ដោយប្រើគំរូស្តង់ដារ បំពង់បង្ហូរប្រេង Jenkins តែមួយ និងភ្នាក់ងារដែលបង្កើតឡើងនៅលើ Claude Code។ ភ្នាក់ងារនេះដោះស្រាយភារកិច្ចគម្រោងផ្សេងៗ និងប្រើប្រាស់ម៉ាស៊ីនមេ Model Context Protocol ដែលអាចអានបានតែប៉ុណ្ណោះ ខណៈដែលមនុស្សរក្សាការគ្រប់គ្រងលើការដាក់ពង្រាយផលិតកម្ម។ ការរៀបចំនេះបានកាត់បន្ថយពេលវេលាក្នុងការដាក់បញ្ចូលម៉ូដែលថ្មីពីមួយសប្តាហ៍មកត្រឹមមធ្យមភាគ ៤,៣ ម៉ោង។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និង MLOps អាចកាត់បន្ថយការងារប្រតិបត្តិការដែលធ្វើម្តងទៀតដោយអនុវត្តគំរូស្តង់ដារ និងភ្នាក់ងារ AI ដែលមានកម្រិតកំណត់។ ក្រុមសន្តិសុខអាចកត់សម្គាល់ពីការប្រើប្រាស់ឧបករណ៍អានតែប៉ុណ្ណោះដើម្បីពង្រឹងព្រំដែនប្រតិបត្តិការ។",
+   "keyPoints": [
+    "GS Caltex ព្យាករណ៍គុណភាពផលិតផលដោយប្រើម៉ូដែលរៀនស៊ីជម្រៅនៅលើ Amazon SageMaker AI។",
+    "គំរូស្តង់ដារ និងបំពង់បង្ហូរប្រេង Jenkins បានជំនួសការធ្វើសមកាលកម្មកូដដោយដៃ។",
+    "ភ្នាក់ងារដែលបង្កើតនៅលើ Claude Code ដោះស្រាយបញ្ហាប្រឈម និងអន្តរកម្មជាមួយធនធាន AWS ។",
+    "ការដាក់បញ្ចូលម៉ូដែលថ្មីបានធ្លាក់ចុះពីមួយសប្តាហ៍មកត្រឹមមធ្យមភាគ ៤,៣ ម៉ោង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GS Caltex 借助 Amazon SageMaker AI 实现智能代理驱动的 MLOps，第 2 部分",
+   "summary": "GS Caltex 和 GS Neotek 通过使用标准模板、单一 Jenkins 管道以及基于 Claude Code 构建的代理，简化了在 Amazon SageMaker AI 上构建的机器学习模型的运营。该代理处理可变的项目任务，并通过托管在 Amazon Bedrock AgentCore 运行时中的只读 Model Context Protocol 服务器查找内部 AWS 资源，同时人类保留对生产部署的控制权。这一设置将上线新模型的耗时从一周缩短至 11 个项目中的中位数 4.3 小时。",
+   "impact": "开发和 MLOps 团队可以通过实施标准模板和受限制的 AI 代理来管理多个项目，从而减少重复的运营负担。安全团队可能会注意到使用只读工具和权限设置来强制执行严格的运营边界，而不是依赖提示词。",
+   "keyPoints": [
+    "GS Caltex 使用 Amazon SageMaker AI 上的机器学习模型预测产品质量和产量。",
+    "标准模板和单一 Jenkins 管道取代了手动代码同步和重构。",
+    "基于 Claude Code 的代理处理判断性决策，并通过只读的 Model Context Protocol 服务器与 AWS 资源交互。",
+    "上线新模型的工作量从一周减少到中位数 4.3 小时。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon SageMaker AI를 활용한 GS Caltex의 에이전트 기반 MLOps, 파트 2",
+   "summary": "GS Caltex와 GS Neotek은 표준 템플릿, 단일 Jenkins 파이프라인, 그리고 Claude Code 기반의 에이전트를 사용하여 Amazon SageMaker AI에서 구축된 머신러닝 모델의 운영을 간소화했습니다. 에이전트는 다양한 프로젝트 작업을 처리하고 Amazon Bedrock AgentCore 런타임에 호스팅된 읽기 전용 Model Context Protocol 서버를 통해 내부 AWS 리소스를 조회하며, 프로덕션 배포에 대한 최종 결정권은 사람이 유지합니다. 이 설정을 통해 새로운 모델을 파이프라인에 온보딩하는 데 걸리는 중앙값이 1주일에서 4.3시간으로 단축되었습니다.",
+   "impact": "개발 및 MLOps 팀은 표준 템플릿과 제한된 AI 에이전트를 구현하여 반복적인 운영 오버헤드를 줄일 수 있습니다. 보안 팀은 프롬프트 문구가 아닌 읽기 전용 도구와 권한 설정의 사용을 통해 엄격한 운영 경계를 시행하는 점에 주목할 수 있습니다.",
+   "keyPoints": [
+    "GS Caltex는 Amazon SageMaker AI의 머신러닝 모델을 사용하여 제품 품질과 수율을 예측합니다.",
+    "표준 템플릿과 단일 Jenkins 파이프라인이 수동 코드 동기화 및 리팩토링을 대체했습니다.",
+    "Claude Code 기반 에이전트는 판단이 필요한 작업을 처리하고 읽기 전용 Model Context Protocol 서버를 통해 AWS 리소스와 상호 작용합니다.",
+    "새로운 모델을 온보딩하는 데 걸리는 시간이 1주일에서 11개 프로젝트 기준 중앙값 4.3시간으로 줄었습니다."
+   ]
+  }
+ }
+}

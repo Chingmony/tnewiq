@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9ae1a37c1d4e6a27",
+ "contentHash": "f0963cbe11a6aad3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T23:00:38.623Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+   "summary": "Amazon Elastic VMware Service (Amazon EVS) now supports i7ie.metal-24xl bare metal instance types, powered by 5th generation Intel Xeon Scalable processors. Along with this instance support, AWS introduced the Amazon EVS Sizer tool to help plan host and storage needs based on an existing VMware footprint. The new instances provide 96 vCPUs, 768 GiB of memory, and 60 TB of local NVMe storage per host for VMware Cloud Foundation (VCF) 9.x clusters. The Amazon EVS Sizer can analyze RVTools exports and is also accessible via an AI agent using the Amazon EVS Agent Skill.",
+   "impact": "Technology users and infrastructure teams managing storage-heavy VMware environments could lower their cost per GB of instance storage by up to percentage thresholds compared to i7i instances. Developers and partners may utilize the Amazon EVS Sizer tool or integrate it into their own migration planning solutions using the GitHub repository and AI agent skills.",
+   "keyPoints": [
+    "Amazon EVS now supports the i7ie.metal-24xl EC2 bare metal instance type.",
+    "Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory, and 60 TB of local NVMe storage for vSAN.",
+    "The Amazon EVS Sizer analyzes RVTools exports to calculate host and storage options.",
+    "i7ie instances can lower cost per GB of instance storage by up to 45% compared with i7i instances."
+   ]
+  },
+  "km": {
+   "title": "Amazon EVS ឥឡូវនេះគាំទ្រប្រភេទ instance i7ie.metal-24xl និងបានដាក់បញ្ចូល Amazon EVS Sizer",
+   "summary": "សេវាកម្ម Amazon Elastic VMware Service (Amazon EVS) ឥឡូវនេះគាំទ្រប្រភេទ instance i7ie.metal-24xl Amazon EC2 bare metal ដែលដើរដោយប្រូសេស៊ែរ Intel Xeon Scalable ជំនាន់ទី 5។ ក្រៅពីនេះ AWS ក៏បានដាក់ឱ្យដំណើរការឧបករណ៍ Amazon EVS Sizer ដែលជួយរៀបចំផែនការតម្រូវការហូស និងទំហំផ្ទុកដោយផ្អែកលើទំហំ VMware ដែលមានស្រាប់។ instance ទាំងនេះផ្តល់នូវ 96 vCPUs, 768 GiB អង្គចងចាំ និងទំហំផ្ទុក local NVMe ទំហំ 60 TB ក្នុងមួយហូសសម្រាប់ក្លាស្ទែរ VCF 9.x។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យាដែលអាចនឹងកាត់បន្ថយថ្លៃដើមក្នុងមួយ GB នៃការផ្ទុក instance រហូតដល់ 45% បើធៀបនឹង instance i7i។ អ្នកអភិវឌ្ឍន៍និងដៃគូអាចប្រើប្រាស់ឧបករណ៍ Amazon EVS Sizer សម្រាប់ជំនួយការធ្វើចំណាកស្រុកនិងផែនការរៀបចំ។",
+   "keyPoints": [
+    "Amazon EVS គាំទ្រប្រភេទ instance i7ie.metal-24xl ថ្មី។",
+    "ហូសនីមួយៗផ្តល់នូវ 96 vCPUs, 768 GiB អង្គចងចាំ និង 60 TB នៃការផ្ទុក local NVMe ។",
+    "Amazon EVS Sizer វិភាគការនាំចេញពី RVTools ដើម្បីគណនាជម្រើសហូសនិងទំហំផ្ទុក។",
+    "គាំទ្រក្នុងគ្រប់ AWS Regions ដែលផ្តល់ជូន Amazon EVS និង Amazon EC2 i7ie instances។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon EVS 现已支持 i7ie.metal-24xl 实例并推出 Amazon EVS Sizer",
+   "summary": "Amazon Elastic VMware Service (Amazon EVS) 现已支持 i7ie.metal-24xl Amazon EC2 裸金属实例类型，该实例由第五代英特尔至可扩展处理器驱动。同时，AWS 推出了 Amazon EVS Sizer，这是一款可根据现有 VMware 占用空间来规划主机和存储需求的新工具。每个 i7ie.metal-24xl 主机提供 96 个 vCPU、768 GiB 内存以及用于 vSAN 的 60 TB 本地 NVMe 存储。",
+   "impact": "对于存储密集型环境的技术用户和团队，i7ie 实例相比于 i7i 实例可将每 GB 实例存储成本降低最多 45%。开发人员和合作伙伴可以将 Amazon EVS Sizer 作为计算引擎集成到他们自己的迁移规划工具中。",
+   "keyPoints": [
+    "Amazon EVS 现已支持 i7ie.metal-24xl 实例。",
+    "每个 i7ie.metal-24xl 主机提供 96 vCPUs、768 GiB 内存和 60 TB 本地 NVMe 存储。",
+    "Amazon EVS Sizer 可分析 RVTools 导出数据并计算主机与存储选项。",
+    "相比 i7i 实例，i7ie 可将每 GB 实例存储成本降低高达 45%。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon EVS, i7ie.metal-24xl 인스턴스 지원 추가 및 Amazon EVS Sizer 출시",
+   "summary": "Amazon Elastic VMware Service(Amazon EVS)가 5세대 Intel Xeon Scalable 프로세서로 구동되는 i7ie.metal-24xl Amazon EC2 베어 메탈 인스턴스 유형을 지원한다고 발표했습니다. 이와 함께 기존 VMware 설치 공간을 기반으로 호스트 및 스토리지 요구 사항을 계획하는 데 도움을 주는 새로운 도구인 Amazon EVS Sizer가 출시되었습니다. 각 i7ie.metal-24xl 호스트는 96개의 vCPU, 768 GiB의 메모리, vSAN을 위한 60 TB의 로컬 NVMe 스토리지를 제공합니다.",
+   "impact": "스토리지 집약적인 환경을 관리하는 기술 사용자 및 보안/운영 팀은 i7i 인스턴스에 비해 인스턴스 스토리지 GB당 비용을 최대 45%까지 절감할 수 있습니다. 개발자와 파트너는 Amazon EVS Sizer를 마이그레이션 계획 도구의 계산 엔진으로 활용할 수 있습니다.",
+   "keyPoints": [
+    "Amazon EVS가 i7ie.metal-24xl EC2 베어 메탈 인스턴스 유형을 지원합니다.",
+    "각 호스트는 96 vCPU, 768 GiB 메모리, 60 TB 로컬 NVMe 스토리지를 제공합니다.",
+    "Amazon EVS Sizer는 RVTools 내보내기를 분석하여 호스트 및 스토리지 옵션을 계산합니다.",
+    "i7ie는 i7i 인스턴스에 비해 인스턴스 스토리지 GB당 비용을 최대 45% 낮출 수 있습니다."
+   ]
+  }
+ }
+}
