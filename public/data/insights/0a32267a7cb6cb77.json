@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0a32267a7cb6cb77",
+ "contentHash": "0ff93ad9a7d9e36b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T06:09:54.433Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+   "summary": "Amazon WorkSpaces Applications has introduced WorkSpaces network optimization to improve streaming responsiveness and stability for distant users. When enabled, streaming traffic enters the AWS global network close to the user and travels across it rather than using the public internet the entire way. Traffic may route through other AWS Regions for processing in memory without storing session content. The feature is off by default and can be enabled by administrators in the streaming experience settings.",
+   "impact": "This feature could help developers and administrators reduce lag and stuttering for users connecting to WorkSpaces Applications across long distances. Security teams may note that traffic could pass through unselected commercial and opt-in AWS Regions, though session content is only processed in memory and not stored.",
+   "keyPoints": [
+    "Improves streaming responsiveness and stability for users far from the hosting AWS Region.",
+    "Routes traffic through the AWS global network instead of the public internet the whole way.",
+    "Traffic may route through unselected AWS Regions for in-memory processing without session storage.",
+    "Feature is disabled by default and must be enabled by administrators per stack."
+   ]
+  },
+  "km": {
+   "title": "Amazon WorkSpaces Applications ដាក់ឱ្យដំណើរការការបង្កើនប្រសិទ្ធភាពបណ្តាញ WorkSpaces",
+   "summary": "Amazon WorkSpaces Applications បានប្រកាសពីការបង្កើនប្រសិទ្ធភាពបណ្តាញ WorkSpaces ដែលជួយកែលម្អការឆ្លើយតប និងស្ថិរភាពនៃការស្ទ្រីមសម្រាប់អ្នកប្រើប្រាស់ដែលនៅឆ្ងាយពី AWS Region ដែលបង្ហោះ។ នៅពេលដែលមុខងារនេះត្រូវបានបើក ចរាចរណ៍ស្ទ្រីមរបស់អ្នកប្រើប្រាស់ចូលទៅក្នុងបណ្តាញសកលរបស់ AWS នៅកន្លែងជិតពួកគេជំនួសឱ្យការធ្វើដំណើរឆ្លងកាត់អ៊ីនធឺណិតសាធារណៈទាំងស្រុង។ មុខងារនេះត្រូវបានបិទតាមលំនាំដើម ហើយអ្នកគ្រប់គ្រងអាចបើកវាបាននៅក្នុងការកំណត់បទពិសោធន៍ស្ទ្រីម។",
+   "impact": "មុខងារនេះអាចជួយកាត់បន្ថយភាពយឺតយ៉ាវសម្រាប់អ្នកប្រើប្រាស់ដែលភ្ជាប់ទំនាក់ទំនងក្នុងចម្ងាយឆ្ងាយ។ វាអាចពាក់ព័ន្ធនឹងការបញ្ជូនចរាចរណ៍ឆ្លងកាត់ AWS Regions ផ្សេងទៀតដែលដំណើរការក្នុងหน่วยความจำដោយមិនរក្សាទុកមាតិកា.",
+   "keyPoints": [
+    "ជួយកែលម្អការឆ្លើយតប និងស្ថិរភាពនៃការស្ទ្រីមសម្រាប់អ្នកប្រើប្រាស់នៅឆ្ងាយ។",
+    "ចរាចរណ៍ចូលទៅក្នុងបណ្តាញសកលរបស់ AWS នៅជិតអ្នកប្រើប្រាស់។",
+    "មុខងារនេះត្រូវបានបិទតាមលំនាំដើម និងអាចបើកដោយអ្នកគ្រប់គ្រង។",
+    "មាននៅក្នុង commercial AWS Regions ទាំងអស់ដែលគាំទ្រ WorkSpaces Applications ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon WorkSpaces Applications 推出 WorkSpaces 网络优化功能",
+   "summary": "Amazon WorkSpaces Applications 推出了 WorkSpaces 网络优化功能，旨在为距离托管 AWS Region 较远的 gebruikers 改善流式传输的响应速度和稳定性。启用该功能后，用户的流式传输流量会在靠近其位置的地方进入 AWS 全球网络并在其中传输，而不是全程通过公共互联网。该功能默认关闭，管理员可以在流式传输体验设置中为每个堆栈将其开启。",
+   "impact": "此功能可能有助于减少跨长距离连接的用户的延迟和卡顿现象。安全团队可能会注意到流量可能会通过未主动选择的其他 AWS Region 进行内存处理，且不会存储会话内容。",
+   "keyPoints": [
+    "改善距离托管 AWS Region 较远用户的流式传输响应和稳定性。",
+    "流量通过 AWS 全球网络传输而不是全程走公共互联网。",
+    "流量可能会路由至其他 AWS Region 并在内存中处理且不存储会话内容。",
+    "该功能默认关闭，需由管理员在设置中启用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon WorkSpaces Applications, WorkSpaces 네트워크 최적화 기능 도입",
+   "summary": "Amazon WorkSpaces Applications는 호스팅된 AWS Region에서 멀리 떨어진 사용자의 스트리밍 응답성과 안정성을 개선하기 위한 WorkSpaces 네트워크 최적화를 발표했습니다. 이 기능이 활성화되면 사용자의 트래픽이 전체 구간 동안 공용 인터넷을 사용하는 대신 사용자 근처의 위치에서 AWS 글로벌 네트워크로 징입하여 이동합니다. 이 기능은 기본적으로 꺼져 있으며 관리자가 스트리밍 환경 설정에서 스택별로 켜 수 있습니다.",
+   "impact": "이 기능은 장거리에 걸쳐 연결하는 사용자의 지연 시간과 끊김 현상을 줄이는 데 도움이 될 수 있습니다. 보안 팀은 트래픽이 선택되지 않은 다른 AWS Region을 경유하여 메모리에서 처리될 수 있으며 세션 내용은 저장되지 않는다는 점을 참고할 수 있습니다.",
+   "keyPoints": [
+    "호스팅된 AWS Region에서 먼 사용자의 스트리밍 응답성 및 안정성 개선",
+    "공용 인터넷 전체 이용 대신 AWS 글로벌 네트워크를 통해 트래픽 전송",
+    "선택되지 않은 다른 AWS Region을 경유하여 메모리에서 처리되며 세션 내용은 저장되지 않음",
+    "기본적으로 비활성화되어 있으며 관리자가 스택 설정에서 활성화 가능"
+   ]
+  }
+ }
+}
