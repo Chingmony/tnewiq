@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6e136f4778f9263c",
+ "contentHash": "756da0f90846fc31",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T18:35:46.228Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+   "summary": "AWS has introduced Payment Threshold for eligible customers paying by credit or debit card to help them anticipate unexpected charges. The threshold represents the usage amount AWS allows to accrue in a billing month before verifying the card, based on account and payment history. Customers receive an email notification and a status update when their usage reaches this threshold.",
+   "impact": "Security teams and technology users could use this feature to spot unusual spending spikes early, which may indicate potential unauthorized activity or workload growth. Developers and administrators can track their usage to help prevent billing surprises and take action before verification holds occur.",
+   "keyPoints": [
+    "Eligible card-paying customers can view their Payment Threshold on the AWS Billing and Cost Management console.",
+    "AWS places a temporary authorization hold for the threshold amount to verify funds after usage reaches the limit.",
+    "AWS notifies customers by email and updates the Payments page when the threshold is reached.",
+    "Repeated verification failures can result in restrictions on launching new resources or increasing usage."
+   ]
+  },
+  "km": {
+   "title": "AWS ប្រកាសពីកម្រិតទូទាត់ប្រាក់ (Payment Threshold) ដើម្បីជួយអតិថិជនព្យាករណ៍ការគិតថ្លៃដែលមិនបានរំពឹងទុក",
+   "summary": "AWS បានដាក់ឱ្យប្រើប្រាស់កម្រិតទូទាត់ប្រាក់សម្រាប់អតិថិជនដែលមានសិទ្ធិទូទាត់តាមកាតឥណទាន ឬកាតឥណពន្ធ ដើម្បីជួយពួកគេព្យាករណ៍ការគិតថ្លៃដែលមិនបានរំពឹងទុក។ កម្រិតទូទាត់ប្រាក់នេះគឺជាចំនួននៃការប្រើប្រាស់ដែល AWS អនុញ្ញាតឱ្យកើតមានក្នុងមួយខែវិក្កយបត្រ មុនពេលផ្ទៀងផ្ទាត់កាតរបស់អ្នក។ អតិថិជននឹងទទួលបានការជូនដំណឹងតាមអ៊ីមែល នៅពេលដែលការប្រើប្រាស់របស់ពួកគេដល់កម្រិតកំណត់។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចប្រើប្រាស់មុខងារនេះដើម្បីរកឃើញការកើនឡើងការចំណាយមិនធម្មតាឱ្យបានឆាប់រហ័ស ដែលអាចបង្ហាញពីសកម្មភាពគ្មានការអនុញ្ញាត។ អ្នកអភិវឌ្ឍន៍អាចតាមដានការប្រើប្រាស់ដើម្បីជួយការពារការភ្ញាក់ផ្អើលផ្នែកវិក្កយបត្រ និងចាត់វិធានការមុនពេលមានការផ្ដល់សិទ្ធិទូទាត់ប្រាក់កើតឡើង។",
+   "keyPoints": [
+    "អតិថិជនដែលមានសិទ្ធិអាចមើលកម្រិតទូទាត់ប្រាក់នៅលើផ្ទាំងគ្រប់គ្រង AWS Billing and Cost Management ។",
+    "AWS ដាក់ការផ្ទៀងផ្ទាត់បណ្តោះអាសន្នលើកាតរបស់អ្នកសម្រាប់ចំនួនទឹកប្រាក់កម្រិតកំណត់ ដើម្បីផ្ទៀងផ្ទាត់ថវិកា។",
+    "ការបរាជ័យក្នុងការផ្ទៀងផ្ទាត់ម្តងហើយម្តងទៀតអាចដាក់កំហិតលើការបើកដំណើរការធនធានថ្មី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS 宣布推出支付门槛功能以帮助客户预见意外费用",
+   "summary": "AWS 推出了支付门槛（Payment Threshold）功能，供通过信用卡或借记卡支付的合规客户使用，以帮助他们预见意外费用。根据账户和支付历史，支付门槛是指 AWS 允许你在账单月中在验证卡片之前累积的使用量金额。当你的使用量达到支付门槛时，AWS 会通过电子邮件通知你，并在支付页面上显示门槛状态。",
+   "impact": "安全团队和技术用户可以利用此功能尽早发现异常的支出激增，这可能表明存在潜在的未授权活动或工作负载增长。开发人员可以跟踪使用情况，以便在出现账单惊喜之前采取行动，并在验证保留生效前做好准备。",
+   "keyPoints": [
+    "符合条件的卡支付客户可以在 AWS Billing and Cost Management 控制台上查看他们的支付门槛。",
+    "当使用量达到支付门槛后，AWS 会对卡片进行临时授权冻结以验证资金可用性。",
+    "如果验证屡次失败，AWS 将限制启动新资源、增加使用量以及链接新账户，直到更新支付方式为止。"
+   ]
+  },
+  "ko": {
+   "title": "AWS, 고객이 예상치 못한 요금을 예상할 수 있도록 결제 임계값(Payment Threshold) 발표",
+   "summary": "AWS는 신용카드나 직불카드로 결제하는 적격 고객이 예상치 못한 요금을 예상할 수 있도록 돕는 결제 임계값 기능을 도입했습니다. 결제 임계값은 계정 및 결제 내역을 바탕으로 카드 확인 전에 청구 월에 누적할 수 있는 사용량 금액입니다. 사용량이 임계값에 도달하면 AWS에서 이메일로 알림을 보내고 결제 페이지에 상태가 표시됩니다.",
+   "impact": "보안 팀과 기술 사용자는 이 기능을 사용하여 비정상적인 지출 급증을 조기에 발견할 수 있으며, 이는 잠재적 무단 활동이나 워크로드 증가를 나타낼 수 있습니다. 개발자는 사용량을 추적하여 요금 청구 놀라움을 방지하고 확인 보류가 발생하기 전에 조치를 취할 수 있습니다.",
+   "keyPoints": [
+    "적격한 카드 결제 고객은 AWS Billing and Cost Management 콘솔에서 결제 임계값을 확인할 수 있습니다.",
+    "사용량이 임계값에 도달하면 AWS는 자금 가용성을 확인하기 위해 카드에 일시적인 승인 보류를 설정합니다.",
+    "확인에 거듭 실패하면 결제 수단을 업데이트할 때까지 새 리소스 시작, 사용량 증가 및 새 계정 연결이 제한됩니다."
+   ]
+  }
+ }
+}

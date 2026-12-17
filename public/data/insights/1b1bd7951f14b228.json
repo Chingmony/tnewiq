@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1b1bd7951f14b228",
+ "contentHash": "6eb26f7cd89c1a0d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-17T18:35:32.583Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+   "summary": "An analytics agent can combine data from finance, sales, and operations yet still misjudge a business's progress toward its goals. It requires the same definitions that internal teams use to measure success. Without aligned definitions, such as differing rules for counting customers or calculating revenue, an agent can generate valid SQL that answers the wrong question.",
+   "impact": "Developers and technology users building analytics agents may encounter inaccurate results if the agents lack proper business definitions and context. Ensuring that agents share the exact definitions used by finance and sales teams could help prevent errors in automated data queries.",
+   "keyPoints": [
+    "Analytics agents can misjudge business goals despite combining data from various departments.",
+    "Different teams like sales and finance often use separate rules for metrics like customer counts and revenue.",
+    "An agent can write technically valid SQL queries that answer the wrong question if definitions are misaligned."
+   ]
+  },
+  "km": {
+   "title": "តំណាងមូលដ្ឋានក្នុងបរិបទអាជីវកម្មជាមួយ NVIDIA Auto-Ontology",
+   "summary": "ភ្នាក់ងារវិភាគអាចផ្សំទិន្នន័យពីផ្នែកហិរញ្ញវត្ថុ ការលក់ និងប្រតិបត្តិការ ប៉ុន្តែនៅតែអាចវាយតម្លៃខុសថាតើអាជីវកម្មរបស់អ្នកកំពុងដំណើរការឆ្ពោះទៅរកគោលដៅដែរឬទេ។ វាត្រូវការនិយមន័យដូចគ្នាដែលក្រុមការងាររបស់អ្នកប្រើដើម្បីវាស់វែងវឌ្ឍនភាព។ គ្មាននិយមន័យត្រឹមត្រូវទេ ភ្នាក់ងារអាចសរសេរ SQL ដែលមានសុពលភាពប៉ុន្តែឆ្លើយសំណួរខុស។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងប្រឈមមុខនឹងលទ្ធផលមិនត្រឹមត្រូវ ប្រសិនបើភ្នាក់ងារខ្វះនិយមន័យនិងបរិបទអាជីវកម្មត្រឹមត្រូវ។ ការធានាថាភ្នាក់ងារប្រើប្រាស់និយមន័យដូចគ្នានឹងក្រុមការងារអាចជួយជៀសវាងកំហុសឆ្គងក្នុងការទាញយកទិន្នន័យស្វ័យប្រវត្ត។",
+   "keyPoints": [
+    "ភ្នាក់ងារវិភាគអាចវាយតម្លៃគោលដៅអាជីវកម្មខុសទោះបីជាបានផ្សំទិន្នន័យពីផ្នែកផ្សេងៗគ្នាក៏ដោយ។",
+    "ក្រុមផ្សេងៗដូចជាផ្នែកលក់និងហិរញ្ញវត្ថុជារឿយៗប្រើច្បាប់ដាច់ដោយឡែកសម្រាប់រាប់អតិថិជនឬគណនាប្រាក់ចំណូល។",
+    "ភ្នាក់ងារអាចសរសេរកូដ SQL ដែលឆ្លើយសំណួរខុសប្រសិនបើនិយមន័យមិនស្របគ្នា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "利用 NVIDIA Auto-Ontology 将智能体置于业务背景中",
+   "summary": "分析智能体可以结合财务、销售和运营的数据，但仍然可能误判企业是否走在实现目标的轨道上。它需要与团队衡量进展时所使用的相同定义。如果没有正确的定义，智能体可能会编写出语法有效但回答了错误问题的 SQL 查询。",
+   "impact": "如果构建分析智能体的开发人员和技术用户未能提供适当的业务定义和背景，可能会遇到不准确的结果。确保智能体使用与团队相同的定义，可能有助于防止自动化数据查询中出现错误。",
+   "keyPoints": [
+    "分析智能体在整合多部门数据时仍可能对业务目标产生误判。",
+    "销售和财务等不同团队通常使用不同的规则来计算客户或统计收入。",
+    "如果定义不一致，智能体可能会编写出回答了错误问题的有效 SQL。"
+   ]
+  },
+  "ko": {
+   "title": "NVIDIA Auto-Ontology를 통한 비즈니스 맥락의 에이전트 기반 구축",
+   "summary": "분석 에이전트는 재무, 영업, 운영 데이터를 결합하고도 기업이 목표를 향해 제대로 나아가고 있는지 오판할 수 있습니다. 에이전트에는 팀이 진행 상황을 측정하는 데 사용하는 것과 동일한 정의가 필요합니다. 잘못된 정의를 사용할 경우 에이전트는 유효한 SQL을 작성하면서도 엉뚱한 질문에 답할 수 있습니다.",
+   "impact": "개발자와 기술 사용자가 분석 에이전트를 구축할 때 적절한 비즈니스 정의와 맥락이 부족하면 부정확한 결과를 마주할 수 있습니다. 에이전트가 재무 및 영업 팀과 동일한 정의를 공유하도록 보장하면 자동화된 데이터 쿼리의 오류를 방지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "분석 에이전트는 다양한 부서의 데이터를 결합하고도 비즈니스 목표를 오판할 수 있습니다.",
+    "영업과 재무 같은 부서는 고객 집계나 수익 계산에 서로 다른 규칙을 사용하는 경우가 많습니다.",
+    "정의가 일치하지 않으면 에이전트는 잘못된 질문에 답하는 유효한 SQL을 작성할 수 있습니다."
+   ]
+  }
+ }
+}
