@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "adab8c07dc430c11",
+ "contentHash": "ce31e7adfa4edb27",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T02:30:38.244Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon CloudWatch now supports AWS Config configuration items",
+   "summary": "Amazon CloudWatch now supports the ingestion of AWS Config configuration items. This allows teams to analyze resource configuration changes alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni. AWS Config delivers these configuration items to a CloudWatch Logs log group after recording a resource change.",
+   "impact": "Security, compliance, and operations teams may use this feature to query changes, set up alarms for specific modifications, and review configuration history alongside logs, metrics, and traces.",
+   "keyPoints": [
+    "Amazon CloudWatch now supports ingesting AWS Config configuration items.",
+    "Configuration items are delivered to a CloudWatch Logs log group after a resource changes.",
+    "Teams can query changes using CloudWatch Omni or Logs Insights and set up alarms.",
+    "The feature is available in all AWS commercial Regions except Middle East (Bahrain)."
+   ]
+  },
+  "km": {
+   "title": "Amazon CloudWatch ឥឡូវនេះគាំទ្រធាតុការកំណត់រចនាសម្ព័ន្ធ AWS Config",
+   "summary": "Amazon CloudWatch ឥឡូវនេះគាំទ្រការទទួលយកធាតុការកំណត់រចនាសម្ព័ន្ធ AWS Config។ នេះអនុញ្ញាតឱ្យក្រុមការងារវិភាគការផ្លាស់ប្តូរការកំណត់រចនាសម្ព័ន្ធធនធានរួមជាមួយនឹងទិន្នន័យប្រតិបត្តិការនៅក្នុង CloudWatch និង Amazon CloudWatch Omni។ AWS Config បញ្ជូនធាតុការកំណត់រចនាសម្ព័ន្ធទាំងនេះទៅកាន់ក្រុមบันทຶក CloudWatch Logs បន្ទាប់ពីកត់ត្រាការផ្លាស់ប្តូរធនធាន។",
+   "impact": "ក្រុមសន្តិសុខ ការអនុលោមតាមច្បាប់ និងប្រតិបត្តិការអាចប្រើប្រាស់មុខងារនេះដើម្បីស្វែងរកការផ្លាស់ប្តូរ កំណត់ការជូនដំណឹង និងពិនិត្យមើលប្រវត្តិនៃការកំណត់រចនាសម្ព័ន្ធ។",
+   "keyPoints": [
+    "Amazon CloudWatch ឥឡូវនេះគាំទ្រការនាំចូលធាតុការកំណត់រចនាសម្ព័ន្ធ AWS Config។",
+    "ធាតុការកំណត់រចនាសម្ព័ន្ធត្រូវបានបញ្ជូនទៅកាន់ CloudWatch Logs បន្ទាប់ពីធនធានផ្លាស់ប្តូរ។",
+    "ក្រុមការងារអាចសាកសួរការផ្លាស់ប្តូរដោយប្រើ CloudWatch Omni ឬ Logs Insights។",
+    "មុខងារនេះមាននៅក្នុងតំបន់ពាណិជ្ជកម្ម AWS ទាំងអស់លើកលែងតែតំបន់ Middle East (Bahrain)។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon CloudWatch 现已支持 AWS Config 配置项",
+   "summary": "Amazon CloudWatch 现已支持引入 AWS Config 配置项。这使团队能够在 CloudWatch 和 Amazon CloudWatch Omni 中将资源配置更改与运营遥测数据结合进行分析。AWS Config 在记录资源更改后，会将配置项发送到 CloudWatch Logs 日志组。",
+   "impact": "安全、合规和运营团队可以使用此功能查询更改、针对特定修改设置警报，并在日志、指标和追踪数据旁审查配置历史记录。",
+   "keyPoints": [
+    "Amazon CloudWatch 现已支持引入 AWS Config 配置项。",
+    "资源更改后，配置项会被传送到 CloudWatch Logs 日志组。",
+    "团队可以使用 CloudWatch Omni 或 Logs Insights 查询更改并设置警报。",
+    "该功能适用于除中东（巴林）以外的所有 AWS 商业区域。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon CloudWatch, 이제 AWS Config 구성 항목 지원",
+   "summary": "Amazon CloudWatch가 이제 AWS Config 구성 항목 수집을 지원합니다. 이를 통해 팀은 CloudWatch 및 Amazon CloudWatch Omni에서 운영 텔레메트리와 함께 리소스 구성 변경 사항을 분석할 수 있습니다. AWS Config는 리소스가 변경될 때마다 구성 항목을 CloudWatch Logs 로그 그룹으로 전달합니다.",
+   "impact": "보안, 규정 준수 및 운영 팀은 이 기능을 사용하여 변경 사항을 쿼리하고, 특정 수정 사항에 대한 경보를 설정하며, 로그, 지표 및 추적 데이터와 함께 구성 내역을 검토할 수 있습니다.",
+   "keyPoints": [
+    "Amazon CloudWatch가 이제 AWS Config 구성 항목 수집을 지원합니다.",
+    "구성 항목은 리소스 변경 기록 후 CloudWatch Logs 로그 그룹으로 전달됩니다.",
+    "팀은 CloudWatch Omni 또는 Logs Insights를 사용하여 변경 사항을 쿼리하고 경보를 설정할 수 있습니다.",
+    "이 기능은 중동(바레인)을 제외한 모든 AWS 상용 리전에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

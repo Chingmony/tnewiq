@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "652047ddf3530335",
+ "contentHash": "27d279a9bffb31ab",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T02:36:45.883Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "LPD-MAX LPD-503",
+   "summary": "CISA has issued an advisory regarding a critical vulnerability affecting all versions of LPD-MAX LPD-503. The flaw, tracked as CVE-2026-123793, allows unauthenticated attackers to view and modify the device network and Modbus configuration through unprotected web-based interfaces. Currently, no remediations are available and LPD-MAX has not responded to CISA requests.",
+   "impact": "Security teams and technology users operating affected devices could face severe risks, as the vulnerability carries a critical CVSS score of 9.8. Exploitation could allow malicious actors to compromise critical infrastructure sectors such as Critical Manufacturing and Chemical.",
+   "keyPoints": [
+    "Affects all versions of LPD-MAX LPD-503.",
+    "Allows unauthenticated attackers to view and modify network and Modbus configurations.",
+    "CVSS base score of 9.8 categorized as critical.",
+    "No vendor remediations or responses are currently available."
+   ]
+  },
+  "km": {
+   "title": "LPD-MAX LPD-503",
+   "summary": "CISA បានចេញផ្សាយការជូនដំណឹងអំពីភាពងាយរងគ្រោះដ៏ធ្ងន់ធ្ងរដែលប៉ះពាល់ដល់គ្រប់កំណែទាំងអស់របស់ LPD-MAX LPD-503។ កំហុសនេះត្រូវបានតាមដានក្រោមលេខ CVE-2026-123793 ដែលអនុញ្ញាតឱ្យជនខិលខូចដែលមិនបានផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ អាចមើលនិងកែប្រែបណ្តាញរបស់ឧបករណ៍និងការកំណត់រចនាសម្ព័ន្ធ Modbus តាមរយៈចំណុចប្រទាក់เว็บដែលគ្មានការការពារ។ បច្ចុប្បន្ន មិនទាន់មានដំណោះស្រាយជួសជុលណាមួយត្រូវបានរកឃើញនោះទេ ហើយ LPD-MAX មិនទាន់បានឆ្លើយតບទៅនឹងសំណើរបស់ CISA ឡើយ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលកំពុងដំណើរការឧបករណ៍ដែលរងផលប៉ះពាល់ អាចប្រឈមមុខនឹងហានិភ័យធ្ងន់ធ្ងរ ដោយសារភាពងាយរងគ្រោះនេះមានពិន្ទុ CVSS កម្រិតខ្ពស់បំផុត 9.8។ ការឆ្លៀតប្រូសប្រាស់អាចអនុញ្ញាតឱ្យភាគី malicious ធ្វើឱ្យប៉ះពាល់ដល់វិស័យហេដ្ឋារចនាសម្ព័ន្ធសំខាន់ៗដូចជា ការផលិតសំខាន់ៗ និងសារធាតុគីមី។",
+   "keyPoints": [
+    "ប៉ះពាល់ដល់គ្រប់កំណែទាំងអស់របស់ LPD-MAX LPD-503។",
+    "អនុញ្ញាតឱ្យជនខិលខូចដែលមិនបានផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ មើលនិងកែប្រែបណ្តាញ និងការកំណត់រចនាសម្ព័ន្ធ Modbus។",
+    "ពិន្ទុพื้นฐาน CVSS 9.8 ចាត់ទុកថាមានភាពធ្ងន់ធ្ងរខ្លាំង។",
+    "មិនមានដំណោះស្រាយជួសជុល ឬការឆ្លើយតបពីក្រុមហ៊ុនផលិតនោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LPD-MAX LPD-503",
+   "summary": "CISA 发布了一项关于影响所有版本 LPD-MAX LPD-503 的严重漏洞的通告。该漏洞被追踪为 CVE-2026-123793，允许未经身份验证的攻击者通过不受保护的基于 Web 的接口查看和修改设备的网络及 Modbus 配置。目前尚无可用的修复方案，且 LPD-MAX 尚未回应 CISA 的协作请求。",
+   "impact": "运营受影响设备的安全团队和技术用户可能会面临严重风险，因为该漏洞的 CVSS 评分高达 9.8。攻击的利用可能会使恶意行为者危及关键制造和化学等关键基础设施部门。",
+   "keyPoints": [
+    "影响 LPD-MAX LPD-503 的所有版本。",
+    "允许未经身份验证的攻击者查看和修改网络及 Modbus 配置。",
+    "CVSS 基础评分为 9.8，属于严重级别。",
+    "目前尚无厂商提供的修复方案或回应。"
+   ]
+  },
+  "ko": {
+   "title": "LPD-MAX LPD-503",
+   "summary": "CISA는 모든 버전의 LPD-MAX LPD-503에 영향을 미치는 심각한 취약점에 대한 권고를 발행했습니다. CVE-2026-123793으로 추적되는 이 결함은 인증되지 않은 공격자가 보호되지 않는 웹 기반 인터페이스를 통해 장치의 네트워크 및 Modbus 구성을 보고 수정할 수 있도록 합니다. 현재 사용 가능한 수정 조치는 없으며 LPD-MAX는 CISA의 요청에 응답하지 않았습니다.",
+   "impact": "영향을 받는 장치를 운영하는 보안 팀과 기술 사용자는 CVSS 점수 9.8의 심각한 취약점으로 인해 심각한 위험에 직면할 수 있습니다. 악용이 발생할 경우 악의적인 행위자가 주요 제조업 및 화학과 같은 중요 기반 시설 부문을 손상시킬 수 있습니다.",
+   "keyPoints": [
+    "모든 버전의 LPD-MAX LPD-503에 영향.",
+    "인증되지 않은 공격자가 네트워크 및 Modbus 구성을 보고 수정할 수 있음.",
+    "CVSS 기본 점수 9.8의 치명적인 수준.",
+    "현재 벤더의 수정 조치나 응답이 없음."
+   ]
+  }
+ }
+}

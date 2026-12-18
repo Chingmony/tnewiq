@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "94e75e4dc3971ae8",
+ "contentHash": "b75f629e3a700918",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T02:29:31.095Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+   "summary": "AWS announced that Apache Iceberg materialized views can now build entire data lake pipelines using SQL. These views precompute queries and store results as Apache Iceberg tables in the AWS Glue Data Catalog. In AWS testing, they ran representative analytics suites up to 9x faster than querying underlying tables directly.",
+   "impact": "Data teams and developers may benefit from reduced orchestration code and more efficient pipeline maintenance. Security teams can apply AWS Lake Formation governance and access policies directly to the materialized views.",
+   "keyPoints": [
+    "Materialized views precompute queries and store results in the AWS Glue Data Catalog as Apache Iceberg tables.",
+    "AWS testing showed analytics suites running over 9x faster compared to direct table queries.",
+    "Incremental refresh covers projections, filters, and inner joins by merging only changed rows.",
+    "Available in AWS Glue 6.1 and Amazon EMR 8.2 across all supported regions."
+   ]
+  },
+  "km": {
+   "title": "Materialized views របស់ Apache Iceberg ឥឡូវនេះបង្កើតបំពង់បង្ហូរទិន្នន័យ data lake ទាំងមូលជា SQL ហើយដំណើរការសំណួរលឿនជាងមុនរហូតដល់ 9 ដង",
+   "summary": "AWS បានប្រកាសពីសមត្ថភាពក្នុងការបង្កើតបំពង់បង្ហូរទិន្នន័យ data lake ទាំងមូលនៅក្នុង SQL ជាមួយ Apache Iceberg materialized views។ Materialized view ធ្វើការគំរោងទុកជាមុននូវសំណួរ និងរក្សាទុកលទ្ធផលជាតារាង Apache Iceberg នៅក្នុង AWS Glue Data Catalog។ នៅក្នុងការធ្វើតេស្តរបស់ AWS Materialized view ដំណើរការឈុតវិភាគលឿនជាងមុនជាង 9 ដងបើធៀបនឹងការសាកសួរតារាងដើមដោយផ្ទាល់។",
+   "impact": "ក្រុមទិន្នន័យនិងអ្នកអភិវឌ្ឍន៍អាចទទួលបានផលប្រយោជន៍ពីការកាត់បន្ថយកូដសម្របសម្រួលនិងការថែទាំបំពង់បង្ហូរទិន្នន័យដែលមានប្រសិទ្ធភាពជាងមុន។",
+   "keyPoints": [
+    "Materialized views គំរោងទុកសំណួរជាមុន និងរក្សាទុកលទ្ធផលជាតារាង Apache Iceberg នៅក្នុង AWS Glue Data Catalog។",
+    "ការធ្វើតេស្តរបស់ AWS បានបង្ហាញពីការរត់ឈុតវិភាគលឿនជាងមុនជាង 9 ដង។",
+    "មាននៅលើ AWS Glue 6.1 និង Amazon EMR 8.2 ក្នុងគ្រប់តំបន់ទាំងអស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Apache Iceberg 物化视图现在可用 SQL 构建整个数据湖管道，并将查询速度提升高达 9 倍",
+   "summary": "AWS 宣布推出使用 Apache Iceberg 物化视图通过 SQL 构建整个数据湖管道的功能。物化视图可预先计算查询并将结果作为 Apache Iceberg 表存储在 AWS Glue 数据目录中，使重复的复杂查询运行得更快。在 AWS 测试中，Glue Iceberg 物化视图运行代表性分析套件的速度比直接查询底层表快 9 倍以上。",
+   "impact": "数据团队和开发人员可以减少编排代码并更高效地维护管道。安全团队可以将 AWS Lake Formation 治理和访问策略直接应用到物化视图上。",
+   "keyPoints": [
+    "物化视图可预先计算查询并将结果存储在 AWS Glue 数据目录的 Apache Iceberg 表中。",
+    "AWS 测试显示，其运行分析套件的速度比直接查询底层表快 9 倍以上。",
+    "增量刷新涵盖投影、过滤和内连接，仅合并更改的行。",
+    "在支持这些版本的 所有区域中的 AWS Glue 6.1 和 Amazon EMR 8.2 中可用。"
+   ]
+  },
+  "ko": {
+   "title": "Apache Iceberg 구체화 뷰, 이제 SQL로 전체 데이터 레이크 파이프라인을 구축하고 최대 9배 빠른 쿼리 실행 지원",
+   "summary": "AWS는 Apache Iceberg 구체화 뷰를 사용하여 SQL로 전체 데이터 레이크 파이프라인을 구축할 수 있는 기능을 발표했습니다. 구체화 뷰는 쿼리를 미리 계산하고 그 결과를 AWS Glue Data Catalog의 Apache Iceberg 테이블로 저장하여 반복적이고 복잡한 쿼리를 더 빠르게 실행합니다. AWS 테스트에서 Glue Iceberg 구체화 뷰는 기본 테이블을 직접 쿼리하는 것보다 9배 이상 빠른 분석 스위트를 실행했습니다.",
+   "impact": "데이터 팀과 개발자는 오케스트레이션 코드 감소 및 더욱 효율적인 파이프라인 유지보수의 혜택을 누릴 수 있습니다. 보안 팀은 AWS Lake Formation 거버넌스 및 액세스 정책을 구체화 뷰에 직접 적용할 수 있습니다.",
+   "keyPoints": [
+    "구체화 뷰는 쿼리를 미리 계산하여 AWS Glue Data Catalog에 Apache Iceberg 테이블로 저장합니다.",
+    "AWS 테스트 결과 직접 테이블 쿼리보다 분석 스위트가 9배 이상 빠르게 실행되었습니다.",
+    "증분 새로 고침은 집계뿐만 아니라 프로젝션, 필터, 내부 조인까지 포함하며 변경된 행만 병합합니다.",
+    "모든 지원 지역의 AWS Glue 6.1 및 Amazon EMR 8.2에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

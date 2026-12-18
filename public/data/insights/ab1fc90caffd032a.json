@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ab1fc90caffd032a",
+ "contentHash": "d89525e26ad639fe",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T02:30:04.080Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+   "summary": "AWS CloudFormation now supports stack alias, allowing users to rename existing stacks in a single step without modifying the underlying resources. The feature permits updating the name as needed to match new naming conventions or organizational changes. Both the original name and the new alias continue to work for CloudFormation operations, except stack creation.",
+   "impact": "This feature could help developers and administrators update stack names safely without triggering the replacement of stateful resources like databases. Teams may transition their scripts and pipelines gradually since both the old name and new alias remain functional.",
+   "keyPoints": [
+    "AWS CloudFormation now supports stack alias for renaming stacks.",
+    "Resources, templates, and deployment history remain unchanged during the alias update.",
+    "Both names continue working, allowing gradual migration of scripts and pipelines.",
+    "The feature is available at no additional cost in all AWS Regions where CloudFormation is offered."
+   ]
+  },
+  "km": {
+   "title": "AWS CloudFormation បញ្ចេញ stack alias ដើម្បីសម្រួលដល់ការប្តូរឈ្មោះ stack",
+   "summary": "AWS CloudFormation ឥឡូវនេះគាំទ្រ stack alias ដែលជាវិធីសាស្ត្រងាយស្រួលក្នុងការប្តូរឈ្មោះ stack របស់អ្នកដោយមិនចាំបាច់ប៉ះពាល់ដល់ធនធានដែលវាគ្រប់គ្រងឡើយ។ អ្នកអាចផ្ដល់ឈ្មោះថ្មីដល់ stack ដែលមានស្រាប់ក្នុងជំហានតែមួយ និងធ្វើបច្ចុប្បន្នភាពឈ្មោះនោះតាមតម្រូវការ។ មុខងារនេះជួយសម្របតាមអនុសញ្ញាដាក់ឈ្មោះថ្មី ឬរចនាសម្ព័ន្ធក្រុមដោយមិនចាំបាច់បង្កើត stack ឡើងវិញនោះទេ។",
+   "impact": "មុខងារនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍និងក្រុមការងារធ្វើបច្ចុប្បន្នភាពឈ្មោះ stack ប្រកបដោយសុវត្ថិភាពដោយជៀសវាងការជំនួសធនធានដូចជាមូលដ្ឋានទិន្នន័យ។ ក្រុមការងារអាចផ្ទេរស្គ្រីបនិងប្រព័ន្ធរបស់ខ្លួនជាបន្តបន្ទាប់ព្រោះឈ្មោះទាំងពីរបន្តដំណើរការធម្មតា។",
+   "keyPoints": [
+    "AWS CloudFormation គាំទ្រ stack alias សម្រាប់ការប្តូរឈ្មោះ stack។",
+    "ធនធាន គំរូ និងប្រវត្តិដាក់ពង្រាយនៅតែមិនផ្លាស់ប្តូរ។",
+    "ឈ្មោះទាំងពីរនៅតែបន្តដំណើរការ ដែលអនុញ្ញាតឱ្យផ្ទេរស្គ្រីបជាបន្តបន្ទាប់។",
+    "មុខងារនេះមានផ្តល់ជូនដោយមិនគិតថ្លៃបន្ថែមក្នុងតំបន់ AWS ទាំងអស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS CloudFormation 引入 stack alias 以简化堆栈重命名",
+   "summary": "AWS CloudFormation 现在支持 stack alias，这是一种在不触及所管理资源的情况下重命名堆栈的简单方法。您可以一步为任何现有堆栈赋予新名称，并根据需要多次更新该名称。该功能使您能够灵活地使堆栈与新的命名约定、团队结构和业务优先级保持一致。",
+   "impact": "此功能可能会帮助开发人员和安全团队安全地更新堆栈名称，而不会触发有状态资源（如数据库）的替换。由于原名称和新别名都可以继续使用，团队可以逐步无缝地迁移脚本和管道。",
+   "keyPoints": [
+    "AWS CloudFormation 现在支持 stack alias 以重命名堆栈。",
+    "资源、模板和部署历史记录保持不变。",
+    "新旧名称均可继续使用，便于逐步迁移脚本和工具。",
+    "该功能已在所有提供 CloudFormation 的 AWS 区域推出且不收取额外费用。"
+   ]
+  },
+  "ko": {
+   "title": "AWS CloudFormation, 스택 이름 변경을 간소화하는 stack alias 도입",
+   "summary": "AWS CloudFormation은 이제 관리하는 리소스를 건드리지 않고 스택 이름을 바꿀 수 있는 간단한 방법인 stack alias를 지원합니다. 기존 스택에 단일 단계로 새 이름을 부여하고 필요한 만큼 이름을 업데이트할 수 있습니다. 이 기능을 통해 조직의 변화에 맞춰 새로운 명명 규칙과 팀 구조에 스택을 유연하게 맞출 수 있습니다.",
+   "impact": "이 기능은 개발자와 운영 팀이 데이터베이스와 같은 상태 비저장 또는 상태 유지 리소스의 교체를 유발하지 않고 안전하게 스택 이름을 업데이트하는 데 도움을 줄 수 있습니다. 기존 이름과 새 별명이 모두 작동하므로 스크립트와 파이프라인을 점진적으로 전환할 수 있습니다.",
+   "keyPoints": [
+    "AWS CloudFormation은 스택 이름 변경을 위한 stack alias를 지원합니다.",
+    "리소스, 템플릿 및 배포 기록은 변경되지 않고 유지됩니다.",
+    "두 이름 모두 계속 작동하여 스크립트와 도구를 점진적으로 이전할 수 있습니다.",
+    "CloudFormation이 제공되는 모든 AWS 리전에서 추가 비용 없이 사용할 수 있습니다."
+   ]
+  }
+ }
+}

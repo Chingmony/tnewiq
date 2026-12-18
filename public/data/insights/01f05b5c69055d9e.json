@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "01f05b5c69055d9e",
+ "contentHash": "4038649b32ab4723",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T02:30:25.601Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+   "summary": "Kubernetes v1.38 has graduated topology-aware scheduling and the CompositePodGroup API to Beta, marking the first time the entire Workload-Aware Scheduling (WAS) core is in Beta. This release focuses on making existing features dependable by enforcing consistency rules, improving failure reporting, and optimizing performance. The Job integration is now Beta, while the Deployment integration debuts in Alpha.",
+   "impact": "Developers and platform engineers working with distributed workloads, AI/ML training, or batch processing can now rely on a more consistent and dependable WAS core. Security and platform teams should note that all feature gates and the scheduling.k8s.io/v1beta1 API group are disabled by default, requiring explicit configuration to enable.",
+   "keyPoints": [
+    "Topology-aware scheduling and the CompositePodGroup API graduate to Beta in Kubernetes v1.38.",
+    "The entire Workload-Aware Scheduling core is in Beta for the first time.",
+    "Job integration is Beta and Deployment integration debuts in Alpha.",
+    "All feature gates and the scheduling.k8s.io/v1beta1 API group remain disabled by default."
+   ]
+  },
+  "km": {
+   "title": "Kubernetes v1.38៖ មូលដ្ឋានគ្រឹះនៃការកំណត់ពេលសម្របតាមបន្ទុកការងារឥឡូវនេះស្ថិតក្នុងកម្រិត Beta",
+   "summary": "Kubernetes v1.38 បានដំឡើងកម្រិត topology-aware scheduling និង CompositePodGroup API ទៅជា Beta ដែលជាលើកដំបូងដែលស្នូល Workload-Aware Scheduling (WAS) ទាំងមូលស្ថិតក្នុងកម្រិត Beta។ ការចេញផ្សាយនេះផ្តោតលើការពង្រឹងភាពទុកចិត្តបាននៃមុខងារដែលមានស្រាប់ ការពង្រឹងរបាយការណ៍កំហុស និងការបង្កើនប្រសិទ្ធភាពដំណើរការ។ ការរួមបញ្ចូល Job ឥឡូវនេះស្ថិតក្នុងកម្រិត Beta ខណៈពេលដែលការរួមបញ្ចូល Deployment ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់ជា Alpha។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមវិស្វករវេទិកាដែលធ្វើការជាមួយបន្ទុកការងារចែកចាយ ការបណ្តុះបណ្តាល AI/ML ឬការដំណើរការបាច់ ឥឡូវនេះអាចពឹងផ្អែកលើស្នូល WAS ដែលមានភាពស៊ីសង្វាក់គ្នា និងអាចទុកចិត្តបានជាងមុន។ ក្រុមសុវត្ថិភាព និងវេទិកាគប្បីចំណាំថា ខ្លោងទ្វារមុខងារទាំងអស់ និងក្រុម API scheduling.k8s.io/v1beta1 ត្រូវបានបិទតាមលំនាំដើម ដែលតម្រូវឱ្យមានការកំណត់រចនាសម្ព័ន្ធច្បាស់លាស់ដើម្បីបើកដំណើរការ។",
+   "keyPoints": [
+    "Topology-aware scheduling និង CompositePodGroup API ឡើងដល់កម្រិត Beta ក្នុង Kubernetes v1.38។",
+    "ស្នូល Workload-Aware Scheduling ទាំងមូលស្ថិតក្នុងកម្រិត Beta ជាលើកដំបូង។",
+    "ការរួមបញ្ចូល Job ស្ថិតក្នុងកម្រិត Beta ហើយការរួមបញ្ចូល Deployment ចាប់ផ្តើមជា Alpha។",
+    "ខ្លោងទ្វារមុខងារទាំងអស់ និងក្រុម API scheduling.k8s.io/v1beta1 នៅតែត្រូវបានបិទតាមលំនាំដើម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Kubernetes v1.38：工作负载感知调度核心现已进入 Beta 阶段",
+   "summary": "Kubernetes v1.38 将拓扑感知调度和 CompositePodGroup API 提升到了 Beta 阶段，标志着整个工作负载感知调度 (WAS) 核心首次进入 Beta 阶段。此版本主要通过强制执行一致性规则、改进失败报告和优化性能来使现有功能更加可靠。Job 集成现已进入 Beta 阶段，而 Deployment 集成则以 Alpha 阶段首次亮相。",
+   "impact": "处理分布式工作负载、AI/ML 训练或批处理的开发人员和平台工程师现在可以依赖更一致、更可靠的 WAS 核心。安全和平台团队应注意，所有功能门控和 scheduling.k8s.io/v1beta1 API 组默认都是禁用的，需要显式配置才能启用。",
+   "keyPoints": [
+    "拓扑感知调度和 CompositePodGroup API 在 Kubernetes v1.38 中升级为 Beta。",
+    "整个工作负载感知调度核心首次进入 Beta 阶段。",
+    "Job 集成进入 Beta 阶段，Deployment 集成首次以 Alpha 阶段推出。",
+    "所有功能门控和 scheduling.k8s.io/v1beta1 API 组默认保持禁用状态。"
+   ]
+  },
+  "ko": {
+   "title": "Kubernetes v1.38: 워크로드 인식 스케줄링 코어가 이제 베타 버전으로 제공됩니다",
+   "summary": "Kubernetes v1.38은 토폴로지 인식 스케줄링과 CompositePodGroup API를 베타 버전으로 승격시켰으며, 이를 통해 워크로드 인식 스케줄링(WAS) 코어 전체가 사상 최초로 베타 단계에 진입했습니다. 이번 릴리스는 일관성 규칙 적용, 실패 보고 개선, 성능 최적화를 통해 기존 기능을 더욱 안정적으로 만드는 데 중점을 둡니다. Job 통합은 이제 베타 버전이며, Deployment 통합은 알파 버전으로 처음 선보입니다.",
+   "impact": "분산 워크로드, AI/ML 학습 또는 배치 처리를 다루는 개발자와 플랫폼 엔지니어는 이제 더욱 일관적이고 안정적인 WAS 코어에 의존할 수 있습니다. 보안 및 플랫폼 팀은 모든 기능 게이트와 scheduling.k8s.io/v1beta1 API 그룹이 기본적으로 비활성화되어 있으며 활성화하려면 명시적인 설정이 필요하다는 점을 유의해야 합니다.",
+   "keyPoints": [
+    "Kubernetes v1.38에서 토폴로지 인식 스케줄링과 CompositePodGroup API가 베타로 승격되었습니다.",
+    "워크로드 인식 스케줄링 코어 전체가 처음으로 베타 단계에 진입했습니다.",
+    "Job 통합은 베타이며 Deployment 통합은 알파로 처음 출시되었습니다.",
+    "모든 기능 게이트와 scheduling.k8s.io/v1beta1 API 그룹은 기본적으로 비활성화된 상태를 유지합니다."
+   ]
+  }
+ }
+}

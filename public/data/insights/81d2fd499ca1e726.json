@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "81d2fd499ca1e726",
+ "contentHash": "e8d767b68605b6d5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T02:30:14.822Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+   "summary": "Amazon Connect has expanded its Answering Machine Detection (AMD) feature to agent-initiated outbound calls and agent-first callbacks. Previously limited to Outbound Campaigns and Customer First Callbacks, this expansion helps contact centers automatically handle voicemails instead of relying on manual recognition. Contact centers can configure outbound whisper flows to hang up automatically, leave pre-recorded messages, or schedule follow-up callbacks.",
+   "impact": "This feature could help contact centers improve workflow efficiency by keeping agents focused on live customer interactions rather than manual voicemail handling. Security teams and administrators may utilize customized configurations to ensure legal whisper flows and message greetings are handled correctly.",
+   "keyPoints": [
+    "Amazon Connect now supports Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks.",
+    "Administrators can configure outbound whisper flows to automatically hang up, leave pre-recorded messages, or schedule callbacks when a voicemail is reached.",
+    "Agents can receive short whisper notifications such as voicemail detected to understand why a call flow ended."
+   ]
+  },
+  "km": {
+   "title": "Amazon Connect ពង្រីកការរកឃើញម៉ាស៊ីនឆ្លើយតបទៅកាន់ការហៅចេញទាំងអស់",
+   "summary": "Amazon Connect ឥឡូវនេះផ្តល់ជូននូវមុខងាររកឃើញម៉ាស៊ីនឆ្លើយតប (AMD) សម្រាប់ការហៅចេញដែលផ្តួចផ្តើមដោយភ្នាក់ងារ និងការហៅត្រឡប់ដំបូងរបស់ភ្នាក់ងារ។ មុខងារនេះពីមុនមានសម្រាប់តែយុទ្ធនាការហៅចេញ និងការហៅត្រឡប់ដំបូងរបស់អតិថិជនប៉ុណ្ណោះ ប៉ុន្តែឥឡូវនេះវាគាំទ្រដល់ដំណើរការការងារហៅចេញរបស់ភ្នាក់ងារហើយ។ ការពង្រីកនេះជួយមជ្ឈមណ្ឌលទំនាក់ទំនងដោះស្រាយបញ្ហាប្រឈមជាមួយសារជាសំឡេង និងអនុញ្ញាតឱ្យកំណត់រចនាសម្ព័ន្ធលំហូរដើម្បីព្យួរការហៅទូរសព្ទ បន្សល់ទុកសារ ឬកាលវិភាគហៅត្រឡប់។",
+   "impact": "មុខងារនេះអាចជួយមជ្ឈមណ្ឌលទំនាក់ទំនងបង្កើនប្រសិទ្ធភាពការងារ និងរក្សាឱ្យភ្នាក់ងារផ្តោតលើអន្តរកម្មផ្ទាល់ជាមួយអតិថិជន។ អ្នកគ្រប់គ្រងអាចកំណត់រចនាសម្ព័ន្ធលំហូរដើម្បីគ្រប់គ្រងការរកឃើញសារជាសំឡេងតាមតម្រូវការរបស់ពួកគេ។",
+   "keyPoints": [
+    "Amazon Connect ឥឡូវនេះគាំទ្រការរកឃើញម៉ាស៊ីនឆ្លើយតប (AMD) សម្រាប់ការហៅចេញដែលផ្តួចផ្តើមដោយភ្នាក់ងារ។",
+    "អ្នកគ្រប់គ្រងអាចកំណត់រចនាសម្ព័ន្ធលំហូរដើម្បីព្យួរដោយស្វ័យប្រវត្ត ឬទុកសារដែលបានថុកុប្បមុន។",
+    "ភ្នាក់ងារអាចទទួលបានការជូនដំណឹងខ្លីៗនៅពេលរកឃើញសារជាសំឡេង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Connect 将呼叫机检测扩展至所有外呼",
+   "summary": "Amazon Connect 现已为坐席发起的外呼和坐席优先回呼提供呼叫机检测（AMD）功能。该功能此前仅适用于外呼活动和客户优先回呼，目前已扩展支持 Amazon Connect 中的坐席发起外呼工作流。此项扩展帮助联络中心解决手动识别语音信箱以及在配置合法提示音流时错过或仅听到部分问候语的挑战，联络中心可配置外呼提示音流以自动挂断、留下预录消息或安排回呼。",
+   "impact": "该功能可以帮助联络中心提高工作流效率，使坐席专注于与客户的实时互动，而不是手动处理语音信箱。技术团队和管理员可以利用自定义配置来确保正确处理语音信箱检测和预录消息。",
+   "keyPoints": [
+    "Amazon Connect 现在支持为坐席发起的外呼和坐席优先回呼进行呼叫机检测（AMD）。",
+    "管理员可以配置外呼提示音流以自动挂断、留下预录消息或安排后续回呼。",
+    "坐席可以收到简短的提示通知，例如检测到语音信箱，从而了解通话结束的原因。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Connect, 모든 아웃바운드 통화로 응답기 감지 기능 확대",
+   "summary": "Amazon Connect는 이제 상담원이 시작한 아웃바운드 통화 및 상담원 우선 콜백에 대해 응답기 감지(AMD) 기능을 제공합니다. 이전에 아웃바운드 캠페인 및 고객 우선 콜백에만 제공되었던 AMD는 이제 Amazon Connect의 상담원 주도 아웃바운드 통화 워크플로를 지원합니다. 이번 확장을 통해 컨택 센터는 수동으로 음성 사서함을 인식해야 하는 번거로움을 줄이고, 통화가 음성 사서함에 도달했을 때 자동으로 전화를 끊거나 사전 녹음된 메시지를 남기거나 콜백을 예약할 수 있습니다.",
+   "impact": "이 기능은 컨택 센터가 수동 음성 사서함 처리 대신 라이브 고객 상호 작용에 집중할 수 있도록 지원하여 워크플로 효율성을 높일 수 있습니다. 관리자와 보안 팀은 사용자 지정 구성을 활용하여 음성 사서함 감지 및 관련 워크플로를 효과적으로 관리할 수 있습니다.",
+   "keyPoints": [
+    "Amazon Connect는 이제 상담원이 시작한 아웃바운드 통화 및 콜백에 응답기 감지(AMD)를 지원합니다.",
+    "관리자는 통화가 음성 사서함에 도달했을 때 자동 끊기, 사전 녹음된 메시지 남기기 또는 콜백 예약 중 선택할 수 있습니다.",
+    "상담원은 흐름이 종료된 이유를 알 수 있도록 음성 사서함 감지 등의 짧은 알림을 받을 수 있습니다."
+   ]
+  }
+ }
+}

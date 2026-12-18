@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2996e85fd09019d5",
+ "contentHash": "2ab161b0ec155fe6",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T02:35:58.465Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "OFFIS DCMTK",
+   "summary": "CISA issued an advisory for OFFIS DCMTK vulnerabilities involving out-of-bounds read and allocation of resources without limits or throttling. Affected versions include Toolkit <3.6.9 and <3.7.1, impacted by CVE-2026-125131 and CVE-2026-44031. Successful exploitation of these issues could allow a remote, unauthenticated attacker to trigger a memory leak or cause a denial-of-service condition. The maintainer has been notified and has provided a fix included in the latest commits.",
+   "impact": "Security teams and technology users operating OFFIS DCMTK in healthcare and public health sectors could experience service disruption or memory exhaustion from unauthenticated remote attacks. Applying the vendor fix and minimizing network exposure behind firewalls or VPNs may reduce the risk of exploitation.",
+   "keyPoints": [
+    "Affected products are OFFIS DCMTK Toolkit <3.6.9 and <3.7.1.",
+    "Vulnerabilities include CVE-2026-125131 and CVE-2026-44031.",
+    "Exploitation can lead to memory leaks or denial-of-service conditions.",
+    "The maintainer has provided fixes in the latest commits."
+   ]
+  },
+  "km": {
+   "title": "OFFIS DCMTK",
+   "summary": "CISA បានចេញផ្សាយការជូនដំណឹងអំពីភាពងាយរងគ្រោះរបស់ OFFIS DCMTK ដែលពាក់ព័ន្ធនឹងការអានក្រៅដែនកំណត់ និងការបែងចែកធនធានដោយគ្មានដែនកំណត់។ កំណែរងផលប៉ះពាល់រួមមាន Toolkit <3.6.9 និង <3.7.1។ ការទាញយកប្រយោជន៍ដោយជោគជ័យអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារបង្កឱ្យមានការលេចធ្លាយអង្គចងចាំ ឬការបដិសេធសេវាកម្ម។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលប្រើប្រាស់ OFFIS DCMTK អាចជួបប្រទះការរំខានដល់សេវាកម្ម ឬការអស់អង្គចងចាំ។ ការអនុវត្តដំណោះស្រាយរបស់អ្នកផ្គត់ផ្គង់ និងកាត់បន្ថយការតាំងបង្ហាញបណ្តាញអាចជួយកាត់បន្ថយហានិភ័យ។",
+   "keyPoints": [
+    "ផលិតផលដែលរងផលប៉ះពាល់គឺ OFFIS DCMTK Toolkit <3.6.9 និង <3.7.1។",
+    "ភាពងាយរងគ្រោះរួមមាន CVE-2026-125131 និង CVE-2026-44031។",
+    "អ្នកថែទាំបានផ្តល់នូវដំណោះស្រាយជួសជុលនៅក្នុង commit ចុងក្រោយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OFFIS DCMTK",
+   "summary": "CISA 发布了关于 OFFIS DCMTK 漏洞的通告，涉及越界读取以及无限制或无节制的资源分配。受影响的版本包括 Toolkit <3.6.9 和 <3.7.1。成功利用这些漏洞可能会允许远程未经身份验证的攻击者触发内存泄漏或导致拒绝服务状态。维护者已收到通知并提供了修复程序。",
+   "impact": "在医疗和公共卫生领域运营 OFFIS DCMTK 的安全团队和技术用户可能会面临服务中断或内存耗尽的风险。应用供应商提供的修复程序并将网络暴露降至最低可以降低被利用的风险。",
+   "keyPoints": [
+    "受影响的产品为 OFFIS DCMTK Toolkit <3.6.9 和 <3.7.1。",
+    "漏洞涉及 CVE-2026-125131 和 CVE-2026-44031。",
+    "漏洞利用可能导致内存泄漏或拒绝服务。",
+    "维护者已在最新提交中提供修复。"
+   ]
+  },
+  "ko": {
+   "title": "OFFIS DCMTK",
+   "summary": "CISA는 범위 초과 읽기 및 제한이나 조절 없는 자원 할당과 관련된 OFFIS DCMTK 취약점에 대한 권고를 발행했습니다. 영향을 받는 버전은 Toolkit <3.6.9 및 <3.7.1입니다. 이러한 취약점을 성공적으로 악용하면 원격의 인증되지 않은 공격자가 메모리 누수를 유발하거나 서비스 거부 상태를 초래할 수 있습니다.",
+   "impact": "의료 및 공중 보건 부문에서 OFFIS DCMTK를 운영하는 보안 팀과 기술 사용자는 서비스 중단이나 메모리 고갈을 경험할 수 있습니다. 공급업체 수정 사항을 적용하고 네트워크 노출을 최소화하면 악용 위험을 줄일 수 있습니다.",
+   "keyPoints": [
+    "영향을 받는 제품은 OFFIS DCMTK Toolkit <3.6.9 및 <3.7.1입니다.",
+    "관련 취약점은 CVE-2026-125131 및 CVE-2026-44031입니다.",
+    "악용 시 메모리 누수 또는 서비스 거부 상태로 이어질 수 있습니다.",
+    "유지 관리자가 최신 커밋에 수정 사항을 제공했습니다."
+   ]
+  }
+ }
+}
