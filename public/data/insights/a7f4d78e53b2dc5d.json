@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a7f4d78e53b2dc5d",
+ "contentHash": "174f69d8dddef335",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T09:44:42.861Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency added three security flaws affecting Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal Core to its Known Exploited Vulnerabilities catalog. CISA noted evidence of active exploitation for these flaws. One of the vulnerabilities is CVE-2026-133146, an incomplete list of disallowed inputs vulnerability with a CVSS score of 9.5.",
+   "impact": "Security teams may need to review their systems for these newly added vulnerabilities to address active exploitation risks. Developers and administrators should check their deployments against the catalog and apply necessary mitigations or updates.",
+   "keyPoints": [
+    "Three vulnerabilities were added to the CISA KEV catalog.",
+    "Affected products include Ping Identity PingAM, Barracuda ESG, and Drupal Core.",
+    "CVE-2026-133146 has a CVSS score of 9.5 and involves an incomplete list of disallowed inputs."
+   ]
+  },
+  "km": {
+   "title": "CISA ដាក់សញ្ញាព្រមានលើកំហុសចំនួន ២១ ដែលកំពុងរងការវាយប្រហារ រួមមាន PingAM, Barracuda ESG និង Drupal",
+   "summary": "ទីភ្នាក់ងារសន្តិសុខគ្របដណ្តប់លើអ៊ីនធឺណិត និងហេដ្ឋារចនាសម្ព័ន្ធរបស់សហរដ្ឋអាមេរិក បានបន្ថែមបញ្ហាប្រហោងសុវត្ថិភាពចំនួនបីដែលប៉ះពាល់ដល់ Ping Identity PingAM, Barracuda Email Security Gateway និង Drupal Core ទៅក្នុងកាតាឡុកភាពខ្សោយដែលគេដឹងថាបានរងការវាយប្រហារ។ CISA បានបញ្ជាក់ពីភស្តុតាងនៃការប្រើប្រាស់កំហុសទាំងនេះក្នុងការវាយប្រហារយ៉ាងសកម្ម។ ភាពខ្សោយមួយក្នុងចំណោមនោះគឺ CVE-2026-133146 ដែលមានពិន្ទុ CVSS ៩.៥។",
+   "impact": "ក្រុមសន្តិសុខប្រហែលជាត្រូវពិនិត្យមើលប្រព័ន្ធរបស់ខ្លួនសម្រាប់ភាពខ្សោយដែលបានបន្ថែមថ្មីទាំងនេះ ដើម្បីដោះស្រាយហានិភ័យនៃការវាយប្រហារសកម្ម។ អ្នកអភិវឌ្ឍន៍ និងអ្នកគ្រប់គ្រងគួរតែពិនិត្យមើលការដាក់ពង្រាយរបស់ពួកគេធៀបនឹងកាតាឡុកនេះ និងអនុវត្តវិធានការបន្ធូរបន្ថយ ឬបច្ចុប្បន្នភាពចាំបាច់។",
+   "keyPoints": [
+    "ភាពខ្សោយចំនួនបីត្រូវបានបន្ថែមទៅក្នុងកាតាឡុក KEV របស់ CISA។",
+    "ផលិតផលដែលរងផលប៉ះពាល់រួមមាន Ping Identity PingAM, Barracuda ESG និង Drupal Core។",
+    "CVE-2026-133146 មានពិន្ទុ CVSS ៩.៥ និងពាក់ព័ន្ធនឹងបញ្ជីធាតុចូលដែលមិនត្រូវបានអនុញ្ញាតមិនពេញលេញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CISA 将包括 PingAM、Barracuda ESG 和 Drupal 在内的 21 个遭积极攻击的漏洞列入警示",
+   "summary": "美国网络安全和基础设施安全局将影响 Ping Identity PingAM、Barracuda Email Security Gateway 以及 Drupal Core 的三个安全漏洞加入了其已知被利用漏洞目录，并指出有证据表明这些漏洞正处于积极利用中。其中第一个漏洞是 CVE-2026-133146，这是一个 CVSS 评分为 9.5 的禁用输入列表不完整漏洞。",
+   "impact": "安全团队可能需要针对这些新加入的漏洞审查其系统，以应对积极攻击带来的风险。开发人员和管理员应对照该目录检查其部署情况，并应用必要的缓解措施或更新。",
+   "keyPoints": [
+    "三个漏洞被添加到 CISA 的 KEV 目录中。",
+    "受影响的产品包括 Ping Identity PingAM、Barracuda ESG 和 Drupal Core。",
+    "CVE-2026-133146 的 CVSS 评分为 9.5，涉及禁用输入列表不完整问题。"
+   ]
+  },
+  "ko": {
+   "title": "CISA, PingAM·Barracuda ESG·Drupal 등 활발히 악용되는 취약점 21개 경고",
+   "summary": "미국 사이버보안및기반시설보호국은 Ping Identity PingAM, Barracuda Email Security Gateway, Drupal Core에 영향을 미치는 세 가지 보안 결함을 알려진 악용된 취약점 카탈로그에 추가했으며, 활발한 악용 증거가 있다고 밝혔다. 첫 번째 취약점은 CVSS 점수 9.5점인 허용되지 않은 입력 목록 불완전 취약점인 CVE-2026-133146이다.",
+   "impact": "보안 팀은 활성 악용 위험에 대응하기 위해 새로 추가된 이들 취약점에 대해 시스템을 검토해야 할 수 있다. 개발자와 관리자는 카탈로그와 비교하여 배포 상태를 확인하고 필요한 완화 조치나 업데이트를 적용해야 한다.",
+   "keyPoints": [
+    "세 가지 취약점이 CISA KEV 카탈로그에 추가되었습니다.",
+    "영향을 받는 제품에는 Ping Identity PingAM, Barracuda ESG, Drupal Core가 포함됩니다.",
+    "CVE-2026-133146은 CVSS 점수 9.5점이며 허용되지 않은 입력 목록 불완전과 관련이 있습니다."
+   ]
+  }
+ }
+}
