@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "dcd3a2af1c52b163",
+ "contentHash": "970ea25c547e1efa",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T21:15:29.466Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "summary": "Z.ai's latest flagship model, GLM 5.4, is now available on Amazon Bedrock via managed, pay-per-token inference APIs. Built on a loop transformer architecture, the model focuses on coding and multi-step reasoning tasks and adds support for image and video inputs. Developers can access it through the Amazon Bedrock console, Python APIs, or OpenCode while keeping data within the AWS data boundary.",
+   "impact": "Developers and technology users can leverage GLM 5.4 for AI-assisted coding and multi-step reasoning without managing infrastructure. Security teams may benefit from Amazon Bedrock's zero operator access model and data privacy guarantees.",
+   "keyPoints": [
+    "GLM 5.4 is Z.ai's first flagship model built on a loop transformer architecture.",
+    "The model supports coding, multi-step reasoning, and new image and video inputs.",
+    "It is available on Amazon Bedrock using managed, pay-per-token inference APIs.",
+    "Data inference stays within the AWS data boundary under a zero operator access security model."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់ឱ្យដំណើរការ GLM 5.4 នៅលើ Amazon Bedrock",
+   "summary": "ម៉ូដែល GLM 5.4 របស់ Z.ai ឥឡូវនេះមាននៅលើ Amazon Bedrock តាមរយៈ API បودសន្និដ្ឋានដែលគ្រប់គ្រងដោយប្រព័ន្ធបង់ប្រាក់តាមតម្រូវការ។ ម៉ូដែលនេះត្រូវបានបង្កើតឡើងនៅលើស្ថាបត្យកម្ម loop transformer ដែលផ្តោតលើកិច្ចការសរសេរកូដ និងការវែកញែកច្រើនជំហាន។ អ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់វាដោយមិនបាច់ដំណើរការហេដ្ឋារចនាសម្ព័ន្ធផ្ទាល់ខ្លួនឡើយ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ GLM 5.4 សម្រាប់ការសរសេរកូដជំនួយដោយ AI និងការវែកញែកដោយមិនចាំបាច់គ្រប់គ្រងហេដ្ឋារចនាសម្ព័ន្ធម៉ូដែលផ្ទាល់។ ក្រុមសុវត្ថិភាពអាចទទួលបានអត្ថប្រយោជន៍ពីគោលនយោបាយរក្សាឯកជនភាពទិន្នន័យរបស់ AWS។",
+   "keyPoints": [
+    "GLM 5.4 គឺជាម៉ូដែលថ្មីពី Z.ai ដែលមាននៅលើ Amazon Bedrock។",
+    "វាផ្តោតលើកិច្ចការសរសេរកូដ និងការវែកញែកច្រើនជំហាន។",
+    "ម៉ូដែលនេះគាំទ្រការបញ្ចូលរូបភាព និងវីដេអូ។",
+    "ការប្រើប្រាស់ស្ថិតនៅក្នុងដែនកំណត់សុវត្ថិភាពទិន្នន័យរបស់ AWS។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GLM 5.4 现已登陆 Amazon Bedrock",
+   "summary": "Z.ai 的最新旗舰模型 GLM 5.4 现已在 Amazon Bedrock 上线，支持通过托管的按Token计费推理 API 进行调用。该模型采用循环 Transformer 架构构建，重点关注代码编写和多步骤推理任务，并新增了对图像和视频输入的支持。开发者可以通过控制台、Python API 或 OpenCode 使用该模型。",
+   "impact": "开发者和技术用户可以在无需自行维护模型基础设施的情况下，利用 GLM 5.4 进行 AI 辅助编程和多步骤推理。安全团队可以依托 Amazon Bedrock 的零运营商访问安全模型来保障数据隐私。",
+   "keyPoints": [
+    "GLM 5.4 是基于循环 Transformer 架构构建的旗舰模型。",
+    "模型专注于代码编写、多步骤推理以及图像和视频输入处理。",
+    "可通过 Amazon Bedrock 的托管按Token推理 API 进行访问。",
+    "推理过程完全保留在 AWS 数据边界内，采用零运营商访问安全模式。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock에서 GLM 5.4 출시",
+   "summary": "Z.ai의 최신 플래그십 모델인 GLM 5.4를 이제 관리형 종량제 추론 API를 통해 Amazon Bedrock에서 사용할 수 있습니다. 루프 트랜스포머 아키텍처를 기반으로 구축된 이 모델은 코딩 및 다단계 추론 작업에 초점을 맞추며 이미지 및 영상 입력 지원을 추가했습니다. 개발자는 인프라를 직접 운영하지 않고도 콘솔이나 Python API를 통해 모델을 이용할 수 있습니다.",
+   "impact": "개발자와 기술 사용자는 인프라 관리 없이 GLM 5.4를 활용하여 AI 보조 코딩 및 다단계 추론 작업을 수행할 수 있습니다. 보안 팀은 Amazon Bedrock의 제로 운영자 액세스 보안 모델을 통해 데이터 프라이버시 이점을 얻을 수 있습니다.",
+   "keyPoints": [
+    "GLM 5.4는 루프 트랜스포머 아키텍처를 기반으로 한 Z.ai의 플래그십 모델입니다.",
+    "코딩, 다단계 추론, 이미지 및 영상 입력 처리에 중점을 둡니다.",
+    "Amazon Bedrock의 관리형 종량제 추론 API를 통해 제공됩니다.",
+    "추론 데이터는 AWS 데이터 경계 내에 안전하게 유지됩니다."
+   ]
+  }
+ }
+}

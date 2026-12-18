@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8d3771b92a34df7c",
+ "contentHash": "8f6195b760bb30a8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-18T21:15:57.267Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "summary": "Amazon SageMaker AI inference recommendations now supports numeric performance targets for generative AI workloads. Instead of optimizing only for general directions like lowest cost or lowest latency, users can now specify exact numeric targets such as a maximum p90 latency, minimum throughput, or cost ceiling. The feature benchmarks candidate configurations, reports whether targets are met, and ranks qualifying options by cost.",
+   "impact": "This capability could help developers and technology teams find cost-effective deployment configurations that strictly meet their application service level objectives without overpaying for excessive speed.",
+   "keyPoints": [
+    "Users can specify precise numeric targets for latency, throughput, or cost.",
+    "SageMaker AI benchmarks candidate configurations and judges them as MET or NOT_MET against the target.",
+    "Qualifying configurations that meet the target are ranked by lowest cost."
+   ]
+  },
+  "km": {
+   "title": "កំណត់គោលដៅជាតួលេខនៅក្នុងការណែនាំការសន្និដ្ឋានរបស់ Amazon SageMaker AI",
+   "summary": "ការណែនាំការសន្និដ្ឋានរបស់ Amazon SageMaker AI ឥឡូវនេះគាំទ្រដល់គោលដៅដំណើរការជាតួលេខសម្រាប់បន្ទុកការងារ AI ។ អ្នកប្រើប្រាស់អាចបញ្ជាក់គោលដៅជាតួលេខពិតប្រាកដដូចជាភាពយឺតយ៉ាវអតិបរមា អត្រាបញ្ជូនអប្បបរមា ឬកម្រិតចំណាយអតិបរមា។ ប្រព័ន្ធធ្វើតេស្តកំណត់រចនាសម្ព័ន្ធបេក្ខជន វាយតម្លៃថាតើគោលដៅត្រូវបានសម្រេចឬអត់ និងដាក់ចំណាត់ថ្នាក់ជម្រើសតាមតម្លៃចំណាយ។",
+   "impact": "លក្ខណៈពិសេសនេះអាចជួយដល់ក្រុមអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការស្វែងរករចនាសម្ព័ន្ធដាក់ពង្រាយដែលមានតម្លៃសមរម្យ និងបំពេញតាមគោលដៅកម្រិតសេវាកម្មរបស់កម្មវិធី។",
+   "keyPoints": [
+    "អ្នកប្រើប្រាស់អាចបញ្ជាក់គោលដៅតួលេខជាក់លាក់សម្រាប់ភាពយឺតយ៉ាវ អត្រាបញ្ជូន ឬតម្លៃចំណាយ។",
+    "SageMaker AI ធ្វើតេស្តកំណត់រចនាសម្ព័ន្ធ និងវិនិច្ឆ័យថាតើសម្រេចគោលដៅ MET ឬអត់ MET។",
+    "រចនាសម្ព័ន្ធដែលបំពេញតាមគោលដៅត្រូវបានដាក់ចំណាត់ថ្នាក់តាមតម្លៃទាបបំផុត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Amazon SageMaker AI 推理推荐中设置数值目标",
+   "summary": "Amazon SageMaker AI 推理推荐现在为生成式 AI 工作负载支持数值性能目标。用户无需仅针对最低成本或最低延迟等方向进行优化，而是可以指定准确的数值目标，例如最大 p90 延迟、最低吞吐量或成本上限。该功能会对候选配置进行基准测试，报告是否达到目标，并按成本对合格的选项进行排序。",
+   "impact": "此功能可以帮助开发人员和技术团队找到严格满足应用服务级别目标的经济高效部署配置，而无需为过高的速度支付过多费用。",
+   "keyPoints": [
+    "用户可以指定针对延迟、吞吐量或成本的具体数值目标。",
+    "SageMaker AI 对候选配置进行基准测试，并根据目标将其判定为达成或未达成。",
+    "满足目标的合格配置将按成本从低到高进行排序。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon SageMaker AI 추론 권장 사항에서 숫자 목표 설정",
+   "summary": "Amazon SageMaker AI 추론 권장 사항은 이제 생성형 AI 워크로드에 대한 숫자 성능 목표를 지원합니다. 사용자는 최저 비용이나 최저 지연 시간과 같은 일반적인 방향으로만 최적화하는 대신 최대 p90 지연 시간, 최소 처리량 또는 비용 상한선과 같은 정확한 숫자 목표를 지정할 수 있습니다. 이 기능은 후보 구성을 벤치마킹하고 목표 달성 여부를 보고하며 충족하는 옵션을 비용순으로 정렬합니다.",
+   "impact": "이 기능은 개발자와 기술 팀이 과도한 속도에 비용을 낭비하지 않고 애플리케이션 서비스 수준 목표를 엄격하게 충족하는 비용 효율적인 배포 구성을 찾는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "사용자는 지연 시간, 처리량 또는 비용에 대한 정확한 숫자 목표를 지정할 수 있습니다.",
+    "SageMaker AI는 후보 구성을 벤치마킹하고 목표에 대한 달성 여부를 판정합니다.",
+    "목표를 충족하는 적격 구성은 최저 비용순으로 정렬됩니다."
+   ]
+  }
+ }
+}
