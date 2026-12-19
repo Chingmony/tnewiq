@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a8de762349b7af4c",
+ "contentHash": "ed607acf10489e7a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:39:36.096Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS Lambda durable functions now supports stopping executions in bulk",
+   "summary": "AWS Lambda durable functions now allows users to stop multiple durable executions using a single API request. The new StopDurableExecutionsByFunction API initiates a background job that stops specified executions or all executions for a given function. Users can filter operations by function version, start time, and execution state.",
+   "impact": "This feature could simplify incident management and operational tasks for developers running large-scale applications by allowing them to quickly clear stuck or outdated workflows. Security teams and developers may find it useful for cleaning up leftover test data or stopping bad deployments efficiently.",
+   "keyPoints": [
+    "Stop multiple durable executions with a single API request using StopDurableExecutionsByFunction.",
+    "Filter executions by function version, started before time, and whether they are running or paused.",
+    "Preview jobs using a dry run mode before executing the bulk stop operation.",
+    "Track and cancel jobs using GetDurableExecutionJob, ListDurableExecutionJobs, and CancelDurableExecutionJob APIs."
+   ]
+  },
+  "km": {
+   "title": "AWS Lambda durable functions ឥឡូវនេះគាំទ្រការបញ្ឈប់ការប្រតិបត្តិជាក្រុម",
+   "summary": "មុខងារ durable functions របស់ AWS Lambda ឥឡូវនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់បញ្ឈប់ការប្រតិបត្តិដែលធន់ទ្រាំច្រើនក្នុងពេលតែមួយដោយប្រើសំណើ API តែមួយ។ API ថ្មី StopDurableExecutionsByFunction ចាប់ផ្តើមការងារផ្ទៃខាងក្រោយដែលបញ្ឈប់ការប្រតិបត្តិដែលបានបញ្ជាក់ ឬការប្រតិបត្តិទាំងអស់សម្រាប់មុខងារដែលបានផ្តល់ឱ្យ។ អ្នកប្រើប្រាស់អាចច្រោះប្រតិបត្តិការតាមកំណែមុខងារ ពេលវេលាចាប់ផ្តើម និងស្ថានភាពប្រតិបត្តិ។",
+   "impact": "មុខងារនេះអាចជួយសម្រួលដល់ការគ្រប់គ្រងឧប្បត្តិហេតុ និងកិច្ចការប្រតិបត្តិការសម្រាប់អ្នកអភិវឌ្ឍន៍ដែលដំណើរការកម្មវិធីខ្នាតធំ។ វាអាចជួយសម្អាតដំណើរការដែលជាប់គាំង ឬឈប់ដំណើរការខុសប្រក្រតីបានយ៉ាងឆាប់រហ័ស។",
+   "keyPoints": [
+    "បញ្ឈប់ការប្រតិបត្តិជាក្រុមជាមួយនឹងសំណើ API តែមួយ។",
+    "តម្រៀបការប្រតិបត្តិដោយផ្អែកលើកំណែមុខងារ និងស្ថានភាព។",
+    "អាចមើលជាមុននូវការងារមុនពេលដំណើរការ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Lambda durable functions 现在支持批量停止执行",
+   "summary": "AWS Lambda durable functions 现在支持通过单个 API 请求停止多个持久执行。全新的 StopDurableExecutionsByFunction API 可以启动后台作业，用于停止给定函数的所有执行或指定的执行集。用户可以按函数版本、开始时间以及运行或暂停状态来指定停止范围。",
+   "impact": "该功能可以简化在生产环境中大规模运行应用程序时的运维操作，使开发人员和运维团队能够更轻松地处理由故障或错误部署引起的卡住的执行。通过批量操作，可以高效清理旧代码的执行或测试留下的数据。",
+   "keyPoints": [
+    "使用新的 StopDurableExecutionsByFunction API 通过单个请求批量停止执行。",
+    "支持按函数版本、开始时间以及运行或暂停状态进行筛选。",
+    "在运行批量停止操作之前，可以通过干跑模式预览作业。",
+    "提供相关 API 用于跟踪和取消后台作业。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Lambda durable functions, 이제 대량 실행 중지 지원",
+   "summary": "AWS Lambda durable functions는 이제 단일 API 요청으로 여러 내구성 실행을 일괄 중지하는 기능을 지원합니다. 새로운 StopDurableExecutionsByFunction API는 지정된 함수의 모든 실행 또는 지정한 실행 세트를 중지하는 백그라운드 작업을 시작합니다. 사용자는 함수 버전, 시작 시간, 실행 중 또는 일시 중지 상태 여부로 대상을 지정할 수 있습니다.",
+   "impact": "이 기능은 대규모로 프로덕션 환경을 운영하는 개발자와 운영 팀이 장애나 잘못된 배포로 인해 중단된 워크플로를 효율적으로 관리하고 정리할 수 있도록 돕습니다. 드라이 런 모드를 통해 작업을 미리 확인하고 백그라운드 작업을 추적할 수 있습니다.",
+   "keyPoints": [
+    "StopDurableExecutionsByFunction API를 사용하여 단일 요청으로 여러 실행을 일괄 중지합니다.",
+    "함수 버전, 시작 시간, 실행 상태에 따라 필터링할 수 있습니다.",
+    "드라이 런 모드를 통해 대량 중지 작업을 미리 볼 수 있습니다.",
+    "관련 API를 통해 작업을 추적하고 취소할 수 있습니다."
+   ]
+  }
+ }
+}

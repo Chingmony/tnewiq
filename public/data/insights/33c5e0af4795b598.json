@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "33c5e0af4795b598",
+ "contentHash": "5f8778a86edf9727",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:36:56.786Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "summary": "Two new plugins have been released for Datasette Advent on day 18. The datasette-import-from-url plugin provides a user interface to paste URLs for CSV, TSV, and JSON data to import them into a table. The datasette-open-data-search plugin searches Socrata government open data portals for data URLs and pre-populates the import form.",
+   "impact": "Users can test these new plugins directly in their browser using Datasette Lite. These tools may streamline the process of finding and importing open government data into Datasette tables.",
+   "keyPoints": [
+    "Released as part of Datasette Advent Day 18",
+    "datasette-import-from-url allows importing CSV, TSV, and JSON via a URL",
+    "datasette-open-data-search integrates with Socrata government open data portals",
+    "Both plugins can be tried in Datasette Lite in the browser"
+   ]
+  },
+  "km": {
+   "title": "ស្វែងរកផតថលទិន្នន័យបើកចំហ និងនាំចូលទិន្នន័យចូលទៅក្នុង Datasette (Datasette Advent ថ្ងៃទី 18)",
+   "summary": "កម្មវិធីជំនួយថ្មីចំនួនពីរត្រូវបានចេញផ្សាយសម្រាប់ Datasette Advent ថ្ងៃទី 18 ។ datasette-import-from-url ផ្តល់នូវចំណុចប្រទាក់អ្នកប្រើដើម្បីបិទភ្ជាប់ URL សម្រាប់ទិន្នន័យ CSV, TSV និង JSON ដើម្បីនាំចូលទៅក្នុងតារាងមួយ។ datasette-open-data-search ស្វែងរកផតថលទិន្នន័យបើកចំហរបស់រដ្ឋាភិបាល Socrata សម្រាប់ URL ទិន្នន័យ និងបំពេញទម្រង់នាំចូលជាមុន។",
+   "impact": "អ្នកប្រើប្រាស់អាចសាកល្បងកម្មវិធីជំនួយថ្មីទាំងនេះដោយផ្ទាល់នៅក្នុងកម្មវិធីរុករករបស់ពួកគេតាមរយៈ Datasette Lite ។ ឧបករណ៍ទាំងនេះអាចសម្រួលដល់ដំណើរការនៃការស្វែងរក និងនាំចូលទិន្នន័យបើកចំហរបស់រដ្ឋាភិបាលទៅក្នុងតារាង Datasette ។",
+   "keyPoints": [
+    "បានចេញផ្សាយជាផ្នែកមួយនៃ Datasette Advent ថ្ងៃទី 18",
+    "datasette-import-from-url អនុញ្ញាតឱ្យនាំចូល CSV, TSV និង JSON តាមរយៈ URL",
+    "datasette-open-data-search រួមបញ្ចូលជាមួយផតថលទិន្នន័យបើកចំហរដ្ឋាភិបាល Socrata",
+    "កម្មវិធីជំនួយទាំងពីរអាចសាកល្បងបាននៅក្នុង Datasette Lite ក្នុងកម្មវិធីរុករក"
+   ]
+  },
+  "zh-CN": {
+   "title": "搜索开放数据门户并将数据导入 Datasette (Datasette Advent 第 18 天)",
+   "summary": "Datasette Advent 推出了两个新插件。datasette-import-from-url 提供了一个用户界面，用于粘贴 CSV、TSV 和 JSON 数据的 URL 以将其导入表格中。datasette-open-data-search 则用于在 Socrata 政府开放数据门户中搜索数据的 URL，并预先填充导入表单以启动导入。",
+   "impact": "用户可以直接在浏览器的 Datasette Lite 中试用这些新插件。这些工具可能会简化查找开放政府数据并将其导入 Datasette 表格的过程。",
+   "keyPoints": [
+    "作为 Datasette Advent 第 18 天的内容发布",
+    "datasette-import-from-url 允许通过 URL 导入 CSV、TSV 和 JSON",
+    "datasette-open-data-search 与 Socrata 政府开放数据门户集成",
+    "这两个插件都可以在浏览器的 Datasette Lite 中进行测试"
+   ]
+  },
+  "ko": {
+   "title": "오픈 데이터 포털 검색 및 Datasette로 데이터 가져오기 (Datasette Advent 18일차)",
+   "summary": "Datasette Advent의 18일차를 맞아 두 가지 새로운 플러그인이 공개되었습니다. datasette-import-from-url은 CSV, TSV, JSON 데이터의 URL을 붙여넣어 테이블로 가져올 수 있는 사용자 인터페이스를 제공합니다. datasette-open-data-search는 Socrata 정부 오픈 데이터 포털에서 데이터 URL을 검색하고 가져오기 양식을 미리 채워줍니다.",
+   "impact": "사용자는 브라우저의 Datasette Lite에서 이 새로운 플러그인들을 직접 체험해 볼 수 있습니다. 이러한 도구들은 정부 오픈 데이터를 찾아 Datasette 테이블로 가져오는 과정을 간소화할 수 있습니다.",
+   "keyPoints": [
+    "Datasette Advent 18일차의 일환으로 공개됨",
+    "datasette-import-from-url은 URL을 통해 CSV, TSV, JSON 가져오기를 지원함",
+    "datasette-open-data-search는 Socrata 정부 오픈 데이터 포털과 연동됨",
+    "두 플러그인 모두 브라우저 내 Datasette Lite에서 직접 테스트 가능함"
+   ]
+  }
+ }
+}

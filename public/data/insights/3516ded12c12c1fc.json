@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3516ded12c12c1fc",
+ "contentHash": "7d5198540f40643b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:35:41.893Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+   "summary": "AWS Control Tower Account Factory for Terraform (AFT) version 1.25.0 is now available and introduces support for the AWS European Sovereign Cloud. The update brings new networking capabilities and organizations vending method updates, allowing automatic VPC creation and account vending into controls-only OUs. Additionally, it adds opt-in supply-chain security controls such as Terraform CLI checksum verification and dependency lock file enforcement.",
+   "impact": "Developers and security teams may benefit from improved account provisioning automation and enhanced supply-chain security options. These features could help maintain consistent provider versions and ensure pre-configured networking for new AWS accounts.",
+   "keyPoints": [
+    "AFT is now available in the AWS European Sovereign Cloud.",
+    "Version 1.25.0 enables automatic VPC creation in new accounts based on user configuration.",
+    "Accounts can now be vended into controls-only OUs.",
+    "New opt-in features include Terraform CLI checksum verification and dependency lock file enforcement."
+   ]
+  },
+  "km": {
+   "title": "AWS Control Tower AFT 1.25.0 បន្ថែម AWS European Sovereign Cloud និងការគ្រប់គ្រងសុវត្ថិភាព",
+   "summary": "AWS Control Tower Account Factory for Terraform (AFT) កំណែ 1.25.0 ឥឡូវនេះមាននៅលើ AWS European Sovereign Cloud ហើយ។ ការអាប់ដេតនេះនាំមកនូវសមត្ថភាពបណ្តាញថ្មី និងការគ្រប់គ្រងថ្មីសម្រាប់ការបង្កើតគណនីតាមរយៈ AWS Organizations។ វាកጅምបន្ថែមជម្រើសសុវត្ថិភាពខ្សែសង្វាក់ផ្គត់ផ្គង់ដូចជាការផ្ទៀងផ្ទាត់ checksum និងការบังคับប្រើប្រាស់ឯកសារចាក់សោបណ្តោះអាសន្នផងដែរ។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យា និងសុវត្ថិភាពអាចទទួលបានផលប្រយោជន៍ពីស្វ័យប្រវត្តិកម្មនៃការបង្កើតគណនី និងជម្រើសសុវត្ថិភាពដែលបានកែលម្អ។ មុខងារទាំងនេះអាចជួយរក្សាកំណែស៊ីសង្វាក់គ្នានៃអ្នកផ្តល់សេវា និងរៀបចំប្រព័ន្ធបណ្តាញទុកជាមុនសម្រាប់គណនីថ្មី។",
+   "keyPoints": [
+    "AFT ឥឡូវនេះមាននៅលើ AWS European Sovereign Cloud។",
+    "កំណែ 1.25.0 អនុញ្ញាតឱ្យបង្កើត VPC ដោយស្វ័យប្រវត្តិនៅក្នុងគណនីថ្មី។",
+    "អាចបង្កើតគណនីចូលទៅក្នុង controls-only OUs បាន។",
+    "មុខងារសុវត្ថិភាពថ្មីរួមមានការផ្ទៀងផ្ទាត់ Terraform CLI checksum និងការบังคับใช้ឯកសារចាក់សោបណ្តោះអាសន្ន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Control Tower AFT 1.25.0 添加了 AWS European Sovereign Cloud 和安全控制功能",
+   "summary": "AWS Control Tower Account Factory for Terraform (AFT) 现已在 AWS European Sovereign Cloud 中可用。版本 1.25.0 为组织分发方法添加了新功能，允许在每个新账户中自动创建 VPC，并将账户分发到仅启用控制的组织单元（OU）。此外，它还增加了两项默认关闭的可选供应链安全功能：验证 Terraform CLI 的校验和以及强制执行 Terraform 依赖项锁定文件。",
+   "impact": "开发人员和安全团队可以利用改进的账户配置自动化和增强的供应链安全选项。这些功能可能有助于保持提供商版本的一致性，并为新 AWS 账户预先配置网络。",
+   "keyPoints": [
+    "AFT 现已在 AWS European Sovereign Cloud 中可用。",
+    "版本 1.25.0 允许在基于用户配置的新账户中创建 VPC。",
+    "AFT 可以将账户分发到仅包含控制策略而无基线的 OU 中。",
+    "新增了可选的 Terraform CLI 校验和验证和依赖项锁定文件强制执行功能以提升供应链安全。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Control Tower AFT 1.25.0, AWS European Sovereign Cloud 및 보안 제어 기능 추가",
+   "summary": "AWS Control Tower Account Factory for Terraform (AFT) 버전 1.25.0이 이제 AWS European Sovereign Cloud에서 제공됩니다. 이 업데이트는 조직 공급 방식을 위한 새로운 기능과 네트워크 자동화 기능을 도입하여, 각 새 계정에 VPC를 자동으로 생성하고 제어 전용 OU에 계정을 공급할 수 있도록 지원합니다. 또한 공급망 보안 강화를 위해 Terraform CLI 체크섬 검증 및 의존성 잠금 파일 강제 적용이라는 선택적 옵션을 추가했습니다.",
+   "impact": "개발자와 보안 팀은 향상된 계정 프로비저닝 자동화와 강화된 공급망 보안 옵션의 혜택을 누릴 수 있습니다. 이러한 기능은 일관된 프로바이더 버전을 유지하고 새 AWS 계정에 대한 네트워크를 미리 구성하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "AFT가 이제 AWS European Sovereign Cloud에서 지원됩니다.",
+    "버전 1.25.0은 사용자가 구성한 설정에 따라 새 계정에 VPC를 자동으로 생성할 수 있습니다.",
+    "컨트롤 전용 OU에 계정을 공급하는 기능이 추가되었습니다.",
+    "Terraform CLI 체크섬 검증 및 의존성 잠금 파일 강제 적용 기능이 선택적 옵션으로 추가되었습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "60f468f820b84ff8",
+ "contentHash": "b14c7c86f8cfb186",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:40:54.110Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Observing BGP during an RPKI outage",
+   "summary": "On November 18, 2026, an issue occurred with the renewal of the RIPE Network Coordination Centre RPKI trust anchor certificate. The certificate was published before its validity period started, causing relying parties to download a not-yet-valid certificate. Because no fallback behavior was previously defined for trust anchor certificates, everything under that trust anchor disappeared from validation results, impacting internet routing stability.",
+   "impact": "This incident highlights how critical RPKI has become to internet routing stability. Security teams and network operators may need to deploy diverse validator implementations and ensure safeguards like RFC 10097 are adopted to improve RPKI validation resilience.",
+   "keyPoints": [
+    "The RIPE NCC RPKI trust anchor certificate was published 15 minutes before its validity period started.",
+    "No failed-fetch or fallback behavior was previously defined in standards for trust anchor certificates, unlike other RPKI objects.",
+    "RFC 10097, published on the day of the incident, defines tiebreaking rules to prevent not-yet-valid certificates from breaking RPKI validation."
+   ]
+  },
+  "km": {
+   "title": "ការសង្កេតមើល BGP ក្នុងអំឡុងពេលដាច់ RPKI",
+   "summary": "កាលពីថ្ងៃទី ១៨ ខែវិច្ឆិកា ឆ្នាំ ២០២៦ មានបញ្ហាបានកើតឡើងជាមួយនឹងការបន្តវិញ្ញាបនបត្រ trust anchor របស់ RPKI របស់ RIPE Network Coordination Centre។ វិញ្ញាបនបត្រនេះត្រូវបានផ្សព្វផ្សាយមុនពេលរយៈពេលសុពលភាពរបស់វាចាប់ផ្តើម ដែលបណ្តាលឱ្យភាគីពាក់ព័ន្ធទាញយកវិញ្ញាបនបត្រដែលមិនទាន់មានសុពលភាព។ ដោយសារតែមិនមានកំណត់អាកប្បកិរិយាត្រឡប់ក្រោយសម្រាប់វិញ្ញាបនបត្រ trust anchor នោះ អ្វីៗទាំងអស់នៅក្រោម trust anchor នោះបានបាត់ពីលទ្ធផលនៃការផ្ទៀងផ្ទាត់។",
+   "impact": "ឧប្បត្តិហេតុនេះបង្ហាញពីសារៈសំខាន់របស់ RPKI ចំពោះស្ថិរភាពនៃការបញ្ជូនបន្តនៅលើអ៊ីនធឺណិត។ ក្រុមសន្តិសុខ និងអ្នកប្រតិបត្តិបណ្តាញអាចចាំបាច់ត្រូវដាក់ពង្រាយកម្មវិធីផ្ទៀងផ្ទាត់ផ្សេងៗគ្នា និងធានាការអនុវត្តវិធានការការពារដូចជា RFC 10097 ដើម្បីបង្កើនភាពធន់ទ្រាំ។",
+   "keyPoints": [
+    "វិញ្ញាបនបត្រ trust anchor របស់ RPKI របស់ RIPE NCC ត្រូវបានផ្សព្វផ្សាយ ១៥ នាទីមុនពេលសុពលភាពរបស់វាចាប់ផ្តើម។",
+    "គ្មានអាកប្បកិរិយាបដិសេធ ឬបម្រុងទុកត្រូវបានកំណត់សម្រាប់វិញ្ញាបនបត្រ trust anchor នោះទេ។",
+    "RFC 10097 ដែលត្រូវបានចេញផ្សាយនៅថ្ងៃកើតហេតុ កំណត់ច្បាប់ដើម្បីការពារកុំឱ្យវិញ្ញាបនបត្រដែលមិនទាន់មានសុពលភាពបំផ្លាញការផ្ទៀងផ្ទាត់ RPKI។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 RPKI 故障期间观察 BGP",
+   "summary": "2026年11月18日，RIPE Network Coordination Centre 的 RPKI 信任锚证书续订出现问题。该证书在其生效日期开始前就已发布，导致依赖方下载了尚未生效的证书。由于此前未对信任锚证书定义失败获取行为，该信任锚下的所有内容都在验证结果中消失，影响了互联网路由的稳定性。",
+   "impact": "这一事件突显了 RPKI 对互联网路由稳定性的重要性。安全团队和网络运营商可能需要部署不同的验证器实现，并确保采用 RFC 10097 等安全防范措施，以提高 RPKI 验证的韧性。",
+   "keyPoints": [
+    "RIPE NCC 的 RPKI 信任锚证书在其生效时间前 15 分钟就被发布。",
+    "与其它 RPKI 对象不同，信任锚证书此前没有定义失败获取或回退行为。",
+    "在事件发生当天发布的 RFC 10097 定义了决胜规则，以防止尚未生效的证书破坏 RPKI 验证。"
+   ]
+  },
+  "ko": {
+   "title": "RPKI 중단 중 BGP 관찰",
+   "summary": "2026년 11월 18일 RIPE Network Coordination Centre의 RPKI 신뢰 앵커 인증서 갱신과 관련된 문제가 발생했습니다. 이 인증서는 유효기간이 시작되기 전에 게시되어 의존 당사자들이 아직 유효하지 않은 인증서를 다운로드하게 만들었습니다. 신뢰 앵커 인증서에 대한 대체 동작이 정의되어 있지 않았기 때문에 해당 신뢰 앵커 아래의 모든 항목이 검증 결과에서 사라졌습니다.",
+   "impact": "이번 사건은 RPKI가 인터넷 라우팅 안정성에 얼마나 중요해졌는지를 보여줍니다. 보안 팀과 네트워크 운영자는 다양한 검증기 구현을 배포하고 RFC 10097과 같은 보호 조치가 채택되도록 하여 RPKI 검증 복원력을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "RIPE NCC의 RPKI 신뢰 앵커 인증서는 유효기간 시작 15분 전에 게시되었습니다.",
+    "다른 RPKI 객체와 달리 신뢰 앵커 인증서에는 실패 시 가져오기 동작이 정의되어 있지 않았습니다.",
+    "사건 당일에 게시된 RFC 10097은 아직 유효하지 않은 인증서가 RPKI 검증을 깨뜨리는 것을 방지하는 규칙을 정의합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d4cf6d9f914c009c",
+ "contentHash": "4a286e2e1890d4bb",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:37:43.922Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+   "summary": "Kubernetes v1.38 has promoted file user ownership (UID) fields for configMap, secret, downwardAPI, and projected volumes to beta. Enabled by default through the AtomicWriteVolumeUserFields feature gate, this feature solves issues where popular software requires strict file ownership like non-root UIDs. Previously, workarounds involving initContainers running as root were used, which fail in clusters enforcing restricted Pod Security Standards.",
+   "impact": "This feature could help developers and security teams configure volume file ownership without relying on root initContainers, allowing compliance with restricted Pod Security Standards. It may reduce maintenance overhead and configuration friction for software requiring strict non-root file ownership.",
+   "keyPoints": [
+    "File user ownership fields for configMap, secret, downwardAPI, and projected volumes are promoted to beta in Kubernetes v1.38.",
+    "The feature is enabled by default via the AtomicWriteVolumeUserFields feature gate.",
+    "Supports defaultUser at the volume level and user at the item level to set owner UIDs at creation time.",
+    "Eliminates the need for root initContainers to run chown, supporting clusters with restricted Pod Security Standards."
+   ]
+  },
+  "km": {
+   "title": "Kubernetes v1.38៖ វិធីសាស្ត្រប្រសើរជាងមុនក្នុងការកំណត់រចនាសម្ព័ន្ធម្ចាស់ឯកសារនៃភាគទំហំឯកសារ",
+   "summary": "នៅក្នុង Kubernetes v1.38 វាលកម្មសិទ្ធិអ្នកប្រើប្រាស់ឯកសារ (UID) សម្រាប់ configMap, secret, downwardAPI និង projected volumes ត្រូវបានដំឡើងកម្រិតដល់បេតា។លក្ខណៈពិសេសនេះត្រូវបានបើកដំណើរការតាមលំនាំដើមតាមរយៈច្រកលក្ខណៈពិសេស AtomicWriteVolumeUserFields។វាដោះស្រាយបញ្ហាដែលកម្មវិធីពេញនិយមទាមទារកម្មសិទ្ធិឯកសារតឹងរ៉ឹងដូចជា UID ដែលមិនមែនជា root ដែលពីមុនត្រូវការដំណោះស្រាយបណ្តោះអាសន្នជាមួយ initContainers ដំណើរការជា root។",
+   "impact": "លក្ខណៈពិសេសនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការកំណត់រចនាសម្ព័ន្ធកម្មសិទ្ធិឯកសារដោយមិនចាំបាច់ពឹងផ្អែកលើ root initContainers នោះទេ។វាអាចជួយសម្រួលដល់ការអនុលោមតាមស្តង់ដារសន្តិសុខ Pod ដែលមានកម្រិតតឹងរ៉ឹង និងកាត់បន្ថយការថែទាំ។",
+   "keyPoints": [
+    "វាលកម្មសិទ្ធិអ្នកប្រើប្រាស់ឯកសារត្រូវបានដំឡើងដល់បេតា in Kubernetes v1.38។",
+    "លក្ខណៈពិសេសនេះត្រូវបានបើកដំណើរការតាមលំនាំដើមតាមរយៈ AtomicWriteVolumeUserFields។",
+    "អនុញ្ញាតឱ្យកំណត់ defaultUser នៅកម្រិត volume និង user នៅកម្រិត item ដើម្បីកំណត់ owner UIDs។",
+    "លុបបំបាត់តម្រូវការប្រើប្រាស់ root initContainers ដើម្បីដំណើរការ chown។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Kubernetes v1.38：配置卷文件所有者的新方法",
+   "summary": "Kubernetes v1.38 将 configMap、secret、downwardAPI 和 projected 卷的文件用户所有权 (UID) 字段升级为 beta 版本。该功能通过 AtomicWriteVolumeUserFields 特性门控默认启用。它解决了许多流行软件对严格文件所有权的要求，避免了在强制执行受限制的 Pod 安全标准的集群中无法使用以 root 运行 initContainers 的变通方法。",
+   "impact": "该功能可以帮助开发人员和安全团队在不依赖 root initContainers 的情况下配置卷文件所有权，从而使集群能够符合受限制的 Pod 安全标准。它还可能减少维护开销并降低配置摩擦。",
+   "keyPoints": [
+    "configMap、secret、downwardAPI 和 projected 卷的文件用户所有权字段在 Kubernetes v1.38 中升级为 beta。",
+    "该功能通过 AtomicWriteVolumeUserFields 特性门控默认启用。",
+    "支持在卷级别设置 defaultUser 以及在项级别设置 user 来指定所有者 UID。",
+    "消除了通过 root 运行 initContainers 执行 chown 的需要，适应受限制的 Pod 安全标准集群。"
+   ]
+  },
+  "ko": {
+   "title": "Kubernetes v1.38: 볼륨 파일의 파일 소유자를 구성하는 더 나은 방법",
+   "summary": "Kubernetes v1.38에서는 configMap, secret, downwardAPI 및 projected 볼륨에 대한 파일 사용자 소유권(UID) 필드가 베타 버전으로 승격되었습니다. 이 기능은 AtomicWriteVolumeUserFields 기능 게이트를 통해 기본적으로 활성화됩니다. 이는 인기 있는 소프트웨어가 요구하는 엄격한 파일 소유권 문제를 해결하며, 제한된 Pod 보안 표준을 강제하는 클러스터에서 root로 initContainers를 실행하는 우회 방법을 사용할 수 없던 문제를 해결합니다.",
+   "impact": "이 기능은 개발자와 보안 팀이 root initContainers에 의존하지 않고 볼륨 파일 소유권을 구성할 수 있도록 도와주어 제한된 Pod 보안 표준 준수를 가능하게 합니다. 또한 유지 관리 오버헤드와 구성 마찰을 줄일 수 있습니다.",
+   "keyPoints": [
+    "configMap, secret, downwardAPI 및 projected 볼륨의 파일 사용자 소유권 필드가 Kubernetes v1.38에서 베타로 승격되었습니다.",
+    "AtomicWriteVolumeUserFields 기능 게이트를 통해 기본적으로 활성화됩니다.",
+    "볼륨 수준의 defaultUser와 항목 수준의 user를 통해 소유자 UID를 설정할 수 있습니다.",
+    "chown을 수행하기 위해 root initContainers를 실행할 필요성을 없애 제한된 Pod 보안 표준을 지원합니다."
+   ]
+  }
+ }
+}

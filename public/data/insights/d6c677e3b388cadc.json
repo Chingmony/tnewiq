@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d6c677e3b388cadc",
+ "contentHash": "108e5e54f4c8d266",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:37:54.448Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "summary": "At AWS re:Invent 2026, AWS introduced new capabilities in Amazon Bedrock AgentCore to help organizations manage and predict AI agent economics. These include fleet cost visibility, agent-level cost attribution in Observability, and AI cost governance. The tools are designed to address concerns regarding runaway costs and uncertainty surrounding return on investment for autonomous agents.",
+   "impact": "Developers and security or operations teams could use these capabilities to monitor granular cost drivers, set up budget controls, and correlate session costs with task success. This may help organizations optimize resource consumption and move past pilot phases for multi-agent workflows.",
+   "keyPoints": [
+    "AWS introduced three capabilities for AI cost management at re:Invent 2026, including fleet cost in AWS Agent Registry and cost visibility in Amazon Bedrock AgentCore Observability.",
+    "AgentCore Observability attributes estimated costs across model inference, runtime compute, gateway, memory, browser, code interpreter, and online evaluations.",
+    "Cost estimates rely on public AWS pricing for operational monitoring and optimization rather than invoice reconciliation."
+   ]
+  },
+  "km": {
+   "title": "ការស្វែងយល់ពីតម្លៃចំណាយលើភ្នាក់ងារ AI៖ ការមើលឃើញតម្លៃកម្រិតភ្នាក់ងារជាមួយ Amazon Bedrock AgentCore",
+   "summary": "នៅក្នុងព្រឹត្តិការណ៍ AWS re:Invent 2026, AWS បានណែនាំសមត្ថភាពថ្មីៗនៅក្នុង Amazon Bedrock AgentCore ដើម្បីជួយអង្គការនានាក្នុងការគ្រប់គ្រង និងព្យាករណ៍សេដ្ឋកិច្ចរបស់ភ្នាក់ងារ AI។ សមត្ថភាពទាំងនេះរួមមានការមើលឃើញថ្លៃចំណាយកងនាវាភ្នាក់ងារ ការកំណត់តម្លៃតាមកម្រិតភ្នាក់ងារ និងអភិបាលកិច្ចថ្លៃចំណាយ AI។ ឧបករណ៍ទាំងនេះត្រូវបានរចនាឡើងដើម្បីដោះស្រាយការព្រួយបារម្ភអំពីការចំណាយដែលមិនអាចគ្រប់គ្រងបាន។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យា និងប្រតិបត្តិការអាចប្រើប្រាស់មុខងារទាំងនេះដើម្បីតាមដໍុះដានកត្តាជំរុញតម្លៃលម្អិត កំណត់ការគ្រប់គ្រងថវិកា និងបង្កើនប្រសិទ្ធភាពនៃការប្រើប្រាស់ធនធាន។",
+   "keyPoints": [
+    "AWS បានណែនាំសមត្ថភាពថ្មីបីសម្រាប់ការគ្រប់គ្រងតម្លៃចំណាយ AI នៅក្នុងព្រឹត្តិការណ៍ re:Invent 2026។",
+    "AgentCore Observability បែងចែកតម្លៃប៉ាន់ស្មានឆ្លងកាត់ការសន្និដ្ឋានម៉ូដែល ការគណនាពេលរត់ និងសមាសធាតុផ្សេងៗទៀត។",
+    "ការប៉ាន់ស្មានតម្លៃគឺផ្អែកលើតម្លៃសាធារណៈរបស់ AWS សម្រាប់ជាការត្រួតពិនិត្យប្រតិបត្តិការ និងការបង្កើនប្រសិទ្ធភាព។"
+   ]
+  },
+  "zh-CN": {
+   "title": "理解人工智能代理成本：使用 Amazon Bedrock AgentCore 实现代理级成本可见性",
+   "summary": "在 AWS re:Invent 2026 大会上，AWS 推出了 Amazon Bedrock AgentCore 的新功能，旨在帮助企业管理和预测 AI 代理的经济效益。这些功能包括舰队成本可见性、Observability 中的代理级成本归因以及 AI 成本治理。这些工具旨在解决对失控成本和自主代理投资回报率不确定性的担忧。",
+   "impact": "开发人员和技术团队可以使用这些功能监控详细的成本驱动因素、建立预算控制并将会话成本与任务成功率相关联。这可能有助于组织优化资源消耗并推进多代理工作流程。",
+   "keyPoints": [
+    "AWS 在 re:Invent 2026 上推出了三项用于 AI 成本管理的新功能。",
+    "AgentCore Observability 将估计成本分配到模型推理、运行时计算、网关、内存、浏览器、代码解释器和在线评估中。",
+    "成本估计基于 AWS 公共定价，用于运营监控和优化，而非发票对账。"
+   ]
+  },
+  "ko": {
+   "title": "AI 에이전트 비용 이해하기: Amazon Bedrock AgentCore를 통한 에이전트 수준의 비용 가시성",
+   "summary": "AWS는 re:Invent 2026에서 조직이 AI 에이전트 경제성을 관리하고 예측할 수 있도록 돕는 Amazon Bedrock AgentCore의 새로운 기능들을 발표했습니다. 여기에는 에이전트 레지스트리의 플릿 비용, Observability의 에이전트 수준 비용 산정, 그리고 AI 비용 거버넌스가 포함됩니다. 이러한 도구들은 통제 불가능한 비용과 투자 수익률에 대한 우려를 해결하기 위해 설계되었습니다.",
+   "impact": "개발자와 운영 팀은 이러한 기능을 사용하여 세부적인 비용 동인을 모니터링하고 예산 통제를 설정하며 세션 비용을 작업 성공률과 연관시킬 수 있습니다. 이를 통해 조직은 리소스 소비를 최적화하고 멀티 에이전트 워크플로를 확장하는 데 도움을 받을 수 있습니다.",
+   "keyPoints": [
+    "AWS는 re:Invent 2026에서 AI 비용 관리를 위한 세 가지 새로운 기능을 소개했습니다.",
+    "AgentCore Observability는 모델 추론, 런타임 연산, 게이트웨이, 메모리, 브라우저, 코드 인터프리터 전반에 걸쳐 예상 비용을 귀속시킵니다.",
+    "비용 견적은 공개된 AWS 가격을 기반으로 하며 인보이스 대조가 아닌 운영 모니터링 및 최적화를 목적으로 합니다."
+   ]
+  }
+ }
+}

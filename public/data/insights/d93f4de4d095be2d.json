@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d93f4de4d095be2d",
+ "contentHash": "b44e1e76d160c548",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:39:45.703Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "summary": "ijson-pyodide 3.6.0.post1 has been published as a stop-gap release because the ijson Python streaming JSON parser library lacks an official WebAssembly/Pyodide wheel on PyPI. This release allows developers to handle dependencies for platforms like emscripten. It was created to support Datasette plugins running in Datasette Lite.",
+   "impact": "This release could help developers using Datasette plugins in Datasette Lite by providing a working streaming JSON parser dependency for WebAssembly environments. It may serve as a temporary solution until an official Pyodide wheel becomes available.",
+   "keyPoints": [
+    "ijson-pyodide 3.6.0.post1 is published as a stop-gap release",
+    "Created because ijson does not yet have a WebAssembly/Pyodide wheel on PyPI",
+    "Designed for use with emscripten in pyproject.toml dependencies",
+    "Helps support dependencies needed for Datasette plugins in Datasette Lite"
+   ]
+  },
+  "km": {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "summary": "កំណែ ijson-pyodide 3.6.0.post1 ត្រូវបានចេញផ្សាយជាបណ្តោះអាសន្ន ដោយសារបណ្ណាល័យវិភាគ JSON ប្រភេទ streaming របស់ Python ដែលមានឈ្មោះថា ijson មិនទាន់មាន WebAssembly/Pyodide wheel នៅលើ PyPI នៅឡើយទេ។ ការចេញផ្សាយនេះអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍ប្រើប្រាស់វាសម្រាប់វេទិកាដូចជា emscripten។ វាត្រូវបានបង្កើតឡើងដើម្បីគាំទ្រដល់ Datasette plugins ដែលដំណើរការក្នុង Datasette Lite។",
+   "impact": "ការចេញផ្សាយនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ដែលប្រើប្រាស់ Datasette plugins ក្នុង Datasette Lite តាមរយៈការផ្តល់នូវបណ្ណាល័យវិភាគ JSON សម្រាប់បរិយាកាស WebAssembly។ វាអាចជាដំណោះស្រាយបណ្តោះអាសន្នរហូតទាល់តែមាន wheel ផ្លូវការ។",
+   "keyPoints": [
+    "ijson-pyodide 3.6.0.post1 ត្រូវបានចេញផ្សាយជាដំណោះស្រាយបណ្តោះអាសន្ន",
+    "បង្កើតឡើងដោយសារ ijson គ្មាន WebAssembly/Pyodide wheel នៅលើ PyPI",
+    "អាចប្រើប្រាស់ក្នុង pyproject.toml សម្រាប់ emscripten",
+    "ជួយគាំទ្រដល់ Datasette plugins ក្នុង Datasette Lite"
+   ]
+  },
+  "zh-CN": {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "summary": "ijson-pyodide 3.6.0.post1 作为临时版本发布，因为 Python 流式 JSON 解析器库 ijson 尚未在 PyPI 上提供 WebAssembly/Pyodide wheel。该发布允许开发人员在 emscripten 等平台上处理依赖项。它的创建是为了支持在 Datasette Lite 中运行的 Datasette 插件。",
+   "impact": "该发布可能会通过为 WebAssembly 环境提供可用的流式 JSON 解析器依赖项，来帮助在 Datasette Lite 中使用 Datasette 插件的开发人员。在官方 PyPI wheel 发布之前，它可能作为一个临时的解决方案。",
+   "keyPoints": [
+    "ijson-pyodide 3.6.0.post1 作为临时版本发布",
+    "发布原因是 ijson 在 PyPI 上尚无 WebAssembly/Pyodide wheel",
+    "可用于 pyproject.toml 中的 emscripten 依赖项",
+    "支持 Datasette Lite 中的 Datasette 插件依赖"
+   ]
+  },
+  "ko": {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "summary": "ijson Python 스트리밍 JSON 파서 라이브러리에 아직 PyPI의 WebAssembly/Pyodide wheel이 없기 때문에 ijson-pyodide 3.6.0.post1이 임시 방편으로 배포되었습니다. 이 배포를 통해 개발자는 emscripten과 같은 플랫폼에서 의존성을 처리할 수 있습니다. 이 프로젝트는 Datasette Lite에서 작동하는 Datasette 플러그인을 지원하기 위해 만들어졌습니다.",
+   "impact": "이번 배포는 WebAssembly 환경을 위한 작동하는 스트리밍 JSON 파서 의존성을 제공함으로써 Datasette Lite에서 Datasette 플러그인을 사용하는 개발자들에게 도움이 될 수 있습니다. 공식 Pyodide wheel이 나올 때까지 임시 해결책 역할을 할 수 있습니다.",
+   "keyPoints": [
+    "ijson-pyodide 3.6.0.post1이 임시 방편으로 배포됨",
+    "ijson이 PyPI에 WebAssembly/Pyodide wheel이 없어 생성됨",
+    "pyproject.toml의 emscripten 플랫폼에서 사용 가능",
+    "Datasette Lite의 Datasette 플러그인 의존성을 지원함"
+   ]
+  }
+ }
+}

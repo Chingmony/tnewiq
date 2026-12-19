@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "dca4ad788d4726d0",
+ "contentHash": "e5f3c293feacce27",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:37:33.700Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+   "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers, which automatically run functions when data changes in a table or view. Triggers can be executed before or after operations, per row or per statement, and include support for features like WHEN conditions and transition tables. Users can write trigger functions in PL/pgSQL for tasks such as maintaining audit logs. This feature is available in all AWS Regions that offer Aurora DSQL at no additional cost.",
+   "impact": "Developers and database administrators may find this feature useful for automating tasks like auditing and data validation directly within the database. It could simplify application logic by shifting automated execution tasks into the database layer.",
+   "keyPoints": [
+    "Amazon Aurora DSQL now supports PostgreSQL triggers.",
+    "Trigger functions can be written in PL/pgSQL.",
+    "The feature is available in all AWS Regions where Aurora DSQL is offered at no extra cost."
+   ]
+  },
+  "km": {
+   "title": "Amazon Aurora DSQL ឥឡូវនេះគាំទ្រ PostgreSQL triggers",
+   "summary": "Amazon Aurora DSQL ឥឡូវនេះគាំទ្រ PostgreSQL triggers ដែលដំណើរការមុខងារដោយស្វ័យប្រវត្ត នៅពេលដែលមានការផ្លាស់ប្តូរទិន្នន័យលើតារាង ឬ view ។ Triggers អាចត្រូវបានកំណត់ឱ្យដំណើរការមុន ឬក្រោយពេលប្រតិបត្តិការ ក្នុងមួយជួរ ឬក្នុងមួយសេចក្តីថ្លែងការណ៍។ លក្ខណៈពិសេសនេះមាននៅក្នុងគ្រប់តំបន់ AWS ដែល Aurora DSQL មានដោយគ្មានថ្លៃបន្ថែម។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមការងារបច្ចេកវិទ្យាអាចប្រើប្រាស់មុខងារនេះដើម្បីស្វ័យប្រវត្តិកម្មកិច្ចការដូចជាការត្រួតពិនិត្យ និងសុពលភាពទិន្នន័យដោយផ្ទាល់ក្នុងមូលដ្ឋានទិន្នន័យ ដែលអាចជួយសម្រួលដល់កូដកម្មវិធី។",
+   "keyPoints": [
+    "Amazon Aurora DSQL គាំទ្រ PostgreSQL triggers ។",
+    "មុខងារ trigger អាចសរសេរជា PL/pgSQL ។",
+    "មានលក់ ឬផ្តល់ជូនដោយគ្មានថ្លៃបន្ថែមក្នុងគ្រប់តំបន់ AWS ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Aurora DSQL 现已支持 PostgreSQL 触发器",
+   "summary": "Amazon Aurora DSQL 现已支持 PostgreSQL 触发器，当表或视图发生 INSERT、UPDATE 或 DELETE 更改时，触发器会自动运行相应的函数。触发器支持在操作之前或之后运行，可针对每行或每个语句生效，并支持 WHEN 条件和过渡表等功能。该功能在提供 Aurora DSQL 的所有 AWS 区域中可用且不产生额外费用。",
+   "impact": "开发人员和技术团队可以利用此功能直接在数据库中自动化执行诸如审计和数据验证等任务。这可能会简化应用程序逻辑，并减少应用层代码的编写。",
+   "keyPoints": [
+    "Amazon Aurora DSQL 现已支持 PostgreSQL 触发器。",
+    "用户可以使用 PL/pgSQL 编写触发器函数。",
+    "该功能在所有支持 Aurora DSQL 的 AWS 区域中免费提供。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Aurora DSQL, 이제 PostgreSQL 트리거 지원",
+   "summary": "Amazon Aurora DSQL이 이제 테이블이나 뷰의 데이터 변경 시 함수를 자동으로 실행하는 PostgreSQL 트리거를 지원합니다. 트리거는 작업 전후에 실행될 수 있으며 행별 또는 문별로 설정이 가능합니다. 이 기능은 Aurora DSQL이 지원되는 모든 AWS 리전에서 추가 비용 없이 사용할 수 있습니다.",
+   "impact": "개발자와 데이터베이스 관리자는 이 기능을 사용하여 데이터베이스 내에서 감사 로그 기록 및 데이터 유효성 검사 같은 작업을 자동화할 수 있습니다. 이는 애플리케이션 로직을 단순화하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "Amazon Aurora DSQL이 PostgreSQL 트리거를 지원하기 시작했습니다.",
+    "트리거 함수는 PL/pgSQL로 작성할 수 있습니다.",
+    "Aurora DSQL이 제공되는 모든 AWS 리전에서 추가 비용 없이 이용 가능합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "aacd68ed9417fa86",
+ "contentHash": "1873b0a16dd4a536",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:41:33.657Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+   "summary": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to a linked AWS Region when a region switch occurs. This ensures that end users who opted for a callback still receive it even if the traffic is served from a different region. To use this capability, users must onboard to global routing.",
+   "impact": "This feature may help maintain better continuity for customer service operations during regional failovers or traffic switches. Developers and administrators may need to onboard to global routing to adopt this capability.",
+   "keyPoints": [
+    "Queued customer first callbacks now move to a linked AWS Region during a region switch.",
+    "End users receive their callback regardless of which region serves the traffic.",
+    "Requires onboarding to global routing to adopt the capability."
+   ]
+  },
+  "km": {
+   "title": "Amazon Connect Customer Global Resiliency ឥឡូវនេះផ្លាស់ទីការតេទូរស័ព្ទត្រឡប់អតិថិជនដំបូងទៅកាន់ AWS Region ដែលបានតភ្ជាប់ក្នុងអំឡុងពេលប្តូរតំបន់",
+   "summary": "Amazon Connect Customer Global Resiliency ឥឡូវនេះផ្លាស់ទីការតេទូរស័ព្ទត្រឡប់អតិថិជនដំបូងដែលបានតម្រង់ជួរទៅកាន់ AWS Region ដែលបានតភ្ជាប់របស់អ្នកក្នុងអំឡុងពេលប្តូរតំបន់។ អ្នកប្រើប្រាស់ចុងក្រោយដែលបានជ្រើសរើសការតេទូរស័ព្ទត្រឡប់ជំនួសឱ្យការរង់ចាំនឹងទទួលបានការតេទូរស័ព្ទត្រឡប់របស់ពួកគេ ទោះបីជាតំបន់ណាមួយបម្រើចរាចរណ៍របស់អ្នកក៏ដោយ។ ដើម្បីយកលក្ខណៈពិសេសនេះមកប្រើប្រាស់ អ្នកត្រូវចូលរួមប្រើប្រាស់ global routing។",
+   "impact": "លក្ខណៈពិសេសនេះអាចជួយធានាថាការតេទូរស័ព្ទត្រឡប់របស់អតិថិជនត្រូវបានរក្សាទុកក្នុងអំឡុងពេលប្តូរតំបន់។ អ្នកគ្រប់គ្រងប្រព័ន្ធអាចចាំបាច់ត្រូវរៀបចំ global routing ដើម្បីប្រើប្រាស់មុខងារនេះ។",
+   "keyPoints": [
+    "ការតេទូរស័ព្ទត្រឡប់អតិថិជនដំបូងដែលបានតម្រង់ជួរត្រូវបានផ្លាស់ទីទៅកាន់ AWS Region ដែលបានតភ្ជាប់ក្នុងអំឡុងពេលប្តូរតំបន់។",
+    "អ្នកប្រើប្រាស់ចុងក្រោយទទួលបានការតេទូរស័ព្ទត្រឡប់របស់ពួកគេដោយមិនគិតពីតំបន់ដែលបម្រើចរាចរណ៍។",
+    "តម្រូវឱ្យចូលរួមប្រើប្រាស់ global routing ដើម្បីយកមុខងារនេះមកប្រើ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Connect Customer Global Resiliency 现在在区域切换期间将客户优先回呼移动到关联的 AWS Region",
+   "summary": "Amazon Connect Customer Global Resiliency 现在可以在区域切换期间将排队的客户优先回呼移动到您关联的 AWS Region。选择回呼而不是在线等待的终端用户将能够收到回呼，无论哪个区域在为您的流量提供服务。要采用此功能，必须接入 global routing。",
+   "impact": "此功能可能会在发生区域切换时提升客户服务连续性，确保回呼请求不会丢失。技术团队可能需要进行 global routing 的相关配置来启用该功能。",
+   "keyPoints": [
+    "排队的客户优先回呼会在区域切换期间移动到关联的 AWS Region。",
+    "无论哪个区域处理流量，终端用户都能获得回呼。",
+    "需要接入 global routing 才能使用该功能。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Connect Customer Global Resiliency, 리전 전환 시 고객 우선 콜백을 연결된 AWS Region으로 이동",
+   "summary": "Amazon Connect Customer Global Resiliency는 이제 리전 전환이 발생하는 동안 대기 중인 고객 우선 콜백을 연결된 AWS Region으로 이동시킵니다. 대기하는 대신 콜백을 선택한 최종 사용자는 트래픽을 처리하는 리전에 관계없이 콜백을 받을 수 있습니다. 이 기능을 도입하려면 global routing에 온보딩해야 합니다.",
+   "impact": "이 기능은 리전 전환 중에도 고객 콜백이 누락되지 않도록 지원하여 서비스 연속성을 유지하는 데 도움을 줄 수 있습니다. 관리자와 개발자는 기능을 사용하기 위해 global routing 설정을 확인해야 할 수 있습니다.",
+   "keyPoints": [
+    "리전 전환 시 대기 중인 고객 우선 콜백이 연결된 AWS Region으로 이동합니다.",
+    "트래픽을 서빙하는 리전과 상관없이 최종 사용자가 콜백을 받습니다.",
+    "기능을 사용하려면 global routing 온보딩이 필요합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d9f61f25bf77c3b3",
+ "contentHash": "51fe2d3312b5bfaa",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T00:40:34.432Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "What we shipped on Docker Hub in 2026",
+   "summary": "Docker Hub reviewed its 2026 updates focused on improving software discovery, trust, and execution for both human developers and coding agents. New features include direct visibility into security metadata like SBOMs and signatures, a self-service application process for Docker Verified Publishers, and server-side rendering for search and repository pages. Additionally, Docker Hub introduced sandbox kits to package coding agents and their tools into OCI images with cloud sandbox launching capabilities.",
+   "impact": "These updates could help security teams and developers quickly verify container trust and provenance without relying solely on the CLI. Coding agents may also benefit from server-side rendering and sandbox kits by discovering and running preconfigured environments more efficiently.",
+   "keyPoints": [
+    "Security metadata such as SBOMs, signatures, and build provenance are now directly viewable on Docker Hub.",
+    "Software vendors can now apply for the Docker Verified Publisher badge directly through a self-service process on Docker Hub.",
+    "Server-side rendering was introduced for repository, tag, and search pages to make information accessible to coding agents.",
+    "Sandbox kits and a cloud sandbox launch button were added to package and run coding agent environments."
+   ]
+  },
+  "km": {
+   "title": "អ្វីដែលពួកយើងបានដាក់ឱ្យប្រើប្រាស់នៅលើ Docker Hub ក្នុងឆ្នាំ ២០២៦",
+   "summary": "Docker Hub បានពិនិត្យឡើងវិញនូវបច្ចុប្បន្នភាពឆ្នាំ ២០២៦ របស់ខ្លួន ដែលផ្តោតលើការកែលម្អការស្វែងរកកម្មវិធី ការជឿទុកចិត្ត និងការប្រតិបត្តិសម្រាប់ទាំងអ្នកអភិវឌ្ឍន៍ និងភ្នាក់ងារសរសេរកូដ។ លក្ខណៈពិសេសថ្មីរួមមានភាពមើលឃើញដោយផ្ទាល់ទៅលើទិន្នន័យមេសុវត្ថិភាព ដំណើរការដាក់ពាក្យដោយខ្លួនឯងសម្រាប់អ្នកបោះពុម្ពផ្សាយដែលបានផ្ទៀងផ្ទាត់ និងការបង្ហាញទំព័រតាមរយៈស៊ើវើ។ លើសពីនេះ Docker Hub បានណែនាំឈុតប្រអប់ខ្សាច់ដើម្បីដាក់បញ្ចូលភ្នាក់ងារសរសេរកូដ និងឧបករណ៍របស់ពួកគេទៅក្នុងរូបភាព OCI។",
+   "impact": "បច្ចុប្បន្នភាពទាំងនេះអាចជួយដល់ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ក្នុងការផ្ទៀងផ្ទាត់ភាពជឿទុកចិត្តបានយ៉ាងឆាប់រហ័ស។ ភ្នាក់ងារសរសេរកូដក៏អាចទទួលបានអត្ថប្រយោជន៍ពីការស្វែងរក និងដំណើរការបរិយាកាសដែលបានកំណត់រចនាសម្ព័ន្ធទុកជាមុនផងដែរ។",
+   "keyPoints": [
+    "ទិន្នន័យមេសុវត្ថិភាពដូចជា SBOMs ហត្ថលេខា និងប្រភពដើមនៃការបង្កើតឥឡូវនេះអាចមើលឃើញដោយផ្ទាល់នៅលើ Docker Hub។",
+    "អ្នកលក់កម្មវិធីឥឡូវនេះអាចដាក់ពាក្យសុំផ្លាកសញ្ញា Docker Verified Publisher ដោយផ្ទាល់តាមរយៈដំណើរការដោយខ្លួនឯង។",
+    "ការបង្ហាញទំព័រតាមរយៈស៊ើវើត្រូវបានណែនាំសម្រាប់ទំព័រឃ្លាំង ទ៉ាក់ និងការស្វែងរក។",
+    "ឈុតប្រអប់ខ្សាច់ និងប៊ូតុងបើកដំណើរការប្រអប់ខ្សាច់ពពកត្រូវបានបន្ថែមដើម្បីដំណើរការបរិយាកាសភ្នាក់ងារ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "我们在 2026 年在 Docker Hub 上推出的功能",
+   "summary": "Docker Hub 回顾了其在 2026 年的更新，重点是为人类开发者和编码代理改进软件发现、信任和运行。新功能包括直接查看安全元数据、Docker Verified Publisher 的自助申请流程，以及用于搜索和代码仓库页面的服务端渲染。此外，Docker Hub 还引入了沙盒套件，将编码代理及其工具打包到 OCI 镜像中并支持云沙盒启动。",
+   "impact": "这些更新可能帮助安全团队和开发者快速验证容器信任和来源，而无需完全依赖命令行工具。编码代理也可以通过服务端渲染和沙盒套件更高效地发现和运行预配置的环境。",
+   "keyPoints": [
+    "安全元数据如 SBOM、签名和构建溯源现在可以直接在 Docker Hub 上查看。",
+    "软件厂商现在可以通过 Docker Hub 上的自助流程直接申请 Docker Verified Publisher 徽章。",
+    "为仓库、标签和搜索页面引入了服务端渲染，使编码代理能够获取信息。",
+    "添加了沙盒套件和云沙盒启动按钮以打包和运行编码代理环境。"
+   ]
+  },
+  "ko": {
+   "title": "2026년 Docker Hub에 출시된 기능들",
+   "summary": "Docker Hub는 소프트웨어 검색, 신뢰성 및 실행을 개선하는 데 중점을 둔 2026년 업데이트 내용을 정리했습니다. 새로운 기능에는 SBOM 및 서명과 같은 보안 메타데이터 가시성 향상, Docker Verified Publisher를 위한 셀프 서비스 신청 프로세스, 검색 및 리포지토리 페이지를 위한 서버 측 렌더링이 포함됩니다. 또한 Docker Hub는 코딩 에이전트와 도구를 OCI 이미지로 패키징하는 샌드박스 키트와 클라우드 샌드박스 실행 기능을 도입했습니다.",
+   "impact": "이러한 업데이트는 보안 팀과 개발자가 CLI에만 의존하지 않고도 컨테이너 신뢰성과 출처를 신속하게 확인하는 데 도움을 줄 수 있습니다. 코딩 에이전트도 서버 측 렌더링과 샌드박스 키트를 통해 사전 구성된 환경을 더 효율적으로 검색하고 실행할 수 있습니다.",
+   "keyPoints": [
+    "SBOM, 서명, 빌드 출처와 같은 보안 메타데이터를 이제 Docker Hub에서 직접 확인할 수 있습니다.",
+    "소프트웨어 공급업체는 이제 Docker Hub의 셀프 서비스 프로세스를 통해 Docker Verified Publisher 배지를 직접 신청할 수 있습니다.",
+    "코딩 에이전트가 정보를 검색할 수 있도록 리포지토리, 태그, 검색 페이지에 서버 측 렌더링이 도입되었습니다.",
+    "코딩 에이전트 환경을 패키징하고 실행하기 위한 샌드박스 키트와 클라우드 샌드박스 실행 버튼이 추가되었습니다."
+   ]
+  }
+ }
+}
