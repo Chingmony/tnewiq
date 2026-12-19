@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cab4a2fe80a1177e",
+ "contentHash": "bcc462078c82adcd",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T06:28:06.254Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SageMaker AI Inference Recommendations adds numeric performance targets",
+   "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now enables customers to set specific numeric performance targets such as latency, throughput, and cost limits. Users can specify metrics like p90 end-to-end latency, requests per second, or cost per million output tokens when running recommendation jobs. SageMaker AI then benchmarks the model, indicates whether configurations meet the target, and sorts qualifying options by cost.",
+   "impact": "This feature could help development and operations teams streamline model selection by automatically filtering configurations against explicit production requirements. Security and tech teams may find it easier to control infrastructure spending while meeting performance thresholds without manual result analysis.",
+   "keyPoints": [
+    "Customers can set numeric performance targets like latency, requests per second, or output token cost.",
+    "SageMaker AI benchmarks models and indicates a MET or NOT_MET result for each configuration.",
+    "Recommendations meeting the targets are displayed first and ordered by increasing cost.",
+    "The capability is available in select AWS regions with no additional charge beyond standard compute costs."
+   ]
+  },
+  "km": {
+   "title": "SageMaker AI Inference Recommendations បន្ថែមគោលដៅដំណើរការជាលេខ",
+   "summary": "Amazon SageMaker AI Generative AI Inference Recommendations ឥឡូវនេះអនុញ្ញាតឱ្យអតិថិជនកំណត់គោលដៅដំណើរការជាលេខជាក់លាក់។ អតិថិជនអាចបញ្ចូលគោលដៅដូចជាភាពយឺតយ៉ាវ អត្រាការស្នើសុំ ឬថ្លៃដើមក្នុងមួយលានថូខឹនចេញ។ SageMaker AI បង្ហាញការកំណត់រចនាសម្ព័ន្ធដែលបំពេញតាមគោលដៅ និងតម្លៃប៉ាន់ស្មានរបស់វា។",
+   "impact": "មុខងារនេះអាចជួយក្រុមអភិវឌ្ឍន៍សម្រួលដល់ការជ្រើសរើសម៉ូដែលដោយស្វ័យប្រវត្តិ។ វាក៏អាចជួយគ្រប់គ្រងការចំណាយលើហេដ្ឋារចនាសម្ព័ន្ធខណៈពេលដែលបំពេញតាមតម្រូវការដំណើរការផងដែរ។",
+   "keyPoints": [
+    "អនុញ្ញាតឱ្យកំណត់គោលដៅដំណើរការជាលេខដូចជាភាពយឺតយ៉ាវ ឬថ្លៃដើម។",
+    "បង្ហាញលទ្ធផល MET ឬ NOT_MET សម្រាប់ការកំណត់រចនាសម្ព័ន្ធនីមួយៗ។",
+    "ការណែនាំដែលបំពេញគោលដៅត្រូវបានបង្ហាញមុនគេតាមលំដាប់តម្លៃកើនឡើង។",
+    "មាននៅលើតំបន់ AWS មួយចំនួនដោយគ្មានការគិតថ្លៃបន្ថែមលើសពីតម្លៃកុំព្យូទ័រធម្មតា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SageMaker AI Inference Recommendations 增加了数值性能目标",
+   "summary": "Amazon SageMaker AI Generative AI Inference Recommendations 现在允许客户设置具体的数值性能目标，例如延迟、吞吐量和成本限制。用户可以在运行推荐任务时指定指标，如 p90 端到端延迟、每秒请求数或每百万输出 tokens 的成本。SageMaker AI 会对模型进行基准测试，指示配置是否达标，并按成本对达标选项进行排序。",
+   "impact": "此功能可以帮助开发和运维团队自动根据明确的生产要求筛选配置，从而简化模型选择过程。技术团队可能更容易在满足性能阈值的同时控制基础设施开支。",
+   "keyPoints": [
+    "客户可以设置诸如延迟、每秒请求数或输出 token 成本等数值性能目标。",
+    "SageMaker AI 会对模型进行基准测试，并为每种配置给出达标或未达标的结果。",
+    "满足目标的推荐结果将排在前面，并按成本递增排序。",
+    "该功能已在部分 AWS 区域推出，除标准计算成本外不收取额外费用。"
+   ]
+  },
+  "ko": {
+   "title": "SageMaker AI Inference Recommendations, 수치 기반 성능 목표 추가",
+   "summary": "Amazon SageMaker AI Generative AI Inference Recommendations에서 이제 고객이 지연 시간, 처리량, 비용 제한과 같은 구체적인 수치 성능 목표를 설정할 수 있습니다. 사용자는 추천 작업 실행 시 p90 엔드투엔드 지연 시간, 초당 요청 수, 백만 출력 토큰당 비용 등의 지표를 지정할 수 있습니다. SageMaker AI는 모델을 벤치마킹하여 구성이 목표를 충족하는지 여부를 보여주고 비용 순으로 정렬합니다.",
+   "impact": "이 기능은 개발 및 운영 팀이 명시적인 프로덕션 요구 사항에 따라 구성을 자동으로 필터링하여 모델 선택을 간소화하는 데 도움을 줄 수 있습니다. 기술 팀은 수동 결과 분석 없이 성능 임계값을 충족하면서 인프라 지출을 더 쉽게 제어할 수 있습니다.",
+   "keyPoints": [
+    "지연 시간, 초당 요청 수, 출력 토큰 비용 등 수치 성능 목표 설정 가능",
+    "SageMaker AI가 모델을 벤치마킹하고 각 구성에 대한 달성 여부 결과를 표시",
+    "목표를 충족하는 추천 항목이 먼저 표시되고 비용 오름차순으로 정렬됨",
+    "표준 컴퓨팅 비용 외에 추가 요금 없이 일부 AWS 리전에서 이용 가능"
+   ]
+  }
+ }
+}

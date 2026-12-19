@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a2015f776716a0ec",
+ "contentHash": "9ae8c9bc524ba9f0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T06:27:36.188Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon SES now supports automatic domain verification with Domain Connect",
+   "summary": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol that allows DNS providers to apply DNS records automatically. Instead of manually creating and waiting for records like DKIM and DMARC to propagate, users can sign in to their DNS provider from the SES console to approve necessary records. This integration reduces manual steps and minimizes the risk of typos or misplaced DNS records causing verification failures. The feature is now available across all AWS commercial and AWS GovCloud Regions that support Amazon SES.",
+   "impact": "This integration could simplify the domain setup process for developers and administrators by removing manual DNS configuration steps. It may also reduce setup errors that lead to failed email verification or propagation delays.",
+   "keyPoints": [
+    "Amazon SES added support for automatic domain verification via Domain Connect.",
+    "The open protocol allows DNS providers to apply records on behalf of customers.",
+    "Users verify domains by signing into their DNS provider through the SES console to approve records.",
+    "Available in all AWS commercial and AWS GovCloud Regions where Amazon SES is offered."
+   ]
+  },
+  "km": {
+   "title": "Amazon SES ឥឡូវនេះគាំទ្រការផ្ទៀងផ្ទាត់ដែនដោយស្វ័យប្រវត្តិជាមួយ Domain Connect",
+   "summary": "សេវាកម្ម Amazon Simple Email Service (SES) ឥឡូវនេះគាំទ្រការផ្ទៀងផ្ទាត់ដែនដោយប្រើ Domain Connect ដែលជាប្រូតូកូលបើកចំហអនុញ្ញាតឱ្យអ្នកផ្តល់សេវា DNS កំណត់ត្រា DNS ជំនួសអតិថិជន។ អ្នកប្រើប្រាស់អាចជ្រើសរើសផ្ទៀងផ្ទាត់ដែនរបស់ពួកគេនៅក្នុងកុងសូល SES ចូលទៅកាន់អ្នកផ្តល់សេវា DNS និងយល់ព្រមលើកំណត់ត្រាដែលត្រូវការដោយស្វ័យប្រវត្តិ។ មុខងារនេះជួយកាត់បន្ថយជំហានដោយដៃ និងឱកាសនៃការវាយខុសដែលបណ្តាលឱ្យបរាជ័យក្នុងការផ្ទៀងផ្ទាត់។ សមត្ថភាពនេះមាននៅក្នុងតំបន់ពាណិជ្ជកម្ម AWS និង AWS GovCloud ទាំងអស់។",
+   "impact": "វាអាចជួយសម្រួលដល់ដំណើរការកំណត់រចនាសម្ព័ន្ធដែនសម្រាប់អ្នកអភិវឌ្ឍន៍ និងអ្នកគ្រប់គ្រងដោយកាត់បន្ថយជំហានកំណត់ត្រា DNS ផ្ទាល់ និងកំហុសដែលអាចកើតមាន។",
+   "keyPoints": [
+    "Amazon SES គាំទ្រការផ្ទៀងផ្ទាត់ដែនតាមរយៈ Domain Connect ។",
+    "កាត់បន្ថយជំហានដោយដៃនិងកំហុសក្នុងការបង្កើតកំណត់ត្រា DNS ។",
+    "មាននៅក្នុងតំបន់ពាណិជ្ជកម្ម AWS និង AWS GovCloud ទាំងអស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon SES 现已支持使用 Domain Connect 进行自动域验证",
+   "summary": "Amazon Simple Email Service (SES) 现已支持使用 Domain Connect 进行域验证，这是一个由顶级 DNS 提供商采用的开放协议，允许提供商代客户应用 DNS 记录。过去，验证发件域需要客户在 DNS 提供商处手动创建 DKIM、自定义 MAIL FROM、DMARC 和其他 DNS 记录并等待其传播。借助 Domain Connect，用户可以在 SES 控制台中选择验证域，登录 DNS 提供商并批准所需的记录，记录便会自动添加到域中。此功能现已在提供 Amazon SES 的所有 AWS 商业区域和 AWS GovCloud 区域推出。",
+   "impact": "此功能可以帮助开发人员和安全团队减少手动配置步骤，从而降低因拼写错误或记录放错位置而导致域验证失败的可能性。它简化了域名配置流程。",
+   "keyPoints": [
+    "Amazon SES 引入了对 Domain Connect 的支持以进行自动域验证。",
+    "允许 DNS 供应商代表客户自动添加所需的 DNS 记录。",
+    "减少了手动配置步骤以及排错或输入错误的几率。",
+    "适用于所有支持 Amazon SES 的 AWS 商业和 AWS GovCloud 区域。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon SES, 이제 Domain Connect를 통한 자동 도메인 인증 지원",
+   "summary": "Amazon Simple Email Service(SES)가 이제 DNS 제공업체가 고객을 대신하여 DNS 레코드를 적용할 수 있게 해주는 개방형 프로토콜인 Domain Connect를 사용한 도메인 인증을 지원합니다. 사용자는 SES 콘솔에서 도메인을 인증하고 DNS 제공업체에 로그인하여 필요한 레코드를 승인함으로써 레코드를 자동으로 추가할 수 있습니다. 이 기능은 수동 단계를 줄이고 오타나 잘못 배치된 레코드로 인해 도메인 인증이 실패할 가능성을 낮추는 데 도움이 됩니다. 해당 기능은 Amazon SES를 사용할 수 있는 모든 AWS 상업 및 AWS GovCloud 리전에서 이용할 수 있습니다.",
+   "impact": "이 기능은 개발자와 관리자가 수동 DNS 설정 단계를 줄이고 오타로 인한 설정 오류나 인증 실패 가능성을 낮추는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "Amazon SES가 Domain Connect를 통한 자동 도메인 인증 지원을 추가했습니다.",
+    "DNS 제공업체가 고객을 대신하여 필요한 DNS 레코드를 자동으로 적용할 수 있습니다.",
+    "수동 단계와 오타 또는 잘못된 레코드로 인한 인증 실패 위험을 줄입니다.",
+    "Amazon SES가 지원되는 모든 AWS 상업 및 AWS GovCloud 리전에서 사용 가능합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cc0805a8f1cfd995",
+ "contentHash": "af54c54c282ccc55",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T06:23:02.379Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "summary": "Project maintainers disclosed five security advisories detailing critical flaws in the LiteLLM proxy. The vulnerabilities could allow a caller with any valid key to take full administrative control of the gateway. Additionally, attackers could read secrets held by the gateway, including AI provider keys and its master key.",
+   "impact": "Security teams and technology users relying on LiteLLM could face unauthorized administrative access and the exposure of sensitive AI provider keys. This may compromise the security of internal applications communicating through the gateway.",
+   "keyPoints": [
+    "Project maintainers disclosed five security advisories regarding LiteLLM proxy flaws.",
+    "A caller with any valid key can gain full administrative control of the gateway.",
+    "The flaws allow reading stored secrets such as AI provider keys and the master key."
+   ]
+  },
+  "km": {
+   "title": "ចំណុចខ្សោយដ៏សំខាន់ក្នុង LiteLLM Proxy អនុញ្ញាតឱ្យមានការគ្រប់គ្រងរដ្ឋបាល និងការលួចគន្លឹះ API របស់ AI Provider",
+   "summary": "អ្នកថែទាំគម្រោងបានបង្ហាញសេចក្តីជូនដំណឹងអំពីសុវត្ថិភាពចំនួនប្រាំ ដែលបង្ហាញពីចំណុចខ្សោយដ៏សំខាន់នៅក្នុង LiteLLM proxy។ ភាពងាយរងគ្រោះនេះអាចអនុញ្ញាតឱ្យអ្នកហៅដែលមានគន្លឹះត្រឹមត្រូវណាមួយ ទទួលបានការគ្រប់គ្រងរដ្ឋបាលពេញលេញលើច្រកទ្វារនេះ។ លើសពីនេះ វាក៏អាចអនុញ្ញាតឱ្យអានអាថ៌កំបាំងដែលវាផ្ទុក រួមទាំងគន្លឹះ AI provider និងគន្លឹះមេផងដែរ។",
+   "impact": "ក្រុមសុវត្ថិភាពនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលពឹងផ្អែកលើ LiteLLM អាចប្រឈមមុខនឹងការចូល ប្រើប្រាស់រដ្ឋបាលដោយគ្មានការអនុញ្ញាត និងការបែកធ្លាយគន្លឹះ AI provider ដែលមានរសើប។ វាក៏អាចប៉ះពាល់ដល់សុវត្ថិភាពនៃកម្មវិធីផ្ទៃក្នុងដែលទាក់ទងគ្នាតាមរយៈច្រកទ្វារនេះផងដែរ។",
+   "keyPoints": [
+    "អ្នកថែទាំគម្រោងបានបង្ហាញសេចក្តីជូនដំណឹងអំពីសុវត្ថិភាពចំនួនប្រាំអំពីចំណុចខ្សោយរបស់ LiteLLM proxy។",
+    "អ្នកហៅដែលមានគន្លឹះត្រឹមត្រូវអាចទទួលបានការគ្រប់គ្រងរដ្ឋបាលពេញលេញលើច្រកទ្វារនេះ។",
+    "ចំណុចខ្សោយនេះអនុញ្ញាតឱ្យអានអាថ៌កំបាំងដែលបានរក្សាទុកដូចជាគន្លឹះ AI provider និងគន្លឹះមេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LiteLLM Proxy 存在严重缺陷，可导致管理员接管和 AI 供应商 API 密钥被盗",
+   "summary": "项目维护人员在五份安全公告中披露，LiteLLM proxy 中存在的缺陷可能允许任何持有有效密钥的调用者对网关获得完全的管理控制权。此外，攻击者还可以读取网关保存的机密信息，包括 AI 供应商密钥及其主密钥。",
+   "impact": "依赖 LiteLLM 的安全团队和技术用户可能会面临未经授权的管理员访问以及敏感 AI 供应商密钥泄露的风险。这可能会损害通过该网关进行通信的内部应用程序的安全性。",
+   "keyPoints": [
+    "项目维护人员发布了五项关于 LiteLLM proxy 缺陷的安全公告。",
+    "拥有任何有效密钥的调用者都可以获得网关的完全管理控制权。",
+    "这些缺陷允许读取诸如 AI 供应商密钥和主密钥等机密信息。"
+   ]
+  },
+  "ko": {
+   "title": "LiteLLM Proxy의 치명적인 결함으로 관리자 탈취 및 AI 공급업체 API 키 유출 발생",
+   "summary": "프로젝트 유지 관리자들은 5건의 보안 권고를 통해 LiteLLM proxy의 치명적인 결함을 공개했습니다. 이 취약점으로 인해 유효한 키를 가진 호출자는 게이트웨이에 대한 완전한 관리 제어권을 획득할 수 있습니다. 또한 공격자는 AI 공급업체 키와 마스터 키를 포함하여 게이트웨이가 보유한 비밀 정보를 읽을 수 있습니다.",
+   "impact": "LiteLLM을 사용하는 보안 팀과 기술 사용자는 무단 관리자 액세스 및 민감한 AI 공급업체 키 노출 위험에 직면할 수 있습니다. 이는 게이트웨이를 통해 통신하는 내부 응용 프로그램의 보안을 손상시킬 수 있습니다.",
+   "keyPoints": [
+    "프로젝트 유지 관리자들은 LiteLLM proxy 결함과 관련된 5건의 보안 권고를 공개했습니다.",
+    "유효한 키를 가진 호출자는 게이트웨이에 대한 완전한 관리 제어권을 얻을 수 있습니다.",
+    "이 결함으로 인해 AI 공급업체 키 및 마스터 키와 같은 저장된 비밀 정보를 읽을 수 있습니다."
+   ]
+  }
+ }
+}

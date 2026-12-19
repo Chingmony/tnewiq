@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f820ea709164325d",
+ "contentHash": "078d124071af247b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T06:24:03.199Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "summary": "Security teams routinely test traditional security tools like firewalls, EDR systems, and email gateways, but AI application controls often lack the same standard of testing. Many AI controls were deployed, configured, and marked as complete without ever being tested against real prompt injections or jailbreaks. Consequently, configured controls do not necessarily mean effective ones for AI applications.",
+   "impact": "Security teams and technology users may face undiscovered vulnerabilities in their AI applications because guardrails are rarely tested against actual attacks. Establishing routine testing for AI controls could help ensure that implemented safeguards actually work against prompt injections and jailbreaks.",
+   "keyPoints": [
+    "Traditional security tools are regularly tested to ensure effectiveness.",
+    "AI application controls often lack rigorous testing standards.",
+    "Most AI guardrails go into production without facing real prompt injection or jailbreak attempts."
+   ]
+  },
+  "km": {
+   "title": "របៀបបញ្ជាក់ថា AI Guardrails របស់អ្នកទប់ស្កាត់ការវាយប្រហារពិតប្រាកដ",
+   "summary": "ក្រុមសន្តិសុខតែងតែធ្វើតេស្តឧបករណ៍សន្តិសុខបែបបុរាណជាប្រចាំ ប៉ុន្តែការគ្រប់គ្រងកម្មវិធី AI ភាគច្រើនខ្វះខាតស្តង់ដារនៃការធ្វើតេស្តដូចគ្នា។ ការគ្រប់គ្រង AI ជាច្រើនត្រូវបានដាក់ឱ្យប្រើប្រាស់ និងកំណត់រចនាសម្ព័ន្ធដោយគ្មានការសាកល្បងប្រឆាំងនឹងការបញ្ចូលប្រអប់បញ្ចូលពិតប្រាកដ ឬការបំបែកគុកឡើយ។ ដូច្នេះ ការគ្រប់គ្រងដែលបានកំណត់មិនមែនមានន័យថាវាមានប្រសិទ្ធភាពនោះទេ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងប្រឈមមុខនឹងភាពងាយរងគ្រោះដែលមិនទាន់បានរកឃើញនៅក្នុងកម្មវិធី AI របស់ពួកគេ។ ការបង្កើតការធ្វើតេស្តជាប្រចាំសម្រាប់ឧបករណ៍គ្រប់គ្រង AI អាចជួយធានាថាការការពារដំណើរការបានត្រឹមត្រូវ។",
+   "keyPoints": [
+    "ឧបករណ៍សន្តិសុខបុរាណត្រូវបានធ្វើតេស្តជាទៀងទាត់ដើម្បីធានាប្រសិទ្ធភាព។",
+    "ការគ្រប់គ្រងកម្មវិធី AI ច្រើនតែខ្វះខាតស្តង់ដារធ្វើតេស្តដ៏តឹងរឹង។",
+    "AI guardrails ភាគច្រើនចូលទៅក្នុងផលិតកម្មដោយមិនប្រឈមមុខនឹងការវាយប្រហារពិតប្រាកដ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "如何证明您的AI防护栏能够阻止真实攻击",
+   "summary": "安全团队会定期测试防火墙、EDR系统和电子邮件网关等传统安全工具，但AI应用程序的控制措施尚未达到相同的测试标准。大多数AI控件在投入生产时仅进行了配置和启用，并被报告为完成，而从未真正面对提示词注入或越狱攻击。因此，配置好的控件并不一定意味着是有效的控件。",
+   "impact": "由于AI防护栏很少经受实际攻击测试，安全团队和技术用户可能会在其AI应用程序中面临未被发现的安全漏洞。建立对AI控件的常规测试可能有助于确保已实施的安全保障措施确实能够抵御提示词注入和越狱攻击。",
+   "keyPoints": [
+    "传统安全工具会定期接受测试以确保其有效性。",
+    "AI应用程序控制通常缺乏相同的严格测试标准。",
+    "大多数AI防护栏在投入生产时并未遭遇过真实的提示词注入或越狱。"
+   ]
+  },
+  "ko": {
+   "title": "AI 가드레일이 실제 공격을 차단한다는 것을 증명하는 방법",
+   "summary": "보안 팀은 방화벽, EDR 시스템, 이메일 게이트웨이 등의 전통적인 보안 도구를 정기적으로 테스트하지만, AI 애플리케이션 주변의 제어 기능은 아직 그와 같은 표준으로 발전하지 못했습니다. 대부분의 AI 제어 기능은 실제 프롬프트 인젝션이나 탈옥에 직면해 보지 않은 채 구성되고 활성화되어 완료된 것으로 보고되었습니다. 결과적으로 구성된 제어 기능이 반드시 효과적인 제어 기능을 의미하는 것은 아닙니다.",
+   "impact": "가드레일이 실제 공격에 대해 거의 테스트되지 않기 때문에 보안 팀과 기술 사용자는 AI 애플리케이션에서 발견되지 않은 취약점에 직면할 수 있습니다. AI 제어에 대한 정기적인 테스트를 구축하면 구현된 보호 조치가 프롬프트 인젝션 및 탈옥에 대해 실제로 작동하는지 확인하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "전통적인 보안 도구는 효과를 보장하기 위해 정기적으로 테스트됩니다.",
+    "AI 애플리케이션 제어는 종종 동일한 테스트 표준이 부족합니다.",
+    "대부분의 AI 가드레일은 실제 프롬프트 인젝션이나 탈옥을 겪지 않고 프로덕션에 도입됩니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "45fe1c412d6498bc",
+ "contentHash": "3ad54161003f7c5c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T06:24:13.888Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "summary": "The Apache Software Foundation has addressed 39 security flaws in Apache Traffic Server, an open-source caching proxy. The patches include fixes for two severe vulnerabilities that allow attackers to bypass the proxy with hidden requests, and a third flaw that causes the system to skip IP-based access rules under specific 10.2.x configurations. Users can find these fixes in the newly released versions 9.2.17 and 10.2.2.",
+   "impact": "Security teams and administrators managing Apache Traffic Server deployments may need to prioritize updating to versions 9.2.17 and 10.2.2 to mitigate potential request smuggling and access control bypass risks. These vulnerabilities could allow unauthorized access or hidden traffic manipulation if left unpatched.",
+   "keyPoints": [
+    "Apache Software Foundation fixed 39 security flaws in Apache Traffic Server.",
+    "Two critical flaws allow hidden requests to slip past the proxy.",
+    "A third flaw skips IP-based access rules in certain 10.2.x configurations.",
+    "Fixes are available in versions 9.2.17 and 10.2.2."
+   ]
+  },
+  "km": {
+   "title": "Apache Traffic Server ជួសជុលចំណុចខ្សោយចំនួន 39 រួមទាំងបញ្ហា CVSS 3.1 កម្រិត 10.0 ចំនួនពីរ",
+   "summary": "The Apache Software Foundation បានដោះស្រាយបញ្ហាប្រឈមផ្នែកសុវត្ថិភាពចំនួន 39 នៅក្នុង Apache Traffic Server ដែលជាប្រូកស៊ី හැងឃីងប្រភពបើកចំហ។ ការកែសម្រួលទាំងនោះរួមមានចំណុចខ្សោយធ្ងន់ធ្ងរបំផុតពីរដែលអនុញ្ញាតឱ្យអ្នកវាយប្រហារបញ្ជូនសំណើលាក់កំបាំងឆ្លងកាត់ប្រូកស៊ី និងចំណុចខ្សោយទីបីដែលធ្វើឱ្យវា រំលងច្បាប់ចូលប្រើផ្អែកលើ IP នៅក្នុងការកំណត់រចនាសម្ព័ន្ធ 10.2.x មួយចំនួន។ ការជួសជុលមាននៅក្នុងកំណែ 9.2.17 និង 10.2.2 ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកគ្រប់គ្រងប្រព័ន្ធអាចត្រូវផ្តល់អាទិភាពដល់ការធ្វើបច្ចុប្បន្នភាពទៅកំណែ 9.2.17 និង 10.2.2 ដើម្បីកាត់បន្ថយហានិភ័យនៃការរំលងការត្រួតពិនិត្យការចូលប្រើប្រាស់។ ចំណុចខ្សោយទាំងនេះអាចអនុញ្ញាតឱ្យមានការចូលប្រើដោយគ្មានការអនុញ្ញាតប្រសិនបើមិនបានជួសជុល។",
+   "keyPoints": [
+    "The Apache Software Foundation បានជួសជុលចំណុចខ្សោយសុវត្ថិភាពចំនួន 39 នៅក្នុង Apache Traffic Server។",
+    "ចំណុចខ្សោយធ្ងន់ធ្ងរពីរអនុញ្ញាតឱ្យសំណើលាក់កំបាំងឆ្លងកាត់ប្រូកស៊ី។",
+    "ចំណុចខ្សោយទីបីធ្វើឱ្យរំលងច្បាប់ចូលប្រើផ្អែកលើ IP នៅក្នុងការកំណត់រចនាសម្ព័ន្ធ 10.2.x មួយចំនួន។",
+    "ការជួសជុលមាននៅក្នុងកំណែ 9.2.17 និង 10.2.2។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Apache Traffic Server 修复了 39 个漏洞，其中包括两个评分为 10.0 的 CVSS 3.1 漏洞",
+   "summary": "Apache 软件基金会修复了开源缓存代理 Apache Traffic Server 中的 39 个安全漏洞。其中两个最严重的漏洞允许攻击者将隐藏请求滑过代理，第三个漏洞则导致其在某些 10.2.x 配置中跳过基于 IP 的访问规则。相关修复已包含在发布的 9.2.17 和 10.2.2 版本中。",
+   "impact": "管理 Apache Traffic Server 部署的安全团队和管理员可能需要优先升级到 9.2.17 和 10.2.2 版本，以降低潜在的请求绕过和访问控制失效风险。如果不进行修补，这些漏洞可能会导致未授权的访问或隐藏的流量操纵。",
+   "keyPoints": [
+    "Apache 软件基金会修复了 Apache Traffic Server 中的 39 个安全漏洞。",
+    "两个严重漏洞允许攻击者绕过代理发送隐藏请求。",
+    "第三个漏洞在某些 10.2.x 配置中会导致跳过基于 IP 的访问规则。",
+    "修复程序已在 9.2.17 和 10.2.2 版本中发布。"
+   ]
+  },
+  "ko": {
+   "title": "Apache Traffic Server, 10.0점 만점의 CVSS 3.1 취약점 2개를 포함해 39개 취약점 패치",
+   "summary": "Apache Software Foundation은 오픈소스 캐싱 프록시인 Apache Traffic Server의 39가지 보안 결함을 수정했습니다. 가장 심각한 취약점 중 두 가지는 공격자가 숨겨진 요청을 프록시 우회하여 통과시키도록 허용하며, 세 번째 취약점은 일부 10.2.x 구성에서 IP 기반 접근 규칙을 건너뛰게 만듭니다. 수정 사항은 버전 9.2.17 및 10.2.2에 반영되었습니다.",
+   "impact": "Apache Traffic Server 배포를 관리하는 보안 팀과 관리자는 잠재적인 요청 위장 및 접근 제어 우회 위험을 완화하기 위해 버전 9.2.17 및 10.2.2로 업데이트하는 것을 우선시해야 할 수 있습니다. 패치하지 않을 경우 이러한 취약점으로 인해 무단 접근이나 숨겨진 트래픽 조작이 발생할 수 있습니다.",
+   "keyPoints": [
+    "Apache Software Foundation이 Apache Traffic Server에서 39개의 보안 결함을 수정함.",
+    "두 가지 심각한 결함으로 인해 공격자가 숨겨진 요청을 프록시 뒤로 몰래 통과시킬 수 있음.",
+    "세 번째 결함은 특정 10.2.x 구성에서 IP 기반 접근 규칙을 건너뛰게 함.",
+    "수정 사항은 버전 9.2.17 및 10.2.2에 포함되어 있음."
+   ]
+  }
+ }
+}
