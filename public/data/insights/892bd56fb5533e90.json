@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "892bd56fb5533e90",
+ "contentHash": "952697112e6ecdd1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T17:52:33.382Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "summary": "Broadcom released security updates to address 13 vulnerabilities affecting VMware ESX, vCenter, Workstation, Fusion, and Remote Console. Three of these issues are of critical severity and could be exploited to execute arbitrary code. In total, four of the 13 vulnerabilities can lead to code execution on the system running the affected software, including CVE-2026-149556.",
+   "impact": "Security teams and system administrators using these VMware products could face risks of arbitrary code execution and system compromise. Applying the newly released updates may help mitigate these critical security flaws.",
+   "keyPoints": [
+    "Broadcom addressed 13 security vulnerabilities in VMware products.",
+    "Affected products include VMware ESX, vCenter, Workstation, Fusion, and Remote Console.",
+    "Three issues are rated critical and can be exploited for arbitrary code execution.",
+    "Four vulnerabilities total can lead to code execution, including CVE-2026-149556."
+   ]
+  },
+  "km": {
+   "title": "ចំណុចខ្វះខាតសំខាន់ៗនៅលើ VMware អាចអនុញ្ញាតឱ្យគេចផុតពី VM និងប្រតិបត្តិ ਕੋដតាមអំពើចិត្តលើម៉ាស៊ីន",
+   "summary": "ក្រុមហ៊ុន Broadcom បានចេញផ្សាយបច្ចុប្បន្នភាពដើម្បីដោះស្រាយភាពងាយរងគ្រោះផ្នែកសុវត្ថិភាពចំនួន 13 ដែលប៉ះពាល់ដល់ VMware ESX, vCenter, Workstation, Fusion និង Remote Console រួមទាំងបញ្ហាកម្រិតសំខាន់ចំនួនបី។ បញ្ហាទាំងនេះអាចត្រូវបានកេងប្រវ័ញ្ចដើម្បីប្រតិបត្តិ ਕੋដតាមអំពើចិត្តនៅលើប្រព័ន្ធ។ ភាពងាយរងគ្រោះចំនួនបួនក្នុងចំណោម 13 អាចនាំឱ្យមានការប្រតិបត្តិ ਕੋដនៅលើប្រព័ន្ធដែលកំពុងដំណើរការកម្មវិធី VMware ដែលងាយរងគ្រោះ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកគ្រប់គ្រងប្រព័ន្ធដែលប្រើប្រាស់ផលិតផល VMware ទាំងនេះអាចនឹងប្រឈមមុខនឹងហានិភ័យនៃការប្រតិបត្តិ ਕੋដតាមអំពើចិត្ត។ ការអនុវត្តបច្ចុប្បន្នភាពដែលទើបតែចេញផ្សាយថ្មីៗអាចជួយកាត់បន្ថយភាពងាយរងគ្រោះទាំងនេះ។",
+   "keyPoints": [
+    "Broadcom បានដោះស្រាយភាពងាយរងគ្រោះផ្នែកសុវត្ថិភាពចំនួន 13 នៅក្នុងផលិតផល VMware។",
+    "ផលិតផលដែលរងផលប៉ះពាល់រួមមាន VMware ESX, vCenter, Workstation, Fusion និង Remote Console។",
+    "បញ្ហាចំនួនបីត្រូវបានចាត់ទុកថាសំខាន់ខ្លាំងនិងអាចត្រូវបានកេងប្រវ័ញ្ច។",
+    "ភាពងាយរងគ្រោះចំនួនបួនអាចនាំឱ្យមានការប្រតិបត្តិ ਕੋដ រួមទាំង CVE-2026-149556 ផងដែរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "VMware 严重漏洞可能导致虚拟机逃逸并在主机上执行任意代码",
+   "summary": "博通于周四发布了更新，以修复影响 VMware ESX、vCenter、Workstation、Fusion 和 Remote Console 的 13 个安全漏洞，其中包括三个可能被利用在系统上执行任意代码的严重级别问题。这 13 个漏洞中有 4 个可能导致在运行受影响的 VMware 软件的系统上执行代码，其中包括 CVE-2026-149556。",
+   "impact": "使用这些 VMware 产品的安全团队和系统管理员可能会面临任意代码执行和系统受损的风险。应用最新发布的更新可能会帮助缓解这些严重的的安全漏洞。",
+   "keyPoints": [
+    "博通修复了 VMware 产品中的 13 个安全漏洞。",
+    "受影响的产品包括 VMware ESX、vCenter、Workstation、Fusion 和 Remote Console。",
+    "其中有三个问题被评为严重级别，可被利用来执行任意代码。",
+    "共有四个漏洞可能导致代码执行，其中包括 CVE-2026-149556。"
+   ]
+  },
+  "ko": {
+   "title": "VMware의 치명적인 결함으로 인해 VM 탈출 및 호스트에서 임의 코드 실행 가능성 제기",
+   "summary": "브로드컴은 VMware ESX, vCenter, Workstation, Fusion, Remote Console에 영향을 미치는 13개의 보안 취약점을 해결하기 위한 업데이트를 목요일에 배포했으며, 이 중 시스템에서 임의 코드를 실행하는 데 악용될 수 있는 3개의 치명적인 심각도 문제가 포함되어 있습니다. 13개의 취약점 중 4개는 CVE-2026-149556을 포함하여 영향을 받는 VMware 소프트웨어를 실행하는 시스템에서 코드 실행으로 이어질 수 있습니다.",
+   "impact": "이러한 VMware 제품을 사용하는 보안 팀과 시스템 관리자는 임의 코드 실행 및 시스템 침해 위험에 직면할 수 있습니다. 새로 배포된 업데이트를 적용하면 이러한 치명적인 보안 결함을 완화하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "브로드컴이 VMware 제품의 13개 보안 취약점을 해결했습니다.",
+    "영향을 받는 제품에는 VMware ESX, vCenter, Workstation, Fusion, Remote Console이 포함됩니다.",
+    "세 가지 문제는 치명적인 등급으로 분류되며 임의 코드 실행에 악용될 수 있습니다.",
+    "CVE-2026-149556을 포함해 총 4개의 취약점이 코드 실행으로 이어질 수 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "725df4eb37f79e50",
+ "contentHash": "2370dec6c611289e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T17:52:23.267Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "summary": "SonicWall has issued security updates to resolve a critical vulnerability affecting SMA 1000 Series appliances. The flaw, designated as CVE-2026-152654 with a CVSS score of 9.8, involves an authentication bypass in the management API. The company warns that the vulnerability is believed to have been targeted in active exploitation attempts in the wild.",
+   "impact": "This critical vulnerability could allow attackers to bypass authentication on the management API of affected SonicWall devices. Security teams and technology users should apply the provided patches promptly to mitigate potential unauthorized access.",
+   "keyPoints": [
+    "SonicWall patched a critical vulnerability in SMA 1000 Series appliances.",
+    "The issue is tracked as CVE-2026-152654 with a CVSS score of 9.8.",
+    "It is an authentication bypass in the management API.",
+    "Suspected exploitation attempts have been observed in the wild."
+   ]
+  },
+  "km": {
+   "title": "SonicWall ព្រមានពីការប៉ុនប៉ងកេងប្រវ័ញ្ចដែលសង្ស័យថាគោលដៅលើភាពខ្សោយដ៏សំខាន់របស់ SMA 1000",
+   "summary": "SonicWall បានចេញផ្សាយបច្ចុប្បន្នភាពសុវត្ថិភាពដើម្បីដោះស្រាយភាពខ្សោយដ៏សំខាន់មួយដែលប៉ះពាល់ដល់ឧបករណ៍ SMA 1000 Series។ ភាពខ្សោយនេះត្រូវបានតាមដានជា CVE-2026-152654 ដែលមានពិន្ទុ CVSS 9.8 ហើយត្រូវបានពិពណ៌នាថាជាការឆ្លងកាត់ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៅក្នុង management API។ ក្រុមហ៊ុនបានព្រមានថាវាត្រូវបានគេជឿជាក់ថាបានឃើញការប៉ុនប៉ងកេងប្រវ័ញ្ច.",
+   "impact": "ភាពខ្សោយនេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារឆ្លងកាត់ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៅលើឧបករណ៍ SonicWall ដែលរងផលប៉ះពាល់។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាគួរបញ្ចេញបំណះជាបន្ទាន់ដើម្បីកាត់បន្ថយហានិភ័យ។",
+   "keyPoints": [
+    "SonicWall បានកែសម្រួលភាពខ្សោយដ៏សំខាន់នៅក្នុងឧបករណ៍ SMA 1000 Series។",
+    "បញ្ហានេះត្រូវបានតាមដានក្រោមលេខ CVE-2026-152654 ជាមួយពិន្ទុ CVSS 9.8។",
+    "វាជាការឆ្លងកាត់ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៅក្នុង management API។",
+    "ការប៉ុនប៉ងកេងប្រវ័ញ្ចត្រូវបានគេសង្ស័យថាកើតមានឡើង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SonicWall 警告针对 SMA 1000 关键漏洞的可疑利用尝试",
+   "summary": "SonicWall 已发布安全修复程序，以解决影响 SMA 1000 系列设备的严重漏洞。该漏洞被追踪为 CVE-2026-152654，CVSS 评分为 9.8，被描述为管理 API 中的身份验证绕过情况。公司警告称，该漏洞据信已在野外遭到利用尝试。",
+   "impact": "该严重漏洞可能会使攻击者绕过受影响的 SonicWall 设备管理 API 上的身份验证。安全团队和技术用户应及时应用提供的修补程序，以降低潜在的未授权访问风险。",
+   "keyPoints": [
+    "SonicWall 修复了 SMA 1000 系列设备中的关键漏洞。",
+    "该漏洞编号为 CVE-2026-152654，CVSS 评分为 9.8。",
+    "漏洞表现为管理 API 中的身份验证绕过。",
+    "有迹象表明该漏洞在野外受到了利用尝试。"
+   ]
+  },
+  "ko": {
+   "title": "SonicWall, 치명적인 SMA 1000 취약점을 겨냥한 의심스러운 악용 시도 경고",
+   "summary": "SonicWall은 SMA 1000 Series 어플라이언스에 영향을 미치는 치명적인 취약점을 해결하기 위해 보안 패치를 발표했습니다. CVE-2026-152654로 추적되는 이 취약점은 CVSS 점수 9.8을 기록했으며 관리 API의 인증 우회 문제로 설명됩니다. 회사는 해당 취약점이 실제 환경에서 악용 시도의 대상이 되었던 것으로 추정된다고 경고했습니다.",
+   "impact": "이 치명적인 취약점으로 인해 공격자가 영향을 받는 SonicWall 장치의 관리 API에서 인증을 우회할 수 있습니다. 보안 팀과 기술 사용자는 잠재적인 무단 접근을 완화하기 위해 제공된 패치를 즉시 적용해야 합니다.",
+   "keyPoints": [
+    "SonicWall이 SMA 1000 Series 어플라이언스의 치명적인 취약점을 패치했습니다.",
+    "이 문제는 CVSS 점수 9.8의 CVE-2026-152654로 추적됩니다.",
+    "관리 API의 인증 우회 취약점입니다.",
+    "실제 환경에서 악용 시도가 있었던 것으로 의심됩니다."
+   ]
+  }
+ }
+}

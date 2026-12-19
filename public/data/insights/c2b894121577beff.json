@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c2b894121577beff",
+ "contentHash": "b119d854fd73953f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T17:52:13.350Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "summary": "ServiceNow has released updates to address three security flaws in the ServiceNow AI Platform. This includes a critical-rated sandbox escape vulnerability tracked as CVE-2026-138442 with a CVSS score of 9.3. The flaw allows unauthenticated users to bypass script sandbox restrictions and run arbitrary code on affected instances.",
+   "impact": "This vulnerability could allow unauthenticated attackers to execute arbitrary code, potentially compromising affected ServiceNow AI Platform instances. Security teams and administrators should apply the provided updates promptly to mitigate this critical risk.",
+   "keyPoints": [
+    "ServiceNow released updates for three AI Platform security flaws.",
+    "CVE-2026-138442 is a critical sandbox escape vulnerability with a CVSS score of 9.3.",
+    "The flaw enables unauthenticated users to bypass script sandbox restrictions and execute arbitrary code."
+   ]
+  },
+  "km": {
+   "title": "កំហុសឆ្គងដ៏សំខាន់នៅលើ ServiceNow AI Platform ត្រូវបានគេប្រើប្រាស់ក្នុងការវាយប្រហារដើម្បីអនុញ្ញាតឱ្យមានការប្រតិបត្តិលេខកូដដោយគ្មានការផ្ទៀងផ្ទាត់",
+   "summary": "ServiceNow បានចេញអាប់ដេតដើម្បីដោះស្រាយភាពខ្សោយសុវត្ថិភាពចំនួនបីនៅក្នុង ServiceNow AI Platform ដែលរួមមានភាពខ្សោយកម្រិតធ្ងន់ធ្ងរមួយ។ ភាពខ្សោយនេះត្រូវបានតាមដានក្រោមលេខ CVE-2026-138442 ដែលមានពិន្ទុ CVSS 9.3 និងអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ដែលគ្មានការផ្ទៀងផ្ទាត់ឆ្លងកាត់ការដាក់កម្រិតប្រអប់ខ្សាច់ស្គ្រីប។",
+   "impact": "ភាពខ្សោយនេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារដែលគ្មានការផ្ទៀងផ្ទាត់ធ្វើការប្រតិបត្តិលេខកូដតាមអំពើចិត្ត ដែលអាចបង្កគ្រោះថ្នាក់ដល់ប្រព័ន្ធ ServiceNow AI Platform។ ក្រុមការងារផ្នែកសុវត្ថិភាពគួរតែអនុវត្តការអាប់ដេតដែលបានផ្តល់ជូនឱ្យបានឆាប់រហ័ស។",
+   "keyPoints": [
+    "ServiceNow បានចេញអាប់ដេតសម្រាប់ភាពខ្សោយសុវត្ថិភាពចំនួនបីនៅលើ AI Platform។",
+    "CVE-2026-138442 គឺជាភាពខ្សោយគេចចេញពីប្រអប់ខ្សាច់ដែលមានពិន្ទុ CVSS 9.3។",
+    "កំហុសឆ្គងនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ដែលគ្មានការផ្ទៀងផ្ទាត់ប្រតិបត្តិលេខកូដតាមអំពើចិត្ត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ServiceNow AI Platform 存在被攻击利用的严重漏洞，允许未授权代码执行",
+   "summary": "ServiceNow 已发布更新以修复 ServiceNow AI Platform 中的三个安全漏洞，其中包括一个严重级别的漏洞。该漏洞被追踪为 CVE-2026-138442，CVSS 评分为 9.3，是一个沙箱逃逸漏洞，允许未经身份验证的用户绕过脚本沙箱限制并执行任意代码。",
+   "impact": "该漏洞可能会使未授权的攻击者能够在受影响的实例上执行任意代码。安全团队和技术用户应当尽快应用更新以防止潜在的未授权攻击。",
+   "keyPoints": [
+    "ServiceNow 发布了针对其 AI Platform 三个安全漏洞的更新。",
+    "漏洞 CVE-2026-138442 是一个严重级别的沙箱逃逸缺陷，CVSS 评分达 9.3。",
+    "该漏洞允许未认证用户绕过脚本沙箱限制并运行任意代码。"
+   ]
+  },
+  "ko": {
+   "title": "인증되지 않은 코드 실행을 허용하는 치명적인 ServiceNow AI Platform 버그가 공격에 악용됨",
+   "summary": "ServiceNow는 ServiceNow AI Platform의 세 가지 보안 취약점을 해결하기 위해 업데이트를 배포했습니다. CVSS 점수 9.3점의 치명적인 취약점인 CVE-2026-138442는 스크립트 샌드박스 제한을 우회하여 인증되지 않은 사용자가 임의의 코드를 실행할 수 있게 하는 샌드박스 탈출 결함입니다.",
+   "impact": "이 취약점으로 인해 인증되지 않은 공격자가 영향받는 시스템에서 임의의 코드를 실행할 수 있으며, 이는 플랫폼 인스턴스를 위험에 빠뜨릴 수 있습니다. 보안 팀은 이 치명적인 위험을 완화하기 위해 제공된 업데이트를 신속하게 적용해야 합니다.",
+   "keyPoints": [
+    "ServiceNow가 AI Platform의 세 가지 보안 결함에 대한 업데이트를 배포했습니다.",
+    "CVE-2026-138442는 CVSS 점수 9.3점의 치명적인 샌드박스 탈출 취약점입니다.",
+    "이 결함을 통해 인증되지 않은 사용자가 스크립트 샌드박스 제한을 우회하고 임의의 코드를 실행할 수 있습니다."
+   ]
+  }
+ }
+}

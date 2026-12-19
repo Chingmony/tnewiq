@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "02d6082623b157e4",
+ "contentHash": "1c2df30c45d116f5",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-19T17:47:36.622Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "summary": "Anthropic has released Rattle, a research programming language inspired by Rust. The language is designed to formally verify code correctness all the way down to machine code. The project focuses on a future where AI models author the majority of code and its safety needs to be provable, though it is explicitly not meant for production use.",
+   "impact": "This research could help developers examine new techniques for verifying the safety and correctness of AI-generated code. However, because it is explicitly not intended for production environments, engineering teams cannot use it in live deployments.",
+   "keyPoints": [
+    "Anthropic released Rattle, a programming language inspired by Rust.",
+    "The language is designed to formally verify code correctness down to machine code.",
+    "It targets a future where AI models write most code and safety must be mathematically provable.",
+    "Rattle is a research project and is explicitly not intended for production use."
+   ]
+  },
+  "km": {
+   "title": "Anthropic បានបង្កើត Rattle ដែលជាភាសាបំផុសគំនិតដោយ Rust សម្រាប់ផ្ទៀងផ្ទាត់កូដជាផ្លូវការរហូតដល់កម្រិតម៉ាស៊ីន",
+   "summary": "ក្រុមហ៊ុន Anthropic បានបញ្ចេញ Rattle ដែលជាភាសាសរសេរកម្មវិធីស្រាវជ្រាវមួយបំផុសគំនិតដោយ Rust។ ភាសានេះត្រូវបានរចនាឡើងដើម្បីផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៃកូដជាផ្លូវការរហូតដល់កម្រិត machine code។ គម្រោងស្រាវជ្រាវនេះផ្តោតលើអនាគតដែលម៉ូដែល AI សរសេរកូដភាគច្រើន ហើយសុវត្ថិភាពរបស់វាចាំបាច់ត្រូវតែអាចបញ្ជាក់បាន បើទោះបីជាវាមិនត្រូវបានបម្រុងទុកសម្រាប់ការប្រើប្រាស់ជាក់ស្តែងក៏ដោយ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ស្វែងយល់ពីវិធីសាស្ត្រផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៃកូដដែលបង្កើតដោយ AI។ ទោះជាយ៉ាងណា ដោយសារវាមិនត្រូវបានបង្កើតឡើងសម្រាប់ផលិតកម្ម ក្រុមការងារបច្ចេកវិទ្យាមិនអាចយកវាទៅប្រើប្រាស់ក្នុងប្រព័ន្ធជាក់ស្តែងបានទេ។",
+   "keyPoints": [
+    "Anthropic បានបញ្ចេញ Rattle ដែលជាភាសាសរសេរកម្មវិធីបំផុសគំនិតដោយ Rust។",
+    "ភាសានេះផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៃកូដជាផ្លូវការរហូតដល់កម្រិត machine code។",
+    "គម្រោងនេះផ្តោតលើអនាគតដែលម៉ូដែល AI សរសេរកូដភាគច្រើន និងត្រូវការសុវត្ថិភាពដែលអាចបញ្ជាក់បាន។",
+    "Rattle មិនត្រូវបានបម្រុងទុកសម្រាប់ការប្រើប្រាស់ក្នុងផលិតកម្មនោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Anthropic开发Rattle：一种受Rust启发、可对代码进行机器级形式化验证的语言",
+   "summary": "Anthropic发布了受Rust启发的编程语言Rattle，旨在对机器代码级别的正确性进行形式化验证。该研究项目面向AI模型编写大部分代码且安全性必须可证明的未来。Rattle明确并非用于生产环境。",
+   "impact": "该项目可能有助于开发人员探索验证AI生成代码安全性的方法。由于该语言明确不适用于生产环境，目前开发团队无法将其部署到实际业务中。",
+   "keyPoints": [
+    "Anthropic发布了受Rust启发的编程语言Rattle。",
+    "Rattle旨在对代码进行直至机器代码级别的形式化验证。",
+    "该研究项目面向AI编写多数代码且安全性需要被证明的未来。",
+    "该语言明确不用于生产环境。"
+   ]
+  },
+  "ko": {
+   "title": "Anthropic, 기계어 수준까지 코드를 정형 검증하는 Rust 기반 언어 Rattle 개발",
+   "summary": "Anthropic이 머신 코드 수준까지 코드의 정확성을 정형 검증하도록 설계된 Rust 기반의 프로그래밍 언어 Rattle을 공개했습니다. 이 연구 프로젝트는 AI 모델이 대부분의 코드를 작성하고 그 안전성을 증명해야 하는 미래를 목표로 합니다. Rattle은 프로덕션 환경에서 사용하도록 설계된 것이 아닙니다.",
+   "impact": "이 연구는 AI가 생성한 코드의 정확성을 검증하는 방법을 모색하는 개발자들에게 영향을 줄 수 있습니다. 다만 상용 프로덕션 환경을 위해 제작된 것이 아니므로 즉각적인 현장 배포는 불가능합니다.",
+   "keyPoints": [
+    "Anthropic이 Rust에서 영감을 받은 프로그래밍 언어 Rattle을 공개했습니다.",
+    "머신 코드 수준까지 코드 정확성을 정형 검증할 수 있도록 설계되었습니다.",
+    "AI 모델이 대부분의 코드를 작성하는 미래의 안전성 증명을 목표로 합니다.",
+    "연구용 프로젝트로 프로덕션 환경에서의 사용은 의도되지 않았습니다."
+   ]
+  }
+ }
+}

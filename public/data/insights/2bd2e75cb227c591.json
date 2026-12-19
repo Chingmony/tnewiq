@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2bd2e75cb227c591",
+ "contentHash": "32b8300407ca27d1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T17:50:27.238Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "summary": "1Password reported that an attacker utilized a stolen developer token to push unreviewed code into a production service. This allowed the attacker to download customer account records before incident responders rolled back the service. The company stated there is no evidence that encrypted vaults or their protecting keys were accessed or downloaded.",
+   "impact": "Security teams and technology users may note the risk associated with stolen developer tokens and unauthorized code deployment in production services. However, the lack of access to encrypted vaults suggests that core encryption protections remained intact.",
+   "keyPoints": [
+    "An attacker used a stolen developer token to push unreviewed code to a production service.",
+    "Customer account records were downloaded before responders rolled back the service.",
+    "No evidence was found that encrypted vaults or their protection keys were accessed or downloaded."
+   ]
+  },
+  "km": {
+   "title": "ការហារក hack 1Password បានចាប់ផ្តើមជាមួយនឹងការសម្ភាសន៍ការងារក្លែងក្លាយ និងបាននាំឱ្យមានការលួចទិន្នន័យគណនីអតិថិជន",
+   "summary": "ក្រុមហ៊ុន 1Password បានរាយការណ៍ថា អ្នកវាយប្រហារបានប្រើប្រាស់ថូខឹនអ្នកអភិវឌ្ឍន៍ដែលត្រូវបានលួច ដើម្បីបញ្ជូនកូដដែលមិនបានពិនិត្យចូលទៅក្នុងសេវាកម្មផលិតកម្មមួយ។ សកម្មភាពនេះបានអនុញ្ញាតឱ្យអ្នកវាយប្រហារទាញយកកំណត់ត្រាគណនីអតិថិជន មុនពេលក្រុមឆ្លើយតបធ្វើការដាក់បញ្ច្រាសសេវាកម្មនោះវិញ។ ក្រុមហ៊ុនបានបញ្ជាក់ថា មិនមានភស្តុតាងបង្ហាញថាឃ្លាំងសុវត្ថិភាពដែលបានអ៊ិនគ្រីប ឬសោរការពារត្រូវបានចូលប្រើប្រាស់ ឬទាញយកនោះទេ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងកត់សម្គាល់ពីហានិភ័យដែលទាក់ទងនឹងថូខឹនអ្នកអភិវឌ្ឍន៍ដែលត្រូវបានលួច និងការដាក់ពង្រាយកូដដែលគ្មានការអនុញ្ញាត។ ទោះបីជាយ៉ាងណាក៏ដោយ ការមិនមានការចូលទៅកាន់ឃ្លាំងសុវត្ថិភាពដែលបានអ៊ិនគ្រីបបង្ហាញថា ការពារការអ៊ិនគ្រីបស្នូលនៅតែមានសុវត្ថិភាព។",
+   "keyPoints": [
+    "អ្នកវាយប្រហារបានប្រើប្រាស់ថូខឹនអ្នកអភិវឌ្ឍន៍ដែលត្រូវបានលួច ដើម្បីបញ្ជូនកូដដែលមិនបានពិនិត្យទៅកាន់សេវាកម្មផលិតកម្ម។",
+    "កំណត់ត្រាគណនីអតិថិជនត្រូវបានទាញយក មុនពេលក្រុមឆ្លើយតបធ្វើការដាក់បញ្ច្រាសសេវាកម្ម។",
+    "មិនមានភស្តុតាងបង្ហាញថាឃ្លាំងសុវត្ថិភាពដែលបានអ៊ិនគ្រីប ឬសោរការពារត្រូវបានចូលប្រើប្រាស់ ឬទាញយកនោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "1Password 黑客事件始于虚假面试并导致客户账户数据被盗",
+   "summary": "1Password 在两份报告中称，一名攻击者使用被盗的开发者令牌将未经审查的代码推送到其中一个生产服务中，并在应急人员回滚该服务之前下载了客户账户记录。该公司发现没有证据表明加密保险库或保护它们的密钥被访问或下载。",
+   "impact": "安全团队和技术用户可能会注意到与被盗开发者令牌和生产服务中未经授权的代码部署相关的风险。不过，没有证据表明加密保险库遭到访问，这表明核心加密保护依然完好。",
+   "keyPoints": [
+    "攻击者使用被盗的开发者令牌将未经审查的代码推送到生产服务。",
+    "在应急人员回滚服务之前下载了客户账户记录。",
+    "没有发现加密保险库或保护它们的密钥被访问或下载的证据。"
+   ]
+  },
+  "ko": {
+   "title": "1Password 해킹은 가짜 면접으로 시작되어 고객 계정 데이터 유출로 이어졌습니다",
+   "summary": "1Password는 두 건의 보고서를 통해 공격자가 도난당한 개발자 토큰을 사용하여 검토되지 않은 코드를 프로덕션 서비스 중 하나에 푸시하고, 대응팀이 서비스를 롤백하기 전에 고객 계정 레코드를 다운로드했다고 밝혔습니다. 회사는 암호화된 볼트나 이를 보호하는 키가 액세스되거나 다운로드되었다는 증거를 찾지 못했습니다.",
+   "impact": "보안 팀과 기술 사용자는 도난당한 개발자 토큰 및 프로덕션 서비스의 승인되지 않은 코드 배포와 관련된 위험을 인지할 수 있습니다. 그러나 암호화된 볼트에 액세스된 흔적이 없다는 점은 핵심 암호화 보호가 유지되었음을 시사합니다.",
+   "keyPoints": [
+    "공격자는 도난당한 개발자 토큰을 사용하여 검토되지 않은 코드를 프로덕션 서비스에 푸시했습니다.",
+    "대응팀이 서비스를 롤백하기 전에 고객 계정 레코드가 다운로드되었습니다.",
+    "암호화된 볼트나 이를 보호하는 키가 액세스되거나 다운로드되었다는 증거는 발견되지 않았습니다."
+   ]
+  }
+ }
+}
