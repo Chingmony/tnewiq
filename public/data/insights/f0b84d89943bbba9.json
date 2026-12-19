@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f0b84d89943bbba9",
+ "contentHash": "6cef0d978c82c95c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:31:03.288Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "summary": "Full-duplex spoken dialogue models accumulate key-value states continuously during sessions, causing memory to grow with time regardless of silence. The authors analyze cache behavior in MiniCPM-o 4.5 and Raon-SpeechChat and find that standard eviction can cause replies to lose content. To address this, they propose DuplexKV, a lightweight L0-Gate combined with Judged Eviction Tuning (JET).",
+   "impact": "This approach could help security teams and developers manage memory constraints in real-time speech models. It may improve performance and response quality during user interruptions in long conversations.",
+   "keyPoints": [
+    "Full-duplex models grow cache memory with elapsed session time even during silence.",
+    "DuplexKV uses a lightweight L0-Gate trained with an L0-regularized objective under a fixed budget.",
+    "Judged Eviction Tuning (JET) tunes the gate based on an LLM judge's verdicts on generated replies.",
+    "DuplexKV with JET achieved the highest judge score among prior eviction policies on MiniCPM-o 4.5 and Raon-SpeechChat."
+   ]
+  },
+  "km": {
+   "title": "DuplexKV: ការយល់ដឹង និងការស្វែងយល់ពីការបណ្តេញចេញខែសខា KV ក្នុងម៉ូដែលសំឡេងឌុយប្លិចពេញលេញ",
+   "summary": "ម៉ូដែលសន្ទនាសំឡេងឌុយប្លិចពេញលេញស្តាប់ និងនិយាយក្នុងពេលតែមួយ ដែលធ្វើឱ្យអង្គចងចាំកើនឡើងតាមពេលវេលាសម័យ ទោះបីជាពេលស្ងាត់ក៏ដោយ។ អ្នកស្រាវជ្រាវបានវិភាគ හැកខែសខា លើម៉ូដែល MiniCPM-o 4.5 និង Raon-SpeechChat និងបានស្នើ DuplexKV រួមជាមួយ Judged Eviction Tuning (JET)។ វិធីសាស្ត្រនេះជួយដោះស្រាយបញ្ហាបាត់បង់មាតិកានៅពេលបណ្តេញចេញក្រោមថវិកាកំណត់។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍គ្រប់គ្រងការប្រើប្រាស់អង្គចងចាំក្នុងម៉ូដែលសំឡេងពេលពិតប្រាកដ។ វាអាចបង្កើនគុណភាពនៃការឆ្លើយតបក្នុងអំឡុងពេលអន្តរាគមន៍របស់អ្នកប្រើប្រាស់ក្នុងកិច្ចសន្ទនាយូរ។",
+   "keyPoints": [
+    "ម៉ូដែលឌុយប្លិចពេញលេញបង្កើនអង្គចងចាំខែសខាជាបន្តបន្ទាប់ទោះបីជាគ្មានការនិយាយក៏ដោយ។",
+    "DuplexKV ប្រើប្រាស់ L0-Gate ទម្ងន់ស្រាលដែលបានបណ្តុះបណ្តាលក្រោមថវិកាខែសខាកំណត់។",
+    "Judged Eviction Tuning (JET) លៃតម្រូវច្រកទ្វារដោយផ្អែកលើការវិនិច្ឆ័យរបស់អ្នកសម្រេច LLM ។",
+    "DuplexKV ជាមួយ JET ទទួលបានពិន្ទុខ្ពស់បំផុតក្នុងចំណោមគោលនយោបាយបណ្តេញចេញពីមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "DuplexKV: 全双工语音模型中KV缓存淘汰机制的理解与学习",
+   "summary": "全双工语音对话模型在会话期间同时进行听和说，其键值状态缓存随会话时间不断增长。研究人员分析了MiniCPM-o 4.5和Raon-SpeechChat两个模型的缓存行为，并提出了DuplexKV以及Judged Eviction Tuning (JET)。该方法旨在解决缓存预算下的内容丢失和打断响应问题。",
+   "impact": "该技术可能会帮助开发者和团队有效管理实时语音模型的内存限制。它可能在处理长期对话中的用户打断时提高回复质量。",
+   "keyPoints": [
+    "全双工模型的缓存内存会随会话时间流逝而持续增长，甚至在静音期间也是如此。",
+    "DuplexKV结合了轻量级的L0-Gate与固定缓存预算下的L0正则化目标进行训练。",
+    "Judged Eviction Tuning (JET) 根据LLM裁判对模型生成回复的裁决来微调门控。",
+    "在Full-Duplex-Bench的用户打断任务中，DuplexKV搭配JET在两个骨干模型上均取得了最高的裁判评分。"
+   ]
+  },
+  "ko": {
+   "title": "DuplexKV: 전이중 음성 모델에서의 KV 캐시 퇴출 이해 및 학습",
+   "summary": "전이중 음성 대화 모델은 듣기와 말하기를 동시에 수행하며, 대화 시간이 경과함에 따라 메모리가 지속해서 증가합니다. 연구진은 MiniCPM-o 4.5와 Raon-SpeechChat 두 모델에서 캐시 동작을 분석하고, DuplexKV와 Judged Eviction Tuning (JET)을 제안했습니다. 이를 통해 예산 제약 하에서의 응답 내용 손실 문제를 해결하고자 합니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀이 실시간 음성 모델의 메모리 제약을 관리하는 데 도움을 줄 수 있습니다. 또한 긴 대화 중 사용자 인터럽션 상황에서 응답 품질을 향상시키는 데 기여할 수 있습니다.",
+   "keyPoints": [
+    "전이중 모델은 침묵 중에도 세션 경과 시간에 따라 캐시 메모리가 증가합니다.",
+    "DuplexKV는 고정된 캐시 예산 하에서 L0-regularized 목적 함수로 학습된 경량 L0-Gate를 사용합니다.",
+    "Judged Eviction Tuning (JET)은 LLM 심사위원의 응답 평가를 기반으로 게이트를 조정합니다.",
+    "JET가 적용된 DuplexKV는 두 백본 모두에서 기존 퇴출 정책 중 가장 높은 심사위원 점수를 기록했습니다."
+   ]
+  }
+ }
+}

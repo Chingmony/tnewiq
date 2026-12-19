@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "30d88c1b36b3c73c",
+ "contentHash": "576a01e5d6d2c8d7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:29:36.721Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+   "summary": "Researchers introduce S$^2$-JEPA, a self-sparsifying joint-embedding predictive architecture that addresses the performance degradation of extreme sparsity caused by optimization challenges. S$^2$-JEPA paces sparsification using loss curvature and adjusts optimization strength according to code density without requiring labels or reference runs. At around 96% sparsity, it improves frozen encoder and sparse projector accuracy, matches or exceeds dense counterparts on datasets like CIFAR-100 and STL-10, and delivers significant storage and search efficiency gains.",
+   "impact": "This approach could help developers and technology users achieve high representation sparsity without the performance trade-offs typically seen in fixed-sparse training. The resulting sparse codes may enable significantly faster exact search and reduced storage requirements across CPU and GPU platforms.",
+   "keyPoints": [
+    "S$^2$-JEPA paces sparsification from loss curvature and corrects optimization strength from code density without labels or reference runs.",
+    "At $\\sim 96\\%$ sparsity, it improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points.",
+    "It matches dense transfer accuracy and enables $12\\times$ less storage, along with faster exact search on CPU and GPU.",
+    "Gains are consistent across ResNet and ViT backbones and four optimizers."
+   ]
+  },
+  "km": {
+   "title": "តាងដោយខ្លួនឯងដែលធ្វើឱ្យស្ដើងដោយស្វ័យប្រវត្តិនៅក្នុងស្ថាបត្យកម្មព្យាករណ៍ការបង្កប់រួមគ្នា",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ S$^2$-JEPA ដែលជាស្ថាបត្យកម្មព្យាករណ៍ការបង្កប់រួមគ្នាដែលអាចធ្វើឱ្យស្ដើងដោយខ្លួនឯង ដើម្បីដោះស្រាយបញ្ហាបន្ថយសមត្ថភាពនៅពេលដែលភាពស្ដើងឡើងដល់កម្រិតខ្លាំង។ S$^2$-JEPA កែសម្រួលល្បឿនភាពស្ដើងផ្អែកលើខ្សែកោងការខាតបង់ និងកែតម្រូវកម្លាំងអតិបរមាក្នុងពេលរៀនដោយមិនចាំបាច់មានស្លាក។ នៅភាពស្ដើងប្រហែល 96% វាបង្កើនភាពត្រឹមត្រូវនៃ encoder និង sparse projector ប្រៀបធៀបនឹងការបណ្តុះបណ្តាលភាពស្ដើងថេរ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍ទទួលបានភាពស្ដើងខ្ពស់ដោយមិនបាត់បង់សមត្ថភាព ព្រមទាំងផ្តល់នូវប្រសិទ្ធភាពផ្ទុកទិន្នន័យ និងការស្វែងរកលឿនជាងមុន។",
+   "keyPoints": [
+    "S$^2$-JEPA គ្រប់គ្រងភាពស្ដើងដោយផ្អែកលើខ្សែកោងការខាតបង់ និងដង់ស៊ីតេកូដដោយគ្មានស្លាក។",
+    "វាបង្កើនភាពត្រឹមត្រូវនៃ encoder និង sparse projector រហូតដល់ 14.4 និង 14.5 ពិន្ទុនៅភាពស្ដើងប្រហែល 96%。",
+    "វាជួយឱ្យការស្វែងរកពិតប្រាកដលឿនជាងមុននៅលើ CPU និង GPU ព្រមទាំងប្រើទំហំផ្ទុកតិចជាងមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "联合嵌入预测架构中的自稀疏化表示",
+   "summary": "研究人员推出了 S$^2$-JEPA，这是一种自稀疏化联合嵌入预测架构，旨在解决由优化成本引起的极度稀疏化性能下降问题。S$^2$-JEPA 根据损失曲率调整稀疏化速度，并根据代码密度修正优化强度，在无需标签或参考运行的情况下在学习过程中进行自适应。在大约 96% 的稀疏度下，它提高了固定稀疏训练的冻结编码器和稀疏投影仪准确率，并在多个数据集上取得了优于密集对应架构的表现，同时显著减少了存储并加快了搜索速度。",
+   "impact": "这种方法可以帮助开发者和技术用户在获得极高稀疏度的同时避免性能下降，从而在 CPU 和 GPU 平台上实现更快的精确搜索以及更小的存储占用。",
+   "keyPoints": [
+    "S$^2$-JEPA 根据损失曲率调节稀疏化并根据代码密度修正优化强度，无需标签。",
+    "在大约 96% 的稀疏度下，它将冻结编码器和稀疏投影仪的准确率比固定稀疏训练提高最多 14.4 和 14.5 个点。",
+    "在 ImageNet-1K 的完整图库上，其代码在 CPU 上实现 11.4 倍的精确搜索加速，在 GPU 上实现 3.1 倍加速，且索引缩小 10 倍。",
+    "性能增益在 ResNet 和 ViT 骨干网络以及四种优化器中保持一致。"
+   ]
+  },
+  "ko": {
+   "title": "결합 임베딩 예측 아키텍처에서의 자기 희소화 표현",
+   "summary": "연구진은 최적화 비용으로 인한 성능 저하 문제를 해결하는 자기 희소화 결합 임베딩 예측 아키텍처인 S$^2$-JEPA를 소개합니다. S$^2$-JEPA는 라벨이나 참조 실행 없이 손실 곡률에서 희소화 속도를 조절하고 코드 밀도에서 최적화 강도를 보정합니다. 약 96%의 희소성에서 고정 희소 학습 대비 동결 인코더 및 희소 프로젝터 정확도를 향상시키며, 밀집 모델을 능가하는 성능과 향상된 스토리지 및 검색 효율성을 제공합니다.",
+   "impact": "이 접근 방식은 개발자와 기술 사용자가 성능 저하 없이 높은 표현 희소성을 달성할 수 있도록 도울 수 있으며, CPU와 GPU 플랫폼 전반에서 스토리지 요구 사항을 줄이고 정확한 검색 속도를 크게 높일 수 있습니다.",
+   "keyPoints": [
+    "S$^2$-JEPA는 라벨이나 참조 실행 없이 손실 곡률과 코드 밀도를 기반으로 희소화와 최적화 강도를 적응시킵니다.",
+    "약 96%의 희소성에서 고정 희소 학습 대비 인코더 및 프로젝터 정확도를 최대 14.4 및 14.5 포인트 향상시킵니다.",
+    "전체 ImageNet-1K 갤러리에서 CPU 기준 11.4배, GPU 기준 3.1배 빠른 정확한 검색과 10배 더 작은 인덱스를 가능하게 합니다.",
+    "개선 효과는 ResNet 및 ViT 백본과 4가지 옵티마이저 전반에서 일관되게 나타납니다."
+   ]
+  }
+ }
+}

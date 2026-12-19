@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "articleId": "eb231de1546d14f0",
+ "contentHash": "1e34205e7015fc7f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:30:19.579Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Hybrid Analytic Differentiability for Physics Simulation",
+   "summary": "Researchers introduce hybrid analytic differentiability, a technique that composes implicit differentiation, auto-differentiation, and custom analytic derivatives to compute gradients for physics simulations. This approach addresses limitations in current GPU-batched differentiable simulators, such as MuJoCo XLA, which often require ad hoc smoothing or modifying forward dynamics to obtain stable gradients. The new method is implemented as an opt-in backward pass for MuJoCo Warp without altering forward dynamics in code or formulation. Experiments show its application in initial value problems, trajectory optimization, and system identification.",
+   "impact": "This approach could allow developers and researchers to obtain stable gradients for physics simulations without modifying the underlying forward dynamics or solver iterations. It may improve the efficiency of trajectory optimization and system identification tasks by maintaining constant memory usage during implicit differentiation.",
+   "keyPoints": [
+    "Hybrid analytic differentiability composes implicit differentiation, auto-differentiation, and custom analytic derivatives.",
+    "The method computes gradients of the full MuJoCo simulation step without modifying forward dynamics.",
+    "Implicit differentiation of the converged solution requires one linear solve with constant memory.",
+    "Experiments demonstrate applications in initial value problems, trajectory optimization, and system identification."
+   ]
+  },
+  "km": {
+   "title": "Hybrid Analytic Differentiability for Physics Simulation",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំអំពីភាពខុសគ្នាវិភាគកូនកាត់ ដែលជាបច្ចេកទេសផ្សំគ្នារវាងការឌីផេរ៉ង់ស្យែលបង្កប់ ការឌីផេរ៉ង់ស្យែលស្វ័យប្រវត្តិ និងដេរីវេវិភាគផ្ទាល់ខ្លួន ដើម្បីគណនាជម្រាលសម្រាប់ការក្លែងធ្វើរូបវិទ្យា។ វិធីសាស្ត្រនេះដោះស្រាយការកំណត់ក្នុងឧបករណ៍ក្លែងធ្វើបច្ចុប្បន្ន និងត្រូវបានអនុវត្តជាការបញ្ជូនថយក្រោយសម្រាប់ MuJoCo Warp។ ការពិសោធន៍បង្ហាញពីការប្រើប្រាស់របស់វាក្នុងបញ្ហាតម្លៃដើម ការបង្កើនប្រសិទ្ធភាពគន្លង និងការកំណត់អត្តសញ្ញាណប្រព័ន្ធ។",
+   "impact": "វិធីសាស្ត្រនេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍ទទួលបានជម្រាលមានស្ថេរភាពសម្រាប់ការក្លែងធ្វើរូបវិទ្យាដោយមិនចាំបាច់កែប្រែថាមវន្តទៅមុខ។ វាអាចកែលម្អប្រសិទ្ធភាពនៃការបង្កើនប្រសិទ្ធភាពគន្លងដោយរក្សាការប្រើប្រាស់អង្គចងចាំថេរ។",
+   "keyPoints": [
+    "ភាពខុសគ្នាវិភាគកូនកាត់ផ្សំការឌីផេរ៉ង់ស្យែលបង្កប់ ស្វ័យប្រវត្តិ និងផ្ទាល់ខ្លួន។",
+    "វិធីសាស្ត្រនេះគណនាជម្រាលដោយមិនកែប្រែថាមវន្តទៅមុខ។",
+    "ការពិសោធន៍បង្ហាញពីការប្រើប្រាស់ក្នុងបញ្ហាតម្លៃដើម និងការបង្កើនប្រសិទ្ធភាពគន្លង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "物理模拟的混合解析可微性",
+   "summary": "研究人员引入了混合解析可微性，这是一种结合了隐式微分、自动微分和自定义解析导数的技术，用于计算物理模拟的梯度。该方法解决了当前基于 GPU 批处理的可微模拟器中的局限性，无需修改正向动力学即可获得稳定的梯度。该技术作为 MuJoCo Warp 的可选反向传播实现，实验证明其可用于初值问题、轨迹优化和系统辨识。",
+   "impact": "该方法可能使开发人员能够在不修改底层正向动力学的情况下获得稳定的物理模拟梯度。通过在隐式微分期间保持恒定的内存使用，它可能会提高轨迹优化和系统辨识任务的效率。",
+   "keyPoints": [
+    "混合解析可微性结合了隐式微分、自动微分和自定义解析导数。",
+    "该方法计算完整的 MuJoCo 模拟步骤的梯度，且不修改正向动力学。",
+    "收敛解的隐式微分只需使用正向求解器自身的黑森矩阵进行一次线性求解。",
+    "实验展示了其在初值问题、轨迹优化和系统辨识中的应用。"
+   ]
+  },
+  "ko": {
+   "title": "물리학 시뮬레이션을 위한 하이브리드 해석적 미분 가능성",
+   "summary": "연구원들은 물리학 시뮬레이션의 그래디언트를 계산하기 위해 암시적 미분, 자동 미분, 맞춤형 -해석적 도함수를 결합한 하이브리드 해석적 미분 가능성을 도입했습니다. 이 접근 방식은 정방향 동역학을 수정하지 않고도 안정적인 그래디언트를 얻을 수 있도록 합니다. 이 새로운 방법은 코드나 공식에서 정방향 동역학을 변경하지 않고 MuJoCo Warp를 위한 선택적 역방향 패스로 구현되었으며, 초기값 문제, 궤적 최적화 및 시스템 식별에서의 응용을 보여줍니다.",
+   "impact": "이 접근 방식은 개발자가 기본 정방향 동역학을 수정하지 않고도 물리학 시뮬레이션을 위한 안정적인 그래디언트를 얻는 데 도움을 줄 수 있습니다. 암시적 미분 중에 일정한 메모리 사용량을 유지함으로써 궤적 최적화 작업의 효율성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "하이브리드 해석적 미분 가능성은 암시적 미분, 자동 미분 및 맞춤형 해석적 도함수를 결합합니다.",
+    "이 방법은 정방향 동역학을 수정하지 않고 전체 MuJoCo 시뮬레이션 단계의 그래디언트를 계산합니다.",
+    "실험을 통해 초기값 문제, 궤적 최적화 및 시스템 식별에서의 사용이 입증되었습니다."
+   ]
+  }
+ }
+}

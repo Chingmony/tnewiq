@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f2f3f1e68eba7c91",
+ "contentHash": "63d8bb0236a3638d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:30:41.543Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "summary": "Researchers have proposed ATOM, an adaptive tokenization method for 3D masked autoencoders that learns tokens based on scene content without labels. By placing token boundaries where prediction changes occur, ATOM partitions uniform surfaces into fewer tokens and detailed regions into many. The approach achieves competitive performance on segmentation, visual grounding, and question answering while using fewer GFLOPs and tokens than existing methods.",
+   "impact": "This approach could allow developers and technology users to build more efficient 3D encoders that require fewer resources and lower computational costs. Security teams and developers may benefit from optimized processing capabilities in tasks like 3D scene understanding.",
+   "keyPoints": [
+    "ATOM adapts tokens to scene content without requiring labels.",
+    "Token boundaries are placed based on where model predictions change.",
+    "The method achieves competitive performance on segmentation, visual grounding, and question answering.",
+    "ATOM uses significantly fewer tokens and GFLOPs than existing methods like Volt-B on ScanNet."
+   ]
+  },
+  "km": {
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើ ATOM ដែលជាវិធីសាស្ត្រកំណត់ថូខឹនសម្របខ្លួនសម្រាប់ម៉ាស៊ីនអូតូអ៊ិនកូដបិទបាំង 3D ដោយរៀនថូខឹនផ្អែកលើមាតិកាឈុតដោយមិនចាំបាច់មានស្លាក។ វិធីសាស្ត្រនេះដាក់ព្រំដែនថូខឹនកន្លែងដែលការព្យាករណ៍ផ្លាស់ប្តូរ ដោយបែងចែកផ្ទៃដូចគ្នាទៅជាថូខឹនតិច និងតំបន់លម្អិតទៅជាច្រើន។ វាទទួលបានលទ្ធផលប្រកួតប្រជែងលើការបែងចែក ការយោងមើលឃើញ និងការឆ្លើយសំណួរ ខណៈពេលដែលប្រើប្រាស់ GFLOPs និងថូខឹនតិចជាងវិធីសាស្ត្រដែលមានស្រាប់។",
+   "impact": "វិធីសាស្ត្រនេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍បង្កើតឧបករណ៍អ៊ិនកូដ 3D ប្រកបដោយប្រសិទ្ធភាពខ្ពស់ ដែលត្រូវការធនធានតិច និងចំណាយថាមពលគណនាតិច។",
+   "keyPoints": [
+    "ATOM សម្របថូខឹនទៅនឹងមាតិកាឈុតដោយមិនចាំបាច់មានស្លាក។",
+    "ព្រំដែនថូខឹនត្រូវបានដាក់ទីតាំងផ្អែកលើការផ្លាស់ប្តូរការព្យាករណ៍។",
+    "ទទួលបានដំណើរការប្រកួតប្រជែងលើការបែងចែក ការយោងមើលឃើញ និងការឆ្លើយសំណួរ។",
+    "ប្រើប្រាស់ថូខឹន និង GFLOPs តិចជាងវិធីសាស្ត្រ Volt-B នៅលើ ScanNet យ៉ាងច្រើន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "summary": "研究人员提出了ATOM，这是一种用于3D掩码自编码器的自适应分词方法，能够在没有标签的情况下根据场景内容学习分词。通过在预测发生变化的地方放置分词边界，ATOM将大型均匀表面划分为少数几个分词，而将详细区域拆分为多个分词。该方法在分割、视觉定位和问答方面取得了具有竞争力的性能，同时比现有方法需要更少的GFLOPs和分词。",
+   "impact": "这种方法可以使开发人员构建更高效的3D编码器，从而减少资源消耗和计算成本。技术用户和安全团队也可能从3D场景理解任务中优化处理能力中受益。",
+   "keyPoints": [
+    "ATOM无需标签即可使分词适应场景内容。",
+    "分词边界根据模型预测变化的位置放置。",
+    "在分割、视觉定位和问答任务上取得了具有竞争力的性能。",
+    "在ScanNet上，ATOM使用的分词和GFLOPs比Volt-B少得多。"
+   ]
+  },
+  "ko": {
+   "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+   "summary": "연구원들은 레이블 없이 장면 내용에 적응하는 토큰을 학습하는 3D 마스크드 오토인코더용 적응형 토큰화 방법인 ATOM을 제안했습니다. 예측이 변경되는 위치에 토큰 경계를 배치하여 균일한 표면은 적은 수의 토큰으로 나누고 세부적인 영역은 많은 토큰으로 분할합니다. 이 방식은 기존 방법에 비해 더 적은 GFLOPs와 토큰을 사용하면서도 분할, 시각적 접지, 질의응답에서 경쟁력 있는 성능을 달성합니다.",
+   "impact": "이 접근 방식은 개발자가 더 적은 리소스와 연산 비용을 필요로 하는 효율적인 3D 인코더를 구축하는 데 도움을 줄 수 있습니다. 기술 사용자들은 최적화된 3D 장면 이해 처리 능력을 활용할 수 있습니다.",
+   "keyPoints": [
+    "ATOM은 레이블 없이 장면 내용에 토큰을 적응시킵니다.",
+    "모델 예측이 변경되는 위치에 토큰 경계가 설정됩니다.",
+    "분할, 시각적 접지, 질의응답에서 경쟁력 있는 성능을 달성합니다.",
+    "ScanNet에서 Volt-B보다 훨씬 적은 토큰과 GFLOPs를 사용합니다."
+   ]
+  }
+ }
+}

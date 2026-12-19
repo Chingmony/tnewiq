@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0e4dbbaaeb716f41",
+ "contentHash": "16a2d435120b2269",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:26:12.134Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "crates.io: API changes for crate versions",
+   "summary": "On February 1, 2027, crates.io will stop returning versions, keywords, and categories by default on the GET /api/v1/crates/{name} endpoint. Additionally, the GET /api/v1/crates/{name}/versions endpoint will become paginated with a default of 10 versions per page. The changes are intended to reduce traffic and server load caused by growing response sizes. Cargo is unaffected by these changes.",
+   "impact": "Developers maintaining API clients that interact with crates.io may experience silent data omission or errors if their software ignores pagination or does not handle null values for the affected fields. Security teams and developers should review API integrations, update clients to use pagination or the sparse index where appropriate, and adhere to rate limits.",
+   "keyPoints": [
+    "GET /api/v1/crates/{name} will return null for versions, keywords, and categories by default starting February 1, 2027.",
+    "GET /api/v1/crates/{name}/versions will enforce pagination with 10 versions per page by default.",
+    "Using the sparse index is recommended for fetching crate versions since it has no rate limits.",
+    "Cargo does not use these endpoints and remains unaffected."
+   ]
+  },
+  "km": {
+   "title": "crates.io: ការផ្លាស់ប្តូរ API សម្រាប់កំណែក្រាត",
+   "summary": "នៅថ្ងៃទី 1 ខែកុម្ភៈ ឆ្នាំ 2027 គេហទំព័រ crates.io នឹងបញ្ឈប់ការបញ្ជូនកំណែ ពាក្យគន្លឹះ និងប្រភេទតាមលំនាំដើមនៅលើកន្លែងបញ្ចប់ GET /api/v1/crates/{name}។ ក្រៅពីនេះ កន្លែងបញ្ចប់ GET /api/v1/crates/{name}/versions នឹងត្រូវបែងចែកជាទំព័រដោយមាន 10 កំណែក្នុងមួយទំព័រតាមលំនាំដើម។ ការផ្លាស់ប្តូរទាំងនេះត្រូវបានធ្វើឡើងដើម្បីកាត់បន្ថយចរាចរណ៍ និងទម្ងន់លើម៉ាស៊ីនបម្រើ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ដែលប្រើប្រាស់ API clients ជាមួយ crates.io អាចប្រឈមនឹងការខកខានទិន្នន័យ ប្រសិនបើកម្មវិធីរបស់ពួកគេមិនគាំទ្រទំព័រ ឬតម្លៃ null ។ ការពិនិត្យឡើងវិញលើការរួមបញ្ចូល API គឺត្រូវបានណែនាំដើម្បីធានាភាពត្រូវគ្នា។",
+   "keyPoints": [
+    "GET /api/v1/crates/{name} នឹងដាក់តម្លៃ null លើ versions, keywords និង categories តាមលំនាំដើម។",
+    "GET /api/v1/crates/{name}/versions នឹងមាន 10 កំណែក្នុងមួយទំព័រ។",
+    "ការប្រើប្រាស់ sparse index ត្រូវបានណែនាំសម្រាប់ការទាញយកទិន្នន័យកំណែក្រាតដោយគ្មានដែនកំណត់អត្រា។",
+    "Cargo មិនប្រើប្រាស់ endpoints ទាំងនេះទេ ដូច្នេះវាមិនមានផលប៉ះពាល់ទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "crates.io：关于代码包版本 API 的更改",
+   "summary": "自2027年2月1日起，crates.io 的 GET /api/v1/crates/{name} 端点将默认不再返回版本、关键词和分类信息。同时，GET /api/v1/crates/{name}/versions 端点将默认启用分页，每页显示10个版本。这些更改旨在应对不断增长的响应大小，从而减轻服务器负载。Cargo 不受这些更改的影响。",
+   "impact": "维护与 crates.io 交互的 API 客户端的开发人员可能会受到影响，如果客户端忽略分页或无法处理 null 值，可能会丢失版本数据或收到错误。建议开发人员检查现有的集成并更新客户端以适应分页或使用稀疏索引。",
+   "keyPoints": [
+    "GET /api/v1/crates/{name} 默认将 versions、keywords 和 categories 设为 null。",
+    "GET /api/v1/crates/{name}/versions 默认每页返回10个版本。",
+    "推荐使用没有速率限制的稀疏索引来获取版本列表。",
+    "Cargo 未使用这些端点，因此不受影响。"
+   ]
+  },
+  "ko": {
+   "title": "crates.io: 크레이트 버전을 위한 API 변경 사항",
+   "summary": "2027년 2월 1일부터 crates.io의 GET /api/v1/crates/{name} 엔드포인트는 기본적으로 버전, 키워드, 카테고리를 반환하지 않게 됩니다. 또한 GET /api/v1/crates/{name}/versions 엔드포인트는 기본적으로 페이지당 10개의 버전으로 페이지네이션됩니다. 이러한 변경은 증가하는 응답 크기로 인한 서버 부하를 줄이기 위한 것입니다.",
+   "impact": "crates.io와 상호작용하는 API 클라이언트를 유지 관리하는 개발자는 페이지네이션을 처리하지 않거나 null 값을 올바르게 처리하지 않을 경우 데이터 누락이나 오류를 겪을 수 있습니다. 개발자와 보안 팀은 API 통합을 검토하고 적절히 클라이언트를 업데이트해야 합니다.",
+   "keyPoints": [
+    "GET /api/v1/crates/{name}에서 versions, keywords, categories가 기본적으로 null로 반환됩니다.",
+    "GET /api/v1/crates/{name}/versions는 기본적으로 페이지당 10개의 버전을 반환합니다.",
+    "속도 제한이 없는 스파스 인덱스를 크레이트 버전 조회에 사용하는 것이 권장됩니다.",
+    "Cargo는 이들 엔드포인트를 사용하지 않아 영향을 받지 않습니다."
+   ]
+  }
+ }
+}

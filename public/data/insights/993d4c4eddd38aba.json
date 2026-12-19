@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "993d4c4eddd38aba",
+ "contentHash": "cec0c6e76ce4fc78",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:29:47.689Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+   "summary": "Researchers introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method designed to accelerate video world models by caching evaluations. DARC uses each fresh evaluation twice to anchor complete model outputs and provide feedback on replaced forecasts, adapting without adding neural evaluations on skipped steps. Tests show DARC achieves significant speedups and energy efficiency while maintaining near-reference quality across various benchmarks and platforms.",
+   "impact": "This method could help developers and technology users run video world models faster and with lower energy consumption on edge hardware and GPUs. Security teams and developers may find that maintaining near-reference quality while accelerating inference improves overall system efficiency.",
+   "keyPoints": [
+    "DARC is a training-free method for accelerating video world models through defect-adaptive reanchoring.",
+    "It uses every fresh evaluation twice as an anchor and as feedback on replaced forecasts.",
+    "DARC achieves 2.4 to 3.0 times end-to-end speedup with 59 to 70 percent lower energy on the Jetson AGX Thor.",
+    "It reaches up to 3.8 times speedup across five GPU platforms with near-reference quality."
+   ]
+  },
+  "km": {
+   "title": "ការបង្កើនល្បឿនម៉ូឌែលពិភពលោកវីដេអូនៅឯគែមតាមរយៈ Defect-Adaptive Reanchoring",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Defect-Adaptive Reanchoring Controller (DARC) ដែលជាវិធីសាស្ត្រមិនចាំបាច់បណ្តុះបណ្តាល ដើម្បីបង្កើនល្បឿនម៉ូឌែលពិភពលោកវីដេអូតាមរយៈការរក្សាទុកការវាយតម្លៃក្នុងឃ្លាំងសម្ងាត់។ DARC ប្រើប្រាស់ការវាយតម្លៃថ្មីនីមួយៗពីរដងដើម្បីកំណត់លទ្ធផលម៉ូឌែលពេញលេញ និងផ្តល់មតិកែលម្អលើការព្យាករណ៍ដែលបានជំនួស។ ការធ្វើតេស្តបង្ហាញថា DARC សម្រេចបាននូវការបង្កើនល្បឿន និងប្រសិទ្ធភាពថាមពលខ្ពស់ ខណៈពេលដែលរក្សាបាននូវគុណភាពជិតស្និទ្ធនឹងស្តង់ដារ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដំណើរការម៉ូឌែលពិភពលោកវីដេអូបានលឿនជាងមុន និងប្រើប្រាស់ថាមពលតិចជាងមុននៅលើ hardware គែម និង GPU។ ការរក្សាគុណភាពជិតស្តង់ដារខណៈពេលដែលបង្កើនល្បឿនអាចកែលម្អប្រសិទ្ធភាពប្រព័ន្ធរួម។",
+   "keyPoints": [
+    "DARC គឺជាវិធីសាស្ត្រមិនចាំបាច់បណ្តុះបណ្តាលសម្រាប់បង្កើនល្បឿនម៉ូឌែលពិភពលោកវីដេអូ។",
+    "វាប្រើប្រាស់រាល់ការវាយតម្លៃថ្មីពីរដងជាយុថ្កា និងជាមតិកែលម្អលើការព្យាករណ៍ដែលបានជំនួស។",
+    "DARC សម្រេចបានការបង្កើនល្បឿនពី ២,៤ ដល់ ៣,០ ដងជាមួយនឹងថាមពលទាបជាង ៥៩ ដល់ ៧០ភាគរយនៅលើ Jetson AGX Thor។",
+    "វាឈានដល់ការបង្កើនល្បឿនរហូតដល់ ៣,៨ ដងនៅលើវេទិកា GPU ចំនួនប្រាំ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过缺陷自适应重新锚定加速边缘视频世界模型",
+   "summary": "研究人员介绍了缺陷自适应重新锚定控制器（DARC），这是一种无需训练的方法，旨在通过缓存评估来加速视频世界模型。DARC将每次最新评估使用两次，既作为完整模型输出的锚点，又作为对被替换预测的反馈，在跳过的步骤上不增加神经评估。测试表明，DARC在各种基准测试和平台上实现了显著的加速和能效，同时保持了接近参考的质量。",
+   "impact": "该方法可能帮助开发人员和技术用户在边缘硬件和GPU上以更低的能耗更快地运行视频世界模型。开发人员可能会发现，在加速推理的同时保持接近参考的质量能够提高整体系统效率。",
+   "keyPoints": [
+    "DARC是一种通过缺陷自适应重新锚定加速视频世界模型的无需训练的方法。",
+    "它将每次最新评估使用两次，分别作为锚点和对被替换预测的反馈。",
+    "在Jetson AGX Thor上，DARC实现了2.4至3.0倍的端到端加速，能耗降低了59%至70%。",
+    "它在五个GPU平台上实现了高达3.8倍的加速，并具有接近参考的质量。"
+   ]
+  },
+  "ko": {
+   "title": "결함 적응형 재앵커링을 통한 엣지에서의 비디오 월드 모델 가속화",
+   "summary": "연구원들은 캐싱을 통해 비디오 월드 모델을 가속화하기 위한 훈련이 필요 없는 방법인 결함 적응형 재앵커링 컨트롤러(DARC)를 소개합니다. DARC는 각 최신 평가를 두 번 사용하여 완전한 모델 출력의 앵커 역할과 대체된 예측에 대한 피드백 역할을 모두 수행하며, 건너뛴 단계에서 신경망 평가를 추가하지 않습니다. 테스트에 따르면 DARC는 다양한 벤치마크와 플랫폼에서 참조 수준에 가까운 품질을 유지하면서 상당한 속도 향상과 에너지 효율성을 달성합니다.",
+   "impact": "이 방법은 개발자와 기술 사용자가 엣지 하드웨어 및 GPU에서 비디오 월드 모델을 더 빠르고 적은 에너지 소비로 실행하는 데 도움이 될 수 있습니다. 개발자는 추론을 가속화하면서도 참조 수준의 품질을 유지함으로써 전반적인 시스템 효율성이 향상되는 것을 확인할 수 있습니다.",
+   "keyPoints": [
+    "DARC는 결함 적응형 재앵커링을 통해 비디오 월드 모델을 가속화하는 훈련이 필요 없는 방법입니다.",
+    "모든 최신 평가를 앵커와 대체된 예측에 대한 피드백으로 두 번 사용합니다.",
+    "Jetson AGX Thor에서 59~70% 낮은 에너지로 2.4~3.0배의 엔드투엔드 속도 향상을 달성합니다.",
+    "5개의 GPU 플랫폼에서 참조 수준에 가까운 품질로 최대 3.8배의 속도 향상에 도달합니다."
+   ]
+  }
+ }
+}

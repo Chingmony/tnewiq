@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e41011e36c82ec71",
+ "contentHash": "2367a44c1106b1ff",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:30:52.200Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Executable annotations of SAE features",
+   "summary": "Researchers demonstrate that annotating sparse autoencoder features is equivalent to learning a Boolean function over token and context encodings. By using a monotone linear threshold function over literals, every feature of three GemmaScope dictionaries was annotated and evaluated as a per-token detector. The method achieves higher scores than LLM descriptions, outscoring them significantly at natural prevalence while running without an LLM in the pipeline. The same approach also successfully recovers established structural motifs from sequence-only representations when applied to a protein language model.",
+   "impact": "This approach could offer developers and researchers a more efficient and accurate way to annotate sparse autoencoder features without relying on LLMs. The use of linear threshold functions may improve the evaluation of features at natural prevalence and help expose concepts like multilingual patterns and superposition.",
+   "keyPoints": [
+    "LLM descriptions collapse significantly when rescored at natural prevalence.",
+    "Feature annotation is framed as learning a Boolean function over token and context one-hot encodings.",
+    "The method annotates and evaluates features using a monotone linear threshold function over literals.",
+    "The technique recovers established structural motifs when applied to a protein language model."
+   ]
+  },
+  "km": {
+   "title": "ចំណារពន្យល់ដែលអាចប្រតិបត្តិបាននៃលក្ខណៈពិសេស SAE",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញថាការកំណត់ចំណារពន្យល់លើលក្ខណៈពិសេស sparse autoencoder គឺស្មើនឹងការរៀនមុខងារ Boolean លើការអ៊ិនកូដតូខេន និងបរិបទ។ តាមរយៈការប្រើប្រាស់មុខងារកម្រិតលីនេអ៊ែរម៉ូណូតូន អ្នកស្រាវជ្រាវបានកំណត់ចំណារពន្យល់ និងវាយតម្លៃរាល់លក្ខណៈពិសេសនៃវចនានុក្រម GemmaScope ចំនួនបី។ វិធីសាស្ត្រនេះទទួលបានពិន្ទុខ្ពស់ជាងការពិពណ៌នាដោយ LLM នៅពេលវាយតម្លៃលើអត្រាប្រេកង់ធម្មជាតិដោយមិនចាំបាច់ប្រើ LLM ឡើយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយដ៏មានប្រសិទ្ធភាពជាងមុនក្នុងការកំណត់ចំណារពន្យល់លក្ខណៈពិសេសដោយមិនពឹងផ្អែកលើ LLM ហើយវាអាចជួយបង្ហាញគំនិតពហុភាសា និងការត្រួតស៊ីគ្នាបានយ៉ាងច្បាស់។",
+   "keyPoints": [
+    "ការពិពណ៌នាដោយ LLM ធ្លាក់ចុះនៅពេលដាក់ពិន្ទុឡើងវិញតាមអត្រាប្រេកង់ធម្មជាតិ។",
+    "ការកំណត់ចំណារពន្យល់ត្រូវបានធ្វើឡើងតាមរយៈមុខងារកម្រិតលីនេអ៊ែរម៉ូណូតូន។",
+    "វិធីសាស្ត្រនេះដំណើរការដោយគ្មាន LLM នៅក្នុងដំណើរការរបស់វា។",
+    "វិធីសាស្ត្រដូចគ្នានេះក៏អាចទាញយកសញ្ញាណរចនាសម្ព័ន្ធប្រូតេអ៊ីនផងដែរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SAE特征的可执行注释",
+   "summary": "研究人员表明，稀疏自动编码器特征的注释等同于对标记及其上下文的独热编码学习布尔函数。通过在字面量上使用单调线性阈值函数，研究人员对三个 GemmaScope 字典的每一个特征进行了注释，并作为每个标记的检测器进行了评估。该方法在自然发生率下的得分明显高于大语言模型描述，且整个流程中无需大语言模型参与。该方法应用于蛋白质语言模型时，还能从纯序列表示中恢复出已知的结构基序。",
+   "impact": "该方法可能为开发人员和研究人员提供一种更高效、准确地注释稀疏自动编码器特征的途径，而无需依赖大语言模型。线性阈值函数的使用可能会改善自然发生率下的特征评估，并有助于直接暴露多语言概念、样板模板和叠加现象。",
+   "keyPoints": [
+    "大语言模型描述在按自然发生率重新评分时会出现性能下降。",
+    "特征注释被等同于对标记及其上下文的独热编码学习布尔函数。",
+    "该方法使用字面量上的单调线性阈值函数来注释和评估特征。",
+    "该技术在应用于蛋白质语言模型时成功恢复了已知的结构基序。"
+   ]
+  },
+  "ko": {
+   "title": "SAE 기능의 실행 가능한 주석",
+   "summary": "연구진은 희소 오토인코더(SAE) 기능에 주석을 다는 것이 토큰과 그 문맥의 원-핫 인코딩에 대해 부울 함수를 학습하는 것과 같음을 보여주었습니다. 단조 선형 임계값 함수를 사용하여 세 가지 GemmaScope 사전의 모든 기능에 주석을 달고 토큰별 감지기로 평가했습니다. 이 방법은 자연 발생 빈도에서 LLM 설명보다 훨씬 높은 점수를 기록했으며 파이프라인에 LLM 없이 실행되었습니다. 또한 단백질 언어 모델에 적용했을 때 서열 전용 표현에서 구조적 모티프를 성공적으로 복원했습니다.",
+   "impact": "이 접근 방식은 개발자와 연구원에게 LLM에 의존하지 않고도 희소 오토인코더 기능에 주석을 달 수 있는 효율적이고 정확한 방법을 제공할 수 있습니다. 선형 임계값 함수의 사용은 자연 발생 빈도에서의 기능 평가를 개선하고 다국어 개념과 중첩 현상을 노출하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "LLM 설명은 자연 발생 빈도에서 다시 채점할 때 성능이 크게 저하됩니다.",
+    "기능 주석 지정은 토큰 및 문맥 인코딩에 대한 부울 함수 학습으로 구성됩니다.",
+    "이 방법은 단조 선형 임계값 함수를 사용하여 기능을 주석 처리하고 평가합니다.",
+    "동일한 방법이 단백질 언어 모델에 적용되어 구조적 모티프를 복원했습니다."
+   ]
+  }
+ }
+}

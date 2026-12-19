@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8c5a9d800709668e",
+ "contentHash": "5cc2f469ad517121",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T21:30:08.982Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+   "summary": "Researchers introduce WalshDeg2, a model that jointly handles bits by reweighting a learned product distribution using squared degree-two Walsh amplitudes and a positive tail. A single network pass per context branch provides exact likelihoods and efficient sampling. Experiments on frozen Imagenette contexts show that four channels recover a significant portion of validation NLL gain compared to independent bits.",
+   "impact": "This approach could offer developers and researchers a faster alternative for generating single images with competitive performance metrics. Security teams and technology users may see efficiency improvements in visual token processing models.",
+   "keyPoints": [
+    "WalshDeg2 models bits jointly by reweighing a learned product distribution with Walsh amplitudes.",
+    "Supports exact likelihoods and O(Mk^2) sampling with one network pass per context branch.",
+    "Four channels recover about 74% of the validation NLL gain on frozen Imagenette contexts.",
+    "The gated eight-channel head generates single images about four times as fast as official 20-step diffusion."
+   ]
+  },
+  "km": {
+   "title": "ខាងក្នុងថូខឹនរូបភាព៖ ការគំរូទំនាក់ទំនងប៊ីតជាមួយអំព្លីទូដ Walsh",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ WalshDeg2 ដែលជាម៉ូដែលមួយដោះស្រាយប៊ីតរួមគ្នាដោយការកំណត់ទម្ងន់ឡើងវិញនូវការចែកចាយផលិតផលដែលបានរៀនដោយប្រើអំព្លីទូដ Walsh ដឺក្រទីពីរការ៉េ និងកន្ទុយវិជ្ជមាន។ ការបញ្ជូនបណ្តាញតែមួយក្នុងមួយសាខាបរិបទផ្តល់នូវលទ្ធភាពពិតប្រាកដនិងការយកគំរូតាមប្រកបដោយប្រសិទ្ធភាព។ ការពិសោធន៍លើបរិបទ Imagenette ដែលបានកកបង្ហាញថាបួនឆានែលទទួលបានការងើបឡើងវិញនូវប្រាក់ចំណេញ NLL ប្រហែល 74% ។",
+   "impact": "វិធីសាស្រ្តនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវជម្រើសលឿនជាងមុនសម្រាប់ការបង្កើតរូបភាពតែមួយជាមួយនឹងរង្វាស់ដំណើរការប្រកួតប្រជែង។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចឃើញការកែលម្អប្រសិទ្ធភាពនៅក្នុងម៉ូដែលដំណើរការថូខឹនរូបភាព។",
+   "keyPoints": [
+    "WalshDeg2 គំរូជាប៊ីតរួមគ្នាដោយកំណត់ទម្ងន់ការចែកចាយផលិតផលឡើងវិញជាមួយអំព្លីទូដ Walsh ។",
+    "គាំទ្រលទ្ធភាពពិតប្រាកដនិងការយកគំរូតាម O(Mk^2) ជាមួយនឹងការឆ្លងកាត់បណ្តាញមួយ។",
+    "ឆានែលបួនងើបឡើងវិញប្រហែល 74% នៃប្រាក់ចំណេញ validation NLL ។",
+    "ក្បាលប្រាំបីឆានែលបង្កើតរូបភាពតែមួយលឿនជាងការ diffusion 20 ជំហានប្រហែលបួនដង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "视觉标记内部：用沃尔什振幅建模比特依赖性",
+   "summary": "研究人员引入了WalshDeg2，该模型通过使用平方二阶沃尔什振幅和正尾部重新加权学习到的乘积分布来联合建模比特。每个上下文分支的一次网络pass支持精确似然和高效采样。在冻结的Imagenette上下文上的实验表明，四个通道恢复了验证NLL增益的大部分。",
+   "impact": "这种方法可以为开发人员和研究人员提供一种更快生成单张图像的替代方案，并具有竞争力的性能指标。安全团队和技术人员可能会看到视觉标记处理模型效率的提高。",
+   "keyPoints": [
+    "WalshDeg2通过用沃尔什振幅重新加权学习到的乘积分布来联合建模比特。",
+    "每个上下文分支通过一次网络pass支持精确似然和O(Mk^2)采样。",
+    "在冻结的Imagenette上下文中，四个通道恢复了约74%的验证NLL增益。",
+    "门控八通道头生成单张图像的速度大约是官方20步扩散的四倍。"
+   ]
+  },
+  "ko": {
+   "title": "시각적 토큰 내부: 월시 진폭으로 비트 의존성 모델링",
+   "summary": "연구원들은 제곱 2차 월시 진폭과 양의 꼬리로 학습된 곱셈 분포를 재가중하여 비트를 공동으로 모델링하는 WalshDeg2를 소개합니다. 컨텍스트 분기당 하나의 네트워크 패스는 정확한 가능도와 효율적인 샘플링을 지원합니다. 동결된 Imagenette 컨텍스트에 대한 실험은 네 개의 채널이 검증 NLL 이득의 상당 부분을 복구함을 보여줍니다.",
+   "impact": "이 접근 방식은 개발자와 연구원에게 경쟁력 있는 성능 지표로 단일 이미지를 생성하는 더 빠른 대안을 제공할 수 있습니다. 보안 팀과 기술 사용자는 시각적 토큰 처리 모델에서 효율성 향상을 확인할 수 있습니다.",
+   "keyPoints": [
+    "WalshDeg2는 월시 진폭으로 학습된 곱셈 분포를 재가중하여 비트를 공동으로 모델링합니다.",
+    "컨텍스트 분기당 하나의 네트워크 패스로 정확한 가능도와 O(Mk^2) 샘플링을 지원합니다.",
+    "동결된 Imagenette 컨텍스트에서 4개의 채널은 검증 NLL 이득의 약 74%를 복구합니다.",
+    "게이트된 8채널 헤드는 RTX 4090에서 공식 20단계 확산보다 약 4배 빠르게 단일 이미지를 생성합니다."
+   ]
+  }
+ }
+}
