@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "237f9ceaedca1265",
+ "contentHash": "2393b60055e8e326",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-19T13:24:50.639Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "summary": "Google Project Zero researcher Jann Horn published a lab test showing that a critical flaw in the Linux kernel's TCP code can be triggered over a single ordinary TCP connection. The test demonstrates that servers without Multipath TCP switched on are still vulnerable to the flaw. A kernel fix has been available since October.",
+   "impact": "This discovery could mean that servers previously thought safe due to disabled Multipath TCP may still be at risk. Security teams and system administrators should apply the available kernel fix to ensure protection.",
+   "keyPoints": [
+    "A critical Linux kernel TCP flaw was triggered over a single ordinary TCP connection.",
+    "The lab test was published by Google Project Zero researcher Jann Horn.",
+    "Servers without Multipath TCP are still within reach of the flaw.",
+    "A kernel fix has been available since October."
+   ]
+  },
+  "km": {
+   "title": "Google រອກឃើញវិធីសាស្ត្រថ្មីដើម្បី kích hoạtចន្លោះប្រហោង Linux Kernel សំខាន់ដោយគ្មាន Multipath TCP",
+   "summary": "អ្នកស្រាវជ្រាវ Jann Horn មកពី Google Project Zero បានចេញផ្សាយការធ្វើតេស្តក្នុងមន្ទីរពិសោធន៍មួយ ដែលបង្ហាញថាចន្លោះប្រហោងសំខាន់នៅក្នុងកូដ TCP របស់ Linux kernel អាចត្រូវបាន kích hoạtតាមរយៈការតភ្ជាប់ TCP ធម្មតាតែមួយ។ លទ្ធផលនេះបង្ហាញថា 服务器មិនមានសុវត្ថិភាពពីចន្លោះប្រហោងនេះទេ បើទោះបីជា Multipath TCP ត្រូវបានបិទក៏ដោយ។ ការកែសម្រួល kernel មានចាប់តាំងពីខែតុលា។",
+   "impact": "ផលប៉ះពាល់នេះអាចបញ្ជាក់ថា ម៉ាស៊ីនបម្រើដែលធ្លាប់គិតថាមានសុវត្ថិភាពដោយសារបិទ Multipath TCP អាចនៅតែប្រឈមមុខនឹងហានិភ័យ។ ក្រុមសន្តិសុខនិងអ្នកគ្រប់គ្រងប្រព័ន្ធអាចអនុវត្តការកែសម្រួល kernel ដែលមានស្រាប់ដើម្បីការពារ។",
+   "keyPoints": [
+    "ចន្លោះប្រហោង TCP ដ៏សំខាន់របស់ Linux kernel ត្រូវបាន kích hoạtលើការតភ្ជាប់ TCP ធម្មតាតែមួយ។",
+    "ការធ្វើតេស្តមន្ទីរពិសោធន៍ត្រូវបានផ្សព្វផ្សាយដោយអ្នកស្រាវជ្រាវ Jann Horn របស់ Google Project Zero។",
+    "ម៉ាស៊ីនបម្រើដែលគ្មាន Multipath TCP គឺនៅតែអាចរងគ្រោះដោយសារចន្លោះប្រហោងនេះ។",
+    "ការកែសម្រួល kernel មានរួចរាល់តាំងពីខែតុលា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Google 发现了在没有 Multipath TCP 的情况下触发关键 Linux 内核漏洞的新方法",
+   "summary": "Google Project Zero 研究员 Jann Horn 发布的一项实验室测试表明，Linux 内核 TCP 代码中的一个关键漏洞可以通过单一普通 TCP 连接被触发。该结果表明，即使关闭了 Multipath TCP，服务器也无法完全避开该漏洞的影响。内核修复程序自 10 月起就已经可用。",
+   "impact": "这可能会意味着，此前因关闭 Multipath TCP 而认为安全的服务器可能依然面临风险。安全团队和系统管理员应当应用已发布的内核修复程序以确保系统安全。",
+   "keyPoints": [
+    "Linux 内核的 TCP 关键漏洞可以通过单一普通 TCP 连接触发。",
+    "该实验室测试由 Google Project Zero 研究员 Jann Horn 发布。",
+    "未开启 Multipath TCP 的服务器仍然受到该漏洞的影响。",
+    "内核修复程序自 10 月起已提供。"
+   ]
+  },
+  "ko": {
+   "title": "Google, Multipath TCP 없이도 치명적인 Linux Kernel 취약점을 트리거하는 새로운 방법 발견",
+   "summary": "Google Project Zero 연구원 Jann Horn이 공개한 실험실 테스트에 따르면, 단일 일반 TCP 연결을 통해 Linux kernel의 TCP 코드에 있는 치명적인 취약점을 트리거할 수 있는 것으로 나타났다. 이 결과는 Multipath TCP가 꺼져 있어도 서버가 해당 취약점의 영향권에서 벗어나지 못함을 보여준다. 커널 수정 사항은 10월부터 제공되고 있다.",
+   "impact": "이번 발견으로 인해 Multipath TCP가 비활성화되어 안전하다고 여겨졌던 서버들도 여전히 위험에 노출되어 있을 수 있다. 보안 팀과 시스템 관리자는 보호를 위해 사용 가능한 커널 수정 사항을 적용해야 할 수 있다.",
+   "keyPoints": [
+    "단일 일반 TCP 연결을 통해 중요한 Linux kernel TCP 취약점이 트리거됨.",
+    "Google Project Zero 연구원 Jann Horn이 실험실 테스트를 게시함.",
+    "Multipath TCP가 꺼진 서버도 취약점의 영향에서 벗어나지 않음.",
+    "10월부터 커널 수정 사항이 제공되고 있음."
+   ]
+  }
+ }
+}
