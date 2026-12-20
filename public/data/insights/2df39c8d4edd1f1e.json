@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2df39c8d4edd1f1e",
+ "contentHash": "7675051e9ac5511e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T13:34:09.207Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "A McEliece cryptosystem supported by non-linear skew polynomials",
+   "summary": "Researchers introduce a wider family of skew differential Goppa codes where positional polynomials can have arbitrary degrees, utilizing left P-independence. These codes are decoded via a non-commutative key equation using the left extended Euclidean algorithm, alongside a method to verify and recover error locators. The study utilizes quadratic skew Goppa codes to design a Niederreiter-type key encapsulation mechanism and proposes parameters for NIST security categories 1, 3, and 5.",
+   "impact": "This research could offer new cryptographic parameters and mechanisms aligned with NIST security categories using quadratic skew Goppa codes. Security teams and cryptographers may review these findings to understand potential post-quantum options.",
+   "keyPoints": [
+    "Extends skew differential Goppa codes to allow positional polynomials of arbitrary degree using left P-independence.",
+    "Employs the left extended Euclidean algorithm to solve a non-commutative key equation for decoding.",
+    "Proposes parameters for NIST security categories 1, 3, and 5 based on information set decoding costs."
+   ]
+  },
+  "km": {
+   "title": "ប្រព័ន្ធគ្រីបតូ McEliece គាំទ្រដោយពហុធា skew មិនមែនលីនេអ៊ែរ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំក្រុមលេខកូដ Goppa skew differential ដែលអនុញ្ញាតឱ្យពហុធាទីតាំងមានដឺក្រេarbitrary ដោយប្រើការមិនពឹងផ្អែកខាងឆ្វេង P-independence។ លេខកូដទាំងនេះត្រូវបានឌិកូដតាមរយៈសមីការគន្លឹះមិនមែនចម្លាស់ដោយប្រើក្បួនដោះស្រាយ Euclidean ពង្រីកខាងឆ្វេង។ ការសិក្សានេះប្រើប្រាស់លេខកូដ quadratic skew Goppa ដើម្បីរចនា mechanisms បង្កើតគន្លឹះប្រភេទ Niederreiter និងស្នើប៉ារ៉ាម៉ែត្រសម្រាប់ប្រភេទសុវត្ថិភាព NIST ១ ៣ និង ៥។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់នូវប៉ារ៉ាម៉ែត្រគ្រីបតូសាស្ត្រថ្មីសម្រាប់ប្រភេទសុវត្ថិភាព NIST ដោយប្រើលេខកូដ quadratic skew Goppa។ ក្រុមសន្តិសុខនិងអ្នកគ្រីបតូសាស្ត្រអាចពិនិត្យមើលលទ្ធផលទាំងនេះដើម្បីស្វែងយល់ពីជម្រើសសក្តានុពល។",
+   "keyPoints": [
+    "ពង្រីកលេខកូដ skew differential Goppa ដើម្បីអនុញ្ញាតឱ្យមានពហុធាទីតាំងដឺក្រេ arbitrary ដោយប្រើ P-independence ខាងឆ្វេង។",
+    "ប្រើប្រាស់ក្បួនដោះស្រាយ Euclidean ពង្រីកខាងឆ្វេង ដើម្បីដោះស្រាយសមីការគន្លឹះមិនមែនចម្លាស់សម្រាប់ការឌិកូដ។",
+    "ស្នើប៉ារ៉ាម៉ែត្រសម្រាប់ប្រភេទសុវត្ថិភាព NIST ១ ៣ និង ៥ ផ្អែកលើការចំណាយលើការឌិកូដសំណុំព័ត៌មាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "由非线性斜多项式支持的 McEliece 密码系统",
+   "summary": "研究人员引入了一个更广泛的斜微分 Goppa 码系列，其位置多项式可以具有任意次数，并使用左 P 独立性条件。这些代码通过使用左扩展欧几里得算法求解非交换密钥方程来解码，并配合了解析和恢复错误定位器的方法。该研究利用二次斜 Goppa 码设计了一种 Niederreiter 类型的密钥封装机制，并根据信息集译码的成本提出了针对 NIST 安全类别 1、3 和 5 的参数。",
+   "impact": "这项研究可能为使用二次斜 Goppa 码的 NIST 安全类别提供新的密码参数和机制。安全团队和密码学家可能会审查这些发现，以了解潜在的后量子密码选项。",
+   "keyPoints": [
+    "将斜微分 Goppa 码扩展为允许位置多项式具有任意次数，使用左 P 独立性。",
+    "采用左扩展欧几里得算法求解非交换密钥方程进行解码。",
+    "根据信息集译码成本提出了 NIST 安全类别 1、3 和 5 的参数。"
+   ]
+  },
+  "ko": {
+   "title": "비선형 스큐 다항식으로 지원되는 McEliece 암호체계",
+   "summary": "연구원들은 위치 다항식이 임의의 차수를 가질 수 있는 더 넓은 범위의 스큐 미분 Goppa 부호 계열을 도입했으며, 좌측 P-독립성을 활용합니다. 이 부호들은 좌측 확장 유클리드 알고리즘을 사용한 비가환 키 방정식을 통해 복호화되며, 오류 위치 지정자를 복구하기 위한 절차도 함께 제시됩니다. 이 연구는 이차 스큐 Goppa 부호를 사용하여 Niederreiter 유형의 키 캡슐화 메커니즘을 설계하고 NIST 보안 범주 1, 3, 5에 대한 매개변수를 제안합니다.",
+   "impact": "이번 연구는 이차 스큐 Goppa 부호를 활용하여 NIST 보안 범주에 부합하는 새로운 암호화 매개변수와 메커니즘을 제공할 수 있습니다. 보안 팀과 암호학자들은 잠재적인 포스트 퀀텀 옵션을 이해하기 위해 이 연구 결과를 검토할 수 있습니다.",
+   "keyPoints": [
+    "좌측 P-독립성을 사용하여 위치 다항식이 임의의 차수를 가질 수 있도록 스큐 미분 Goppa 부호를 확장함.",
+    "좌측 확장 유클리드 알고리즘을 사용하여 비가환 키 방정식을 풀고 복호화함.",
+    "정보 집합 복호화 비용에 따라 NIST 보안 범주 1, 3, 5에 대한 매개변수를 제안함."
+   ]
+  }
+ }
+}
