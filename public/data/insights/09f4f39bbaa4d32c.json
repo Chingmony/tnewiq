@@ -1,53 +1,49 @@
 {
  "schemaVersion": 1,
  "articleId": "09f4f39bbaa4d32c",
- "contentHash": "9429a19fca323662",
+ "contentHash": "1f071e0c74940ba2",
  "model": "gemini-flash-lite-latest",
- "generatedAt": "2026-12-20T01:04:12.055Z",
+ "generatedAt": "2026-12-20T06:30:03.220Z",
  "basedOn": "feed-text",
  "languages": {
   "en": {
    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-   "summary": "Simon Willison shared a behind-the-scenes look at how datasette.io and the new Datasette advent calendar operate on top of Datasette. The post explores the implementation of video transcript pages built using MacWhisper and Claude Code. It also highlights the baked data architectural pattern and the project's GitHub repository.",
-   "impact": "Developers and technology users interested in the baked data architectural pattern or efficient site building could find these implementation details useful. The use of tools like MacWhisper and Claude Code may offer practical workflows for handling video transcripts and web projects.",
+   "summary": "Simon Willison shared a behind-the-scenes look at how datasette.io and the new Datasette advent calendar operate entirely on top of Datasette. The post details the construction of video transcript pages using MacWhisper and Claude Code. It also highlights the use of the Baked Data architectural pattern and the open repository on GitHub.",
+   "impact": "This architecture demonstrates how static hosting and the Baked Data pattern can be utilized for content-heavy sites. Developers building documentation or data-driven portals may find these methods useful for managing structured content and automated transcripts.",
    "keyPoints": [
-    "datasette.io and the Datasette advent calendar run on top of Datasette",
-    "Video transcript pages are constructed using MacWhisper and Claude Code",
-    "The architecture utilizes the baked data pattern",
-    "The source code is available in the simonw/datasette.io repository on GitHub"
+    "datasette.io and the advent calendar run on top of Datasette.",
+    "Video transcript pages are built using MacWhisper and Claude Code.",
+    "The setup implements the Baked Data architectural pattern."
    ]
   },
   "km": {
-   "title": "របៀបដែល datasette.io និងប្រតិទិន Datasette advent ត្រូវបានបង្កើតឡើងនៅលើ Datasette",
-   "summary": "Simon Willison បានចែករំលែកពីការយល់ដឹងពីក្រោយឆាកអំពីរបៀបដែល datasette.io និងប្រតិទិន Datasette advent ថ្មីដំណើរការនៅលើ Datasette។ អត្ថបទនេះពិភាក្សាអំពីរបៀបដែលទំព័រប្រតិចារិកវីដេអូត្រូវបានសាងសង់ដោយប្រើ MacWhisper និង Claude Code។ វាទាញយកចំណាប់អារម្មណ៍ផងដែរទៅលើគំរូស្ថាបត្យកម្ម baked data និងបណ្តុំកូដនៅលើ GitHub។",
-   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលមានចំណាប់អារម្មណ៍លើគំរូស្ថាបត្យកម្ម baked data អាចយល់ដឹងពីលម្អិតនៃការអនុវត្តទាំងនេះ។ ការប្រើប្រាស់ឧបករណ៍ដូចជា MacWhisper និង Claude Code អាចផ្តល់នូវគំរូការងារជាក់ស្តែងសម្រាប់ការគ្រប់គ្រងប្រតិចារិកវីដេអូ។",
+   "title": "របៀបដែល datasette.io (និងប្រតិទិន Advent របស់ Datasette) ត្រូវបានបង្កើតឡើងនៅលើ Datasette (Advent Day 19)",
+   "summary": "Simon Willison បានបង្ហាញពីរបៀបដែលគេហទំព័រ datasette.io និងប្រតិទិន Advent របស់ Datasette ដំណើរការនៅលើ Datasette ។ អត្ថបទនេះបានពន្យល់ពីរបៀបដែលទំព័រប្រតិចារិកវីដេអូត្រូវបានបង្កើតឡើងដោយប្រើ MacWhisper និង Claude Code ។ វាក៏បានលើកឡើងផងដែរអំពីគំរូស្ថាបត្យកម្ម Baked Data និង repository នៅលើ GitHub ។",
+   "impact": "ស្ថាបត្យកម្មនេះអាចបង្ហាញពីរបៀបប្រើប្រាស់គំរូ Baked Data សម្រាប់គេហទំព័រដែលមានទិន្នន័យច្រើន ដែលអាចជាប្រយោជន៍ដល់អ្នកអភិវឌ្ឍន៍ក្នុងការគ្រប់គ្រងមាតិកាស្รុបជារចនាសម្ព័ន្ធ។",
    "keyPoints": [
-    "datasette.io និងប្រតិទិន Datasette advent ដំណើរការនៅលើ Datasette",
-    "ទំព័រប្រតិចារិកវីដេអូត្រូវបានសាងសង់ដោយប្រើ MacWhisper និង Claude Code",
-    "ស្ថាបត្យកម្មនេះប្រើប្រាស់គំរូ baked data",
-    "កូដប្រភពមាននៅលើបណ្តុំ simonw/datasette.io ក្នុង GitHub"
+    "datasette.io និងប្រតិទិន Advent ដំណើរការលើ Datasette ។",
+    "ទំព័រប្រតិចារិកវីដេអូត្រូវបានបង្កើតឡើងដោយប្រើ MacWhisper និង Claude Code ។",
+    "ប្រព័ន្ធនេះប្រើប្រាស់គំរូស្ថាបត្យកម្ម Baked Data ។"
    ]
   },
   "zh-CN": {
-   "title": "datasette.io 以及 Datasette advent 日历是如何构建在 Datasette 之上的",
-   "summary": "Simon Willison 分享了关于 datasette.io 和全新的 Datasette advent 日历如何在 Datasette 之上运行的幕后花絮。文章探讨了如何使用 MacWhisper 和 Claude Code 构建视频转录页面。它还重点介绍了烘焙数据架构模式以及 GitHub 上的开源代码库。",
-   "impact": "对烘焙数据架构模式或高效网站构建感兴趣的开发者和技术用户可能会从中获得有用的实现细节。使用 MacWhisper 和 Claude Code 等工具可能会为处理视频转录和Web项目提供实用的工作流程。",
+   "title": "datasette.io（以及 Datasette 降临日历）是如何基于 Datasette 构建的（降临日第 19 天）",
+   "summary": "Simon Willison 分享了关于 datasette.io 以及全新的 Datasette 降临日历如何基于 Datasette 运行的幕后揭秘。文章详细介绍了如何使用 MacWhisper 和 Claude Code 构建视频转录页面。同时还提到了 Baked Data 架构模式以及 GitHub 上的开源代码库。",
+   "impact": "这种架构展示了如何利用静态托管和 Baked Data 模式来构建内容丰富的站点。开发人员可以从中获得灵感，了解如何处理结构化内容和自动化转录。",
    "keyPoints": [
-    "datasette.io 和 Datasette advent 日历运行在 Datasette 之上",
-    "视频转录页面使用 MacWhisper 和 Claude Code 构建",
-    "该架构采用了烘焙数据模式",
-    "源代码可在 GitHub 的 simonw/datasette.io 仓库中查看"
+    "datasette.io 和降临日历运行在 Datasette 之上。",
+    "视频转录页面使用 MacWhisper 和 Claude Code 构建。",
+    "该架构采用了 Baked Data 模式。"
    ]
   },
   "ko": {
-   "title": "datasette.io와 Datasette advent 캘린더가 Datasette 기반으로 구축된 방법",
-   "summary": "Simon Willison은 datasette.io와 새로운 Datasette advent 캘린더가 Datasette 위에서 작동하는 방식에 대한 비하인드 스토리를 공유했습니다. 이 게시물은 MacWhisper와 Claude Code를 사용하여 비디오 대본 페이지를 구성하는 방법을 탐구합니다. 또한 베이글 데이터 아키텍처 패턴과 GitHub의 프로젝트 저장소를 강조합니다.",
-   "impact": "베이글 데이터 아키텍처 패턴이나 효율적인 사이트 구축에 관심이 있는 개발자와 기술 사용자는 이러한 구현 세부 정보가 유용하다고 느낄 수 있습니다. MacWhisper 및 Claude Code와 같은 도구의 사용은 비디오 대본 및 웹 프로젝트를 처리하기 위한 실용적인 워크플로우를 제공할 수 있습니다.",
+   "title": "datasette.io(그리고 Datasette 어드벤트 캘린더)가 Datasette 위에 구축된 방식 (어드벤트 19일차)",
+   "summary": "Simon Willison은 datasette.io와 새로운 Datasette 어드벤트 캘린더가 Datasette 위에서 작동하는 방식에 대한 비하인드 스토리를 공유했습니다. 이 글에서는 MacWhisper와 Claude Code를 사용하여 비디오 대본 페이지를 구축한 방법을 자세히 설명합니다. 또한 Baked Data 아키텍처 패턴과 GitHub의 공개 저장소에 대해서도 다룹니다.",
+   "impact": "이 아키텍처는 콘텐츠 중심 사이트에서 정적 호스팅과 Baked Data 패턴을 활용하는 방법을 보여줍니다. 개발자들은 이를 통해 구조화된 콘텐츠와 자동화된 대본을 관리하는 유용한 접근 방식을 참고할 수 있습니다.",
    "keyPoints": [
-    "datasette.io와 Datasette advent 캘린더는 Datasette 위에서 실행됨",
-    "비디오 대본 페이지는 MacWhisper와 Claude Code를 사용하여 구축됨",
-    "아키텍처는 베이글 데이터 패턴을 활용함",
-    "소스 코드는 GitHub의 simonw/datasette.io 저장소에서 확인할 수 있음"
+    "datasette.io와 어드벤트 캘린더는 Datasette 위에서 실행됩니다.",
+    "비디오 대본 페이지는 MacWhisper와 Claude Code를 사용하여 구축되었습니다.",
+    "Baked Data 아키텍처 패턴을 활용합니다."
    ]
   }
  }

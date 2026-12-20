@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "92e9c5377f1f95ff",
+ "contentHash": "3ceaa9af5a14df5a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:33:53.111Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "summary": "Researchers introduced Recurva, an infrastructure designed for designing, executing, debugging, and auditing recursive self-improvement algorithms using a nested-loops protocol. The system separates method-visible feedback from sealed held-out evaluation using modular loop layers, hierarchical resource accounting, and immutable snapshots. As a case study, a two-layer algorithm called Harness^2 was instantiated on Recurva, raising the reproduction rate on CyberGym from 28.47% to 42.87% while showing no significant gain on Harvey LAB. Recurva will be open-sourced to support transparent recursive self-improvement research.",
+   "impact": "This infrastructure could help developers and researchers systematically debug and audit recursive self-improvement algorithms. It may enable teams to better distinguish genuine improvements from overfitting by separating visible feedback from held-out evaluations.",
+   "keyPoints": [
+    "Recurva is an infrastructure for designing, executing, debugging, and auditing recursive self-improvement algorithms.",
+    "It features an algorithm-independent nested-loops protocol with modular loop layers and hierarchical resource accounting.",
+    "Instantiating Harness^2 on Recurva raised the reproduction rate on CyberGym from 28.47% to 42.87%.",
+    "Recurva will be open-sourced to support systematic and transparent recursive self-improvement research."
+   ]
+  },
+  "km": {
+   "title": "Recurva៖ ការកែលម្អខ្លួនឯងបែប Recursive ច្បាស់លាស់តាមរយៈ Nested Loops",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Recurva ដែលជាហេដ្ឋារចនាសម្ព័ន្ធសម្រាប់រចនា ប្រតិបត្តិ ដោះស្រាយកំហុស និងសវនកម្មក្បួនដោះស្រាយការកែលម្អខ្លួនឯងបែប recursive ដោយប្រើប្រាស់ប្រូតូកុល nested-loops ។ ប្រព័ន្ធនេះបំបែកមតិត្រឡប់ដែលវិធីសាស្ត្រមើលឃើញពីការវាយតម្លៃដែលបានរក្សាទុកដោយសុវត្ថិភាព។ ករណីសិក្សាបង្ហាញពីការប្រើប្រាស់ក្បួនដោះស្រាយពីរស្រទាប់ហៅថា Harness^2 ដែលដំឡើងអត្រា tái تولید នៅលើ CyberGym ពី 28.47% ដល់ 42.87% ។",
+   "impact": "ហេដ្ឋារចនាសម្ព័ន្ធនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវក្នុងការដោះស្រាយកំហុស និងធ្វើសវនកម្មក្បួនដោះស្រាយការកែលម្អខ្លួនឯងបានយ៉ាងមានប្រព័ន្ធ។ វាអាចជួយឱ្យក្រុមការងារបែងចែកការកែលម្អពិតប្រាកដពីការស៊ីជម្រៅលើសកម្រិតបានកាន់តែល្អប្រសើរ។",
+   "keyPoints": [
+    "Recurva គឺជាហេដ្ឋារចនាសម្ព័ន្ធសម្រាប់រចនា ប្រតិបត្តិ និងសវនកម្មក្បួនដោះស្រាយការកែលម្អខ្លួនឯង ។",
+    "វាមានប្រូតូកុល nested-loops ដែលឯករាជ្យពីក្បួនដោះស្រាយ ។",
+    "ការដំឡើង Harness^2 លើ Recurva បានដំឡើងអត្រានៅលើ CyberGym ពី 28.47% ដល់ 42.87% ។",
+    "Recurva នឹងត្រូវបានដាក់ឱ្យប្រើប្រាស់ជាប្រភពបើកចំហរ ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Recurva：通过嵌套循环实现显式递归自我改进",
+   "summary": "研究人员推出了 Recurva，这是一个用于设计、执行、调试和审计递归自我改进算法的基础设施，其核心是一个嵌套循环协议。该系统通过模块化循环层、分层资源 accounting 和不可变快照，将方法可见的反馈与封闭的保留评估分开。作为一个案例研究，在 Recurva 上实例化了一个名为 Harness^2 的两层 harness 改进算法，将 CyberGym 上的复制率从 28.47% 提高到 42.87%。",
+   "impact": "该基础设施可以帮助开发人员和研究人员系统地调试和审计递归自我改进算法。通过将可见反馈与保留评估分开，它可能使团队能够更好地将真正的改进与过拟合区分开来。",
+   "keyPoints": [
+    "Recurva 是一个用于设计、执行、调试和审计递归自我改进算法的基础设施。",
+    "它采用与算法无关的嵌套循环协议和模块化循环层。",
+    "在 Recurva 上实例化 Harness^2 将 CyberGym 上的复制率从 28.47% 提高到 42.87%。",
+    "Recurva 将开源以支持系统和透明的递归自我改进研究。"
+   ]
+  },
+  "ko": {
+   "title": "Recurva: 중첩 루프를 통한 명시적 재귀적 자기 개선",
+   "summary": "연구원들은 중첩 루프 프로토콜을 사용하여 재귀적 자기 개선 알고리즘을 설계, 실행, 디버깅 및 감사하기 위한 인프라 인 Recurva를 소개했습니다. 이 시스템은 모듈식 루프 계층과 계층적 리소스 회계를 사용하여 메서드 가시적 피드백과 봉인된 보류 평가를 분리합니다. 사례 연구로 Recurva에 두 계층 하네스 개선 알고리즘인 Harness^2를 인스턴스화하여 CyberGym에서의 복제율을 28.47%에서 42.87%로 높였습니다.",
+   "impact": "이 인프라는 개발자와 연구원이 재귀적 자기 개선 알고리즘을 체계적으로 디버깅하고 감사하는 데 도움을 줄 수 있습니다. 가시적 피드백과 보류된 평가를 분리함으로써 팀이 실제 개선 사항을 과적합과 더 잘 구별할 수 있게 할 수 있습니다.",
+   "keyPoints": [
+    "Recurva는 재귀적 자기 개선 알고리즘을 설계, 실행, 디버깅 및 감사하기 위한 인프라입니다.",
+    "알고리즘 독립적인 중첩 루프 프로토콜과 모듈식 루프 계층을 특징으로 합니다.",
+    "Recurva에 Harness^2를 인스턴스화하여 CyberGym에서의 복제율을 28.47%에서 42.87%로 높였습니다.",
+    "Recurva는 체계적이고 투명한 재귀적 자기 개선 연구를 지원하기 위해 오픈 소스로 공개될 예정입니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7796b875eceb0500",
+ "contentHash": "cd001b8b8b6ce6df",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:31:10.990Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models",
+   "summary": "Researchers have introduced MIRA-MINT, an open benchmark containing 280 reviewed items designed to evaluate language models in generating and checking German STEM teaching materials for grades 7 to 10. The benchmark covers five task types, including creating learning tasks and detecting false textbook statements, and is evaluated using a panel of three judge models. Ten models ranging from local laptop-run instances to commercial frontier models were tested without external sources. The results show significant differences in error rates, with commercial models correctly solving 96 to 100 percent of passages with false or outdated statements compared to 60 to 94 percent for local models.",
+   "impact": "This benchmark could help developers and educators systematically measure the accuracy and reliability of language models when handling German educational content. Security and technology users may find the evaluation insights helpful for understanding model error rates and limitations before deploying AI in educational workflows.",
+   "keyPoints": [
+    "MIRA-MINT provides 280 reviewed items for mathematics, physics, chemistry, and biology in grades 7 to 10.",
+    "The evaluation covers five task types such as creating tasks, explaining concepts, diagnosing misconceptions, detecting textbook errors, and matching learning objectives.",
+    "Commercial models fully solved 96 to 100 percent of passages with false or outdated statements, while local models solved 60 to 94 percent.",
+    "Data, code, and model outputs have been released on GitHub and Hugging Face."
+   ]
+  },
+  "km": {
+   "title": "MIRA-MINT៖ ស្តង់ដារវាយតម្លៃភាសាអាល្លឺម៉ង់សម្រាប់ការបង្កើត និងពិនិត្យសម្ភារបង្រៀន STEM ដោយប្រើប្រាស់គំរូភាសា",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ MIRA-MINT ដែលជាស្តង់ដារវាយតម្លៃបើកចំហមាន 280 ធាតុសម្រាប់គណិតវិទ្យា រូបវិទ្យា គីមីវិទ្យា និងជីវវិទ្យាថ្នាក់ទី 7 ដល់ទី 10។ ការសិក្សានេះវាយតម្លៃគំរូភាសាចំនួនដប់ដោយគ្មានប្រភពខាងក្រៅ និងរកឃើញអត្រាខុសគ្នារវាងគំរូពាណិជ្ជកម្មនិងគំរូក្នុងមូលដ្ឋាន។ ទិន្នន័យ កូដ និងលទ្ធផលគំរូត្រូវបានផ្សព្វផ្សាយនៅលើ GitHub និង Hugging Face។",
+   "impact": "ស្តង់ដារវាយតម្លៃនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងគ្រូបង្រៀនក្នុងការវាស់វែងភាពត្រឹមត្រូវនៃគំរូភាសាសម្រាប់ខ្លឹមសារអប់រំជាភាសាអាល្លឺម៉ង់។ វាក៏អាចផ្តល់ការយល់ដឹងអំពីអត្រាខុសឆ្គងមុនពេលដាក់ពង្រាយបញ្ញាសិប្បនិម្មិតក្នុងការអប់រំផងដែរ។",
+   "keyPoints": [
+    "មានធាតុដែលបានពិនិត្យចំនួន 280 សម្រាប់មុខវិជ្ជា STEM ថ្នាក់ទី 7 ដល់ទី 10។",
+    "គ្របដណ្តប់លើប្រភេទកិច្ចការចំនួនប្រាំរួមទាំងការបង្កើតកិច្ចការ និងការរកមើលកំហុសក្នុងសៀវភៅសិក្សា។",
+    "គំរូពាណិជ្ជកម្មដោះស្រាយបាន 96 ដល់ 100 ភាគរយនៃកថាខណ្ឌដែលមានកំហុស ខណៈគំរូក្នុងមូលដ្ឋានបាន 60 ដល់ 94 ភាគរយ។",
+    "ទិន្នន័យ និងកូដត្រូវបានផ្សព្វផ្សាយជាសាធារណៈ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "MIRA-MINT：使用语言模型生成和检查STEM教学材料的德国基准测试",
+   "summary": "研究人员推出了MIRA-MINT，这是一个包含280个经评审项目的开放基准测试，用于评估语言模型在生成和检查7至10年级德国STEM教学材料方面的表现。该基准测试涵盖五种任务类型，并在没有外部来源的情况下对十个模型进行了评估。结果表明，商业模型与本地模型在错误率上存在显著差异。",
+   "impact": "该基准测试可以帮助开发者和教育工作者系统地衡量语言模型在处理德国教育内容时的准确性和可靠性。技术用户也可以通过这些评估见解了解模型错误率，从而在教育工作流中更谨慎地部署AI。",
+   "keyPoints": [
+    "MIRA-MINT提供针对7至10年级数学、物理、化学和生物学的280个经评审项目。",
+    "涵盖五种任务类型，包括创建学习任务、解释概念、诊断误解以及检测教科书错误。",
+    "商业模型完全解决了96%到100%带有错误或过时陈述的段落，本地模型则为60%到94%。",
+    "数据、代码和所有模型输出已在GitHub和Hugging Face上发布。"
+   ]
+  },
+  "ko": {
+   "title": "MIRA-MINT: 언어 모델을 활용한 독일어 STEM 교육 자료 생성 및 검증 벤치마크",
+   "summary": "연구진은 7학년부터 10학년까지의 수학, 물리학, 화학, 생물학 분야에서 280개의 검토된 항목을 포함하는 개방형 벤치마크인 MIRA-MINT를 발표했습니다. 이 벤치마크는 외부 소스 접근 없이 노트북 구동 모델부터 상업용 프론티어 모델까지 10개의 모델을 평가했습니다. 평가 결과 상업용 모델과 로컬 모델 간에 오류율에서 큰 차이가 나타났습니다.",
+   "impact": "이 벤치마크는 개발자와 교육자가 독일어 교육 콘텐츠를 다룰 때 언어 모델의 정확성과 신뢰성을 체계적으로 측정하는 데 도움을 줄 수 있습니다. 기술 사용자들은 교육 워크플로에 AI를 배포하기 전에 모델 오류율과 한계를 파악하는 데 유용한 통찰을 얻을 수 있습니다.",
+   "keyPoints": [
+    "7~10학년 수학, 물리, 화학, 생물학을 위한 280개의 검토된 항목 제공",
+    "학습 과제 생성, 개념 설명, 오개념 진단, 교과서 오류 감지 등 5가지 작업 유형 포함",
+    "상업용 모델은 오류가 있는 구절을 96~100% 해결한 반면 로컬 모델은 60~94% 해결",
+    "데이터, 코드, 모델 출력 결과가 GitHub와 Hugging Face에 공개됨"
+   ]
+  }
+ }
+}

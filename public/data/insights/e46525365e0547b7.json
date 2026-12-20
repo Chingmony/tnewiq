@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e46525365e0547b7",
+ "contentHash": "9dc18b5b33c30907",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:38:22.215Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Lantronix Inc. EDS5000",
+   "summary": "A vulnerability tracked as CVE-2026-147700 has been identified in Lantronix Inc. EDS5000 Device Server Firmware versions prior to 2.3.0.1R1. The issue stems from improper link resolution before file access in the dsrcts_server service, which listens without authentication on TCP port 8887. Successful exploitation allows an unauthenticated remote attacker with root privileges to create or overwrite predictable files using symbolic links.",
+   "impact": "Security teams and technology users managing Lantronix EDS5000 devices could face risks of unauthorized file creation or overwriting by remote attackers. Updating to firmware version v2.3.0.1R1 mitigates this vulnerability, and administrators may also minimize network exposure by placing devices behind firewalls and using secure VPNs for remote access.",
+   "keyPoints": [
+    "Affected product: Lantronix Inc. EDS5000 Device Server Firmware versions below 2.3.0.1R1.",
+    "Vulnerability details: Improper Link Resolution Before File Access (CWE-59), tracked as CVE-2026-147700 with a CVSS v3 base score of 7.4.",
+    "The unauthenticated dsrcts_server service runs with root privileges on TCP port 8887 and writes files under /var/run/ without validating symbolic links.",
+    "Lantronix provides a vendor fix and recommends updating the firmware to v2.3.0.1R1."
+   ]
+  },
+  "km": {
+   "title": "Lantronix Inc. EDS5000",
+   "summary": "ខ្សោយភាពរងគ្រោះ CVE-2026-147700 ត្រូវបានរកឃើញនៅលើ Lantronix Inc. EDS5000 Device Server Firmware ដែលមាន גרែបក្រោម 2.3.0.1R1។ បញ្ហานี้កើតឡើងដោយសារការដោះស្រាយតំណភ្ជាប់មិនត្រឹមត្រូវមុនពេលចូលប្រើឯកសារនៅក្នុងសេវាកម្ម dsrcts_server ដែលដំណើរការដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ។ ការទាញយកប្រយោជន៍ដោយជោគជ័យអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារពីចម្ងាយបង្កើត ឬសរសេរជាន់លើឯកសារដោយប្រើតំណភ្ជាប់និមិត្តសញ្ញា។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចប្រឈមមុខនឹងហានិភ័យនៃការបង្កើត ឬសរសេរឯកសារឡើងវិញដោយគ្មានការអនុញ្ញាត។ ការអាប់ដេតទៅកាន់ firmware កំណែ v2.3.0.1R1 អាចជួយកាត់បន្ថយហានិភ័យនេះ ហើយអ្នកគ្រប់គ្រងគួរតែដាក់ឧបករណ៍នៅពីក្រោយ ෆាយវ៉ល ដើម្បីកាត់បន្ថយការតាំងបង្ហាញនៅលើបណ្តាញ។",
+   "keyPoints": [
+    "ផលិតផលរងផលប៉ះពាល់៖ Lantronix Inc. EDS5000 Device Server Firmware ក្រោម 2.3.0.1R1។",
+    "ព័ត៌មានលម្អិតអំពីភាពរងគ្រោះ៖ CVE-2026-147700 ដែលមានពិន្ទុ CVSS v3 ស្មើនឹង 7.4។",
+    "សេវាកម្ម dsrcts_server ដំណើរការដោយមានសិទ្ធិ root នៅលើ TCP port 8887 ដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ។",
+    "ក្រុមហ៊ុន Lantronix បានផ្តល់នូវដំណោះស្រាយជួសជុល និងណែនាំឱ្យអាប់ដេត firmware ទៅ v2.3.0.1R1។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Lantronix Inc. EDS5000",
+   "summary": "Lantronix Inc. EDS5000 设备服务器固件版本 2.3.0.1R1 之前存在一个被编号为 CVE-2026-147700 的漏洞。该漏洞源于文件访问前的不当链接解析问题，未经过身份验证的 dsrcts_server 服务在 TCP 8887 端口上运行。攻击者可利用预先存在的符号链接创建或覆盖文件。",
+   "impact": "安全团队和技术用户可能会面临远程攻击者利用符号链接未授权创建或覆盖文件的风险。建议管理员将固件更新至 v2.3.0.1R1 版本以修复该漏洞，并通过防火墙和虚拟专用网络限制网络暴露。",
+   "keyPoints": [
+    "受影响的产品：Lantronix Inc. EDS5000 设备服务器固件版本低于 2.3.0.1R1。",
+    "漏洞详情：CVE-2026-147700，CVSS v3 基础评分为 7.4。",
+    "dsrcts_server 服务在 TCP 8887 端口上以 root 权限运行且无需身份验证。",
+    "Lantronix 已提供官方修复程序，并建议用户更新固件至 v2.3.0.1R1。"
+   ]
+  },
+  "ko": {
+   "title": "Lantronix Inc. EDS5000",
+   "summary": "2.3.0.1R1 미만의 Lantronix Inc. EDS5000 디바이스 서버 펌웨어 버전에서 CVE-2026-147700으로 식별된 취약점이 발견되었습니다. 이 문제는 인증 없이 TCP 8887 포트에서 실행되는 dsrcts_server 서비스의 파일 접근 전 부적절한 링크 해결로 인해 발생합니다. 원격 공격자는 이를 악용하여 심볼릭 링크를 통해 파일을 생성하거나 덮어쓸 수 있습니다.",
+   "impact": "보안 팀과 기술 사용자는 원격 공격자에 의한 무단 파일 생성 또는 덮어쓰기 위험에 직면할 수 있습니다. 펌웨어를 v2.3.0.1R1 버전으로 업데이트하여 이 취약점을 해결할 수 있으며 방화벽 뒤에 장치를 배치하여 네트워크 노출을 최소화할 수 있습니다.",
+   "keyPoints": [
+    "영향을 받는 제품: 2.3.0.1R1 미만의 Lantronix Inc. EDS5000 디바이스 서버 펌웨어.",
+    "취약점 세부 정보: CVE-2026-147700, CVSS v3 기본 점수 7.4.",
+    "인증되지 않은 dsrcts_server 서비스는 TCP 8887 포트에서 root 권한으로 실행됩니다.",
+    "Lantronix는 수정 버전을 제공하며 펌웨어를 v2.3.0.1R1로 업데이트할 것을 권장합니다."
+   ]
+  }
+ }
+}

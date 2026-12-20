@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e26fb2ec5082d8d7",
+ "contentHash": "fc71ecc73103fa98",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:34:45.048Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+   "summary": "Researchers have introduced CryptoBench-SC, a verifiable execution-based benchmark designed to evaluate agents in symmetric cryptanalysis. Derived from public papers, supplementary materials, and source code, the benchmark consists of 170 tasks with reference conclusions and task-specific verifiers. It uses Trajectory-to-Evidence to evaluate diverse solution routes and process evidence separately from final answers without demanding a fixed path.",
+   "impact": "This benchmark could help developers and researchers measure how reliably agents perform analytical tasks in cryptography, highlighting current limitations in autonomous cryptanalysis. Security teams and technology users may use these findings to understand that current AI models and frameworks still struggle with complex bound derivation, proof tasks, and well-supported analytical conclusions.",
+   "keyPoints": [
+    "CryptoBench-SC features 170 tasks extracted from public papers, supplementary materials, and source code.",
+    "It introduces Trajectory-to-Evidence to evaluate diverse solution routes and heterogeneous outputs.",
+    "The best-performing combination of models and agent frameworks achieved verifiable completion on only 37.1% of tasks.",
+    "Average completion rate on bound derivation and proof tasks was limited to 29.3%."
+   ]
+  },
+  "km": {
+   "title": "CryptoBench-SC៖ ស្តង់ដារវាយតម្លៃដែលអាចផ្ទៀងផ្ទាត់បានសម្រាប់ភ្នាក់ងារក្នុងការវិភាគគ្រីបតូស៊ីមេទ្រី",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ CryptoBench-SC ដែលជាស្តង់ដារផ្អែកលើការប្រតិបត្តិដែលអាចផ្ទៀងផ្ទាត់បាន សម្រាប់វាយតម្លៃភ្នាក់ងារក្នុងការវិភាគគ្រីបតូស៊ីមេទ្រី។ ស្តង់ដារនេះត្រូវបានទាញយកពីឯកសារសាធារណៈ សម្ភារៈបន្ថែម និងកូដប្រភព ដោយមានបង្កើតកិច្ចការចំនួន 170 ជាមួយនឹងការសន្និដ្ឋានោងនិងឧបករណ៍ផ្ទៀងផ្ទាត់ជាក់លាក់។ វាប្រើប្រាស់វិធីសាស្ត្រ Trajectory-to-Evidence ដើម្បីវាយតម្លៃផ្លូវដំណោះស្រាយផ្សេងៗនិងភស្តុតាងដំណើរការដោយឡែកពីចម្លើយចុងក្រោយ។",
+   "impact": "ស្តង់ដារនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវក្នុងការវាស់វែងភាពអាចទុកចិត្តបានរបស់ភ្នាក់ងារលើកិច្ចការវិភាគគ្រីបតូ ដោយបង្ហាញពីដែនកំណត់បច្ចុប្បន្ននៃការវិភាគអភិបាលដោយស្វ័យប្រវត្តិ។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចប្រើប្រាស់ការរកឃើញទាំងនេះដើម្បីយល់ដឹងថា ម៉ូដែល AI បច្ចុប្បន្ននៅតែជួបការលំបាកជាមួយការទាញយកកម្រិតកំណត់ និងការសន្និដ្ឋានវិភាគដែលមានភស្តុតាងទ្រទ្រង់គ្រប់គ្រាន់។",
+   "keyPoints": [
+    "CryptoBench-SC មានកិច្ចការចំនួន 170 ដែលទាញយកពីឯកសារសាធារណៈ សម្ភារៈបន្ថែម និងកូដប្រភព។",
+    "វាណែនាំប្រព័ន្ធ Trajectory-to-Evidence ដើម្បីវាយតម្លៃផ្លូវដំណោះស្រាយចម្រុះនិងលទ្ធផលខុសៗគ្នា។",
+    "ការរួមបញ្ចូលគ្នាដ៏ល្អបំផុតនៃម៉ូដែលនិងក្របខណ្ឌភ្នាក់ងារសម្រេចបានការបញ្ចប់ដែលអាចផ្ទៀងផ្ទាត់បានត្រឹមតែ 37.1% នៃកិច្ចការប៉ុណ្ណោះ។",
+    "អត្រាបញ្ចប់ជាមធ្យមលើកិច្ចការទាញយកកម្រិតកំណត់និងភស្តុតាងគឺត្រឹមតែ 29.3% ប៉ុណ្ណោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CryptoBench-SC：用于对称密码分析中智能体验证性评估的基准",
+   "summary": "研究人员推出了 CryptoBench-SC，这是一个基于可验证执行的基准，用于评估对称密码分析中的智能体。该基准从公开论文、补充材料和作者源代码中提取分析问题，通过受限实例化和自包含重构构建了 170 个任务。它引入了轨迹到证据方法来评估不同的解决方案路径和异构输出，从而独立于固定路径评估最终答案和过程证据。",
+   "impact": "该基准可以帮助开发人员和研究人员衡量智能体在密码学分析任务中的表现，并突显出自主密码分析目前存在的局限性。安全团队和技术用户可以利用这些发现，认识到当前的 AI 模型和框架在处理复杂的边界推导、证明任务以及提供充分支持的分析结论时仍然面临挑战。",
+   "keyPoints": [
+    "CryptoBench-SC 包含从公开论文、补充材料和源代码中提取的 170 个任务。",
+    "引入了轨迹到证据方法来评估多样化的解决方案路径和异构输出。",
+    "表现最好的模型和智能体框架组合仅在 37.1% 的任务上实现了可验证的完成。",
+    "边界推导和证明任务的平均完成率仅为 29.3%。"
+   ]
+  },
+  "ko": {
+   "title": "CryptoBench-SC: 대칭 암호 분석에서 에이전트의 검증 가능한 평가를 위한 벤치마크",
+   "summary": "연구원들은 대칭 암호 분석에서 에이전트를 평가하기 위해 설계된 검증 가능한 실행 기반 벤치마크인 CryptoBench-SC를 발표했습니다. 공개된 논문, 보충 자료, 소스 코드를 바탕으로 추출한 분석 문제를 통해 명확한 경계를 가진 170개의 태스크를 구축했습니다. 이 벤치마크는 고정된 해결 경로를 요구하지 않고 다양한 해결 경로와 이질적인 출력을 별도로 평가하기 위해 궤적 대 증거 방식을 도입했습니다.",
+   "impact": "이 벤치마크는 개발자와 연구원이 암호 분석에서 에이전트의 신뢰성을 측정하는 데 도움을 줄 수 있으며 자율 암호 분석의 현재 한계를 부각시킵니다. 보안 팀과 기술 사용자는 이러한 결과를 통해 현재의 AI 모델과 프레임워크가 복잡한 경계 도출, 증명 태스크 및 잘 뒷받침된 분석 결론 도출에서 여전히 어려움을 겪고 있음을 파악할 수 있습니다.",
+   "keyPoints": [
+    "CryptoBench-SC는 공개 논문, 보충 자료, 소스 코드에서 추출한 170개의 태스크를 포함합니다.",
+    "다양한 해결 경로와 이질적인 출력을 평가하기 위해 궤적 대 증거 방식을 도입했습니다.",
+    "가장 성능이 우수한 모델과 에이전트 프레임워크 조합도 태스크의 37.1%에서만 검증 가능한 완료를 달성했습니다.",
+    "경계 도출 및 증명 태스크의 평균 완료율은 29.3%에 불과했습니다."
+   ]
+  }
+ }
+}

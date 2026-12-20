@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "740a8994cee244b4",
+ "contentHash": "74f654a2c3137e4a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:35:39.770Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack on Pythia-14M",
+   "summary": "Researchers demonstrated an end-to-end black-box parameter extraction attack on a pretrained multilayer Transformer using native FP16 inference. The attack requires only continuous input embeddings and residual outputs before the final LayerNorm, utilizing zero-carrier and asymmetric-scale probing alongside GELU decomposition. Tested on Pythia-14M using 408,640 query sequences, the method successfully recovered the exact layer ordering, attention heads, and a high percentage of feed-forward neurons.",
+   "impact": "This research could highlight potential security risks regarding model extraction for pretrained Transformers under FP16 inference. Security teams and developers may need to consider how black-box probing could expose sensitive internal architecture details.",
+   "keyPoints": [
+    "Demonstrates end-to-end black-box parameter extraction on a multilayer Transformer under native FP16 inference.",
+    "Requires continuous input embeddings and corresponding residual outputs before final LayerNorm.",
+    "Uses zero-carrier and asymmetric-scale probing to handle FP16 rounding errors and reconstruct hidden states.",
+    "Tested on Pythia-14M using 408,640 query sequences, matching 94.89% of feed-forward neurons."
+   ]
+  },
+  "km": {
+   "title": "ការទាញយកប៉ារ៉ាម៉ែត្រប្រអប់ខ្មៅនៃ Multilayer Transformers ក្នុង FP16៖ ការវាយប្រហារលើ Pythia-14M",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពីការទាញយកប៉ារ៉ាម៉ែត្រប្រអប់ខ្មៅពីចុងដល់ចប់នៃ Transformer ច្រើនស្រទាប់ដែលបានបណ្តុះបណ្តាលរួចក្រោមការសន្និដ្ឋាន FP16 ដើម។ ការវាយប្រហារនេះទាមទារតែការបញ្ចូលការបង្កប់បន្ត និងលទ្ធផលសំណល់រៀងគ្នាមុនពេល LayerNorm ចុងក្រោយប៉ុណ្ណោះ។ វិធីសាស្ត្រនេះបានសម្រេចជោគជ័យលើ Pythia-14M ដោយប្រើប្រាស់សំណុំសំណួរចំនួន ៤០៨.៦៤០។",
+   "impact": "ការស្រាវជ្រាវនេះអាចបង្ហាញពីហានិភ័យសន្តិសុខសក្តានុពលទាក់ទងនឹងការទាញយកគំរូសម្រាប់ Transformers ក្រោមការសន្និដ្ឋាន FP16។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ប្រហែលជាត្រូវពិចារណាពីរបៀបដែលការស្វែងរកប្រអប់ខ្មៅអាចបង្ហាញពីព័ត៌មានលម្អិតនៃស្ថាបត្យកម្មខាងក្នុង។",
+   "keyPoints": [
+    "បង្ហាញពីការទាញយកប៉ារ៉ាម៉ែត្រប្រអប់ខ្មៅពីចុងដល់ចប់លើ Multilayer Transformer ក្រោមការសន្និដ្ឋាន FP16 ដើម។",
+    "ទាមទារតែការបញ្ចូលការបង្កប់បន្ត និងលទ្ធផលសំណល់មុន LayerNorm ចុងក្រោយ។",
+    "បានសាកល្បងនៅលើ Pythia-14M ដោយប្រើប្រាស់សំណុំសំណួរចំនួន ៤០៨.៦៤០។"
+   ]
+  },
+  "zh-CN": {
+   "title": "FP16 下多层 Transformer 的黑盒参数恢复：对 Pythia-14M 的攻击",
+   "summary": "研究人员演示了在原生 FP16 推理下对预训练多层 Transformer 的端到端黑盒参数提取攻击。该攻击仅需要连续的输入嵌入以及最终 LayerNorm 之前的对应残差输出。在 Pythia-14M 上使用 408,640 个查询序列进行测试，该方法成功恢复了确切的层顺序、注意力头以及大部分前馈神经元。",
+   "impact": "这项研究可能会凸显在 FP16 推理下预训练 Transformer 模型提取的潜在安全风险。安全团队和开发人员可能需要考虑黑盒探测如何暴露敏感的内部架构细节。",
+   "keyPoints": [
+    "演示了在原生 FP16 推理下对多层 Transformer 的端到端黑盒参数提取。",
+    "仅需要连续输入嵌入和最终 LayerNorm 之前的残差输出。",
+    "使用零载波和非对称尺度探测来克服 FP16 舍入误差并重建隐藏状态。",
+    "在 Pythia-14M 上使用 408,640 个查询序列进行测试，匹配了 94.89% 的前馈神经元。"
+   ]
+  },
+  "ko": {
+   "title": "FP16 환경에서의 멀티레이어 Transformer 블랙박스 매개변수 복구: Pythia-14M 공격",
+   "summary": "연구진은 네טי브 FP16 추론 환경에서 사전 학습된 멀티레이어 Transformer의 엔드투엔드 블랙박스 매개변수 추출을 시연했습니다. 이 공격은 연속적인 입력 임베딩과 최종 LayerNorm 이전의 잔차 출력만을 필요로 합니다. Pythia-14M을 대상으로 408,640개의 쿼리 시퀀스를 사용하여 테스트한 결과, 정확한 레이어 순서와 어텐션 헤드를 성공적으로 복구했습니다.",
+   "impact": "이번 연구는 FP16 추론 환경에서 사전 학습된 Transformer 모델의 추출과 관련된 잠재적 보안 위험을 강조할 수 있습니다. 보안 팀과 개발자는 블랙박스 프로빙이 민감한 내부 아키텍처 세부 정보를 어떻게 노출할 수 있는지 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "네טי브 FP16 추론 하에서 멀티레이어 Transformer의 엔드투엔드 블랙박스 매개변수 추출을 시연함.",
+    "최종 LayerNorm 이전의 연속 입력 임베딩과 잔차 출력만을 요구함.",
+    "제로 캐리어 및 비대칭 스케일 프로빙을 사용하여 FP16 반올림 오류를 극복함.",
+    "Pythia-14M에서 408,640개의 쿼리 시퀀스를 사용하여 테스트를 수행함."
+   ]
+  }
+ }
+}

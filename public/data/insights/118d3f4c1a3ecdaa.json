@@ -1,49 +1,53 @@
 {
  "schemaVersion": 1,
  "articleId": "118d3f4c1a3ecdaa",
- "contentHash": "06d8f5ed3fbc2dae",
- "model": "gemini-flash-latest",
- "generatedAt": "2026-12-19T13:18:53.481Z",
+ "contentHash": "b1bec5f9803b9ec7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:30:23.906Z",
  "basedOn": "excerpt",
  "languages": {
   "en": {
-   "title": "zblogMCP Service Manager Released to Help AI Understand Your Website",
-   "summary": "Developer Xuanhuo has released zblogMCP Service Manager, a tool built on the Model Context Protocol (MCP) that connects AI clients to external systems. Once installed, MCP-supported AI clients can read and write blog articles, categories, tags, media, and comments within the limits of ApiKey authorization. The tool requires Z-BlogPHP 1.7.0 Tenet or higher.",
-   "impact": "The tool allows blog administrators to grant AI clients scoped API access rather than handing over full administrative backend credentials. This may help developers and site owners safely integrate AI tools with their Z-BlogPHP content.",
+   "title": "zblogMCP Released, Enabling AI to Understand Your Website",
+   "summary": "Developer @玄火 has created zblogMCP based on the Model Context Protocol, allowing MCP-supported AI clients to read and write blog articles, categories, tags, media, and comments within ApiKey authorization limits. It provides AI with a restricted key rather than handing over backend account credentials. The tool requires Z-BlogPHP 1.7.0 Tenet or higher.",
+   "impact": "This tool could allow developers and users to securely connect AI clients to their Z-BlogPHP sites without exposing full administrative credentials. Security teams may find this bounded approach useful for managing AI access permissions.",
    "keyPoints": [
-    "Built on the Model Context Protocol (MCP) by developer Xuanhuo.",
-    "Enables AI clients to read and write articles, categories, tags, media, and comments under ApiKey authorization.",
-    "Requires at least Z-BlogPHP 1.7.0 Tenet to run."
+    "Based on the Model Context Protocol (MCP)",
+    "Created by developer @玄火",
+    "Supports reading and writing blog articles, categories, tags, media, and comments via ApiKey",
+    "Requires Z-BlogPHP 1.7.0 Tenet or higher"
    ]
   },
   "km": {
-   "title": "zblogMCP Service Manager ត្រូវបានបញ្ចេញដើម្បីជួយឱ្យ AI យល់ពីគេហទំព័ររបស់អ្នក",
-   "summary": "អ្នកអភិវឌ្ឍន៍ Xuanhuo បានបញ្ចេញ zblogMCP Service Manager ដែលជាឧបករណ៍ផ្អែកលើ Model Context Protocol (MCP) សម្រាប់ភ្ជាប់ AI ទៅកាន់ប្រព័ន្ធខាងក្រៅ។ បន្ទាប់ពីដំឡើងរួច AI ដែលគាំទ្រ MCP អាចអាននិងសរសេរអត្ថបទ ប្រភេទ ស្លាក មេឌៀ និងមតិយោបល់របស់ប្លុកតាមដែនកំណត់នៃ ApiKey។ ឧបករណ៍នេះតម្រូវឱ្យប្រើ Z-BlogPHP 1.7.0 Tenet ឬខ្ពស់ជាងនេះ។",
-   "impact": "ឧបករណ៍នេះអាចជួយឱ្យម្ចាស់គេហទំព័រផ្ដល់សិទ្ធិចូលដំណើរការដល់ AI តាមរយៈ API ដោយមិនចាំបាច់ប្រគល់គណនីគ្រប់គ្រងប្រព័ន្ធផ្ទាល់ឡើយ។ វាក៏អាចសម្រួលដល់ការតភ្ជាប់រវាង AI និងមាតិកាលើ Z-BlogPHP ផងដែរ។",
+   "title": "zblogMCP ត្រូវបានបញ្ចេញ ដែលអនុញ្ញាតឱ្យ AI យល់ពីគេហទំព័ររបស់អ្នក",
+   "summary": "អ្នកអភិវឌ្ឍន៍ @玄火 បានបង្កើត zblogMCP ដោយផ្អែកលើ Model Context Protocol ដែលអនុញ្ញាតឱ្យខ្សាយអតិថិជន AI ដែលគាំទ្រ MCP អាចអាន និងសរសេរអត្ថបទប្លុក ប្រភេទ ស្លាក មេឌៀ និងមតិយោបល់ក្នុងដែនកំណត់ការអនុញ្ញាត ApiKey។ វាផ្តល់ឱ្យ AI នូវគ្រាប់ចុចដែលមានដែនកំណត់ជំនួសឱ្យការប្រគល់គណនីគ្រប់គ្រងខាងក្រោយ។ វាទាមទារ Z-BlogPHP កំណែ 1.7.0 Tenet ឬខ្ពស់ជាងនេះ។",
+   "impact": "ឧបករណ៍នេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់ភ្ជាប់អតិថិជន AI ទៅនឹងគេហទំព័រ Z-BlogPHP របស់ពួកគេដោយសុវត្ថិភាពដោយមិនបង្ហាញព័ត៌មានសម្ងាត់រដ្ឋបាលពេញលេញ។ ក្រុមសន្តិសុខអាចយល់ថាវិធីសាស្ត្រដែលមានដែនកំណត់នេះមានប្រយោជន៍សម្រាប់ការគ្រប់គ្រងសិទ្ធិអត្ថបទចូលប្រើរបស់ AI។",
    "keyPoints": [
-    "បង្កើតឡើងដោយអ្នកអភិវឌ្ឍន៍ Xuanhuo ផ្អែកលើ Model Context Protocol (MCP)។",
-    "អនុញ្ញាតឱ្យ AI អាននិងសរសេរអត្ថបទ ប្រភេទ ស្លាក មេឌៀ និងមតិយោបល់ក្រោមការអនុញ្ញាត ApiKey។",
-    "តម្រូវឱ្យមាន Z-BlogPHP 1.7.0 Tenet ឬខ្ពស់ជាងនេះ។"
+    "ផ្អែកលើ Model Context Protocol (MCP)",
+    "បង្កើតឡើងដោយអ្នកអភិវឌ្ឍន៍ @玄火",
+    "គាំទ្រការអាន និងសរសេរអត្ថបទប្លុក ប្រភេទ ស្លាក មេឌៀ និងមតិយោបល់តាមរយៈ ApiKey",
+    "ទាមទារ Z-BlogPHP 1.7.0 Tenet ឬខ្ពស់ជាងនេះ"
    ]
   },
   "zh-CN": {
-   "title": "zblogMCP服务管家发布，让 AI 读懂你的网站",
-   "summary": "开发者玄火基于 Model Context Protocol（MCP）发布了 zblogMCP服务管家，该协议允许 AI 客户端连接外部系统。安装后，支持 MCP 的 AI 客户端可在 ApiKey 授权范围内读写博客的文章、分类、标签、媒体和评论。该插件运行要求为 Z-BlogPHP 1.7.0 Tenet 及以上版本。",
-   "impact": "该工具为 AI 提供了具有权限边界的访问密钥，而不是直接移交后台账户凭据。这可能有助于网站管理员和开发者更安全地在 Z-BlogPHP 系统中集成 AI 工具。",
+   "title": "zblogMCP 服务管家发布，让 AI 读懂你的网站",
+   "summary": "开发者 @玄火 基于 Model Context Protocol 协议开发了 zblogMCP 服务管家。安装后，支持 MCP 的 AI 客户端能够在 ApiKey 授权范围内读写博客的文章、分类、标签、媒体和评论。该工具为 AI 提供了一把有边界的钥匙，而不是直接交出后台账号，要求 Z-BlogPHP 1.7.0 Tenet 及以上版本。",
+   "impact": "该工具可以让开发者和技术用户在不暴露完整后台账号权限的情况下，安全地让 AI 客户端连接博客系统。安全团队可能会关注这种基于授权边界的访问方式，以降低权限过大带来的风险。",
    "keyPoints": [
-    "由开发者玄火基于 Model Context Protocol（MCP）开发。",
-    "支持 AI 客户端在 ApiKey 授权范围内读写文章、分类、标签、媒体及评论。",
-    "要求运行环境为 Z-BlogPHP 1.7.0 Tenet 及以上版本。"
+    "基于 Model Context Protocol（MCP）协议",
+    "由开发者 @玄火 制作",
+    "支持在 ApiKey 授权范围内读写文章、分类、标签、媒体和评论",
+    "要求 Z-BlogPHP 1.7.0 Tenet 或更高版本"
    ]
   },
   "ko": {
-   "title": "AI가 웹사이트를 이해하도록 돕는 zblogMCP 서비스 관리자 출시",
-   "summary": "개발자 Xuanhuo가 AI 클라이언트를 외부 시스템에 연결할 수 있도록 지원하는 Model Context Protocol(MCP) 기반의 zblogMCP 서비스 관리자를 출시했습니다. 이를 설치하면 MCP를 지원하는 AI 클라이언트가 ApiKey 인증 범위 내에서 블로그 글, 카테고리, 태그, 미디어, 댓글을 읽고 쓸 수 있습니다. 해당 도구는 Z-BlogPHP 1.7.0 Tenet 이상 버전을 요구합니다.",
-   "impact": "웹사이트 관리자는 관리자 계정 정보를 직접 넘겨주지 않고도 제한된 범위의 API 키를 AI에 부여할 수 있습니다. 이를 통해 개발자와 사이트 소유자가 Z-BlogPHP 환경에서 AI 도구를 보다 안전하게 연동하는 데 도움이 될 수 있습니다.",
+   "title": "zblogMCP 서비스 매니저 출시, AI가 웹사이트를 이해하도록 지원",
+   "summary": "개발자 @玄火가 Model Context Protocol을 기반으로 zblogMCP 서비스 매니저를 제작했습니다. 이를 설치하면 MCP를 지원하는 AI 클라이언트가 ApiKey 권한 범위 내에서 블로그의 글, 카테고리, 태그, 미디어, 댓글을 읽고 쓸 수 있습니다. 백엔드 계정을 통째로 넘기는 대신 AI에게 제한된 열쇠를 제공하며, Z-BlogPHP 1.7.0 Tenet 이상 버전을 요구합니다.",
+   "impact": "이 도구를 통해 개발자와 기술 사용자는 완전한 관리자 자격 증명을 노출하지 않고도 AI 클라이언트를 블로그 시스템에 안전하게 연결할 수 있습니다. 보안 팀은 이러한 제한된 접근 방식을 통해 AI 접근 권한을 더 안전하게 관리할 수 있을 것입니다.",
    "keyPoints": [
-    "개발자 Xuanhuo가 Model Context Protocol(MCP)을 기반으로 개발.",
-    "ApiKey 인증 범위 내에서 블로그 글, 카테고리, 태그, 미디어, 댓글 읽기 및 쓰기 지원.",
-    "Z-BlogPHP 1.7.0 Tenet 이상 버전 필요."
+    "Model Context Protocol(MCP) 기반",
+    "개발자 @玄火가 제작",
+    "ApiKey 권한 범위 내에서 블로그 글, 카테고리, 태그, 미디어, 댓글 읽기 및 쓰기 지원",
+    "Z-BlogPHP 1.7.0 Tenet 이상 버전 필요"
    ]
   }
  }

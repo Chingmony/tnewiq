@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7e1b3956dd6198ff",
+ "contentHash": "b97854c21a3be40f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:35:09.577Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models",
+   "summary": "Verifying text origin from large language models traditionally faces a trilemma involving public auditability and key secrecy. To resolve this, researchers introduced ZK-BIND, a zero-knowledge watermarking system built on self-extracting antithetic subspaces over BN254. The system sustains native serving speed while preventing stealing, grinding, and repudiation issues in zero-knowledge watermark detection.",
+   "impact": "This system could provide developers and security teams with a reliable way to verify text attribution or exoneration without leaking static keys or compromising serving speeds. Technology users may benefit from improved protection against watermark spoofing and oracle scrubbing.",
+   "keyPoints": [
+    "ZK-BIND uses self-extracting antithetic subspaces over BN254.",
+    "It sustains 99.6% to 99.9% of native serving speed with zero proof overhead.",
+    "Attribution or exoneration is proven in 0.25 seconds on a GPU using pure 128-byte Groth16.",
+    "It achieves 94.4% to 100.0% detection at 0.01% false positives across nine open-weight models."
+   ]
+  },
+  "km": {
+   "title": "ZK-Bind៖ ការដាក់ស្លាកទឹក Zero-Knowledge ប្រឆាំងនឹងការលួចសម្រាប់ម៉ូដែលភាសាខ្នាតធំ",
+   "summary": "ការផ្ទៀងផ្ទាត់ថាតើអត្ថបទធម្មតាមានប្រភពមកពីម៉ូដែលភាសាខ្នាតធំ (LLM) តែងតែជួបប្រទះបញ្ហាប្រឈមរវាងការផ្ទៀងផ្ទាត់ជាសាធារណៈ និងការរក្សាការសម្ងាត់នៃសោ។ ដើម្បីដោះស្រាយបញ្ហានេះ អ្នកស្រាវជ្រាវបានណែនាំ ZK-BIND ដែលជាប្រព័ន្ធដាក់ស្លាកទឹក zero-knowledge បង្កើតឡើងនៅលើ subspaces antithetic ដែលទាញយកដោយខ្លួនឯងលើ BN254។ ប្រព័ន្ធនេះរក្សាល្បឿនសេវាកម្មដើមខណៈពេលដែលការពារការលួច ការកិន និងបញ្ហាปฏิសេធក្នុងការตรวจរកស្លាកទឹក zero-knowledge។",
+   "impact": "ប្រព័ន្ធនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខនូវវិធីសាស្ត្រដែលអាចទុកចិត្តបានក្នុងការផ្ទៀងផ្ទាត់ប្រភពអត្ថបទដោយមិនលេចធ្លាយសោថេរ ឬប៉ះពាល់ដល់ល្បឿនសេវាកម្ម។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថប្រយោជន៍ពីការការពារដែលប្រសើរឡើងប្រឆាំងនឹងការក្លែងបន្លំស្លាកទឹក។",
+   "keyPoints": [
+    "ZK-BIND ប្រើប្រាស់ subspaces antithetic ដែលទាញយកដោយខ្លួនឯងលើ BN254។",
+    "វាmaintain ល្បឿនសេវាកម្មដើមពី 99.6% ដល់ 99.9% ដោយគ្មាន overhead នៃការបញ្ជាក់។",
+    "ការផ្ទៀងផ្ទាត់ប្រភពត្រូវបានបង្ហាញក្នុងរយៈពេល 0.25 វិនាទីនៅលើ GPU ដោយប្រើប្រាស់ pure 128-byte Groth16។",
+    "វាសម្រេចបានការរកឃើញពី 94.4% ដល់ 100.0% នៅ 0.01% false positives ឆ្លងកាត់ម៉ូដែល open-weight ចំនួនប្រាំបួន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ZK-Bind：大语言模型抗窃取零知识水印技术",
+   "summary": "验证纯文本是否源自特定的纯文本大语言模型（LLM）长期面临着公开可审计性与密钥保密性之间的冲突。为了解决这一问题，研究人员推出了 ZK-BIND，这是一个建立在 BN254 自提取对立子空间之上的零知识水印系统。该系统在维持原生服务速度的同时，解决了零知识水印检测中的窃取、穷举和抵赖三难困境。",
+   "impact": "该系统可能为开发人员和安全团队提供一种可靠的方法来验证文本归属或进行免责声明，且不会泄露静态密钥或影响服务速度。技术用户可以从更强的水印防伪造和防预言机擦除保护中受益。",
+   "keyPoints": [
+    "ZK-BIND 基于 BN254 上的自提取对立子空间构建。",
+    "它保持了 99.6% 至 99.9% 的原生服务速度且零证明开销。",
+    "在 GPU 上使用纯 128 字节 Groth16 可在 0.25 秒内证明归属或免责。",
+    "在九个开源权重模型中，它在 0.01% 的误报率下实现了 94.4% 至 100.0% 的检测率。"
+   ]
+  },
+  "ko": {
+   "title": "ZK-Bind: 대형 언어 모델을 위한 도용 방지 영지식 워터마킹",
+   "summary": "일반 텍스트가 특정 대형 언어 모델(LLM)에서 유래했는지 검증하는 것은 공개 감사 가능성과 키 보안 사이의 갈등에 직면해왔습니다. 이 문제를 해결하기 위해 연구원들은 BN254 기반의 자체 추출 대칭 부분 공간에 구축된 영지식 워터마킹 시스템인 ZK-BIND를 도입했습니다. 이 시스템은 네이티브 서비스 속도를 유지하면서 영지식 워터마킹 탐지에서 발생하는 도용, 연산, 부인 문제를 해결합니다.",
+   "impact": "이 시스템은 개발자와 보안 팀에게 정적 키를 유출하거나 서비스 속도를 저하시키지 않고 텍스트 출처나 면책을 검증할 수 있는 신뢰할 수 있는 방법을 제공할 수 있습니다. 기술 사용자들은 워터마킹 위조 및 오라클 스크러빙에 대한 향상된 보호 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "ZK-BIND는 BN254 상의 자체 추출 대칭 부분 공간을 사용합니다.",
+    "증명 오버헤드 없이 네이티브 서비스 속도의 99.6%~99.9%를 유지합니다.",
+    "순수 128바이트 Groth16을 사용하여 GPU에서 0.25초 만에 출처 또는 면책을 증명합니다.",
+    "9개의 오픈 웨이트 모델 전반에서 0.01% 오탐률로 94.4%~100.0%의 탐지율을 달성합니다."
+   ]
+  }
+ }
+}

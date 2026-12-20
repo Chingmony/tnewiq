@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "50777070572d744e",
+ "contentHash": "3b345cc65c870ada",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:36:18.077Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
+   "summary": "Researchers audited a weight-space LoRA backdoor detector that achieved a 1.00 AUC score, finding that its benchmark failed to verify if backdoors actually worked. By training 400 adapters, they discovered that only 15% exhibited reliable backdoor behavior, and the detector flagged training intensity rather than actual backdoor functionality. Furthermore, they demonstrated two attacks that bypass detection while maintaining working backdoors.",
+   "impact": "Security teams relying solely on weight-space detection metrics could misjudge adapter safety, as high scores may only reflect training intensity or distribution. Developers and security personnel may need to incorporate behavioral validation to reliably secure AI pipelines against backdoored adapters.",
+   "keyPoints": [
+    "The audited weight-space detector flagged 70% of adapters but identified only 40% of the working backdoors.",
+    "Distributing updates across all layers reduced detection rates from 100% to 21% while keeping backdoors functional.",
+    "Training on datasets matching the defender's clean adapters resulted in zero detections among working backdoors."
+   ]
+  },
+  "km": {
+   "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលឧបករណ៍រកឃើញមេរោគ الخلفية (backdoor) ក្នុងទំហំទម្ងន់របស់ LoRA ដែលសម្រេចបានពិន្ទុ AUC 1.00 ដោយរកឃើញថាការវាយតម្លៃរបស់វាខកខានមិនបានផ្ទៀងផ្ទាត់ថាតើមេរោគនោះដំណើរការមែនឬអត់។ តាមរយៈការបណ្តុះបណ្តាល adapters ចំនួន 400 ពួកគេបានរកឃើញថាមានតែ 15% ប៉ុណ្ណោះដែលបង្ហាញពីអាកប្បកិរិយាមេរោគដែលអាចទុកចិត្តបាន។ ការរកឃើញទាំងនេះបង្ហាញថាពិន្ទុរបស់ឧបករណ៍រកឃើញអាចឆ្លុះបញ្ចាំងពីអាំងតង់ស៊ីតេនៃការបណ្តុះបណ្តាលជាជាងមុខងារមេរោគ។",
+   "impact": "ក្រុមសន្តិសុខដែលពឹងផ្អែកតែលើរង្វាស់រកឃើញក្នុងទំហំទម្ងន់អាចវាយតម្លៃសុវត្ថិភាពរបស់ adapter ខុស ដែលតម្រូវឱ្យមានការផ្ទៀងផ្ទាត់អាកប្បកិរិយាបន្ថែម។",
+   "keyPoints": [
+    "ឧបករណ៍រកឃើញបានសម្គាល់ adapters ចំនួន 70% ប៉ុន្តែបានកំណត់អត្តសញ្ញាណមេរោគដែលដំណើរការបានត្រឹមតែ 40% ប៉ុណ្ណោះ។",
+    "ការចែកចាយបច្ចុប្បន្នភាពលើគ្រប់ស្រទាប់ទាំងអស់បានកាត់បន្ថយការរកឃើញពី 100% មកត្រឹម 21%។",
+    "ការបណ្តុះបណ្តាលលើชุดទិន្នន័យដែលត្រូវគ្នាមិនបណ្តាលឱ្យមានការរកឃើញណាមួយឡើយក្នុងចំណោមមេរោគដែលដំណើរការ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
+   "summary": "研究人员审查了一个达到1.00 AUC分数的权重空间LoRA后门检测器，发现其基准测试未能验证后门是否真正起作用。通过训练400个适配器，他们发现只有15%表现出可靠的后门行为，检测器反映的是训练强度而非后门功能。此外，他们展示了两种绕过检测同时保持后门功能的攻击方法。",
+   "impact": "仅依赖权重空间检测指标的安全团队可能会误判适配器安全性，因为高分可能仅反映训练强度而非后门本身。开发人员和安全人员可能需要结合行为验证来确保AI管道的安全。",
+   "keyPoints": [
+    "被审计的权重空间检测器标记了70%的适配器，但仅识别出40%真正工作的后门。",
+    "将更新分布在所有层上将检测率从100%降至21%，同时保持后门功能。",
+    "在匹配防御者干净适配器的数据集上进行训练，在工作的后门中产生了零检测。"
+   ]
+  },
+  "ko": {
+   "title": "Weights Aren not Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors",
+   "summary": "연구진은 AUC 1.00을 기록한 가중치 공간 LoRA 백도어 탐지기를 감사한 결과, 벤치마크가 백도어의 실제 작동 여부를 검증하지 못한다는 사실을 발견했습니다. 400개의 어댑터를 훈련한 결과 신뢰할 수 있는 백도어 동작을 보인 것은 15%에 불과했으며, 탐지기는 백도어 기능이 아닌 훈련 강도를 측정하고 있었습니다. 또한 백도어 기능을 유지하면서 탐지를 우회하는 두 가지 공격 방식을 입증했습니다.",
+   "impact": "가중치 공간 탐지 지표에만 의존하는 보안 팀은 어댑터 안전성을 오판할 수 있으며, 높은 점수는 훈련 강도만을 반영할 수 있습니다. 개발자와 보안 담당자는 AI 파이프라인 보안을 위해 행동 검증을 결합해야 할 수 있습니다.",
+   "keyPoints": [
+    "감사된 가중치 공간 탐지기는 70%의 어댑터를 플래그 지정했으나 작동하는 백도어는 40%만 식별했습니다.",
+    "모든 계층에 업데이트를 분산하면 백도어 기능을 유지한 채 탐지율이 100%에서 21%로 감소했습니다.",
+    "방어자의 클린 어댑터와 일치하는 데이터셋으로 훈련할 경우 작동하는 백도어 중 탐지 건수가 전혀 발생하지 않았습니다."
+   ]
+  }
+ }
+}

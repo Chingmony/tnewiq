@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "77ca6c7684ad34d9",
+ "contentHash": "e4016a0bc70992a4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:36:52.263Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
+   "summary": "Large language models functioning as autonomous agents face security risks such as sensitive data leakage and unauthorized actions. To address this, researchers developed Meta Agent Guardrail (MetaGrail), a training-free guardrail harness that couples meta-knowledge with meta-reasoning without manually specified safety policies. MetaGrail automatically generates safety conditions and evidence dependencies into a Security Knowledge Base, using a foreground for meta-reasoning and a background for self-supervision. Evaluations across AgentDojo, AgentDyn, and DecodingTrust-Agent Platform tasks show MetaGrail achieves state-of-the-art defense with a sample-weighted attack success rate of 2.01% and utility of 87.87%.",
+   "impact": "This approach could help security teams and developers protect autonomous agent harnesses against unauthorized actions and data leakage without relying on manually specified safety policies. The training-free framework and test-time adaptation may offer an efficient way to secure multi-turn agent tasks across changing environments and varying victim models.",
+   "keyPoints": [
+    "MetaGrail is a training-free guardrail harness combining meta-knowledge and meta-reasoning.",
+    "It automatically generates a structured Security Knowledge Base without manual safety policies.",
+    "Background self-supervision reviews interventions and refines the knowledge base at test time.",
+    "It achieved a sample-weighted attack success rate of 2.01% and an utility of 87.87% across evaluated benchmarks."
+   ]
+  },
+  "km": {
+   "title": "MetaGrail៖ មធ្យោបាយការពារភ្នាក់ងារតាមរយៈ Meta-Reasoning និង Meta-Knowledge",
+   "summary": "ម៉ូដែលភាសាខ្នាតធំដែលដើរតួជាភ្នាក់ងារស្វយ័តប្រឈមមុខនឹងហានិភ័យសុវត្ថិភាពដូចជាការលេចធ្លាយទិន្នន័យរសើប និងសកម្មភាពគ្មានការអនុញ្ញាត។ ដើម្បីដោះស្រាយបញ្ហានេះ អ្នកស្រាវជ្រាវបានបង្កើត Meta Agent Guardrail (MetaGrail) ដែលជាប្រព័ន្ធការពារគ្មានការបណ្តុះបណ្តាល ដោយផ្សំ meta-knowledge ជាមួយនឹង meta-reasoning ដោយមិនបាច់កំណត់គោលនយោបាយសុវត្ថិភាពដោយដៃឡើយ។ ប្រព័ន្ធ MetaGrail កសាងមូលដ្ឋានចំណេះដឹងសុវត្ថិភាពដោយស្វ័យប្រវត្តិ និងប្រើប្រាស់ការត្រួតពិនិត្យខ្លួនឯងក្នុងផ្ទៃខាងក្រោយ។ ការវាយតម្លៃលើកិច្ចការផ្សេងៗបង្ហាញថា MetaGrail សម្រេចបានការការពារកម្រិតខ្ពស់បំផុតដោយមានអត្រាជោគជ័យនៃការវាយប្រហារ ២.០១ភាគរយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ការពារប្រព័ន្ធភ្នាក់ងារស្វយ័តពីសកម្មភាពគ្មានការអនុញ្ញាត និងការលេចធ្លាយទិន្នន័យដោយមិនបាច់កំណត់គោលនយោបាយសុវត្ថិភាពដោយដៃ។ ប្រព័ន្ធគ្មានការបណ្តុះបណ្តាលនេះអាចផ្តល់នូវមធ្យោបាយដ៏មានប្រសិទ្ធភាពក្នុងការធានាសុវត្ថិភាពភ្នាក់ងារនៅពេលកំពុងដំណើរការ។",
+   "keyPoints": [
+    "MetaGrail គឺជាប្រព័ន្ធការពារដែលផ្សំ meta-knowledge និង meta-reasoning។",
+    "វាបង្កើតលក្ខខណ្ឌសុវត្ថិភាពដោយស្វ័យប្រវត្តិនូវមូលដ្ឋានចំណេះដឹងសុវត្ថិភាព។",
+    "វាមានប្រព័ន្ធត្រួតពិនិត្យខ្លួនឯងដើម្បីកែលម្អមូលដ្ឋានចំណេះដឹងក្នុងពេលកំពុងធ្វើតេស្ត។",
+    "វាទទួលបានអត្រាជោគជ័យនៃការវាយប្រហារ ២.០១ភាគរយ លើការវាយតម្លៃផ្សេងៗ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "MetaGrail：基于元知识与元推理的智能体防护栏",
+   "summary": "作为自主智能体运行的大型语言模型面临着敏感数据泄露和未授权操作等安全风险。为此，研究人员开发了Meta Agent Guardrail (MetaGrail)，这是一个无需训练的防护栏框架，将元知识与元推理相结合，且无需人工指定的安全策略。MetaGrail可自动生成安全条件和证据依赖项并构建结构化安全知识库，利用前台进行元推理并在后台进行自我监督。在多项任务上的评估表明，MetaGrail实现了最先进的整体防御效果，样本加权攻击成功率为2.01%，效用为87.87%。",
+   "impact": "该方法可能帮助安全团队和开发者保护自主智能体框架免受未授权操作和数据泄露的影响，且无需依赖人工指定的安全策略。这种无需训练的框架和测试时自适应机制或许能为在多变环境中保护智能体任务提供高效途径。",
+   "keyPoints": [
+    "MetaGrail是一个结合了元知识与元推理的无需训练的防护栏框架。",
+    "它能够在没有手动安全策略的情况下自动生成结构化安全知识库。",
+    "通过后台自我监督在测试时审查干预并优化知识库。",
+    "在评估基准测试中达到了2.01%的样本加权攻击成功率和87.87%的效用。"
+   ]
+  },
+  "ko": {
+   "title": "MetaGrail: 메타 지식에 대한 메타 추론을 활용한 에이전트 가드레일",
+   "summary": "자율 에이전트로 진화한 대형 언어 모델은 민감 데이터 유출 및 승인되지 않은 작업과 같은 보안 위험에 직면해 있습니다. 이를 해결하기 위해 연구진은 수동으로 지정된 보안 정책 없이 메타 지식과 메타 추론을 결합한 훈련 없는 가드레일 하네스인 Meta Agent Guardrail (MetaGrail)을 제안했습니다. MetaGrail은 안전 조건과 증거 의존성을 구조화된 보안 지식 베이스에 자동으로 생성하며, 전면부의 메타 추론과 백그라운드의 자체 감독을 활용합니다. 다양한 벤치마크 작업에서 평가한 결과, MetaGrail은 샘플 가중 공격 성공률 2.01%와 유틸리티 87.87%를 기록하며 최고 수준의 방어력을 달성했습니다.",
+   "impact": "이 접근 방식은 보안 팀과 개발자가 수동으로 지정된 보안 정책에 의존하지 않고도 자율 에이전트 하네스를 승인되지 않은 작업과 데이터 유출로부터 보호하는 데 도움을 줄 수 있습니다. 훈련이 필요 없는 프레임워크와 테스트 시점 적응 기능은 변화하는 환경에서 에이전트 작업을 보호하는 효율적인 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "MetaGrail은 메타 지식과 메타 추론을 결합한 훈련 없는 가드레일 하네스입니다.",
+    "수동 보안 정책 없이 구조화된 보안 지식 베이스를 자동으로 생성합니다.",
+    "백그라운드 자체 감독을 통해 테스트 시점에 개입을 검토하고 지식 베이스를 개선합니다.",
+    "평가된 벤치마크에서 2.01%의 샘플 가중 공격 성공률과 87.87%의 유틸리티를 달성했습니다."
+   ]
+  }
+ }
+}

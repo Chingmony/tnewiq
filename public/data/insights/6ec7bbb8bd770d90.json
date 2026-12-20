@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6ec7bbb8bd770d90",
+ "contentHash": "9f4a760e07703ba2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:30:49.767Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "SonnetDB 5.3.0 Released with Batch Write Point-by-Point Receipts and Relational Table Batch Migration",
+   "summary": "SonnetDB 5.3.0 was officially released on December 17. The new version adds point-by-point receipts for time-series writes, allows SonnetMQ to query publication positions by message ID, and enables relational table migration to save progress and resume after restarting.",
+   "impact": "These new features could help developers manage time-series data more reliably and handle interrupted data migrations or message queries more efficiently.",
+   "keyPoints": [
+    "SonnetDB 5.3.0 was released on December 17.",
+    "Added point-by-point receipts for time-series writes.",
+    "SonnetMQ now supports querying publication positions by message ID.",
+    "Relational table migration can save progress and continue after reopening."
+   ]
+  },
+  "km": {
+   "title": "SonnetDB 5.3.0 ចេញផ្សាយជាមួយបង្កាន់ដៃ逐点សម្រាប់សរសេរជាបាច់និងការផ្ទេរតារាងទំនាក់ទំនងជាបាច់",
+   "summary": "SonnetDB 5.3.0 ត្រូវបានដាក់ឱ្យដំណើរការជាផ្លូវការនៅថ្ងៃទី ១៧ ខែធ្នូ។ កំណែថ្មីនេះបានបន្ថែមបង្កាន់ដៃ逐点សម្រាប់ការសរសេរតាមកាលប្បវត្តិ អនុញ្ញាតឱ្យ SonnetMQ ស្វែងរកទីតាំងបោះពុម្ពតាមលេខសម្គាល់សារ និងអាចឱ្យការផ្ទេរតារាងទំនាក់ទំនងរក្សាទុកវឌ្ឍនភាពនិងបន្តបន្ទាប់ពីបើកឡើងវិញ។",
+   "impact": "លក្ខណៈពិសេសថ្មីទាំងនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍គ្រប់គ្រងទិន្នន័យតាមកាលប្បវត្តិបានកាន់តែគួរឱ្យទុកចិត្ត និងจัดการការផ្ទេរទិន្នន័យឬការស្វែងរកសារដែលត្រូវបានរំខានបានកាន់តែមានប្រសិទ្ធភាព។",
+   "keyPoints": [
+    "SonnetDB 5.3.0 ត្រូវបានចេញផ្សាយនៅថ្ងៃទី ១៧ ខែធ្នូ។",
+    "បានបន្ថែមបង្កាន់ដៃ逐点សម្រាប់ការសរសេរតាមកាលប្បវត្តិ។",
+    "SonnetMQ ឥឡូវនេះគាំទ្រការស្វែងរកទីតាំងបោះពុម្ពតាមលេខសម្គាល់សារ។",
+    "ការផ្ទេរតារាងទំនាក់ទំនងអាចរក្សាទុកវឌ្ឍនភាព និងបន្តបន្ទាប់ពីបើកឡើងវិញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SonnetDB 5.3.0 发布，支持批写逐点回执与关系表分批迁移",
+   "summary": "SonnetDB 5.3.0 于 12 月 17 日正式发布。新版本为时序写入增加了逐点回执，SonnetMQ 支持按消息 ID 查询发布位点，关系表迁移也可以保存进度并在重开后继续。",
+   "impact": "这些新功能可以帮助开发人员更可靠地管理时序数据，并更高效地处理中断的数据迁移或消息查询。",
+   "keyPoints": [
+    "SonnetDB 5.3.0 于 12 月 17 日正式发布。",
+    "时序写入增加了逐点回执功能。",
+    "SonnetMQ 支持按消息 ID 查询发布位点。",
+    "关系表迁移支持保存进度并在重开后继续。"
+   ]
+  },
+  "ko": {
+   "title": "SonnetDB 5.3.0 출시, 배치 쓰기 포인트별 영수증 및 관계형 테이블 배치 마이그레이션 지원",
+   "summary": "SonnetDB 5.3.0이 12월 17일에 공식 출시되었습니다. 새 버전은 시계열 쓰기를 위한 포인트별 영수증을 추가했고, SonnetMQ가 메시지 ID로 발행 위치를 조회할 수 있도록 지원하며, 관계형 테이블 마이그레이션 시 진행 상황을 저장하고 재시작 후 계속 진행할 수 있게 합니다.",
+   "impact": "이러한 새로운 기능들은 개발자가 시계열 데이터를 더욱 안정적으로 관리하고 중단된 데이터 마이그레이션이나 메시지 조회를 더 효율적으로 처리하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "SonnetDB 5.3.0이 12월 17일에 출시되었습니다.",
+    "시계열 쓰기에 포인트별 영수증 기능이 추가되었습니다.",
+    "SonnetMQ는 메시지 ID로 발행 위치 조회를 지원합니다.",
+    "관계형 테이블 마이그레이션은 진행 상황을 저장하고 재개할 수 있습니다."
+   ]
+  }
+ }
+}

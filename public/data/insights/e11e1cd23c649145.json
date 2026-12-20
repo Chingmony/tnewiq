@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e11e1cd23c649145",
+ "contentHash": "b1f6ea069b731f92",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:36:40.518Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning",
+   "summary": "Researchers proposed SIFT, a novel defense framework designed to protect against poisoning attacks in Non-IID Federated Learning. The system uses a Wasserstein distance-based distributional alignment strategy to quantify layer-wise gradient deviations and distinguish natural data drift from adversarial perturbations. Additionally, it features an adaptive discriminative gap amplification mechanism that dynamically calibrates detection thresholds by tracking long-term behavioral biases.",
+   "impact": "This research could help security teams and developers better protect Federated Learning systems operating under heterogeneous data settings by reducing false positives caused by natural data drift. The approach may improve detection rates for malicious perturbations that are typically obscured within normal client variability.",
+   "keyPoints": [
+    "Most existing Federated Learning defenses struggle in Non-IID scenarios because they cannot distinguish natural drift from adversarial perturbations.",
+    "SIFT employs a Wasserstein distance-based strategy to quantify subtle, layer-wise gradient deviations.",
+    "An adaptive discriminative gap amplification mechanism tracks long-term behavioral biases to calibrate detection thresholds.",
+    "Under Non-IID settings, SIFT achieves an average true positive rate of 96.24% and an average false positive rate of 2.37%."
+   ]
+  },
+  "km": {
+   "title": "SIFT៖ ការពារការបំពុលតាមលំហ និងពេលវេលា សម្រាប់ Federated Learning ប្រភេទខុសគ្នា",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើង SIFT ដែលជាក្របខ័ណ្ឌការពារថ្មីមួយដើម្បីទប់ស្កាត់ការវាយប្រហារបែបបំពុលនៅក្នុង Non-IID Federated Learning។ ប្រព័ន្ធនេះប្រើប្រាស់យុទ្ធសាស្ត្រតម្រឹមការចែកចាយផ្អែកលើចម្ងាយ Wasserstein ដើម្បីវាស់វែងគម្លាតជម្រាលតាមស្រទាប់ និងបែងចែករវាងការរសាត់ទិន្នន័យធម្មជាតិ និងការរំខានពីពួកឈ្លានពាន។ បន្ថែមពីនេះ វាមានយន្តការពង្រីកគម្លាតបែងចែកប្រកបដោយភាពបត់បែន ដែលអាចលៃតម្រូវកម្រិតរកឃើញដោយស្វ័យប្រវត្តិដោយតាមដានភាពលំអៀងនៃអាកប្បកិរិយារយៈពេលវែង។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ក្នុងការការពារប្រព័ន្ធ Federated Learning ក្រោមស្ថានភាពទិន្នន័យខុសគ្នា ដោយកាត់បន្ថយការជូនដំណឹងខុសដែលបណ្ដាលមកពីការរសាត់ទិន្នន័យធម្មជាតិ។ វិធីសាស្ត្រនេះអាចបង្កើនអត្រារកឃើញសម្រាប់ការរំខានដែលមានលក្ខណៈទុច្ចរិត ដែលជាទូទៅត្រូវបានលាក់បាំងនៅក្នុងភាពប្រែប្រួលធម្មតារបស់អតិថិជន។",
+   "keyPoints": [
+    "ការការពារដែលមានស្រាប់ភាគច្រើននៅក្នុង Federated Learning ជួបការលំបាកក្នុងស្ថានភាព Non-IID ព្រោះមិនអាចបែងចែកការរសាត់ធម្មជាតិពីការរំខានទុច្ចរិត។",
+    "SIFT ប្រើប្រាស់យុទ្ធសាស្ត្រផ្អែកលើចម្ងាយ Wasserstein ដើម្បីវាស់វែងគម្លាតជម្រាលតាមស្រទាប់ដ៏ល្អិតល្អន់។",
+    "យន្តការពង្រីកគម្លាតបែងចែកតាមដានភាពលំអៀងនៃអាកប្បកិរិយារយៈពេលវែងដើម្បីលៃតម្រូវកម្រិតរកឃើញ។",
+    "ក្រោមស្ថានភាព Non-IID SIFT សម្រេចបានអត្រាវិជ្ជមានពិតមធ្យម 96.24% និងអត្រាវិជ្ជមានខុសមធ្យម 2.37%。"
+   ]
+  },
+  "zh-CN": {
+   "title": "SIFT：异构联邦学习的时空投毒防御",
+   "summary": "研究人员提出了 SIFT，这是一种专为非独立同分布联邦学习设计的新型投毒防御框架。该系统利用基于 Wasserstein 距离的分布对齐策略来量化层级梯度偏差，从而区分自然数据漂移与恶意攻击扰动。此外，它还具有自适应判别间距放大机制，通过跟踪长期行为偏差来动态校准每个客户端的检测阈值。",
+   "impact": "这项研究可以帮助安全团队和开发人员更好地保护在异构数据环境下运行的联邦学习系统，减少由自然数据漂移引起的误报。该方法可能会提高对通常隐藏在正常客户端变异性中的恶意扰动的检测率。",
+   "keyPoints": [
+    "大多数现有的联邦学习防御措施在非独立同分布场景下表现不佳，因为它们无法区分自然漂移与对抗性扰动。",
+    "SIFT 采用基于 Wasserstein 距离的分布对齐策略来量化微小的层级梯度偏差。",
+    "自适应判别间距放大机制通过跟踪长期行为偏差来动态校准检测阈值。",
+    "在非独立同分布设置下，SIFT 取得了 96.24% 的平均真阳性率和 2.37% 的平均假阳性率。"
+   ]
+  },
+  "ko": {
+   "title": "SIFT: 이종 연합 학습을 위한 시공간적 포이즈닝 방어",
+   "summary": "연구진은 비독립동일분포(Non-IID) 연합 학습에서 포이즈닝 공격으로부터 보호하기 위해 설계된 새로운 방어 프레임워크인 SIFT를 제안했습니다. 이 시스템은 Wasserstein 거리 기반 분포 정렬 전략을 사용하여 레이어별 그래디언트 편차를 정량화하고 자연스러운 데이터 드리프트와 적대적 교란을 구분합니다. 또한, 장기적인 행동 편향을 추적하여 클라이언트별 탐지 임계값을 동적으로 보정하는 적응형 판별 간격 증폭 메커니즘을 특징으로 합니다.",
+   "impact": "이 연구는 보안 팀과 개발자가 이종 데이터 환경에서 실행되는 연합 학습 시스템을 더 잘 보호하고 자연스러운 데이터 드리프트로 인한 오탐을 줄이는 데 도움을 줄 수 있습니다. 이 접근 방식은 일반적인 클라이언트 변동성 속에 숨겨져 있는 악의적인 교란의 탐지율을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "대부분의 기존 연합 학습 방어는 자연스러운 드리프트와 적대적 교란을 구별할 수 없기 때문에 Non-IID 시나리오에서 한계가 있습니다.",
+    "SIFT는 Wasserstein 거리 기반 전략을 채택하여 미세한 레이어별 그래디언트 편차를 정량화합니다.",
+    "적응형 판별 간격 증폭 메커니즘은 장기적인 행동 편향을 추적하여 탐지 임계값을 동적으로 보정합니다.",
+    "Non-IID 설정에서 SIFT는 평균 96.24%의 TPR과 평균 2.37%의 FPR을 달성합니다."
+   ]
+  }
+ }
+}

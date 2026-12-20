@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f02774c745c5cd54",
+ "contentHash": "a6eb60c4a75472b8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T06:31:37.725Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+   "summary": "Researchers introduced ClinTRACE, a longitudinal clinical reasoning benchmark built from real-world multi-expert discussions to evaluate how large language models adapt as evidence accumulates. The dataset contains 1,464 public cases with 84,044 atomic reasoning steps and 184 non-public cases for evaluation. Testing 11 LLMs showed a gap between diagnostic accuracy and reasoning comprehensiveness, though supervised fine-tuning improved certain longitudinal capabilities.",
+   "impact": "Security teams, developers, and technology users working with medical LLMs may need to evaluate model reasoning steps rather than just final diagnostic accuracy, as current models struggle significantly with reasoning comprehensiveness.",
+   "keyPoints": [
+    "ClinTRACE is built from live, multi-expert discussions of real-world cases.",
+    "The benchmark includes 1,464 public cases and 84,044 atomic reasoning steps.",
+    "It formulates five complementary tasks to evaluate longitudinal clinical reasoning.",
+    "The leading model achieved 76.7 percent top-5 diagnostic accuracy but only 33.3 percent reasoning comprehensiveness."
+   ]
+  },
+  "km": {
+   "title": "ClinTRACE: ការវាយតម្លៃការគិតបែបគ្លីនិក ខណៈពេលដែលភស្តុតាងកើនឡើង",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ ClinTRACE ដែលជាគោលដៅវាយតម្លៃការគិតបែបគ្លីនិកតាមរយៈការវិវត្ត ស្ថាបនាឡើងពីកិច្ចពិភាក្សាអ្នកជំនាញច្រើនរូបលើករណីពិភពពិត។ សំណុំទិន្នន័យនេះរួមមានករណីសាធារណៈចំនួន ១.៤៦៤ និងជំហាននៃការគិតចំនួន ៨៤.០៤៤។ ការធ្វើតេស្តលើ LLM ចំនួន ១១ បានបង្ហាញពីគម្លាតរវាងភាពត្រឹមត្រូវនៃការរោគវិនិច្ឆ័យ និងសមត្ថភាពនៃការយល់ដឹងពីការគិត។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលធ្វើការជាមួយ LLM ផ្នែកវេជ្ជសាស្ត្រ អាចនឹងត្រូវវាយតម្លៃជំហាននៃការគិតរបស់ម៉ូដែល ជាជាងគ្រាន់តែមើលភាពត្រឹមត្រូវចុងក្រោយ។",
+   "keyPoints": [
+    "ClinTRACE ត្រូវបានបង្កើតឡើងពីកិច្ចពិភាក្សារបស់អ្នកជំនាញជាច្រើនរូបលើករណីពិត។",
+    "វាមានករណីសាធារណៈចំនួន ១.៤៦៤ និងជំហាននៃការគិតចំនួន ៨៤.០៤៤។",
+    "វាបង្កើតភារកិច្ចចំនួនប្រាំដើម្បីវាយតម្លៃការគិតបែបគ្លីនិកតាមពេលវេលា។",
+    "ម៉ូដែលឈានមុខគេសម្រេចបានភាពត្រឹមត្រូវនៃការរោគវិនិច្ឆ័យ ៧៦,៧ភាគរយ ប៉ុន្តែមានសមត្ថភាពគិតត្រឹមតែ ៣៣,៣ភាគរយប៉ុណ្ណោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ClinTRACE：随着证据积累对临床推理进行基准测试",
+   "summary": "研究人员推出了 ClinTRACE，这是一个基于真实世界多专家讨论构建的纵向临床推理基准，用于评估大语言模型在证据积累时的推理和决策能力。该数据集包含 1,464 个公开案例以及 84,044 个原子推理步骤，另有 184 个非公开案例用于评估。对 11 个大语言模型的评估显示，诊断准确率与推理全面性之间存在显著差距。",
+   "impact": "开发人员和技术用户在处理医疗大语言模型时，可能需要评估模型的推理步骤而不仅仅是最终诊断准确率，因为当前模型在推理全面性方面表现较差。",
+   "keyPoints": [
+    "ClinTRACE 构建于真实世界案例的实时多专家讨论之上。",
+    "包含 1,464 个公开案例和 84,044 个原子推理步骤。",
+    "制定了五个互补的任务来评估纵向临床推理。",
+    "领先模型实现了 76.7% 的前 5 名诊断准确率，但推理全面性仅为 33.3%。"
+   ]
+  },
+  "ko": {
+   "title": "ClinTRACE: 증거가 축적됨에 따라 임상 추론 벤치마킹",
+   "summary": "연구원들은 증거가 축적됨에 따라 대형 언어 모델이 추론하고 결정하는 능력을 평가하기 위해 실제 다중 전문가 토론을 기반으로 구축된 종단적 임상 추론 벤치마크인 ClinTRACE를 소개했습니다. 이 데이터셋에는 1,464개의 공개 사례와 84,044개의 원자적 추론 단계가 포함되어 있습니다. 11개의 LLM을 평가한 결과 진단 정확도와 추론 포괄성 사이에 상당한 격차가 있는 것으로 나타났습니다.",
+   "impact": "의료 LLM을 다루는 개발자와 기술 사용자들은 최종 진단 정확도뿐만 아니라 모델의 추론 단계를 평가해야 할 수 있으며, 현재 모델들은 추론 포괄성에서 한계를 보이고 있습니다.",
+   "keyPoints": [
+    "ClinTRACE는 실제 사례에 대한 실시간 다중 전문가 토론을 바탕으로 구축되었습니다.",
+    "1,464개의 공개 사례와 84,044개의 원자적 추론 단계를 포함합니다.",
+    "종단적 임상 추론을 평가하기 위해 5가지 상호 보완적인 작업을 수립했습니다.",
+    "최고 모델은 상위 5위 진단 정확도 76.7%를 달성했으나 추론 포괄성은 33.3%에 그쳤습니다."
+   ]
+  }
+ }
+}
