@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cdea39bfe4e504b4",
+ "contentHash": "38288294e5e2f12c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T18:32:36.445Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "c6 0.9.0 Released: C99 Backend Completes Full Language Surface, 59 C Files Bootstrap c6c",
+   "summary": "The bootstrapped C compiler with language extensions, c6, has released version 0.9.0. This release completes the public C99 backend from a subset covering common extensions to the full c6 language surface. Additionally, it has bootstrapped c6c itself from 59 C files using this public backend, changed module imports to declaration-only semantics, and added four new standard libraries.",
+   "impact": "Developers and security teams working with c6 may benefit from the completed C99 backend and the ability to self-host using 59 C files. The new standard library additions for cryptographic operations could also affect implementation choices.",
+   "keyPoints": [
+    "Released version 0.9.0 of c6.",
+    "The public C99 backend now covers the full c6 language surface.",
+    "c6c was successfully bootstrapped from 59 C files.",
+    "Module imports were changed to declaration-only semantics, and RSA, ECDSA, X.509, and WebPKI standard libraries were added."
+   ]
+  },
+  "km": {
+   "title": "c6 0.9.0 ត្រូវបានចេញផ្សាយ៖ C99 Backend បំពេញផ្ទៃភាសាពេញលេញ ឯកសារ C ចំនួន 59 ធ្វើការ bootstrap c6c",
+   "summary": "កម្មវិធីចងក្រង C ប្រភេទ bootstrap c6 ដែលមានការពង្រីកភាសាបានចេញផ្សាយកំណែ 0.9.0 ។ កំណែនេះបានបំពេញ C99 backend ឱ្យគ្របដណ្តប់លើផ្ទៃភាសា c6 ពេញលេញ និងបានធ្វើការ bootstrap c6c ខ្លួនឯងពីឯកសារ C ចំនួន 59 ។ ក្រៅពីនេះ វาก៏បានផ្លាស់ប្តូរការនាំចូលម៉ូឌុលទៅជាសញ្ញាណប្រកាសតែប៉ុណ្ណោះ និងបានបន្ថែមបណ្ណាល័យស្តង់ដារថ្មីចំនួនបួន។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខដែលប្រើប្រាស់ c6 អាចនឹងទទួលបានផលប្រយោជន៍ពី C99 backend ដែលបានបញ្ចប់ និងសមត្ថភាពក្នុងការ bootstrapped ខ្លួនឯង។ ការបន្ថែមបណ្ណាល័យស្តង់ដារថ្មីក៏អាចមានប្រយោជន៍ផងដែរ។",
+   "keyPoints": [
+    "បានចេញផ្សាយកំណែ c6 0.9.0 ។",
+    "C99 backend ឥឡូវនេះគ្របដណ្តប់លើផ្ទៃភាសា c6 ពេញលេញ។",
+    "c6c ត្រូវបាន bootstrap ពីឯកសារ C ចំនួន 59 ។",
+    "ការនាំចូលម៉ូឌុលត្រូវបានផ្លាស់ប្តូរ ហើយបណ្ណាល័យ RSA, ECDSA, X.509 និង WebPKI ត្រូវបានបន្ថែម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "c6 0.9.0 发布：C99 后端补齐全语言面，59 个 C 文件自举出 c6c",
+   "summary": "带语言扩展的自举 C 编译器 c6 发布了 0.9.0 版本。该版本将基于 std AST 的 public C99 后端补齐到了完整的 c6 语言面，并首次用该后端多文件自举出了 c6c 自己。同时，版本将模块导入改为声明-only 语义，标准库新增了 RSA、ECDSA、X.509 和 WebPKI 四个模块。",
+   "impact": "开发者和技术用户可以利用更完整的 C99 后端以及自举能力进行开发和测试。新增的标准库模块可能为相关加密与证书处理提供便利。",
+   "keyPoints": [
+    "发布了带有语言扩展的自举 C 编译器 c6 0.9.0 版本。",
+    "public C99 后端已补齐至完整的 c6 语言面。",
+    "首次通过该后端用 59 个 C 文件自举出了 c6c。",
+    "模块导入改为声明-only 语义，并新增 RSA、ECDSA、X.509、WebPKI 四个标准库。"
+   ]
+  },
+  "ko": {
+   "title": "c6 0.9.0 출시: C99 백엔드가 전체 언어 표면을 완성하고, 59개의 C 파일로 c6c 부트스트랩",
+   "summary": "언어 확장이 포함된 부트스트랩 C 컴파일러 c6가 버전 0.9.0을 출시했습니다. 이번 릴리스에서는 public C99 백엔드를 전체 c6 언어 표면까지 완성했으며, 이 public 백엔드를 사용하여 59개의 C 파일로부터 c6c를 자체 부트스트랩했습니다. 또한 모듈 임포트를 선언 전용(declaration-only) 의미론으로 변경하고 4개의 표준 라이브러리를 추가했습니다.",
+   "impact": "개발자와 보안 팀은 완성된 C99 백엔드와 자체 호스팅 기능을 활용할 수 있습니다. 추가된 암호화 관련 표준 라이브러리들은 관련 구현에 영향을 줄 수 있습니다.",
+   "keyPoints": [
+    "c6 버전 0.9.0이 출시되었습니다.",
+    "public C99 백엔드가 전체 c6 언어 표면을 완성했습니다.",
+    "59개의 C 파일을 사용하여 c6c를 성공적으로 부트스트랩했습니다.",
+    "모듈 임포트가 선언 전용으로 변경되었으며 RSA, ECDSA, X.509, WebPKI 표준 라이브러리가 추가되었습니다."
+   ]
+  }
+ }
+}

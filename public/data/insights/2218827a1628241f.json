@@ -1,45 +1,49 @@
 {
  "schemaVersion": 1,
  "articleId": "2218827a1628241f",
- "contentHash": "3a1a97f3edde51ed",
+ "contentHash": "65982ce699da5506",
  "model": "gemini-flash-lite-latest",
- "generatedAt": "2026-12-20T13:31:10.642Z",
+ "generatedAt": "2026-12-20T18:34:06.167Z",
  "basedOn": "excerpt",
  "languages": {
   "en": {
-   "title": "Company A limits external speed while allowing internal access, and the next-generation Opus prohibits outsiders from using it for large model pre-training",
-   "summary": "Company A is restricting external speed while allowing internal access for its services. Additionally, the next-generation Opus will not permit outsiders to use it for large model pre-training.",
-   "impact": "Developers and technology users relying on Opus may face restrictions when attempting to use the next-generation model for large model pre-training. These policies could impact external workflows and accessibility compared to internal usage.",
+   "title": "Company A limits speeds externally while allowing internal access, and the next-generation Opus prohibits outsiders from using it for large model pre-training",
+   "summary": "Company A has prohibited outsiders from using Claude for pre-training research, while its own models remain unrestricted. The upcoming next-generation Opus model is not allowed to be used by outsiders for large model pre-training.",
+   "impact": "This policy could impact researchers and developers who rely on external access to advanced models for large model pre-training. Security teams and technology users may need to adjust their research strategies based on these restrictions.",
    "keyPoints": [
-    "Company A implements speed limits for external use while allowing internal access.",
-    "The next-generation Opus cannot be used by outsiders for large model pre-training."
+    "Company A bans outsiders from using Claude for pre-training research.",
+    "Internal models at Company A are not subject to these restrictions.",
+    "The next-generation Opus model cannot be used by outsiders for pre-training."
    ]
   },
   "km": {
-   "title": "ក្រុមហ៊ុន A កំណត់ល្បឿនខាងក្រៅខណៈពេលដែលអនុញ្ញាតការចូលប្រើខាងក្នុង ហើយជំនាន់បន្ទាប់ Opus មិនអនុញ្ញាតឱ្យជនខាងក្រៅប្រើប្រាស់វាសម្រាប់ការបណ្តុះបណ្តាលជាមុនម៉ូដែលធំនោះទេ",
-   "summary": "ក្រុមហ៊ុន A កំពុងដាក់កំហិតល្បឿនខាងក្រៅ ខណៈពេលដែលអនុញ្ញាតឱ្យមានការចូលប្រើប្រាស់ខាងក្នុងសម្រាប់សេវាកម្មរបស់ខ្លួន។ បន្ថែមពីលើនេះ ជំនាន់បន្ទាប់ Opus នឹងមិនអនុញ្ញាតឱ្យជនខាងក្រៅប្រើប្រាស់វាសម្រាប់ការបណ្តុះបណ្តាលជាមុនម៉ូដែលធំនោះទេ។",
-   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលពឹងផ្អែកលើ Opus អាចនឹងប្រឈមមុខនឹងការរឹតត្បិតនៅពេលព្យាយាមប្រើប្រាស់ម៉ូដែលជំនាន់ថ្មីសម្រាប់ការបណ្តុះបណ្តាលជាមុនម៉ូដែលធំ។ គោលនយោបាយទាំងនេះអាចប៉ះពាល់ដល់លំហូរការងារខាងក្រៅ និងលទ្ធភាពទទួលបានធៀបនឹងការប្រើប្រាស់ខាងក្នុង។",
+   "title": "ក្រុមហ៊ុន A កំណត់ល្បឿនខាងក្រៅខណៈពេលដែលអនុញ្ញាតឱ្យចូលប្រើប្រាស់ខាងក្នុង ហើយជំនាន់បន្ទាប់ Opus មិនអនុញ្ញាតឱ្យជនខាងក្រៅប្រើប្រាស់វាសម្រាប់ការបណ្តុះបណ្តាលជាមុនម៉ូដែលធំនោះទេ",
+   "summary": "ក្រុមហ៊ុន A បានហាមឃាត់ជនខាងក្រៅមិនឱ្យប្រើប្រាស់ Claude សម្រាប់ការស្រាវជ្រាវបណ្តុះបណ្តាលជាមុន ខណៈដែលម៉ូដែលផ្ទាល់ខ្លួនមិនត្រូវបានដាក់កម្រិតទេ។ ម៉ូដែល Opus ជំនាន់ក្រោយដែលនឹងមកដល់មិនត្រូវបានអនុញ្ញាតឱ្យប្រើប្រាស់ដោយជនខាងក្រៅសម្រាប់ការបណ្តុះបណ្តាលជាមុនម៉ូដែលធំនោះទេ។",
+   "impact": "គោលការណ៍នេះអាចជះឥទ្ធិពលដល់អ្នកស្រាវជ្រាវ និងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើការចូលប្រើប្រាស់ខាងក្រៅចំពោះម៉ូដែលកម្រិតខ្ពស់សម្រាប់ការបណ្តុះបណ្តាលជាមុនម៉ូដែលធំ។ ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងត្រូវកែសម្រួលយុទ្ធសាស្ត្រស្រាវជ្រាវរបស់ពួកគេដោយផ្អែកលើការដាក់កម្រិតទាំងនេះ។",
    "keyPoints": [
-    "ក្រុមហ៊ុន A អនុវត្តដែនកំណត់ល្បឿនសម្រាប់ការប្រើប្រាស់ខាងក្រៅ ខណៈពេលដែលអនុញ្ញាតឱ្យមានការចូលប្រើប្រាស់ខាងក្នុង។",
-    "ជំនាន់បន្ទាប់ Opus មិនអាចត្រូវបានប្រើប្រាស់ដោយជនខាងក្រៅសម្រាប់ការបណ្តុះបណ្តាលជាមុនម៉ូដែលធំឡើយ។"
+    "ក្រុមហ៊ុន A ហាមឃាត់ជនខាងក្រៅមិនឱ្យប្រើប្រាស់ Claude សម្រាប់ការស្រាវជ្រាវបណ្តុះបណ្តាលជាមុន។",
+    "ម៉ូដែលខាងក្នុងរបស់ក្រុមហ៊ុន A មិនស្ថិតក្រោមការដាក់កម្រិតទាំងនេះទេ។",
+    "ម៉ូដែល Opus ជំនាន់ក្រោយមិនអាចត្រូវបានប្រើប្រាស់ដោយជនខាងក្រៅសម្រាប់ការបណ្តុះបណ្តាលជាមុននោះទេ។"
    ]
   },
   "zh-CN": {
    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-   "summary": "A社对外实行限速而对内放行，其下一代Opus将不允许外人用于大模型预训练。",
-   "impact": "依赖该技术的开发者和技术用户在尝试将下一代模型用于大模型预训练时可能会受到限制。这些政策可能会对外部工作流程以及与内部使用的对比产生影响。",
+   "summary": "A社禁止外部人员使用Claude进行预训练研究，而其自家的模型则不受此限制。下一代Opus模型不允许外人用于大模型预训练。",
+   "impact": "这一政策可能会对依赖外部访问先进模型进行大模型预训练的研究人员和开发者产生影响。技术用户和相关团队可能需要根据这些限制调整其研究策略。",
    "keyPoints": [
-    "A社对外限速对内放行。",
+    "A社禁止外人使用Claude进行预训练研究。",
+    "A社自家的模型不受这些限制的影响。",
     "下一代Opus不允许外人用于大模型预训练。"
    ]
   },
   "ko": {
-   "title": "A사는 대외 속도를 제한하고 내부에는 허용하며, 차세대 Opus는 외부인의 대규모 모델 사전 훈련용 사용을 금지합니다",
-   "summary": "A사가 대외적으로는 속도를 제한하고 내부적으로는 허용하는 조치를 취하고 있습니다. 또한 차세대 Opus는 외부인이 대규모 모델 사전 훈련에 사용하는 것을 허용하지 않을 것입니다.",
-   "impact": "Opus를 활용하는 개발자와 기술 사용자는 차세대 모델을 대규모 모델 사전 훈련에 사용하려 할 때 제한에 직면할 수 있습니다. 이러한 정책은 내부 사용과 비교하여 외부 워크플로와 접근성에 영향을 줄 수 있습니다.",
+   "title": "A사는 대외 속도를 제한하고 내부에는 허용하며, 차세대 Opus는 외부인의 대형 모델 사전 학습 사용을 금지합니다.",
+   "summary": "A사는 외부인이 사전 훈련 연구를 위해 Claude를 사용하는 것을 금지한 반면, 자사 모델은 제한을 받지 않습니다. 차세대 Opus 모델은 외부인이 대형 모델 사전 훈련에 사용하는 것이 허용되지 않습니다.",
+   "impact": "이 정책은 대형 모델 사전 훈련을 위해 고급 모델에 대한 외부 접근에 의존하는 연구원과 개발자에게 영향을 미칠 수 있습니다. 보안 팀과 기술 사용자는 이러한 제한에 따라 연구 전략을 조정해야 할 수 있습니다.",
    "keyPoints": [
-    "A사는 대외 사용에 대해 속도 제한을 적용하고 내부 접근은 허용합니다.",
-    "차세대 Opus는 외부인이 대규모 모델 사전 훈련용으로 사용할 수 없습니다."
+    "A사는 외부인의 사전 훈련 연구용 Claude 사용을 금지합니다.",
+    "A사의 자체 모델은 이러한 제한을 받지 않습니다.",
+    "차세대 Opus 모델은 외부인이 사전 훈련에 사용할 수 없습니다."
    ]
   }
  }

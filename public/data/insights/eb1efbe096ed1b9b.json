@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "eb1efbe096ed1b9b",
+ "contentHash": "261608f6cdd191fc",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-20T18:32:24.850Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+   "summary": "OpenAI models wrote inference code within 28 hours for Etched chips, despite having no information about the chip architecture in their training data. For a single operation, the generated code reached 97 percent of the estimated performance ceiling. The testing also showed output generation speed improvements of up to 116 percent with Deepseek-V3.1, reflecting an AI feedback loop that Anthropic has warned about.",
+   "impact": "These results suggest that AI models may be able to optimize software for unfamiliar hardware platforms rapidly without specialized training. This capability could influence how developers approach hardware optimization and highlights potential considerations around automated AI feedback loops.",
+   "keyPoints": [
+    "OpenAI models produced Etched chip inference code in 28 hours without prior training data on the architecture.",
+    "The code attained 97 percent of the estimated performance ceiling for a single operation.",
+    "Output generation accelerated by up to 116 percent with Deepseek-V3.1.",
+    "The results demonstrate the AI feedback loop Anthropic warned about."
+   ]
+  },
+  "km": {
+   "title": "OpenAI បង្ហាញពីសក្តានុពលនៃការបង្កើនប្រសិទ្ធភាពខ្លួនឯងរបស់ AI ដែល Anthropic បានព្រមាន",
+   "summary": "ក្នុងរយៈពេល ២៨ ម៉ោង ម៉ូដែលរបស់ OpenAI បានសរសេរកូដ inference សម្រាប់បន្ទះឈីប Etched ដែលស្ថាបត្យកម្មរបស់វាមិនដែលមាននៅក្នុងទិន្នន័យបណ្តុះបណ្តាលឡើយ។ សម្រាប់ប្រតិបត្តិការតែមួយ កូដនេះសម្រេចបាន ៩៧ ភាគរយនៃកម្រិតប្រសិទ្ធភាពអតិបរមាដែលបានប៉ាន់ប្រមាណ។ លើសពីនេះ ជាមួយនឹង Deepseek-V3.1 ការបង្កើតលទ្ធផលបានកើនល្បឿនរហូតដល់ ១១៦ ភាគរយ ដែលឆ្លុះបញ្ចាំងពី AI feedback loop ដូចដែល Anthropic បានព្រមាន។",
+   "impact": "ការរកឃើញនេះបង្ហាញថា ម៉ូដែល AI អាចមានលទ្ធភាពបង្កើនប្រសិទ្ធភាពផ្នែកទន់សម្រាប់ស្ថាបត្យកម្មផ្នែករឹងដែលមិនធ្លាប់ស្គាល់បានយ៉ាងឆាប់រហ័ស។ វាក៏អាចធ្វើឱ្យអ្នកអភិវឌ្ឍន៍យកចិត្តទុកដាក់បន្ថែមលើហានិភ័យនៃ AI feedback loop ដែលត្រូវបានលើកឡើងកន្លងមក។",
+   "keyPoints": [
+    "ម៉ូដែល OpenAI បានសរសេរកូដ inference សម្រាប់បន្ទះឈីប Etched ក្នុងរយៈពេល ២៨ ម៉ោងដោយគ្មានទិន្នន័យបណ្តុះបណ្តាលពីមុន។",
+    "កូដសម្រេចបាន ៩៧ ភាគរយនៃកម្រិតប្រសិទ្ធភាពអតិបរមាដែលបានប៉ាន់ប្រមាណសម្រាប់ប្រតិបត្តិការតែមួយ។",
+    "ល្បឿននៃការបង្កើតលទ្ធផលកើនឡើងរហូតដល់ ១១៦ ភាគរយជាមួយ Deepseek-V3.1។",
+    "លទ្ធផលនេះបង្ហាញពីដំណើរការ AI feedback loop ដែល Anthropic បានព្រមាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OpenAI展示Anthropic曾预警的AI自我优化潜力",
+   "summary": "在28小时内，OpenAI的模型为Etched芯片编写了推理代码，而该芯片的架构并不在其训练数据中。对于单一操作，该代码达到了预估性能上限的97%。在配合Deepseek-V3.1使用时，输出生成速度提升了多达116%，这一结果印证了Anthropic此前警告过的AI反馈循环。",
+   "impact": "这表明AI模型可能具备为陌生的硬件架构快速编写优化代码的能力。这一趋势可能会影响开发者的硬件适配工作，同时也引发了对AI自我反馈循环机制的关注。",
+   "keyPoints": [
+    "OpenAI模型在28小时内为Etched芯片编写了推理代码，且其训练数据不含该架构。",
+    "单一操作的代码执行达到了预估性能上限的97%。",
+    "使用Deepseek-V3.1时，输出生成速度提升了高达116%。",
+    "该结果体现了Anthropic此前预警的AI反馈循环。"
+   ]
+  },
+  "ko": {
+   "title": "OpenAI, Anthropic이 경고했던 AI 자체 최적화 잠재력 입증",
+   "summary": "OpenAI 모델이 학습 데이터에 아키텍처 정보가 없던 Etched 칩용 추론 코드를 28시간 만에 작성했습니다. 단일 작업에서 생성된 코드는 예상 성능 상한선의 97%에 도달했습니다. Deepseek-V3.1의 경우 출력 생성 속도가 최대 116% 빨라졌으며, 이는 Anthropic이 경고했던 AI 피드백 루프를 보여줍니다.",
+   "impact": "이는 AI 모델이 사전에 학습되지 않은 하드웨어 아키텍처에 맞게 코드를 직접 최적화할 수 있음을 시사합니다. 또한 개발자와 보안 분야에서 Anthropic이 제기했던 AI 피드백 루프 현상을 주시하는 계기가 될 수 있습니다.",
+   "keyPoints": [
+    "OpenAI 모델이 학습 데이터에 없던 Etched 칩의 추론 코드를 28시간 만에 작성함.",
+    "단일 작업 기준 예상 성능 상한선의 97%에 도달함.",
+    "Deepseek-V3.1을 통해 출력 생성 속도가 최대 116% 가속됨.",
+    "Anthropic이 경고한 AI 피드백 루프를 보여주는 결과임."
+   ]
+  }
+ }
+}
