@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "30c1b16bfa467026",
+ "contentHash": "9593e1d6711df710",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T22:32:41.829Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "FolderDiff v1.8.0 Released: Enhanced Scan Reliability, New Change Packages and rclone Manifests",
+   "summary": "FolderDiff v1.8.0 has been released as a Windows folder snapshot and difference comparison tool update. It significantly enhances scanning stability and sample file modification judgment. The new version also introduces change package copying as well as new CSV and rclone manifests.",
+   "impact": "Developers and technology users working with file synchronization and difference tracking may benefit from improved scan reliability and fewer false positives from changing files. The new change packages and manifests could assist in managing file modifications more efficiently.",
+   "keyPoints": [
+    "Sample files now compare both size and modification time.",
+    "Secondary status checks are added before and after hashing.",
+    "Continuously changing files are prevented from writing to reliable baselines.",
+    "Added change package copying along with CSV and rclone manifests."
+   ]
+  },
+  "km": {
+   "title": "FolderDiff v1.8.0 ត្រូវបានចេញផ្សាយ៖ ការពង្រឹងភាពជឿជាក់នៃការស្កេន កញ្ចប់ផ្លាស់ប្តូរថ្មី និងបញ្ជី rclone",
+   "summary": "FolderDiff v1.8.0 គឺជាកំណែអាប់ដេតនៃឧបករណ៍ថតរូបភាពថតឯកសារ និងប្រៀបធៀបភាពខុសគ្នានៅលើ Windows។ វាពង្រឹងស្ថេរភាពនៃការស្កេន និងការវិនិច្ឆ័យការកែប្រែឯកសារគំរូយ៉ាងខ្លាំង។ កំណែថ្មីនេះក៏បានបន្ថែមការចម្លងកញ្ចប់ផ្លាស់ប្តូរ និងបញ្ជី CSV និង rclone ផងដែរ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលធ្វើការ 동기화 ឯកសារ និងតាមដានភាពខុសគ្នាអាចទទួលបានអត្ថប្រយោជន៍ពីភាពជឿជាក់នៃការស្កេនដែលប្រសើរឡើង។ កញ្ចប់ផ្លាស់ប្តូរ និងបញ្ជីថ្មីអាចជួយក្នុងការគ្រប់គ្រងការកែប្រែឯកសារបានយ៉ាងមានប្រសិទ្ធភាព។",
+   "keyPoints": [
+    "ឯកសារគំរូឥឡូវនេះប្រៀបធៀបទាំងទំហំ និងពេលវេលាកែប្រែ។",
+    "ការត្រួតពិនិត្យស្ថានភាពបន្ទាប់បន្សំត្រូវបានបន្ថែមមុន និងក្រោយពេលធ្វើ哈希។",
+    "ឯកសារដែលផ្លាស់ប្តូរជាបន្តបន្ទាប់ត្រូវបានការពារមិនឱ្យសរសេរទៅកាន់មូលដ្ឋានដែលអាចទុកចិត្តបាន។",
+    "បានបន្ថែមការចម្លងកញ្ចប់ផ្លាស់ប្តូរព្រមទាំងបញ្ជី CSV និង rclone ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "FolderDiff v1.8.0 发布：增强扫描可靠性，新增变更包与 rclone 清单",
+   "summary": "FolderDiff v1.8.0 作为一款 Windows 文件夹快照与差异对比工具发布，主要增强了采样文件的修改判定和扫描稳定性。新版本通过比较大小与修改时间、增加哈希前后二次状态检查等方式，避免持续变化的文件写入可靠基线。此外，新版本还新增了变更包复制以及 CSV 和 rclone 清单功能。",
+   "impact": "开发人员和技术用户在进行文件同步和差异比较时，可能会从提升的扫描可靠性中受益，减少因持续变化的文件带来的误报。新增的变更包复制和清单功能可以更高效地辅助文件管理和同步操作。",
+   "keyPoints": [
+    "采样文件同时比较大小与修改时间。",
+    "哈希前后增加了二次状态检查。",
+    "持续变化的文件不会写入可靠基线。",
+    "新增变更包复制以及 CSV 和 rclone 清单。"
+   ]
+  },
+  "ko": {
+   "title": "FolderDiff v1.8.0 출시: 스캔 신뢰성 향상, 변경 패키지 및 rclone 매니페스트 추가",
+   "summary": "Windows 폴더 스냅샷 및 차이점 비교 도구인 FolderDiff가 v1.8.0으로 업데이트되었습니다. 이번 버전은 샘플 파일 수정 판정 및 스캔 안정성을 크게 향상시켰습니다. 또한 변경 패키지 복사 기능과 CSV 및 rclone 매니페스트가 새롭게 추가되었습니다.",
+   "impact": "파일 동기화 및 변경 사항 추적 작업을 수행하는 개발자와 기술 사용자는 향상된 스캔 신뢰성과 개선된 파일 변경 판정의 혜택을 누릴 수 있습니다. 새로운 변경 패키지와 매니페스트는 파일 관리를 더욱 효율적으로 도울 수 있습니다.",
+   "keyPoints": [
+    "샘플 파일의 크기와 수정 시간을 동시에 비교합니다.",
+    "해싱 전후에 2차 상태 검사가 추가되었습니다.",
+    "지속적으로 변경되는 파일은 신뢰할 수 있는 기준선에 기록되지 않습니다.",
+    "변경 패키지 복사 기능과 CSV 및 rclone 매니페스트가 추가되었습니다."
+   ]
+  }
+ }
+}
