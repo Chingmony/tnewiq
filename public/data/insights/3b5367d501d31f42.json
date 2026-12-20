@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3b5367d501d31f42",
+ "contentHash": "563289a9d74c5143",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:11:17.929Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Privacy-Preserving Stream Joins",
+   "summary": "Researchers introduce a configurable leakage framework and oblivious algorithms for secure stream joins to address privacy vulnerabilities in cloud stream processing. The approach features two families of algorithms for non-foreign key and foreign-key joins, utilizing new streaming constructions like OBLIWIND and OAPPEND. Empirical evaluations show that the fastest foreign-key stream join achieves performance close to insecure baselines while protecting against data-dependent leakage.",
+   "impact": "This research could help developers and security teams implement more secure stream processing applications in cloud environments by offering strong protection against access pattern attacks. The new framework and constructions may enable better privacy-performance tradeoffs for encrypted data streaming workloads.",
+   "keyPoints": [
+    "Existing cloud stream processing systems lack privacy-preserving join operators and remain vulnerable to access pattern attacks.",
+    "Researchers introduced a configurable leakage framework with five leakage functions for encrypted data.",
+    "Two families of oblivious algorithms were proposed: index-based using ORAM indices and computation-based using oblivious primitives.",
+    "New streaming constructions OBLIWIND and OAPPEND were developed to maintain item order without revealing access patterns."
+   ]
+  },
+  "km": {
+   "title": "ការភ្ជាប់ស្ទ្រីមដែលរក្សាភាពឯកជន",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំនូវក្របខណ្ឌលេចធ្លាយដែលអាចកំណត់រចនាសម្ព័ន្ធបាន និងក្បួនដោះស្រាយមិនស្គាល់អត្តសញ្ញាណសម្រាប់ការភ្ជាប់ស្ទ្រីមដែលមានសុវត្ថិភាព ដើម្បីដោះស្រាយភាពងាយរងគ្រោះផ្នែកភាពឯកជននៅក្នុងការដំណើរការស្ទ្រីមពពក។វិធីសាស្រ្តនេះមានគ្រួសារក្បួនដោះស្រាយចំនួនពីរសម្រាប់ការភ្ជាប់កូនសោដែលមិនមែនជាបរទេស និងបរទេស ដោយប្រើប្រាស់រចនាសម្ព័ន្ធស្ទ្រីមថ្មីដូចជា OBLIWIND និង OAPPEND។ ការវាយតម្លៃเชิงជាក់ស្តែងបង្ហាញថាការភ្ជាប់ស្ទ្រីមបរទេសលឿនបំផុតសម្រេចបាននូវដំណើរការជិតនឹងพื้นฐานដែលមានសុវត្ថិភាពទាប ខណៈពេលដែលការពារប្រឆាំងនឹងការលេចធ្លាយអាស្រ័យលើទិន្នន័យ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការអនុវត្តកម្មវិធីដំណើរការស្ទ្រីមដែលមានសុវត្ថិភាពជាងមុននៅក្នុងបរិយាកាសពពក ដោយផ្តល់នូវការការពារដ៏រឹងមាំប្រឆាំងនឹងការវាយប្រហារលំនាំចូលដំណើរការ។ ក្របខណ្ឌថ្មី និងរចនាសម្ព័ន្ធទាំងនេះអាចអនុញ្ញាតឱ្យមានតុល្យភាពភាពឯកជននិងដំណើរការកាន់តែប្រសើរឡើងសម្រាប់បន្ទុកការងារស្ទ្រីមទិន្នន័យដែលបានអ៊ិនគ្រីប។",
+   "keyPoints": [
+    "ប្រព័ន្ធដំណើរការស្ទ្រីមពពកដែលមានស្រាប់ខ្វះខាតអော်ពិដាទ័រភ្ជាប់ដែលរក្សាភាពឯកជននិងងាយរងគ្រោះចំពោះការវាយប្រហារលំនាំចូលដំណើរការ។",
+    "អ្នកស្រាវជ្រាវបានណែនាំក្របខណ្ឌលេចធ្លាយដែលអាចកំណត់រចនាសម្ព័ន្ធបានជាមួយនឹងមុខងារលេចធ្លាយចំនួនប្រាំសម្រាប់ទិន្នន័យដែលបានអ៊ិនគ្រីប។",
+    "គ្រួសារក្បួនដោះស្រាយមិនស្គាល់អត្តសញ្ញាណចំនួនពីរត្រូវបានស្នើឡើងគឺផ្អែកលើលិបិក្រម និងផ្អែកលើការគណនា។",
+    "រចនាសម្ព័ន្ធស្ទ្រីមថ្មី OBLIWIND និង OAPPEND ត្រូវបានបង្កើតឡើងដើម្បីរក្សាលំដាប់ធាតុដោយមិនបង្ហាញលំនាំចូលដំណើរការ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "隐私保护流连接",
+   "summary": "研究人员引入了一个可配置的泄露框架和无知算法，用于实现安全的流连接，以解决云流处理系统中的隐私漏洞。该方法针对非外键和外键连接提出了两类算法，并利用了OBLIWIND和OAPPEND等新的流处理结构。实证评估表明，最快的外键流连接在提供防范数据依赖型泄露保护的同时，其性能接近不安全的基准。",
+   "impact": "这项研究可以通过提供针对访问模式攻击的强大保护，帮助开发者和安全团队在云环境中实现更安全的流处理应用。新的框架和结构可能会为加密数据流工作负载带来更好的隐私与性能平衡。",
+   "keyPoints": [
+    "现有的云流处理系统缺乏隐私保护连接操作符，容易受到访问模式攻击。",
+    "研究人员引入了一个包含五个泄露函数的加密数据可配置泄露框架。",
+    "提出了两类无知算法：基于索引的方法和基于计算的方法。",
+    "开发了新的流构造OBLIWIND和OAPPEND，用于在不暴露访问模式的情况下维护项目顺序。"
+   ]
+  },
+  "ko": {
+   "title": "프라이버시 보존 스트림 조인",
+   "summary": "연구원들은 클라우드 스트림 처리 시스템의 프라이버시 취약점을 해결하기 위해 안전한 스트림 조인을 위한 설정 가능한 누출 프레임워크와 오블리비언스 알고리즘을 도입했습니다. 이 접근 방식은 비외래 키 및 외래 키 조인을 위한 두 가지 알고리즘 패밀리를 특징으로 하며 OBLIWIND 및 OAPPEND와 같은 새로운 스트리밍 구조를 활용합니다. 실증적 평가는 가장 빠른 외래 키 스트림 조인이 데이터 종속적 누출로부터 강력한 보호를 제공하는 동시에 안전하지 않은 기준선에 근접하는 성능을 달성함을 보여줍니다.",
+   "impact": "이번 연구는 개발자와 보안 팀이 접근 패턴 공격에 대한 강력한 보호를 제공함으로써 클라우드 환경에서 더욱 안전한 스트림 처리 응용 프로그램을 구현하는 데 도움을 줄 수 있습니다. 새로운 프레임워크와 구조는 암호화된 데이터 스트리밍 워크로드에 대해 더 나은 프라이버시-성능 절충안을 가능하게 할 수 있습니다.",
+   "keyPoints": [
+    "기존의 클라우드 스트림 처리 시스템은 프라이버시를 보존하는 조인 연산자가 부족하며 접근 패턴 공격에 취약합니다.",
+    "연구원들은 암호화된 데이터를 위한 5가지 누출 기능이 포함된 설정 가능한 누출 프레임워크를 도입했습니다.",
+    "인덱스 기반 방식과 연산 기반 방식이라는 두 가지 종류의 오블리비언스 알고리즘이 제안되었습니다.",
+    "접근 패턴을 노출하지 않고 항목 순서를 유지하기 위해 새로운 스트리밍 구조인 OBLIWIND와 OAPPEND가 개발되었습니다."
+   ]
+  }
+ }
+}

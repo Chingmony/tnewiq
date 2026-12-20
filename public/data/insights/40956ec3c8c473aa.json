@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "40956ec3c8c473aa",
+ "contentHash": "01e1a5a76e683f09",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:07:59.972Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+   "summary": "Researchers proposed a new method for depth pruning in transformer models that evaluates potential block removals based on how they affect in-context learning ability, rather than looking only at pre-repair damage. By treating in-context learning as an implicit weight update, the method can identify better sets of layers to remove using only a few forward passes. Tests across multiple language models and vision-language models showed that this approach helps predict post-repair quality better than current criteria and achieves superior performance at a fraction of pipeline cost.",
+   "impact": "This method could offer developers and researchers an efficient way to prune transformer models without having to test every candidate combination. It may improve the post-repair quality of pruned language and vision-language models while significantly reducing computational overhead.",
+   "keyPoints": [
+    "Existing depth pruning criteria choose blocks by pre-repair damage but fail to predict what repair will undo.",
+    "The new method scores removals by measuring how much they hurt the model's in-context learning ability.",
+    "At a 25 percent removal rate, the method achieved the best five-model average under both repair objectives.",
+    "The study also shows that budget splitting between towers in vision-language models determines which capabilities survive repair."
+   ]
+  },
+  "km": {
+   "title": "ការរៀនក្នុងបរិបទជាការហាត់សមនៃការងើបឡើងវិញសម្រាប់ការកាត់បន្ថយជម្រៅ",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើវិធីសាស្ត្រថ្មីមួយសម្រាប់ការកាត់បន្ថយជម្រៅនៅក្នុងម៉ូដែល transformer ដែលវាយតម្លៃការដកប្លុកចេញដោយផ្អែកលើផលប៉ះពាល់ទៅលើសមត្ថភាពរៀនក្នុងបរិបទ ជាជាងការមើលតែការខូចខាតមុនពេលជួសជុល។ វិធីសាស្ត្រនេះកំណត់អត្តសញ្ញាណសំណុំស្រទាប់ល្អប្រសើរសម្រាប់ការដកចេញដោយប្រើការបញ្ជូនបន្តត្រឹមតែប៉ុន្មានដងប៉ុណ្ណោះ។ ការធ្វើតេស្តលើម៉ូដែលភាសា និងម៉ូដែលចក្ខុវិស័យនិងភាសាបានបង្ហាញថាវិធីសាស្ត្រនេះជاردព្យាករណ៍គុណភាពក្រោយពេលជួសជុលបានល្អប្រសើរ។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយប្រកបដោយប្រសិទ្ធភាពក្នុងការកាត់បន្ថយម៉ូដែល transformer ដោយមិនចាំបាច់ធ្វើតេស្តគ្រប់បេក្ខជនទាំងអស់។ វាអាចកែលម្អគុណភាពក្រោយពេលជួសជុលនៃម៉ូដែលដែលបានកាត់បន្ថយ និងកាត់បន្ថយថ្លៃដើមគណនា។",
+   "keyPoints": [
+    "លក្ខណៈវិនិច្ឆ័យដែលមានស្រាប់ជ្រើសរើសប្លុកតាមការខូចខាតមុនពេលជួសជុល ប៉ុន្តែមិនអាចទស្សន៍ទាយការជួសជុលបានទេ។",
+    "វិធីសាស្ត្រថ្មីផ្តល់ពិន្ទុលើការដកចេញដោយវាស់វែងផលប៉ះពាល់លើសមត្ថភាពរៀនក្នុងបរិបទ។",
+    "នៅអត្រាកាត់បន្ថយ 25 ភាគរយ វិធីសាស្ត្រនេះសម្រេចបានមធ្យោបាយដោះស្រាយដ៏ល្អបំផុត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "上下文学习作为深度剪枝恢复演练",
+   "summary": "研究人员针对transformer模型的深度剪枝提出了一种新方法，该方法根据潜在块移除对上下文学习能力的影响来评估它们，而不是仅看修复前的损害。通过将上下文学习视为隐式权重更新，该方法仅需几次前向传递即可识别出更好的层移除组合。在多种语言模型和视觉语言模型上的测试表明，这种方法能够更好地预测修复后的质量，并以较低的管道成本实现出色的性能。",
+   "impact": "该方法可以为开发人员提供一种有效剪枝transformer模型的方式，无需测试每个候选组合。它可能会改善剪枝后的语言和视觉语言模型的修复后质量，同时显着降低计算开销。",
+   "keyPoints": [
+    "现有的深度剪枝标准通过修复前的损害来选择块，但无法预测修复将撤销的内容。",
+    "新方法通过衡量移除对模型上下文学习能力的损害程度来对移除进行评分。",
+    "在25%的移除率下，该方法在两个修复目标下均取得了最佳的五模型平均值。",
+    "研究表明，视觉语言模型中两个塔之间的预算分配决定了哪些能力能够在修复后存活。"
+   ]
+  },
+  "ko": {
+   "title": "깊이 가지치기를 위한 복구 리허サル로서의 문맥 내 학습",
+   "summary": "연구원들은 수리 전 손상만 보는 대신 문맥 내 학습 능력에 미치는 영향을 기준으로 잠재적인 블록 제거를 평가하는 transformer 모델의 깊이 가지치기 새 방법을 제안했습니다. 문맥 내 학습을 암묵적 가중치 업데이트로 간주함으로써, 이 방법은 몇 번의 순방향 패스만 사용하여 제거할 더 나은 레이어 집합을 식별할 수 있습니다. 여러 언어 모델과 비전-언어 모델에 걸친 테스트를 통해 이 접근 방식이 수리 후 품질을 더 잘 예측하고 파이프라인 비용의 일부만으로 뛰어난 성능을 달성함을 확인했습니다.",
+   "impact": "이 방법은 개발자들에게 모든 후보 조합을 테스트할 필요 없이 transformer 모델을 가지치기할 수 있는 효율적인 방법을 제공할 수 있습니다. 가지치기된 언어 및 비전-언어 모델의 수리 후 품질을 향상시키고 연산 비용을 크게 줄일 수 있습니다.",
+   "keyPoints": [
+    "기존의 깊이 가지치기 기준은 수리 전 손상을 기준으로 블록을 선택하지만 수리가 되돌릴 내용을 예측하지 못합니다.",
+    "새로운 방법은 모델의 문맥 내 학습 능력을 얼마나 해치는지를 측정하여 제거 점수를 매깁니다.",
+    "25% 제거율에서 이 방법은 두 수리 목표 모두에서 가장 우수한 5개 모델 평균을 달성했습니다.",
+    "연구에 따르면 비전-언어 모델의 두 타워 간 예산 분할이 수리 후 생존하는 능력을 결정합니다."
+   ]
+  }
+ }
+}

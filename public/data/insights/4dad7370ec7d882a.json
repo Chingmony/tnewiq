@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4dad7370ec7d882a",
+ "contentHash": "08703ae36ac31829",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:07:38.152Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+   "summary": "Researchers introduce Cascaded Window-Entropy Cover (CWEC), a new method for black-box robustness auditing of language model watermarks. CWEC uses a proxy model to estimate entropy and surprisal, greedily selecting and replacing words to test if a watermarked passage remains undetected. Tested on textGrain passages, CWEC successfully leaves 75.1% of passages undetected at a 20% word-selection budget, outperforming random, surprisal-based, and unweighted selection methods.",
+   "impact": "This method could help security teams and researchers better evaluate the robustness of language model watermarks against word replacement attacks. Developers working on watermarking schemes may need to account for such advanced proxy-based auditing techniques when assessing detection reliability.",
+   "keyPoints": [
+    "CWEC estimates entropy and surprisal using a cross-family proxy model.",
+    "It selects words by maximizing proxy entropy while applying a first-token surprisal penalty.",
+    "A 20% word-selection budget leaves 75.1% of textGrain passages undetected at alpha equals 0.01.",
+    "CWEC outperforms random selection, surprisal-based selection, and unweighted window coverage."
+   ]
+  },
+  "km": {
+   "title": "ការគ្របដណ្តប់បង្អួចដែលមានទម្ងន់ entropy សម្រាប់ការត្រួតពិនិត្យស្នាមទឹកម៉ូដែលភាសា",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំវិធីសាស្ត្រ Cascaded Window-Entropy Cover (CWEC) ដែលជាវិធីសាស្ត្រថ្មីសម្រាប់ត្រួតពិនិត្យភាពរឹងមាំប្រអប់ខ្មៅនៃស្នាមទឹកម៉ូដែលភាសា។ CWEC ប្រើប្រាស់ម៉ូដែលប្រូកស៊ីដើម្បីប៉ាន់ស្មាន entropy និង surprisal ដោយជ្រើសរើសនិងជំនួសពាក្យដើម្បីសាកល្បងថាតើអត្ថបទដែលមានស្នាមទឹកនៅតែមិនអាចរកឃើញឬអត់។ ការធ្វើតេស្តបានបង្ហាញថា CWEC ទុកឱ្យអត្ថបទ 75.1% មិនអាចរកឃើញនៅកម្រិតថវិកាជ្រើសរើសពាក្យ 20%។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយក្រុមសន្តិសុខនិងអ្នកស្រាវជ្រាវក្នុងការវាយតម្លៃកាន់តែប្រសើរឡើងនូវភាពរឹងមាំនៃស្នាមទឹកម៉ូដែលភាសាប្រឆាំងនឹងការវាយប្រហារជំនួសពាក្យ។ អ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើគ្រោងការណ៍ស្នាមទឹកអាចចាំបាច់ត្រូវពិចារណាលើបច្ចេកទេសត្រួតពិនិត្យកម្រិតខ្ពស់បែបនេះ។",
+   "keyPoints": [
+    "CWEC ប៉ាន់ស្មាន entropy និង surprisal ដោយប្រើម៉ូដែលប្រូកស៊ីឆ្លងគ្រួសារ។",
+    "វាជ្រើសរើសពាក្យដោយបង្កើន proxy entropy ជាមួយការពិន័យ surprisal។",
+    "ថវិកាជ្រើសរើសពាក្យ 20% ទុកឱ្យអត្ថបទ 75.1% មិនអាចរកឃើញនៅ alpha ស្មើ 0.01។",
+    "CWEC មានដំណើរការល្អជាងវិធីសាស្ត្រចៃដន្យ និងវិធីសាស្ត្រផ្សេងទៀត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于审计语言模型水印的熵加权窗口覆盖",
+   "summary": "研究人员推出了级联窗口熵覆盖（CWEC），这是一种用于语言模型水印黑盒鲁棒性审计的新方法。CWEC使用代理模型来估计熵和惊奇度，贪婪地选择并替换词语以测试带有水印的文本段是否能保持未被检测状态。在textGrain文本段上的测试表明，在20%的选词预算下，CWEC使75.1%的文本段未被检测到，优于随机选择、基于惊奇度的选择和未加权的窗口覆盖方法。",
+   "impact": "该方法可以帮助安全团队和研究人员更好地评估语言模型水印对替换词攻击的鲁棒性。开发水印方案的 开发者在评估检测可靠性时，可能需要将此类高级的基于代理的审计技术纳入考量。",
+   "keyPoints": [
+    "CWEC使用跨系列代理模型来估计熵和惊奇度。",
+    "它通过最大化代理熵并施加首词惊奇度惩罚来选择词语。",
+    "在alpha等于0.01且选词预算为20%时，CWEC使75.1%的textGrain文本段未被检测到。",
+    "CWEC的表现优于随机选择、基于惊奇度的选择以及未加权的窗口覆盖。"
+   ]
+  },
+  "ko": {
+   "title": "언어 모델 워터마크 감사를 위한 엔트로피 가중 윈도우 커버리지",
+   "summary": "연구원들은 언어 모델 워터마크의 블랙박스 견고성을 감사하기 위한 새로운 방법인 Cascaded Window-Entropy Cover (CWEC)를 소개합니다. CWEC는 프록시 모델을 사용하여 엔트로피와 서프라이즈를 추정하고, 단어를 탐욕적으로 선택 및 교체하여 워터마크가 포함된 구절이 감지되지 않는지 테스트합니다. textGrain 구절을 대상으로 한 테스트에서 CWEC는 20%의 단어 선택 예산으로 75.1%의 구절을 감지되지 않은 상태로 유지하여 무작위 선택이나 기존 방식보다 우수한 성능을 보였습니다.",
+   "impact": "이 방법은 보안 팀과 연구원이 단어 교체 공격에 대한 언어 모델 워터마크의 견고성을 더 잘 평가하는 데 도움이 될 수 있습니다. 워터마크 체계를 개발하는 개발자는 탐지 신뢰성을 평가할 때 이러한 고급 프록시 기반 감사 기술을 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "CWEC는 크로스 패밀리 프록시 모델을 사용하여 엔트로피와 서프라이즈를 추정합니다.",
+    "프록시 엔트로피를 최대화하고 첫 단어 서프라이즈 페널티를 적용하여 단어를 선택합니다.",
+    "20% 단어 선택 예산에서 alpha가 0.01일 때 75.1%의 textGrain 구절이 감지되지 않습니다.",
+    "CWEC는 무작위 선택, 서프라이즈 기반 선택 및 가중치가 없는 윈도우 커버리지보다 우수한 성능을 보입니다."
+   ]
+  }
+ }
+}

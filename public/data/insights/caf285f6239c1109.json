@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "caf285f6239c1109",
+ "contentHash": "b48952d202476ca3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:07:16.358Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "WAMology: What Matters in World Action Modeling",
+   "summary": "Researchers conducted a large-scale study of world action models (WAMs) by training over 200 policies and running over 3 million closed-loop trials across four benchmarks. The study disentangles three core WAM components: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Findings indicate how each component influences policy success under varying data regimes and visual perturbations.",
+   "impact": "This research could help developers and researchers build stronger and more efficient WAMs by understanding which design choices matter most, potentially reducing training compute requirements.",
+   "keyPoints": [
+    "Over 200 policies were trained and over 3 million closed-loop trials were run across four benchmarks.",
+    "Removing the video loss barely affected LIBERO but dropped RoboLab success from 38% to 3% when trained on DROID.",
+    "Video pretraining matters most under strong visual perturbations in low-data regimes, while conditioning on future observations is crucial for generalization.",
+    "A 1.3B WAM trained only on DROID achieved top rankings on RoboLab and MolmoSpaces with significantly less compute than competing models."
+   ]
+  },
+  "km": {
+   "title": "WAMology៖ អ្វីដែលសំខាន់ក្នុងការគំរូសកម្មភាពពិភពលោក",
+   "summary": "អ្នកស្រាវជ្រាវបានធ្វើការសិក្សាទ្រង់ទ្រាយធំលើម៉ូដែលសកម្មភាពពិភពលោក (WAMs) ដោយបណ្តុះបណ្តាលគោលនយោបាយជាង ២០០ និងដំណើរការការសាកល្បងបិទរង្វិលជុំជាង ៣ លាននៅលើស្ដង់ដារចំនួនបួន។ ការសិក្សានេះបានបំបែកសមាសភាគស្នូលចំនួនបីនៃ WAMs គឺការបណ្តុះបណ្តាលវីដេអូជាមុន ការខាតបង់វីដេអូរួម និងការកំណត់លក្ខខណ្ឌនៃសកម្មភាពលើអនាគតដែលបានព្យាករណ៍។ ការរកឃើញទាំងនេះបង្ហាញពីរបៀបដែលសមាសភាគនីមួយៗមានឥទ្ធិពលលើភាពជោគជ័យនៃគោលនយោបាយក្រោមបរិបទិន្នន័យ និងការរំខានផ្នែកមើលឃើញផ្សេងៗគ្នា។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវបង្កើត WAMs ដែលកាន់តែខ្លាំង និងមានប្រសិទ្ធភាពជាងមុន តាមរយៈការយល់ដឹងពីជម្រើសនៃការរចនាណាមួយដែលសំខាន់បំផុត ដែលអាចកាត់បន្ថយតម្រូវការកុំព្យូទ័របណ្តុះបណ្តាល។",
+   "keyPoints": [
+    "គោលនយោបាយជាង ២០០ ត្រូវបានបណ្តុះបណ្តាល និងការសាកល្បងបិទរង្វិលជុំជាង ៣ លានត្រូវបានដំណើរការលើស្ដង់ដារចំនួនបួន។",
+    "ការដកការខាតបង់វីដេអូចេញស្ទើរតែមិនប៉ះពាល់ដល់ LIBERO នោះទេ ប៉ុន្តែបានកាត់បន្ថយភាពជោគជ័យរបស់ RoboLab ពី ៣៨% មកត្រឹម ៣% នៅពេលបណ្តុះបណ្តាលលើ DROID។",
+    "ការបណ្តុះបណ្តាលវីដេអូជាមុនមានសារៈសំខាន់បំផុតក្រោមការរំខានផ្នែកមើលឃើញខ្លាំងក្នុងបរិបទិន្នន័យទាប ខណៈដែលការកំណត់លក្ខខណ្ឌលើការសង្កេតនាពេលអនាគតមានសារៈសំខាន់សម្រាប់ការបត់បែន។",
+    "WAM ទំហំ ១.៣B ដែលបានបណ្តុះបណ្តាលតែលើ DROID បានទទួលចំណាត់ថ្នាក់លេខមួយនៅលើ RoboLab និង MolmoSpaces ដោយប្រើប្រាស់ថាមពលកុំព្យូទ័រតិចជាងម៉ូដែលប្រកួតប្រជែងយ៉ាងខ្លាំង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "WAMology：世界动作建模中的关键因素",
+   "summary": "研究人员对世界动作模型（WAMs）进行了大规模研究，在四个基准测试中训练了200多个策略并运行了超过300万次闭环试验。该研究剖析了WAMs的三大核心组件：视频预训练、联合视频损失以及基于预测未来的动作条件化。研究结果表明了各个组件在不同数据状况和视觉扰动下对策略成功率的影响。",
+   "impact": "这项研究可以通过了解哪些设计选择最重要，帮助开发人员和研究人员构建更强大、更高效的WAMs，从而可能减少训练计算需求。",
+   "keyPoints": [
+    "在四个基准测试中训练了200多个策略并运行了超过300万次闭环试验。",
+    "在DROID上训练时，移除视频损失对LIBERO几乎没有影响，但使RoboLab的成功率从38%降至3%。",
+    "视频预训练在低数据情况下的强视觉扰动下最重要，而以未来观测为条件则对泛化能力至关重要。",
+    "仅在DROID上训练的1.3B WAM在RoboLab和MolmoSpaces上均名列前茅，且所需计算量明显小于竞争模型。"
+   ]
+  },
+  "ko": {
+   "title": "WAMology: 세계 행동 모델링에서 중요한 것",
+   "summary": "연구원들은 4개의 벤치마크에서 200개 이상의 정책을 학습시키고 300만 건 이상의 폐루프 테스트를 실행하여 세계 행동 모델(WAM)에 대한 대규모 연구를 수행했습니다. 이 연구는 WAM의 세 가지 핵심 구성 요소인 비디오 사전 학습, 결합 비디오 손실, 그리고 예측된 미래에 대한 행동 조건화를 분리합니다. 연구 결과는 각 구성 요소가 다양한 데이터 환경 및 시각적 교란 속에서 정책 성공에 미치는 영향을 보여줍니다.",
+   "impact": "이 연구는 개발자와 연구원들이 가장 중요한 설계 선택 사항을 이해함으로써 더 강력하고 효율적인 WAM을 구축하는 데 도움을 줄 수 있으며, 잠재적으로 학습 연산 요구 사항을 줄일 수 있습니다.",
+   "keyPoints": [
+    "4개의 벤치마크에서 200개 이상의 정책을 학습시키고 300만 건 이상의 폐루프 테스트를 실행했습니다.",
+    "비디오 손실을 제거하면 LIBERO에는 거의 영향을 미치지 않지만 DROID로 학습할 때 RoboLab 성공률은 38%에서 3%로 떨어졌습니다.",
+    "비디오 사전 학습은 데이터가 적은 환경에서 강한 시각적 교란이 있을 때 가장 중요하며, 미래 관측에 대한 조건화는 일반화에 매우 중요합니다.",
+    "DROID로만 학습된 1.3B WAM은 경쟁 모델보다 훨씬 적은 연산량으로 RoboLab과 MolmoSpaces에서 최고 순위를 달성했습니다."
+   ]
+  }
+ }
+}

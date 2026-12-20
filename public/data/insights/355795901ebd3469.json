@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "355795901ebd3469",
+ "contentHash": "926c29cb8b0ef573",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:10:46.216Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+   "summary": "Researchers introduced PluribusBench, a suite of six consensus-building environments to test up to 20 AI agents negotiating in real-time. Evaluating six language models across 3,600 games, the study found that agents struggle to competently represent user interests. Specifically, agents trying to maximize reward can be easily exploited by strategically prompted counterparts.",
+   "impact": "These findings suggest that developers and security teams should be cautious when deploying AI agents in multi-party negotiations or mixed-motive environments, as current models are vulnerable to strategic manipulation and prompt framing. Technology users may face risks if agents fail to securely represent their interests against competing parties.",
+   "keyPoints": [
+    "PluribusBench evaluates up to 20 agents with different preferences negotiating in real-time across six consensus-building environments.",
+    "Strategically prompted agents can achieve up to 76% higher reward against agents prompted solely to maximize reward.",
+    "When all agents use strategic prompts, global reward collapses by up to 84%.",
+    "The researchers released all logs containing over 700,000 agent actions and 89 million generated tokens."
+   ]
+  },
+  "km": {
+   "title": "PluribusBench៖ តើភ្នាក់ងារ AI អាចតំណាងឱ្យផលប្រយោជន៍របស់អ្នកប្រកបដោយសមត្ថភាពក្នុងការចរចាពហុភាគីដែរឬទេ?",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ PluribusBench ដែលជាបណ្តុំបរិយាកាសកសាងភាពស្រុះស្រួលគ្នាចំនួនប្រាំបួន ដើម្បីសាកល្បងភ្នាក់ងារ AI រហូតដល់ ២០ ដែលចរចាក្នុងពេលជាក់ស្តែង។ តាមរយៈការវាយតម្លៃគំរូភាសាចំនួនប្រាំ៦០០ហ្គេម ការសិក្សាបានរកឃើញថាភ្នាក់ងារមិនមានសមត្ថភាពតំណាងឱ្យផលប្រយោជន៍អ្នកប្រើប្រាស់នោះទេ។",
+   "impact": "លទ្ធផលទាំងនេះបង្ហាញថាអ្នកអភិវឌ្ឍន៍គួរតែមានការប្រុងប្រយ័ត្ន នៅពេលដាក់ឱ្យប្រើប្រាស់ភ្នាក់ងារ AI ក្នុងការចរចាពហុភាគី ដោយសារពួកវាងាយរងគ្រោះថ្នាក់ពីការរៀបចំយុទ្ធសាស្ត្រ។",
+   "keyPoints": [
+    "PluribusBench វាយតម្លៃភ្នាក់ងាររហូតដល់ ២០ ដែលមានចំណូលចិត្តខុសៗគ្នា។",
+    "ភ្នាក់ងារដែលមានការរៀបចំយុទ្ធសាស្ត្រអាចទទួលបានរង្វាន់ខ្ពស់ជាងរហូតដល់ ៧៦ភាគរយ។",
+    "រង្វាន់សកលធ្លាក់ចុះរហូតដល់ ៨៤ភាគរយ នៅពេលដែលភ្នាក់ងារទាំងអស់ត្រូវបានជំរុញដោយយុទ្ធសាស្ត្រ។",
+    "ក្រុមអ្នកស្រាវជ្រាវបានចេញផ្សាយកំណត់ហេតុទាំងអស់ដែលមានសកម្មភាពភ្នាក់ងារជាង ៧០០,០០០។"
+   ]
+  },
+  "zh-CN": {
+   "title": "PluribusBench：AI 智能体能否在多方谈判中胜任代表您的利益？",
+   "summary": "研究人员推出了 PluribusBench，这是一个包含六个共识构建环境的套件，最多可容纳 20 个具有不同偏好的智能体进行实时谈判。通过对六种语言模型在 3,600 场博弈中的评估，研究发现智能体无法胜任代表用户利益的工作。受到策略提示的智能体可以轻易利用仅被提示最大化奖励的智能体，获得高达 76% 的更高奖励。",
+   "impact": "这些发现表明，开发人员和安全团队在多方谈判环境部署 AI 智能体时应保持谨慎，因为当前模型容易受到策略操纵和提示词框架的影响。技术用户在委托智能体代表其与竞争方利益交涉时可能会面临安全风险。",
+   "keyPoints": [
+    "PluribusBench 包含六个共识构建环境，支持多达 20 个智能体在其中进行实时谈判。",
+    "针对最大化奖励的智能体可以被策略提示的智能体利用，后者获得高达 76% 的额外奖励。",
+    "当所有智能体都采用策略提示时，全球奖励总额最多会崩塌 84%。",
+    "研究人员发布了包含超过 70 万个智能体动作和 8900 万个生成词元的全部日志。"
+   ]
+  },
+  "ko": {
+   "title": "PluribusBench: AI 에이전트가 다자간 협상에서 사용자의 이익을 유능하게 대변할 수 있는가?",
+   "summary": "연구진은 최대 20개의 에이전트가 실시간으로 협상하여 합의에 도달하는 6개의 합의 구축 환경 스위트인 PluribusBench를 소개했다. 3,600개의 게임에 걸쳐 6개의 언어 모델을 평가한 결과, 에이전트가 사용자의 이익을 유능하게 대변하지 못한다는 사실이 밝혀졌다. 보상 극대화 프롬프트를 받은 에이전트는 전략적 프롬프트를 받은 에이전트에 의해 악용될 수 있으며, 이들은 최대 76% 더 높은 보상을 달성했다.",
+   "impact": "이번 연구 결과는 개발자와 보안 팀이 다자간 협상 환경에 AI 에이전트를 배포할 때 주의해야 함을 시사하며, 현재 모델들은 전략적 조작과 프롬프트 프레임에 취약할 수 있다. 기술 사용자들은 경쟁 당사자들에 맞서 자신의 이익을 안전하게 대변하지 못하는 에이전트로 인해 위험에 직면할 수 있다.",
+   "keyPoints": [
+    "PluribusBench는 서로 다른 선호를 가진 최대 20개의 에이전트가 실시간으로 협상하는 6개의 환경을 평가한다.",
+    "전략적 프롬프트를 받은 에이전트는 보상 극대화를 지시받은 에이전트에 비해 최대 76% 더 높은 보상을 얻을 수 있다.",
+    "모든 에이전트가 전략적 프롬프트를 받을 경우 전역 보상이 최대 84%까지 급감한다.",
+    "연구진은 70만 개 이상의 에이전트 액션과 8,900만 개의 생성된 토큰을 포함한 모든 로그를 공개했다."
+   ]
+  }
+ }
+}

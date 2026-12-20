@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9a6dc887d1aac7e9",
+ "contentHash": "75183b76197c6a39",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:05:37.845Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+   "summary": "Researchers introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation, to assess chain-of-thought faithfulness by testing replay and intervention validity assumptions. Across 15 models and 9 benchmarks, testing revealed that numerous model and benchmark pairs failed these validity criteria due to issues like small answer budgets. The CRISP method requires one teacher-forced condition and three evaluator calls per checked item to establish interpretability.",
+   "impact": "This approach could help developers and researchers verify whether their chain-of-thought faithfulness measurements are actually interpretable before using them. It may also help identify issues such as insufficient answer budgets causing evaluation failures.",
+   "keyPoints": [
+    "Intervention-based measures assess chain-of-thought faithfulness using modified reasoning chains and answer changes.",
+    "CRISP uses a style-matched perturbation to test replay validity and intervention validity.",
+    "At a 128-token budget, 30 of 135 pairs failed replay validity and 26 failed intervention validity.",
+    "Testing 22 failing pairs at a 4,096-token budget showed all passed replay validity, revealing a too-small budget."
+   ]
+  },
+  "km": {
+   "title": "CRISP៖ លក្ខណៈវិនិច្ឆ័យសុពលភាពសម្រាប់ភាពស្មោះត្រង់នៃការគិតបែបសង្វាក់ផ្អែកលើអន្តរាគមន៍",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ CRISP ដែលជាអន្តរាគមន៍នៃការហេតុផលគ្រប់គ្រងជាមួយការរំខានដែលត្រូវគ្នា ដើម្បីវាយតម្លៃភាពស្មោះត្រង់នៃការគិតបែបសង្វាក់ដោយធ្វើតេស្តការសន្មតសុពលភាពនៃការចាក់សារថ្មីនិងអន្តរាគមន៍។ ឆ្លងកាត់ម៉ូដែល ១៥ និងការវាស់ស្ទង់ ៩ ការធ្វើតេស្តបានបង្ហាញថាគូជាច្រើនបានបរាជ័យក្នុងលក្ខណៈវិនិច្ឆ័យសុពលភាពទាំងនេះដោយសារបញ្ហាដូចជាថវិកាចម្លើយតូចពេក។ វិធីសាស្ត្រ CRISP ទាមទារលក្ខខណ្ឌបង្ខំពីគ្រូបង្រៀនមួយ និងការហៅអ្នកវាយតម្លៃចំនួនបីក្នុងមួយធាតុដែលបានត្រួតពិនិត្យដើម្បីបង្កើតភាពអាចបកស្រាយបាន។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវផ្ទៀងផ្ទាត់ថាតើការវាស់វែងភាពស្មោះត្រង់នៃការគិតបែបសង្វាក់របស់ពួកគេអាចបកស្រាយបានពិតប្រាកដមុនពេលប្រើប្រាស់វា។ វាcropped អាចជួយកំណត់អត្តសញ្ញាណបញ្ហាដូចជាថវិកាចម្លើយមិនគ្រប់គ្រាន់ដែលបណ្តាលឱ្យមានការបរាជ័យក្នុងការវាយតម្លៃ។",
+   "keyPoints": [
+    "រង្វាស់ផ្អែកលើអន្តរាគមន៍វាយតម្លៃភាពស្មោះត្រង់នៃការគិតបែបសង្វាក់ដោយប្រើខ្សែសង្វាក់នៃការហេតុផលដែលបានកែប្រែនិងការផ្លាស់ប្តូរចម្លើយ។",
+    "CRISP ប្រើប្រាស់ការរំខានដែលត្រូវគ្នានឹងរចនាប័ទ្មដើម្បីសាកល្បងសុពលភាពនៃការចាក់សារថ្មីនិងសុពលភាពអន្តរាគមន៍។",
+    "នៅថវិកា ១២៨ តូខិន គូ ៣០ ក្នុងចំណោម ១៣៥ បានបរាជ័យលើសុពលភាពនៃការចាក់សារថ្មី និង ២៦ បានបរាជ័យលើសុពលភាពអន្តរាគមន៍។",
+    "ការធ្វើតេស្តគូដែលបរាជ័យ ២២ នៅថវិកា ៤,០៩៦ តូខិន បានបង្ហាញថាទាំងអស់បានឆ្លងកាត់សុពលភាពនៃការចាក់សារថ្មី ដោយបង្ហាញពីថវិកាតូចពេក។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CRISP：基于干预的思维链忠实度有效性标准",
+   "summary": "研究人员引入了 CRISP（一种具有样式匹配扰动的受控推理干预），通过测试重放和干预有效性假设来评估思维链的忠实度。在 15 个模型和 9 个基准测试中，测试显示许多模型和基准对由于回答预算过小等问题而未通过这些有效性标准。CRISP 方法需要每个检查项进行一次强制教师条件和三次评估器调用，以确定可解释性。",
+   "impact": "这种方法可以帮助开发人员和研究人员在使用前验证其思维链忠实度测量结果是否真正具有可解释性。它还可能有助于识别诸如回答预算不足导致评估失败等问题。",
+   "keyPoints": [
+    "基于干预的测量使用修改后的推理链和答案变化来评估思维链忠实度。",
+    "CRISP 使用样式匹配的扰动来测试重放有效性和干预有效性。",
+    "在 128 个 token 的预算下，135 个对中有 30 个未通过重放有效性，26 个未通过干预有效性。",
+    "在 4,096 个 token 的预算下测试 22 个未通过的对显示全部通过重放有效性，揭示了预算过小的问题。"
+   ]
+  },
+  "ko": {
+   "title": "CRISP: 개입 기반 사고 연쇄 충실도를 위한 타당성 기준",
+   "summary": "연구진은 재생 및 개입 타당성 가정을 테스트하여 사고 연쇄 충실도를 평가하기 위해 스타일 일치 교란이 있는 제어된 추론 개입인 CRISP를 도입했습니다. 15개의 모델과 9개의 벤치마크에서 테스트를 진행한 결과, 작은 답변 예산 등의 문제로 인해 수많은 모델 및 벤치마크 쌍이 이러한 타당성 기준을 충족하지 못한 것으로 나타났습니다. CRISP 방법은 해석 가능성을 확립하기 위해 검토된 항목당 하나의 교사 강제 조건과 3개의 평가자 호출이 필요합니다.",
+   "impact": "이 접근 방식은 개발자와 연구자가 사고 연쇄 충실도 측정값을 사용하기 전에 실제로 해석 가능한지 확인하는 데 도움이 될 수 있습니다. 또한 평가 실패를 유발하는 불충분한 답변 예산과 같은 문제를 식별하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "개입 기반 측정은 수정된 추론 연쇄와 답변 변경을 사용하여 사고 연쇄 충실도를 평가합니다.",
+    "CRISP는 재생 타당성과 개입 타당성을 테스트하기 위해 스타일이 일치하는 교란을 사용합니다.",
+    "128토큰 예산에서 135개 쌍 중 30개가 재생 타당성 검사에 실패했고 26개가 개입 타당성 검사에 실패했습니다.",
+    "4,096토큰 예산에서 실패한 22개 쌍을 다시 테스트한 결과 모두 재생 타당성을 통과하여 예산이 너무 작았음이 드러났습니다."
+   ]
+  }
+ }
+}

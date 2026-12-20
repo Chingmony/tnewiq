@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2e5a1f26970d9193",
+ "contentHash": "d2e9502b22ad6f39",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:06:01.720Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+   "summary": "Researchers introduce EVidRL, a redundancy-aware execution framework designed to improve long-video reinforcement learning for vision-language models. Group-based RL algorithms like GRPO often create computational redundancy by generating multiple trajectories that share visual prompts. EVidRL coordinates computation reuse across the RL pipeline using distributed shared-prefix training, cross-engine visual feature reuse, and prompt-affinity routing. Evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model show end-to-end speedups of 2.94x and 2.90x over the verl 0.9.1 baseline.",
+   "impact": "This framework could significantly reduce computational redundancy and training times for developers working with large-scale vision-language models and reinforcement learning pipelines. Security teams and technology users may also benefit from more efficient resource utilization during long-video comprehension tasks.",
+   "keyPoints": [
+    "EVidRL is a redundancy-aware execution framework for long-video reinforcement learning.",
+    "It addresses computational redundancy found in group-based RL algorithms like GRPO.",
+    "The framework uses distributed shared-prefix training, cross-engine visual feature reuse, and prompt-affinity routing.",
+    "Evaluations on the 305B-scale DeepSeek-V4-Flash-Vision model demonstrated end-to-end speedups of 2.94x and 2.90x over verl 0.9.1."
+   ]
+  },
+  "km": {
+   "title": "EVidRL៖ ការរៀនពង្រឹងវីដេអូវែងប្រកបដោយប្រសិទ្ធភាពតាមរយៈការសម្របសម្រួលការប្រតិបត្តិឆ្លងដំណាក់កាល",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ EVidRL ដែលជាក្របខ័ណ្ឌប្រតិបត្តិដែលដឹងពីភាព冗余 ត្រូវបានរចនាឡើងដើម្បីកែលម្អការរៀនពង្រឹងវីដេអូវែងសម្រាប់គំរូភាសា-ចក្ខុវិស័យ។ ក្បួនដោះស្រាយ RL មូលដ្ឋានក្រុមបង្កើតភាព冗余នៃការគណនាដោយបង្កើតគន្លងច្រើនដែលចែករំលែកការជំរុញរូបភាពដូចគ្នា។ EVidRL សម្របសម្រួលការប្រើប្រាស់ការគណនាឡើងវិញទូទាំងបំពង់បង្ហូរប្រេង RL ដោយប្រើបច្ចេកទេសបែងចែកផ្សេងៗ។ ការវាយតម្លៃលើគំរូទំហំ 305B DeepSeek-V4-Flash-Vision បានបង្ហាញពីការបង្កើនល្បឿនចុងបញ្ចប់ដល់ចុងបញ្ចប់ចំនួន 2.94 ដង និង 2.90 ដង។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចកាត់បន្ថយភាព冗余នៃការគណនា និងពេលវេលាฝึกហ្វឹកហាត់សម្រាប់អ្នកអភិវឌ្ឍន៍ដែលធ្វើការជាមួយគំរូភាសា-ចក្ខុវិស័យខ្នាតធំ។ ក្រុមសុវត្ថិភាព និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក៏អាចទទួលបានអត្ថប្រយោជន៍ពីការប្រើប្រាស់ធនធានដែលមានប្រសិទ្ធភាពជាងមុនផងដែរ។",
+   "keyPoints": [
+    "EVidRL គឺជាក្របខ័ណ្ឌប្រតិបត្តិដែលដឹងពីភាព冗余សម្រាប់ការរៀនពង្រឹងវីដេអូវែង។",
+    "វាដោះស្រាយភាព冗余នៃការគណនាក្នុងក្បួនដោះស្រាយ RL មូលដ្ឋានក្រុមដូចជា GRPO។",
+    "ក្របខ័ណ្ឌនេះប្រើប្រាស់ការបណ្តុះបណ្តាលបុព្វបទរួមគ្នាបែងចែក ការប្រើប្រាស់លក្ខណៈពិសេសរូបភាពឆ្លងម៉ាស៊ីន និងការបញ្ជូនបន្តភាព affinity នៃការជំរុញ។",
+    "ការវាយតម្លៃលើគំរូ 305B DeepSeek-V4-Flash-Vision បានបង្ហាញពីការបង្កើនល្បឿន 2.94 ដង និង 2.90 ដង បើធៀបនឹងមូលដ្ឋានគ្រឹះ verl 0.9.1។"
+   ]
+  },
+  "zh-CN": {
+   "title": "EVidRL：通过跨阶段执行编排实现高效的长视频强化学习",
+   "summary": "研究人员推出了EVidRL，这是一个感知冗余的执行框架，旨在改善视觉语言模型的长视频强化学习。诸如GRPO之类的基于群组的强化学习算法会通过生成共享相同视觉提示的多条轨迹来产生大量的计算冗余。EVidRL通过分布式共享前缀训练、跨引擎视觉特征重用以及提示亲和性路由，在整个强化学习流水线中协调计算重用。在305B规模的DeepSeek-V4-Flash-Vision模型上的评估显示，与verl 0.9.1基线相比，EVidRL实现了2.94倍和2.90倍的端到端加速。",
+   "impact": "该框架可以显著减少开发人员在使用大规模视觉语言模型和强化学习流水线时的计算冗余和训练时间。安全团队和技术用户也可能在长视频理解任务中受益于更高效的资源利用。",
+   "keyPoints": [
+    "EVidRL是一个用于长视频强化学习的感知冗余执行框架。",
+    "它解决了GRPO等基于群组的强化学习算法中存在的计算冗余问题。",
+    "该框架引入了分布式共享前缀训练、跨引擎视觉特征重用和提示亲和性路由技术。",
+    "在305B规模的DeepSeek-V4-Flash-Vision模型上评估实现了2.94倍和2.90倍的端到端加速。"
+   ]
+  },
+  "ko": {
+   "title": "EVidRL: 교차 단계 실행 오케스트레이션을 통한 효율적인 롱 비디오 강화 학습",
+   "summary": "연구진은 비전-언어 모델의 롱 비디오 강화 학습을 개선하기 위해 설계된 중복 인식 실행 프레임워크인 EVidRL을 소개합니다. GRPO와 같은 그룹 기반 강화 학습 알고리즘은 동일한 시각적 프롬프트를 공유하는 여러 궤적을 생성하여 상당한 연산 중복을 유발합니다. EVidRL은 분산 공유 접두사 학습, 엔진 간 시각적 특징 재사용, 프롬프트 친화성 라우팅을 사용하여 강화 학습 파이프라인 전반에서 연산 재사용을 조율합니다. 305B 규모의 DeepSeek-V4-Flash-Vision 모델에서 수행한 평가에 따르면 EVidRL은 verl 0.9.1 기준선 대비 각각 2.94배 및 2.90배의 엔드투엔드 속도 향상을 달성했습니다.",
+   "impact": "이 프레임워크는 대규모 비전-언어 모델 및 강화 학습 파이프라인을 다루는 개발자의 연산 중복과 학습 시간을 크게 줄일 수 있습니다. 보안 팀과 기술 사용자 역시 긴 비디오 이해 작업 중 더 효율적인 리소스 활용의 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "EVidRL은 롱 비디오 강화 학습을 위한 중복 인식 실행 프레임워크입니다.",
+    "GRPO와 같은 그룹 기반 강화 학습 알고리즘에서 발생하는 연산 중복 문제를 해결합니다.",
+    "분산 공유 접두사 학습, 엔진 간 시각적 특징 재사용, 프롬프트 친화성 라우팅 기술을 도입했습니다.",
+    "305B 규모의 DeepSeek-V4-Flash-Vision 모델에서 verl 0.9.1 대비 2.94배 및 2.90배의 속도 향상을 입증했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bdda1603f4acd4e7",
+ "contentHash": "4e866ca646da7147",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:11:28.433Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale",
+   "summary": "Recent research reveals that the loss-optimal attention scale does not follow the head dimension of $\\sqrt{D}$. Instead, it sits at $s=16$ across various head dimensions, model parameters, contexts, and vocabularies. This canonical scale penalty creates a scale artifact when comparing architectural capacities across head sizes. The study introduces the diffraction limit as a resolution metric to measure where a model sits, showing that the optimum is fixed more nearly in resolution than in sharpness.",
+   "impact": "Developers and researchers comparing architectural capacities across different head sizes may need to account for scale artifacts. Using the recommended fixed scale of $s=16$ could simplify design choices by removing sweeps and making head dimensions a flexible option.",
+   "keyPoints": [
+    "The loss-optimal attention scale sits at $s=16$ for 64- and 128-dimensional heads across multiple model configurations.",
+    "The canonical scale $\\sqrt{D}$ incurs a performance penalty set by the head dimension.",
+    "A diffraction limit metric based on normalized-softmax classification is introduced to read model resolution."
+   ]
+  },
+  "km": {
+   "title": "កិច្ចយកចិត្តទុកដាក់គ្រប់គ្រងកម្រិតច្បាស់ មិនមែនភាពមុតស្រួច៖ កម្រិតកំណត់ការបែកខ្ញែកសម្រាប់ខ្នាត Softmax",
+   "summary": "ការស្រាវជ្រាវថ្មីបង្ហាញថាខ្នាតយកចិត្តទុកដាក់ដែលប្រសើរបំផុតចំពោះការបាត់បង់មិនដើរតាមវិមាត្រក្បាល $\\sqrt{D}$ នោះទេ។ ផ្ទុយទៅវិញ វាស្ថិតនៅត្រឹម $s=16$ សម្រាប់វិមាត្រក្បាល ៦៤ និង ១២៨ គ្រប់រចនាសម្ព័ន្ធម៉ូដែលទាំងអស់។ ការរកឃើញនេះជួយសម្រួលដល់ជម្រើសវិមាត្រក្បាលតាមរយៈការកំណត់ខ្នាតថេរ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមការងារបច្ចេកវិទ្យាអាចនឹងកាត់បន្ថយបញ្ហាវិមាត្រខ្នាតពេលប្រៀបធៀបសមត្ថភាពរចនាសម្ព័ន្ធដោយប្រើប្រាស់ខ្នាតថេរដែលបានណែនាំ។",
+   "keyPoints": [
+    "ខ្នាតយកចិត្តទុកដាក់ល្អបំផុតគឺស្ថិតនៅ $s=16$។",
+    "ការប្រើប្រាស់ខ្នាតកាណូនីកបណ្តាលឱ្យខាតបង់ដែលកំណត់ដោយវិមាត្រក្បាល។",
+    "កម្រិតកំណត់ការបែកខ្ញែកត្រូវបានប្រើប្រាស់ដើម្បីវាស់វែងកម្រិតច្បាស់របស់ម៉ូដែល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "注意力调节分辨率而非清晰度：Softmax 规模的衍射极限",
+   "summary": "最新研究发现，损失最优的注意力规模并未遵循头部维度 $\\sqrt{D}$。在各种头部维度、模型参数、上下文和词汇量下，最优规模均保持在 $s=16$。使用规范的规模会带来由头部维度决定的性能惩罚，并在比较不同头部大小的架构大小时引入规模伪影。",
+   "impact": "开发人员和技术团队在跨不同头部大小比较架构大小时，可能需要注意规模伪影的影响。采用推荐的固定规模 $s=16$ 有助于消除不必要的参数搜索并简化模型设计。",
+   "keyPoints": [
+    "在多种模型配置下，损失最优的注意力规模为 $s=16$。",
+    "规范规模会产生由头部维度决定的性能惩罚。",
+    "研究引入了衍射极限作为分辨率指标来评估模型状态。"
+   ]
+  },
+  "ko": {
+   "title": "어텐션은 선명도가 아닌 해상도를 조절한다: Softmax 스케일에 대한 회절 한계",
+   "summary": "최신 연구에 따르면 손실 최적 어텐션 스케일은 헤드 차원인 $\\sqrt{D}$를 따르지 않는 것으로 나타났다. 다양한 헤드 차원과 모델 파라미터에서 최적의 스케일은 $s=16$으로 고정된다. 표준 스케일은 헤드 차원에 따른 페널티를 부과하며 헤드 크기에 따른 아키텍처 용량 비교 시 스케일 아티팩트를 발생시킨다.",
+   "impact": "개발자와 보안 팀 및 기술 사용자는 서로 다른 헤드 크기 간의 아키텍처 용량을 비교할 때 스케일 아티팩트를 고려해야 할 수 있다. 권장되는 고정 스케일 $s=16$을 사용하면 스윕 과정을 제거하고 설계를 간소화할 수 있다.",
+   "keyPoints": [
+    "손실 최적 어텐션 스케일은 다양한 구성에서 $s=16$으로 나타났다.",
+    "표준 스케일은 헤드 차원에 의해 결정되는 페널티를 발생시킨다.",
+    "모델의 해상도를 읽기 위해 정규화된 소프트맥스 분류에서 유래한 회절 한계 지표가 도입되었다."
+   ]
+  }
+ }
+}

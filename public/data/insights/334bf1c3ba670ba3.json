@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "334bf1c3ba670ba3",
+ "contentHash": "5b64a8e099e7f5a4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:05:04.923Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+   "summary": "Researchers introduce a bidirectional cross-encoder scoring approach for evaluating the faithfulness of LLM-generated responses to cited evidence. The method addresses limitations in current entailment models by incorporating bidirectionality into evaluation modeling. The proposed approach is lightweight, extensible, and competes with state-of-the-art LLM-based methods.",
+   "impact": "This new evaluation modeling approach could help developers and security teams assess attribution quality more effectively without relying heavily on resource-intensive LLM-based methods or traditional lexical matching. It may provide a more robust way to evaluate whether generated claims are truly supported by their cited evidence.",
+   "keyPoints": [
+    "Evaluating attribution quality and faithfulness to source text remains an ongoing research problem.",
+    "The new approach introduces bidirectionality to address current entailment model problems.",
+    "The model is lightweight, extensible, and competitive with state-of-the-art LLM-based methods.",
+    "It avoids the pitfalls of both standard NLI and word-overlap approaches."
+   ]
+  },
+  "km": {
+   "title": "សួរពីរដង៖ ការដាក់ពិន្ទុ Cross-Encoder ទិសដៅពីរសម្រាប់ការវាយតម្លៃភាពស្មោះត្រង់",
+   "summary": "អ្នកស្រាវជ្រាវได้ណែនាំវិធីសាស្ត្រដាក់ពិន្ទុ cross-encoder ទិសដៅពីរសម្រាប់ការវាយតម្លៃភាពស្មោះត្រង់នៃការឆ្លើយតបដែលបង្កើតដោយ LLM ទៅនឹងភស្តុតាងដែលបានដកស្រង់។ វិធីសាស្ត្រនេះដោះស្រាយការកំណត់នៅក្នុងម៉ូដែល entailment បច្ចុប្បន្នដោយបញ្ចូលទិសដៅពីរទៅក្នុងការបង្កើតគំរូវាយតម្លៃ។ វិធីសាស្ត្រដែលបានស្នើឡើងនេះមានទម្ងន់ស្រាល អាចពង្រីកបាន និងអាចប្រកួតប្រជែងជាមួយវិធីសាស្ត្រផ្អែកលើ LLM កម្រិតខ្ពស់។",
+   "impact": "វិធីសាស្ត្រគំរូវាយតម្លៃថ្មីនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការវាយតម្លៃគុណភាពនៃការ attribution កាន់តែមានប្រសិទ្ធភាពដោយមិនចាំបាច់ពឹងផ្អែកខ្លាំងលើវិធីសាស្ត្រផ្អែកលើ LLM ដែលប្រើប្រាស់ធនធានច្រើន ឬការផ្គូផ្គងវចនានុក្រមបែបប្រពៃណី។ វាអាចផ្តល់នូវវិធីសាស្ត្រដ៏រឹងមាំជាងមុនដើម្បីវាយតម្លៃថាតើការអះអាងដែលបានបង្កើតត្រូវបានគាំទ្រដោយភស្តុតាងដែលបានដកស្រង់ពិតប្រាកដដែរឬទេ។",
+   "keyPoints": [
+    "ការវាយតម្លៃគុណភាពនៃការ attribution និងភាពស្មោះត្រង់ចំពោះអត្ថបទប្រភពនៅតែជាបញ្ហាស្រាវជ្រាវដែលកំពុងបន្ត។",
+    "វិធីសាស្ត្រថ្មីនេះណែនាំទិសដៅពីរដើម្បីដោះស្រាយបញ្ហាម៉ូដែល entailment បច្ចុប្បន្ន។",
+    "ម៉ូដែលនេះมีទម្ងន់ស្រាល អាចពង្រីកបាន និងអាចប្រកួតប្រជែងជាមួយវិធីសាស្ត្រផ្អែកលើ LLM កម្រិតខ្ពស់។",
+    "វាជៀសវាងបញ្ហានៃវិធីសាស្ត្រ NLI ស្តង់ដារ និងការត្រួតស៊ីគ្នាពាក្យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "问两次：用于忠实度评估的双向交叉编码器评分",
+   "summary": "研究人员引入了一种双向交叉编码器评分方法，用于评估大语言模型生成的回答对其引用证据的忠实度。该方法通过将双向性融入评估建模中，解决了当前蕴含模型的局限性。所提出的方法既轻量又具可扩展性，且能够与最先进基于大语言模型的方法相竞争。",
+   "impact": "这种新的评估建模方法可以帮助开发人员和安全团队更有效地评估归因质量，而无需严重依赖资源密集型的大语言模型方法或传统的词汇匹配。它可能为评估生成的声明是否真正得到引用证据的支持提供更可靠的方式。",
+   "keyPoints": [
+    "评估归因质量和对源文本的忠实度仍然是一个正在进行的研究问题。",
+    "新方法引入了双向性以解决当前的蕴含模型问题。",
+    "该模型轻量、可扩展且能与最先进的基于大语言模型的方法竞争。",
+    "它避免了标准NLI和词重叠方法的缺陷。"
+   ]
+  },
+  "ko": {
+   "title": "두 번 묻기: 충실도 평가를 위한 양방향 크로스 인코더 스코어링",
+   "summary": "연구원들은 LLM이 생성한 응답의 인용된 증거에 대한 충실도를 평가하기 위한 양방향 크로스 인코더 스코어링 접근 방식을 도입했습니다. 이 방법은 평가 모델링에 양방향성을 통합하여 현재 함의 모델의 한계를 해결합니다. 제안된 접근 방식은 경량이며 확장 가능할 뿐만 아니라 최신 LLM 기반 방법들과 경쟁력이 있습니다.",
+   "impact": "이 새로운 평가 모델링 접근 방식은 개발자와 보안 팀이 리소스 집약적인 LLM 기반 방법이나 전통적인 어휘 일치 방식에 크게 의존하지 않고도 귀인 품질을 더 효과적으로 평가하는 데 도움을 줄 수 있습니다. 생성된 주장이 인용된 증거에 의해 실제로 뒷받침되는지 평가하는 보다 강력한 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "귀인 품질 및 원문 텍스트에 대한 충실도 평가는 여전히 진행 중인 연구 문제입니다.",
+    "새로운 접근 방식은 현재의 함의 모델 문제를 해결하기 위해 양방향성을 도입합니다.",
+    "이 모델은 경량이고 확장 가능하며 최신 LLM 기반 방법과 경쟁력이 있습니다.",
+    "표준 NLI 및 단어 중복 방식의 함정을 피합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "188a76cba8ce8684",
+ "contentHash": "6befad0ff8e50f7a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:10:01.586Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+   "summary": "Researchers introduced WellLogBench, the first expert-reviewed benchmark for subsurface well-log interpretation containing 1,075 validated QA pairs. They also developed Petrophys, a Python library that structures raw LAS logs and uses Dynamic Feature Selection to reduce context size by up to 70 percent. Furthermore, they created WellLog-LLM, a domain-specialized model family built on K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B backbones and refined through post-training.",
+   "impact": "This development could allow developers and researchers to evaluate and improve large language models for complex petrophysical tasks using domain-specific benchmarks and processing tools. The efficient model sizes and context-reduction techniques may help security and tech teams handle large, multivariate depth-indexed measurements with fewer computational resources.",
+   "keyPoints": [
+    "WellLogBench features 1,075 validated QA pairs across six petrophysical categories and three reasoning levels.",
+    "Petrophys and Dynamic Feature Selection turn raw LAS logs into compact contexts and cut context size by up to 70%.",
+    "WellLog-LLM models are built on K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B backbones.",
+    "Post-training raised the Overall score of every backbone by 9 to 11 points."
+   ]
+  },
+  "km": {
+   "title": "ការវាស់វែង និងគំរូ LLM ដែលត្រូវបានពិនិត្យដោយអ្នកជំនាញសម្រាប់ការបកស្រាយកំណត់ហេតុអណ្តូងប្រេងក្រោមដី",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ WellLogBench ដែលជាការវាយតម្លៃដំបូងគេដែលត្រូវបានពិនិត្យដោយអ្នកជំនាញសម្រាប់ការបកស្រាយកំណត់ហេតុអណ្តូងប្រេងក្រោមដី ដែលមានសំណួរនិងចម្លើយដែលបានសុពលភាពចំនួន ១.០៧៥។ ពួកគេក៏បានបង្កើត Petrophys ដែលជាបណ្ណាល័យ Python សម្រាប់រៀបចំកំណត់ហេតុ LAS ឆៅ និងប្រើប្រាស់ Dynamic Feature Selection ដើម្បីកាត់បន្ថយទំហំបរិបទរហូតដល់ ៧០ភាគរយ។ លើសពីនេះ ពួកគេបានបង្កើត WellLog-LLM ដែលជាក្រុមគំរូឯកទេសលើដែនដែលបង្កើតឡើងនៅលើខ្នងគំរូ K2-Horizon-3.7B, K2-Horizon-7B និង Qwen3.5-27B។",
+   "impact": "ការអភិវឌ្ឍនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ក្នុងការវាយតម្លៃ និងកែលម្អគំរូភាសាខ្នាតធំសម្រាប់កិច្ចការ petrophysical ដែលស្មុគស្មាញដោយប្រើប្រាស់ឧបករណ៍ និងការវាស់វែងជាក់លាក់តាមដែន។ បច្ចេកទេសកាត់បន្ថយបរិបទ និងទំហំគំរូដែលមានប្រសិទ្ធភាពអាចជួយគ្រប់គ្រងការវាស់វែងស៊ីជម្រៅដ៏ច្រើនដោយប្រើធនធានកុំព្យូទ័រតិចជាងមុន។",
+   "keyPoints": [
+    "WellLogBench មានសំណួរនិងចម្លើយដែលបានសុពលភាពចំនួន ១.០៧៥ ក្នុងចំណោមប្រភេទ petrophysical ប្រាំមួយ។",
+    "Petrophys និង Dynamic Feature Selection កាត់បន្ថយបរិបទរហូតដល់ ៧០ភាគរយ។",
+    "WellLog-LLM ប្រើប្រាស់ខ្នងគំរូ K2-Horizon-3.7B, K2-Horizon-7B និង Qwen3.5-27B។",
+    "ការបណ្តុះបណ្តាលបន្ថែមបានដំឡើងពិន្ទុរួមរបស់ខ្នងគំរូនីមួយៗពី ៩ ទៅ ១១ ពិន្ទុ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于地下测井解释的专家评审基准和领域专用大语言模型",
+   "summary": "研究人员推出了 WellLogBench，这是首个用于地下测井解释的专家评审基准，包含 1,075 个经过验证的问答对。他们还开发了 Petrophys，这是一个 Python 宠物物理学库，可将原始 LAS 日志转化为紧凑的、具岩性意识的结构化上下文，并通过动态特征选择将上下文减少高达 70%。此外，他们推出了 WellLog-LLM，这是一个基于 K2-Horizon-3.7B、K2-Horizon-7B 和 Qwen3.5-27B 骨干网构建并经后训练精炼的领域专用模型系列。",
+   "impact": "这一发展可能使开发人员和研究人员能够使用特定领域的基准和处理工具，评估和改进用于复杂岩石物理任务的大语言模型。高效的模型规模和上下文缩减技术或许能帮助技术团队以更少的计算资源处理庞大多变量的深度索引测量数据。",
+   "keyPoints": [
+    "WellLogBench 包含跨越六个岩石物理类别和三个推理级别的 1,075 个验证问答对。",
+    "Petrophys 和动态特征选择将原始 LAS 日志转化为紧凑上下文，并将上下文削减最多 70%。",
+    "WellLog-LLM 模型构建于 K2-Horizon-3.7B、K2-Horizon-7B 和 Qwen3.5-27B 骨干网上。",
+    "后训练使每个骨干网的总分提高了 9 到 11 分。"
+   ]
+  },
+  "ko": {
+   "title": "지하 웰로그 해석을 위한 전문가 검토 벤치마크 및 도메인 특화 LLM",
+   "summary": "연구진은 지하 웰로그 해석을 위한 최초의 전문가 검토 벤치마크인 WellLogBench를 발표했으며, 여기에는 1,075개의 검증된 QA 쌍이 포함되어 있습니다. 또한 원시 LAS 로그를 구조화된 컨텍스트로 변환하고 동적 기능 선택을 통해 컨텍스트 크기를 최대 70퍼센트까지 줄이는 파이썬 라이브러리 Petrophys를 개발했습니다. 아울러 K2-Horizon-3.7B, K2-Horizon-7B, Qwen3.5-27B 백본을 기반으로 구축되고 사후 학습을 통해 정제된 도메인 특화 모델 패밀리인 WellLog-LLM을 선보였습니다.",
+   "impact": "이번 개발을 통해 개발자와 연구원들은 도메인 특화 벤치마크와 처리 도구를 사용하여 복잡한 암석물리학 작업을 위한 대규모 언어 모델을 평가하고 개선할 수 있습니다. 효율적인 모델 크기와 컨텍스트 축소 기술은 기술 팀이 적은 컴퓨팅 자원으로 대규모 다변량 심도 인덱스 측정값을 처리하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "WellLogBench는 6개의 암석물리학 카테고리와 3개의 추론 수준에 걸쳐 1,075개의 검증된 QA 쌍을 제공합니다.",
+    "Petrophys와 동적 기능 선택은 원시 LAS 로그를 컴팩트한 컨텍스트로 변환하고 컨텍스트 크기를 최대 70%까지 줄입니다.",
+    "WellLog-LLM 모델은 K2-Horizon-3.7B, K2-Horizon-7B, Qwen3.5-27B 백본을 기반으로 구축되었습니다.",
+    "사후 학습을 통해 모든 백본의 전체 점수가 9~11점 상승했습니다."
+   ]
+  }
+ }
+}

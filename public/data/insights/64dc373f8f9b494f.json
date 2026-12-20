@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "64dc373f8f9b494f",
+ "contentHash": "83b43ce4873dfa4a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:06:33.167Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+   "summary": "Researchers have introduced codeTLM, a Thermodynamic Language Model for code that couples a frozen Qwen2.5-Coder-7B model with 40.2M trainable parameters trained via semantic mutational learning. The model was trained across 11,065 Python problems and 1.24M candidate programs using 99.8 GPU-hours. On held-out problems, codeTLM improves pass-versus-fail accuracy to 65.2% and increases first-call solving without execution.",
+   "impact": "This approach may help developers and security teams evaluate code correctness and semantic specificity more efficiently without requiring execution. It could also reduce the need for expensive LLM-judge calls and improve the generation of verified solutions.",
+   "keyPoints": [
+    "Couples a frozen LLM with 40.2M trainable parameters.",
+    "Trained on 11,065 Python problems using semantic mutational learning.",
+    "Lifts same-generator pass-versus-fail accuracy to 65.2% on held-out problems.",
+    "Improves first-call solving from 20.0% to 56.2% without execution."
+   ]
+  },
+  "km": {
+   "title": "ការបណ្តុះបណ្តាលគំរូភាសាទែម៉ូឌីណាមិកសម្រាប់កូដដោយការរៀនបំប្លែងភាពប្រែប្រួលន័យ",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពី codeTLM ដែលជាគំរូភាសាទែម៉ូឌីណាមិកសម្រាប់កូដ ដោយភ្ជាប់គំរូ Qwen2.5-Coder-7B ដែលមិនប្តូរជាមួយប៉ារ៉ាម៉ែត្រដែលអាចបណ្តុះបណ្តាលបានចំនួន 40.2 លាន។ គំរូនេះត្រូវបានបណ្តុះបណ្តាលលើបញ្ហា Python ចំនួន 11,065 និងកម្មវិធីបេក្ខជនចំនួន 1.24 លានដោយប្រើម៉ោង GPU ចំនួន 99.8។ វាជួយកែលម្អភាពត្រឹមត្រូវនៃការឆ្លងកាត់ និងបរាជ័យដល់ 65.2% លើបញ្ហាដែលបានរក្សាទុក។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខវាយតម្លៃភាពត្រឹមត្រូវនៃកូដ និងភាពជាក់លាក់នៃអត្ថន័យបានកាន់តែមានប្រសិទ្ធភាពដោយមិនចាំបាច់ប្រតិបត្តិ។ វាថែមទាំងអាចកាត់បន្ថយតម្រូវការសម្រាប់ការហៅទូរស័ព្ទចៅក្រម LLM ដែលមានតម្លៃថ្លៃផងដែរ។",
+   "keyPoints": [
+    "ភ្ជាប់គំរូ LLM ដែលមិនប្តូរជាមួយប៉ារ៉ាម៉ែត្រដែលអាចបណ្តុះបណ្តាលបាន 40.2 លាន។",
+    "បានបណ្តុះបណ្តាលលើបញ្ហា Python ចំនួន 11,065 ដោយប្រើការរៀនបំប្លែងភាពប្រែប្រួលន័យ។",
+    "ដំឡើងភាពត្រឹមត្រូវនៃការឆ្លងកាត់ធៀបនឹងបរាជ័យដល់ 65.2%។",
+    "បង្កើនការដោះស្រាយការហៅលើកដំបូងពី 20.0% ទៅ 56.2% ដោយគ្មានការប្រតិបត្តិ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过语义突变学习训练用于代码的热力学语言模型",
+   "summary": "研究人员推出了 codeTLM，这是一种用于代码的热力学语言模型，它将一个冻结的 Qwen2.5-Coder-7B 模型与通过语义突变学习训练的 40.2M 个可训练参数相结合。该模型在 11,065 个 Python 问题和 124 万个候选程序上进行了训练，耗时 99.8 个 GPU 小时。在保留的问题上，codeTLM 将通过与失败的准确率提升至 65.2%。",
+   "impact": "这种方法可能有助于开发人员和安全团队在无需执行的情况下更有效地评估代码正确性和语义特异性。它还可能减少对昂贵的 LLM 评估调用的需求，并提高生成验证解决方案的效率。",
+   "keyPoints": [
+    "将冻结的 LLM 与 40.2M 个可训练参数相结合。",
+    "通过语义突变学习在 11,065 个 Python 问题上进行了训练。",
+    "将保留问题的通过与失败准确率提升至 65.2%。",
+    "在无执行的情况下将首次调用解决率从 20.0% 提升至 56.2%。"
+   ]
+  },
+  "ko": {
+   "title": "시의적절한 의미적 돌연변이 학습을 통한 코드용 열역학 언어 모델 학습",
+   "summary": "연구원들은 동결된 Qwen2.5-Coder-7B 모델과 4,020만 개의 학습 가능한 매개변수를 결합한 코드용 열역학 언어 모델인 codeTLM을 발표했습니다. 이 모델은 11,065개의 Python 문제와 124만 개의 후보 프로그램을 대상으로 99.8 GPU 시간을 사용하여 의미적 돌연변이 학습으로 훈련되었습니다. 보류된 문제에서 codeTLM은 통과 대 실패 정확도를 65.2%로 향상시킵니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀이 코드의 정확성과 의미론적 특수성을 실행 없이 보다 효율적으로 평가하는 데 도움이 될 수 있습니다. 또한 비용이 많이 드는 LLM-판사 호출의 필요성을 줄이고 검증된 솔루션의 생성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "동결된 LLM과 4,020만 개의 학습 가능한 매개변수를 결합합니다.",
+    "의미적 돌연변이 학습을 사용하여 11,065개의 Python 문제로 훈련되었습니다.",
+    "보류된 문제에서 통과 대 실패 정확도를 65.2%로 향상시킵니다.",
+    "실행 없이 첫 번째 호출 해결률을 20.0%에서 56.2%로 높입니다."
+   ]
+  }
+ }
+}

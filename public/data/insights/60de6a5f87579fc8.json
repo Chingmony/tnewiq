@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "60de6a5f87579fc8",
+ "contentHash": "c2ca71b169c44dca",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:06:54.739Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+   "summary": "Researchers studied the training dynamics of deep one-class classification (DOCC) under gradient descent to understand how it shapes representations of unseen inputs. They derived a finite-time first-order description showing that an unseen input's movement is determined by cumulative normal-sample updates transferred through gradient coupling. The analysis reveals that initial separation and training-induced displacement govern the behavior of unseen inputs, explaining success and failure cases. Furthermore, extending this view to anomaly supervision explains how labeled anomalies induce additional displacements.",
+   "impact": "This analysis could help developers and researchers better understand DOCC failure modes and anomaly detection success. Security teams and technology users may use these insights to improve anomaly detection reliability.",
+   "keyPoints": [
+    "DOCC training dynamics under gradient descent were studied using a finite-time first-order description.",
+    "Unseen input movement is driven by cumulative normal-sample updates via gradient coupling.",
+    "Initial separation and training-induced displacement govern unseen input behavior.",
+    "Anomaly supervision extensions explain how labeled anomalies correct missed anomalies."
+   ]
+  },
+  "km": {
+   "title": "ការយល់ដឹងអំពីការចាត់ថ្នាក់ថ្នាក់តែមួយជ្រៅ៖ ទស្សនៈស្ដីពីសក្ដានុពលនៃការបណ្តុះបណ្តាល",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីសក្ដានុពលនៃការបណ្តុះបណ្តាលនៃការចាត់ថ្នាក់ថ្នាក់តែមួយជ្រៅ (DOCC) ក្រោមការថយចុះជម្រាល ដើម្បីយល់ពីរបៀបដែលវាបង្កើតតំណាងនៃការបញ្ចូលដែលមិនធ្លាប់ឃើញ។ ពួកគេបានមកពីការពិពណ៌នាអំពីការផ្លាស់ប្តូរតំណាងនៃការបញ្ចូលដែលមិនធ្លាប់ឃើញ ដែលបង្ហាញថាចលនារបស់វាត្រូវបានកំណត់ដោយបច្ចុប្បន្នភាពគំរូធម្មតាបរិមាណ។ ការវិភាគនេះកំណត់កត្តាសំខាន់ពីរដែលគ្រប់គ្រងឥរិយាបថនៃការបញ្ចូលដែលមិនធ្លាប់ឃើញ។",
+   "impact": "ការវិភាគនេះអាចជួយអ្នកអភិវឌ្ឍន៍យល់កាន់តែច្បាស់អំពីរបៀបបរាជ័យរបស់ DOCC និងភាពជោគជ័យនៃការរកឃើញភាពខុសប្រក្រតី។ ក្រុមសន្តិសុខអាចប្រើប្រាស់ការយល់ដឹងទាំងនេះដើម្បីកែលម្អភាពជឿជាក់នៃការរកឃើញភាពខុសប្រក្រតី។",
+   "keyPoints": [
+    "សក្ដានុពលនៃការបណ្តុះបណ្តាល DOCC ក្រោមការថយចុះជម្រាលត្រូវបានសិក្សា។",
+    "ចលនានៃការបញ្ចូលដែលមិនធ្លាប់ឃើញត្រូវបានជំរុញដោយបច្ចុប្បន្នភាពគំរូធម្មតា។",
+    "ការបំបែកដំបូងនិងការផ្លាស់ប្តូរដែលបណ្តាលមកจากการបណ្តុះបណ្តាលគ្រប់គ្រងឥរិយាបថ។",
+    "ការពង្រីកការត្រួតពិនិត្យភាពខុសប្រក្រតីពន្យល់ពីរបៀបដែលភាពខុសប្រក្រតីដែលមានស្លាកកែតម្រូវកំហុស។"
+   ]
+  },
+  "zh-CN": {
+   "title": "深入理解深度单类分类：训练动力学视角",
+   "summary": "研究人员在梯度下降下研究了深度单类分类（DOCC）的训练动力学，以理解它如何塑造未见输入的表征。他们推导出了一个有限时间一阶描述，表明未见输入的移动由通过梯度耦合传递的累积正常样本更新决定。该分析确定了控制未见输入行为的两个关键因素：它们与中心的初始分离以及训练引起的位移。实验支持了预测的表征动力学、异常分数、失效模式和耦合几何形状。",
+   "impact": "这项分析可以帮助开发人员更好地理解DOCC的失效模式和异常检测成功率。安全团队和技术用户可能会利用这些见解来提高异常检测的可靠性。",
+   "keyPoints": [
+    "研究了梯度下降下DOCC的训练动力学。",
+    "未见输入的移动由通过梯度耦合传递的累积正常样本更新决定。",
+    "初始分离和训练引起的位移决定了未见输入的行为。",
+    "实验支持了预测的表征动力学和异常分数。"
+   ]
+  },
+  "ko": {
+   "title": "심층 단일 클래스 분류 이해하기: 훈련 동역학 관점",
+   "summary": "연구원들은 보이지 않는 입력의 표현을 형성하는 방식을 이해하기 위해 경사 하강법 하에서 심층 단일 클래스 분류(DOCC)의 훈련 동역학을 연구했습니다. 그들은 보이지 않는 입력의 움직임이 그래디언트 결합을 통해 전달되는 누적 정규 샘플 업데이트에 의해 결정된다는 것을 보여주는 유한 시간 1차 설명을 유도했습니다. 이 분석은 보이지 않는 입력의 거버닝 요인으로 초기 분리와 훈련 유도 변위를 식별합니다. 실험은 예측된 표현 동역학, 이상 점수, 실패 모드를 뒷받침합니다.",
+   "impact": "이 분석은 개발자와 연구자가 DOCC 실패 모드와 이상 탐지 성공을 더 잘 이해하는 데 도움이 될 수 있습니다. 보안 팀과 기술 사용자는 이러한 통찰력을 사용하여 이상 탐지 신뢰성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "경사 하강법 하의 DOCC 훈련 동역학을 연구했습니다.",
+    "보이지 않는 입력의 움직임은 그래디언트 결합을 통한 정규 샘플 업데이트로 결정됩니다.",
+    "초기 분리와 훈련 유도 변위가 보이지 않는 입력의 행동을 지배합니다.",
+    "실험은 예측된 표현 동역학과 이상 점수를 뒷받침합니다."
+   ]
+  }
+ }
+}

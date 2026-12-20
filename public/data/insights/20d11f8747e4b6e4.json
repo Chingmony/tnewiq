@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "20d11f8747e4b6e4",
+ "contentHash": "191eeb4cacd7b371",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:08:51.306Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+   "summary": "Researchers have introduced SwiftWAM and its asynchronous variant SwiftWAM-Async, minimal latent flow-matching world-action models trained from scratch to achieve real-time robotic manipulation without heavy pretrained backbones. SwiftWAM uses a single rolling denoising step to advance near-term and sparse far-horizon slots, passing only the near-term plan to an inverse dynamics model. The model supports feature canonicalization and full-episode memory, running closed-loop at 15-30 Hz on a single RTX 4090.",
+   "impact": "This approach could help developers and robotics teams achieve high-frequency, low-latency closed-loop control on consumer GPUs without relying on multi-billion-parameter pretrained backbones. The architecture may also improve performance on long-horizon manipulation tasks and robustness against visual and spatial perturbations.",
+   "keyPoints": [
+    "SwiftWAM is trained from scratch on frozen compact visual features using a minimal latent flow-matching approach.",
+    "The model supports an asynchronous variant called SwiftWAM-Async for improved deployment performance.",
+    "A 0.63B SwiftWAM-Async model runs closed-loop at 15-30 Hz on a single RTX 4090.",
+    "SwiftWAM outperforms several multi-billion pretrained models across benchmarks like RoboTwin 2.0 C2R, LIBERO, and MIKASA-Robo-VLA."
+   ]
+  },
+  "km": {
+   "title": "SwiftWAM៖ ម៉ូដែលសកម្មភាពពិភពលោកតំណាងពហុផ្តេកបន្តបន្ទាប់ពីដំបូងសម្រាប់ការគ្រប់គ្រងក្នុងពេលជាក់ស្តែង",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ SwiftWAM និងកំណែអសមកាល SwiftWAM-Async ដែលជាម៉ូដែលសកម្មភាពពិភពលោកតំណាងកម្រិតតូច បណ្តុះបណ្តាលពីដំបូងដើម្បីសម្រេចបាននូវការគ្រប់គ្រងមនុស្សយន្តក្នុងពេលជាក់ស្តែងដោយមិនចាំបាច់ប្រើខ្នងបង្អែកដែលបានបណ្តុះបណ្តាលជាមុនទំហំធំ។ SwiftWAM ប្រើប្រាស់ជំហានបំបែកសំឡេងរំខានបន្តបន្ទាប់គ្នាតែមួយ ដើម្បីជំរុញរន្ធដោតរយៈពេលខ្លី និងរយៈពេលវែងដាច់ពីគ្នា ហើយបញ្ជូនតែគម្រោងរយៈពេលខ្លីទៅកាន់ម៉ូដែល动力反向។ ម៉ូដែលនេះគាំទ្រដល់ការធ្វើ canonicalization មុខងារ និងអង្គចងចាំវគ្គពេញលេញ ដោយដំណើរការរង្វង់បិទក្នុងល្បឿន 15-30 Hz នៅលើកាតក្រាហ្វិក RTX 4090 តែមួយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមមនុស្សយន្តសម្រេចបាននូវការគ្រប់គ្រងរង្វង់បិទដែលមានប្រេកង់ខ្ពស់ និងភាពយឺតយ៉ាវទាបនៅលើ GPU របស់អ្នកប្រើប្រាស់ទូទៅ ដោយមិនពឹងផ្អែកលើខ្នងបង្អែកទំហំរាប់ពាន់លានប៉ារ៉ាម៉ែត្រ។ ស្ថាបត្យកម្មនេះក៏អាចបង្កើនប្រសិទ្ធភាពលើភារកិច្ចគ្រប់គ្រងរយៈពេលវែង និងភាពរឹងមាំប្រឆាំងនឹងការរំខានផ្នែកមើលឃើញផងដែរ។",
+   "keyPoints": [
+    "SwiftWAM ត្រូវបានបណ្តុះបណ្តាលពីដំបូងលើលក្ខណៈពិសេសដែលមើលឃើញតូចចង្អៀតដោយប្រើវិធីសាស្ត្រផ្គូផ្គងលំហូរតំណាងកម្រិតតូច។",
+    "ម៉ូដែលនេះគាំទ្រដល់កំណែអសមកាលដែលហៅថា SwiftWAM-Async សម្រាប់ការដាក់ពង្រាយកាន់តែប្រសើរ។",
+    "ម៉ូដែល SwiftWAM-Async ទំហំ 0.63B ដំណើរការរង្វង់បិទក្នុងល្បឿន 15-30 Hz នៅលើ RTX 4090 តែមួយ។",
+    "SwiftWAM លើសពីម៉ូដែលដែលបានបណ្តុះបណ្តាលជាមុនទំហំរាប់ពាន់លានជាច្រើននៅលើស្តង់ដារវាយតម្លៃដូចជា RoboTwin 2.0 C2R, LIBERO និង MIKASA-Robo-VLA។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SwiftWAM：用于实时操作的从头开始训练的滚动多视界潜在世界动作模型",
+   "summary": "研究人员推出了SwiftWAM及其异步变体SwiftWAM-Async，这是一种从头开始训练的最小潜在流匹配世界动作模型，旨在实现实时机器人操作，而无需依赖大型预训练骨干网。SwiftWAM使用单个滚动去噪步骤推进近期和远期时隙，仅将近期计划传递给逆动力学模型。该模型支持特征规范化和全剧集记忆，在单个RTX 4090上以15-30 Hz的频率运行闭环控制。",
+   "impact": "这种方法可以帮助开发人员和机器人团队在消费级GPU上实现高频、低延迟的闭环控制，而无需依赖数十亿参数的预训练骨干网。该架构还可能提高长序列操作任务的性能以及对视觉和空间扰动的鲁棒性。",
+   "keyPoints": [
+    "SwiftWAM使用最小潜在流匹配方法在冻结的紧凑视觉特征上从头开始训练。",
+    "该模型支持名为SwiftWAM-Async的异步变体，以改善部署性能。",
+    "0.63B的SwiftWAM-Async模型可在单个RTX 4090上以15-30 Hz的频率运行闭环控制。",
+    "SwiftWAM在RoboTwin 2.0 C2R、LIBERO和MIKASA-Robo-VLA等基准测试中超越了几个数十亿参数的预训练模型。"
+   ]
+  },
+  "ko": {
+   "title": "SwiftWAM: 실시간 조작을 위해 처음부터 학습된 롤링 다중 호라이즌 잠재 월드 액션 모델",
+   "summary": "연구진은 대규모 사전 학습된 백본 없이 실시간 로봇 조작을 구현하기 위해 처음부터 학습된 최소한의 잠재 플로 매칭 월드 액션 모델인 SwiftWAM과 비동기 변형인 SwiftWAM-Async를 발표했습니다. SwiftWAM은 단일 롤링 노이즈 제거 단계를 사용하여 단기 및 장기 슬롯을 전진시키며, 단기 계획만 역동역학 모델에 전달합니다. 이 모델은 피처 정규화 및 전체 에피소드 메모리를 지원하며 단일 RTX 4090에서 15-30 Hz로 폐루프를 실행합니다.",
+   "impact": "이 접근 방식은 개발자와 로봇 공학 팀이 수십억 개의 파라미터를 가진 사전 학습된 백본에 의존하지 않고도 소비자용 GPU에서 고주파 저지연 폐루프 제어를 달성하는 데 도움이 될 수 있습니다. 또한 이 아키텍처는 장기 조작 작업에서의 성능과 시각적 및 공간적 교란에 대한 견고성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "SwiftWAM은 고정된 압축 시각적 피처를 사용하여 최소한의 잠재 플로 매칭 방식으로 처음부터 학습되었습니다.",
+    "이 모델은 향상된 배포 성능을 위해 SwiftWAM-Async라는 비동기 변형을 지원합니다.",
+    "0.63B 크기의 SwiftWAM-Async 모델은 단일 RTX 4090에서 15-30 Hz로 폐루프를 실행합니다.",
+    "SwiftWAM은 RoboTwin 2.0 C2R, LIBERO, MIKASA-Robo-VLA 등의 벤치마크에서 여러 수십억 규모의 사전 학습된 모델을 능가합니다."
+   ]
+  }
+ }
+}

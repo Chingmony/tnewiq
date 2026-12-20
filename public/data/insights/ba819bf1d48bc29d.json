@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ba819bf1d48bc29d",
+ "contentHash": "c86945ef33814b67",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:05:26.328Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+   "summary": "Process reward models are often evaluated using step-level AUROC under the absorbing-label convention, which can inadvertently reward verifiers that rely on position or corpus shortcuts rather than actual reasoning. Research shows that a scorer reading no text and using only corpus knowledge can achieve high AUROC, sometimes outperforming fine-tuned verifiers. To address this, researchers propose A[hazard], a family of first-error metrics designed to prevent shortcuts based on corpus, position, and length.",
+   "impact": "This metric could change how developers and security teams evaluate process reward models, helping ensure verifiers actually perform reasoning rather than exploiting dataset artifacts. It may provide more reliable benchmarks for selecting verifiers in practical applications.",
+   "keyPoints": [
+    "Absorbing-label conventions in AUROC can reward verifiers that only know step position or corpus origin.",
+    "A corpus-only scorer reached a pooled AUROC of 0.9228 on a held-out set, compared to 0.9151 for a 31B verifier.",
+    "The proposed A[hazard] metric evaluates models while neutralizing shortcuts from corpus, position, and length."
+   ]
+  },
+  "km": {
+   "title": "បណ្តាសា Corpus៖ តើម៉ូដែលចេះសន្និដ្ឋានលើសពីការរាប់ និងការផ្សំដែរឬទេ?",
+   "summary": "ម៉ូដែលរង្វាន់ដំណើរការច្រើនតែត្រូវបានវាយតម្លៃដោយប្រើ AUROC កម្រិតជំហានក្រោមខ្នាតស្លាកស្រូបយក ដែលអាចផ្តល់រង្វាន់ដោយអចេតនាដល់អ្នកផ្ទៀងផ្ទាត់ដែលពឹងផ្អែកលើផ្លូវកាត់ទីតាំង ឬ corpus ជាជាងការសន្និដ្ឋានពិតប្រាកដ។ ការស្រាវជ្រាវបង្ហាញថាឧបករណ៍ពិន្ទុដែលមិនអានអត្ថបទ និងប្រើប្រាស់ចំណេះដឹង corpus តែប៉ុណ្ណោះអាចទទួលបាន AUROC ខ្ពស់។ ដើម្បីដោះស្រាយបញ្ហានេះ អ្នកស្រាវជ្រាវបានស្នើ A[hazard] ដែលជាក្រុមរង្វາຍតម្លៃកំហុសដំបូងដែលត្រូវបានរចនាឡើងដើម្បីការពារផ្លូវកាត់ផ្អែកលើ corpus ទីតាំង និងប្រវែង។",
+   "impact": "រង្វាយតម្លៃនេះអាចផ្លាស់ប្តូររបៀបដែលអ្នកអភិវឌ្ឍន៍ និងក្រុមសុវត្ថិភាពវាយតម្លៃម៉ូដែលរង្វាន់ដំណើរការ ដោយជួយធានាថាអ្នកផ្ទៀងផ្ទាត់ពិតជាធ្វើការសន្និដ្ឋានប្រាកដប្រជា។ វាអាចផ្តល់នូវស្តង់ដារគួរឱ្យទុកចិត្តជាងមុនសម្រាប់ការជ្រើសរើសអ្នកផ្ទៀងផ្ទាត់ក្នុងកម្មវិធីជាក់ស្តែង។",
+   "keyPoints": [
+    "ខ្នាតស្លាកស្រូបយកក្នុង AUROC អាចផ្តល់រង្វាន់ដល់អ្នកផ្ទៀងផ្ទាត់ដែលដឹងតែពីទីតាំងជំហាន ឬប្រភព corpus ប៉ុណ្ណោះ។",
+    "ឧបករណ៍ពិន្ទុ corpus សុទ្ធបានឈានដល់ AUROC រួមបញ្ចូលគ្នា 0.9228 ខណៈអ្នកផ្ទៀងផ្ទាត់ទំហំ 31B បាន 0.9151។",
+    "រង្វាយតម្លៃ A[hazard] ដែលបានស្នើឡើង វាយតម្លៃម៉ូដែលខណៈពេលដែលបន្សាបផ្លូវកាត់ពី corpus ទីតាំង និងប្រវែង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "语料库的诅咒：模型是否能进行超越计数和组合的推理？",
+   "summary": "过程奖励模型通常使用吸收标签惯例下的步骤级 AUROC 进行评估，这可能会无意中奖励那些依赖位置或语料库捷径而非实际推理的验证器。研究表明，不阅读文本且仅知道语料库的评分器可以达到很高的 AUROC，甚至超过微调后的验证器。为了解决这个问题，研究人员提出了 A[hazard]，这是一系列旨在消除基于语料库、位置和长度的捷径的第一错误指标。",
+   "impact": "该指标可能会改变开发人员和安全团队评估过程奖励模型的方式，工具有助于确保验证器真正执行推理而不是利用数据集伪影。它可能为在实际应用中选择验证器提供更可靠的基准。",
+   "keyPoints": [
+    "AUROC 中的吸收标签惯例可能会奖励仅知道步骤位置或语料库来源的验证器。",
+    "仅使用语料库的评分器在保留集上达到了 0.9228 的合并 AUROC，而 31B 验证器为 0.9151。",
+    "提出的 A[hazard] 指标在评估模型的同时消除了来自语料库、位置和长度的捷径。"
+   ]
+  },
+  "ko": {
+   "title": "코퍼스의 저주: 모델은 카운팅과 구성을 넘어 추론하는가?",
+   "summary": "프로세스 보상 모델은 종종 흡수 레이블 규칙에 따른 단계별 AUROC로 평가되며, 이는 실제 추론보다는 위치나 코퍼스 지름길에 의존하는 검증기에 의도치 않게 보상을 줄 수 있습니다. 연구에 따르면 텍스트를 읽지 않고 코퍼스만 아는 스코어러가 높은 AUROC를 달성할 수 있으며 미세 조정된 검증기를 능가하기도 합니다. 이 문제를 해결하기 위해 연구진은 코퍼스, 위치, 길이에 기반한 지름길을 방지하도록 설계된 첫 번째 오류 지표 패밀리인 A[hazard]를 제안합니다.",
+   "impact": "이 지표는 개발자와 보안 팀이 프로세스 보상 모델을 평가하는 방식을 변화시켜 검증기가 데이터셋 인공물을 악용하는 대신 실제로 추론을 수행하도록 보장하는 데 도움을 줄 수 있습니다. 실제 응용 프로그램에서 검증기를 선택하기 위한 더 신뢰할 수 있는 벤치마크를 제공할 수 있습니다.",
+   "keyPoints": [
+    "AUROC의 흡수 레이블 규칙은 단계 위치나 코퍼스 출처만 아는 검증기에 보상을 줄 수 있습니다.",
+    "코퍼스 전용 스코어러는 홀드아웃 세트에서 0.9228의 풀링된 AUROC를 달성한 반면 31B 검증기는 0.9151을 기록했습니다.",
+    "제안된 A[hazard] 지표는 코퍼스, 위치, 길이의 지름길을 무력화하면서 모델을 평가합니다."
+   ]
+  }
+ }
+}

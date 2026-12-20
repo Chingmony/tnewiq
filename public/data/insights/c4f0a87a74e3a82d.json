@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c4f0a87a74e3a82d",
+ "contentHash": "3df9f48a67082b4a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:06:44.177Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+   "summary": "Multi-turn LLM agents resend growing contexts, relying on GPU prefix caches to maintain performance. Research on engines like SGLang and vLLM shows that traffic surges can trigger persistent KV-cache thrashing, severely reducing cache hits and multiplying session latencies and uncached prefill tokens. The study proves a stability threshold where exceeding all-miss capacity causes cache hits to cease and queues to grow linearly. Implementing admission control techniques such as bounding concurrent sessions or using load-aware gating can prevent thrashing and restore cache hits.",
+   "impact": "This research matters for developers and engineers building LLM agent serving infrastructures because traffic surges can easily trigger severe cache thrashing and latency spikes. Implementing proper concurrency bounds, admission control, and gating strategies can help maintain high cache hit rates and system stability.",
+   "keyPoints": [
+    "Multi-turn LLM agents rely on GPU prefix caches to bypass redundant prefill across turns.",
+    "Traffic surges can trigger persistent KV-cache thrashing under FCFS scheduling, multiplying median session latencies significantly.",
+    "A proved stability threshold shows that exceeding all-miss capacity causes hits to cease and queues to grow linearly.",
+    "Techniques like bounding concurrent sessions, pausing caps, and pooled gating can prevent thrashing and restore hit rates."
+   ]
+  },
+  "km": {
+   "title": "ការធ្លាក់ចុះខេមប្រ៊ីហ្វិច៖ កម្រិតស្ថិរភាព និងការគ្រប់គ្រងការចូលប្រើប្រាស់ក្នុងការបម្រើសេវាកម្មភ្នាក់ងារ LLM",
+   "summary": "ភ្នាក់ងារ LLM ច្រើនជុំបញ្ជូនបរិបទដែលកើនឡើងម្តងទៀត ដោយពឹងផ្អែកលើឃ្លាំងសម្ងាត់បឋម GPU ដើម្បីកាត់បន្ថយការផ្ទុកឡើងវិញ។ ការស្រាវជ្រាវបង្ហាញថាការកើនឡើងចរាចរណ៍អាចបង្កឱ្យមានការធ្លាក់ចុះឃ្លាំងសម្ងាត់ KV ដែលកាត់បន្ថយអត្រាឈានដល់ឃ្លាំងសម្ងាត់ និងបង្កើនភាពយឺតយ៉ាវយ៉ាងខ្លាំង។ ការគ្រប់គ្រងការចូលប្រើប្រាស់ដូចជាការកំណត់ព្រំដែនវគ្គស្របពេលគ្នាអាចជួយការពារបញ្ហានេះ។",
+   "impact": "ការស្រាវជ្រាវនេះសំខាន់សម្រាប់អ្នកអភិវឌ្ឍន៍ដែលរៀបចំប្រព័ន្ធបម្រើសេវាកម្ម LLM ព្រោះការកើនឡើងចរាចរណ៍អាចបង្កការប៉ះពាល់ដល់ដំណើរការឃ្លាំងសម្ងាត់។ ការអនុវត្តយុទ្ធសាស្ត្រគ្រប់គ្រងការចូលប្រើប្រាស់ត្រឹមត្រូវអាចជួយរក្សាស្ថិរភាពប្រព័ន្ធ។",
+   "keyPoints": [
+    "ភ្នាក់ងារ LLM ពឹងផ្អែកលើឃ្លាំងសម្ងាត់បឋម GPU ដើម្បីជៀសវាងការផ្ទុកឡើងវិញ។",
+    "ការកើនឡើងចរាចរណ៍អាចបង្កការធ្លាក់ចុះឃ្លាំងសម្ងាត់ KV និងបង្កើនភាពយឺតយ៉ាវ។",
+    "បច្ចេកទេសគ្រប់គ្រងការចូលប្រើប្រាស់អាចជួយការពារការធ្លាក់ចុះឃ្លាំងសម្ងាត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "前缀缓存抖动：LLM 代理服务中的稳定性限制与准入控制",
+   "summary": "多轮大语言模型代理在每轮中重新发送不断增长的上下文，依靠 GPU 前缀缓存来绕过冗余的预填充。研究表明，流量激增会在 FCFS 调度下触发持久的 KV 缓存抖动，大幅降低缓存命中率并成倍增加会话延迟。通过有界并发会话或使用暂停上限等准入控制技术，可以有效防止抖动并恢复缓存命中。",
+   "impact": "这项研究对于构建大语言模型代理服务基础设施的开发人员和工程团队非常重要，因为流量激增可能导致严重的缓存抖动和延迟激增。实施适当的并发限制和准入控制策略有助于保持系统稳定性和高缓存命中率。",
+   "keyPoints": [
+    "多轮大语言模型代理依赖 GPU 前缀缓存来绕过冗余预填充。",
+    "流量激增会在 FCFS 调度下触发 KV 缓存抖动，使会话延迟显著倍增。",
+    "稳定性阈值证明了超过全未命中容量会导致缓存命中停止且队列线性增长。",
+    "通过并发限制和准入控制技术可以防止抖动并恢复缓存命中。"
+   ]
+  },
+  "ko": {
+   "title": "프리픽스 캐시 스래싱: LLM 에이전트 서빙에서의 안정성 한계 및 승인 제어",
+   "summary": "다중 턴 LLM 에이전트는 늘어나는 컨텍스트를 반복 전송하며 중복 프리필을 우회하기 위해 GPU 프리픽스 캐시에 의존합니다. 연구에 따르면 트래픽 급증은 지속적인 KV 캐시 스래싱을 유발하여 캐시 적중률을 심각하게 떨어뜨리고 세션 지연 시간을 크게 증가시킬 수 있습니다. 동시 세션 제한이나 일시 중지 상한선과 같은 승인 제어 기술을 통해 스래싱을 방지하고 캐시 적중률을 회복할 수 있습니다.",
+   "impact": "이 연구는 LLM 에이전트 서빙 인프라를 구축하는 개발자와 엔지니어에게 중요합니다. 트래픽 급증으로 인한 캐시 스래싱과 지연 시간 급증을 방지하기 위해 적절한 동시성 제한과 승인 제어 전략을 적용하는 것이 시스템 안정성에 도움이 되기 때문입니다.",
+   "keyPoints": [
+    "다중 턴 LLM 에이전트는 중복 프리필을 우회하기 위해 GPU 프리픽스 캐시에 의존합니다.",
+    "트래픽 급증은 KV 캐시 스래싱을 유발하여 세션 지연 시간을 크게 증가시킬 수 있습니다.",
+    "안정성 임계값은 모든 미스 용량을 초과하면 캐시 적중이 멈추고 큐가 선형적으로 증가함을 보여줍니다.",
+    "동시 세션 제한 및 승인 제어 기술을 통해 스래싱을 방지하고 적중률을 복원할 수 있습니다."
+   ]
+  }
+ }
+}

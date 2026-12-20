@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f8c9f10ba8635148",
+ "contentHash": "66814db93571ee61",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:07:27.279Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+   "summary": "Researchers introduced CARDIO, an echocardiography foundation model trained using a self-supervised paradigm that decouples spatial and temporal representation learning. The model was pretrained on 536K echocardiograms from 15K patients without labels or text reports. It outperformed existing models across seven downstream tasks, including complex diagnoses like differentiating acute myocardial infarction from takotsubo syndrome and detecting atrial septal defect.",
+   "impact": "This approach could improve how foundation models handle medical imaging by separately capturing structural and motion features. For medical developers and researchers, fine-tuning CARDIO may offer higher accuracy in diagnosing challenging cardiac conditions.",
+   "keyPoints": [
+    "CARDIO uses a self-supervised paradigm that decouples spatial and temporal representation learning.",
+    "The model was pretrained on 536K echocardiograms from 15K patients without diagnostic labels or text reports.",
+    "CARDIO outperformed existing weakly supervised foundation models on seven downstream tasks.",
+    "Fine-tuning CARDIO achieved AUROCs of 0.851 for differentiating acute myocardial infarction from takotsubo syndrome and 0.819 for detecting atrial septal defect."
+   ]
+  },
+  "km": {
+   "title": "CARDIO៖ ម៉ូដែលមូលដ្ឋានអេកូស័រដាស្ត្រូក្រាមតាមរយៈការរៀនដោយខ្លួនឯងដែលផ្តាច់ចេញពីគ្នានៃរចនាសម្ព័ន្ធនិងចលនាបេះដូង",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ CARDIO ដែលជាម៉ូដែលមូលដ្ឋានអេកូស័រដាស្ត្រូក្រាមដែលបានបណ្តុះបណ្តាលដោយប្រើគំរូការរៀនដោយខ្លួនឯងថ្មីមួយដែលបំបែកការរៀនតំណាងលំហនិងពេលវេលា។ ម៉ូដែលនេះត្រូវបានបណ្តុះបណ្តាលជាមុនលើអេកូស័រដាស្ត្រូក្រាមចំនួន 536K ពីអ្នកជំងឺ 15K ដោយគ្មានស្លាករោគវិនិច្ឆ័យ ឬរបាយការណ៍អត្ថបទ។ វាបានដំណើរការល្អជាងម៉ូដែលមូលដ្ឋានដែលមានស្រាប់នៅលើកិច្ចការចំនួនប្រាំពីរ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយ改善ពីរបៀបដែលម៉ូដែលមូលដ្ឋានគ្រប់គ្រងរូបភាពវេជ្ជសាស្ត្រដោយចាប់យកលក្ខណៈរចនាសម្ព័ន្ធ និងចលនាដាច់ដោយឡែកពីគ្នា។ សម្រាប់អ្នកអភិវឌ្ឍន៍វេជ្ជសាស្ត្រ ការលៃតម្រូវ CARDIO អាចផ្តល់នូវភាពត្រឹមត្រូវខ្ពស់ជាងមុនក្នុងការធ្វើរោគវិនិច្ឆ័យស្ថានភាពបេះដូងដែលពិបាក។",
+   "keyPoints": [
+    "CARDIO ប្រើប្រាស់គំរូការរៀនដោយខ្លួនឯងដែលបំបែកការរៀនតំណាងលំហ និងពេលវេលា។",
+    "ម៉ូដែលនេះត្រូវបានបណ្តុះបណ្តាលលើអេកូស័រដាស្ត្រូក្រាមចំនួន 536K ពីអ្នកជំងឺ 15K។",
+    "វាបានដំណើរការល្អជាងម៉ូដែលមូលដ្ឋានដែលមានស្រាប់នៅលើកិច្ចការចំនួនប្រាំពីរ។",
+    "វាសម្រេចបាន AUROC ចំនួន 0.851 ក្នុងការបែងចែកជំងឺគាំងបេះដូងស្រួចស្រាវពីជំងឺ takotsubo syndrome និង 0.819 ក្នុងការរកឃើញពិការភាពថាមពលប្រហោងបេះដូង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CARDIO：通过心脏结构和运动解耦自监督学习的超声心动图基础模型",
+   "summary": "研究人员推出了CARDIO，这是一个通过自监督学习范式训练的超声心动图基础模型，该范式将空间和时间表征学习解耦为独立阶段。该模型在来自15K名患者的536K张无诊断标签或文本报告的超声心动图上进行了预训练，并在七个下游任务中表现优于现有模型。在区分急性心肌梗死与takotsubo综合征以及检测房间隔缺损等具有临床挑战性的诊断上，该模型取得了更高的交叉验证AUROC值。",
+   "impact": "这种方法可能会改进基础模型处理医学影像的方式，通过分别捕捉结构和运动特征来提升效果。对于医疗开发者和研究人员来说，微调CARDIO可能会在诊断复杂心脏疾病时提供更高的准确性。",
+   "keyPoints": [
+    "CARDIO采用了一种将空间和时间表征学习解耦的自监督范式。",
+    "该模型在没有诊断标签或文本报告的536K张超声心动图上进行预训练。",
+    "它在七个下游任务中的表现优于现有的弱监督基础模型。",
+    "微调CARDIO在区分急性心肌梗死与takotsubo综合征以及检测房间隔缺损时分别取得了0.851和0.819的AUROC。"
+   ]
+  },
+  "ko": {
+   "title": "CARDIO: 심장 구조 및 운동의 분리된 자기 지도 학습을 통한 심초음파 파운데이션 모델",
+   "summary": "연구원들은 공간 및 시간 표현 학습을 별도의 단계로 분리하는 자기 지도 학습 패러다임을 사용하여 훈련된 심초음파 파운데이션 모델인 CARDIO를 소개했습니다. 이 모델은 진단 레이블이나 텍스트 보고서 없이 15K명의 환자로부터 얻은 536K개의 심초음파로 사전 훈련되었습니다. 7개의 다운스트림 작업에서 기존 모델보다 뛰어난 성능을 보였습니다.",
+   "impact": "이 접근 방식은 구조 및 운동 특징을 개별적으로 포착하여 파운데이션 모델이 의료 이미지를 처리하는 방식을 개선할 수 있습니다. 의료 개발자와 연구원에게 CARDIO의 미세 조정은 까다로운 심장 질환 진단에서 더 높은 정확도를 제공할 수 있습니다.",
+   "keyPoints": [
+    "CARDIO는 공간 및 시간 표현 학습을 분리하는 자기 지도 패러다임을 사용합니다.",
+    "이 모델은 진단 레이블이나 보고서가 없는 15K명의 환자로부터 수집된 536K개의 심초음파로 사전 훈련되었습니다.",
+    "7개의 다운스트림 작업에서 기존의 약지도 파운데이션 모델보다 뛰어난 성과를 거두었습니다.",
+    "급성 심근경색과 takotsubo syndrome 구별 및 심방중격결손 감지에서 각각 0.851과 0.819의 AUROC를 달성했습니다."
+   ]
+  }
+ }
+}

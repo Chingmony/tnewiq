@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a747676f70e4df12",
+ "contentHash": "24ae68c6d694b976",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:11:39.478Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors",
+   "summary": "Researchers introduce WalawAya, a free offline mobile application designed to detect Quranic recitation and Tajweed errors in near-real-time directly on devices. The framework utilizes a base model for transcription and a Tajweed model to identify and annotate rules, both fine-tuned from a Whisper-tiny checkpoint. Deployed on Android using Flutter, the system operates fully on-device to preserve user privacy and eliminate server costs.",
+   "impact": "This tool could provide accessible pronunciation and Tajweed assessment for learners who lack qualified instructors while maintaining user privacy through offline processing. Developers and security teams might look to its resource-efficient design for running complex audio models locally on mobile hardware.",
+   "keyPoints": [
+    "WalawAya is an offline mobile application for on-device recitation assessment.",
+    "It features a base transcription model and a Tajweed error-detection model fine-tuned from Whisper-tiny.",
+    "The app requires 75 MiB of storage and 273MB of RAM during inference with an average response time of 1.03 seconds.",
+    "It operates fully on-device to eliminate server costs and preserve privacy."
+   ]
+  },
+  "km": {
+   "title": "WalawAya៖ ក្របខ័ណ្ឌ ASR ដើមដល់ចប់ដែលមានកម្រិតធនធានសម្រាប់ការរកឃើញការសូត្រគរអាន និងកំហុស Tajweed នៅលើឧបករណ៍ផ្ទាល់",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ WalawAya ដែលជាកម្មវិធីទូរស័ព្ទក្រៅបណ្ដាញឥតគិតថ្លៃសម្រាប់វាយតម្លៃការសូត្រធម៌ និងរកឃើញកំហុស Tajweed ស្ទើរតែក្នុងពេលជាក់ស្ដែងនៅលើឧបករណ៍។ ក្របខ័ណ្ឌនេះប្រើប្រាស់ម៉ូដែលមូលដ្ឋានសម្រាប់បម្លែងជាអត្ថបទ និងម៉ូដែល Tajweed ដើម្បីកំណត់អត្តសញ្ញាណ និងចំណាំច្បាប់ ដែលត្រូវបានកែសម្រួលពី Whisper-tiny។ វាត្រូវបានដាក់ពង្រាយនៅលើ Android ដោយប្រើប្រាស់ Flutter ដើម្បីដំណើរការទាំងស្រុងលើឧបករណ៍។",
+   "impact": "ឧបករណ៍នេះអាចផ្តល់ការវាយតម្លៃការបញ្ចេញសំឡេង និង Tajweed ដល់អ្នកសិក្សាដែលខ្វះខាតគ្រូបង្រៀន និងរក្សាឯកជនភាពរបស់អ្នកប្រើប្រាស់តាមរយៈដំណើរការក្រៅបណ្ដាញ។ អ្នកអភិវឌ្ឍន៍អាចសិក្សាពីការរចនាដ៏មានប្រសិទ្ធភាពនេះសម្រាប់ការដំណើរការម៉ូដែលសំឡេងនៅលើឧបករណ៍ចល័ត។",
+   "keyPoints": [
+    "WalawAya គឺជាកម្មវិធីទូរស័ព្ទក្រៅបណ្ដាញសម្រាប់ការវាយតម្លៃការសូត្រ។",
+    "វាមានម៉ូដែលមូលដ្ឋាន និងម៉ូដែល Tajweed ដែលកែសម្រួលពី Whisper-tiny។",
+    "កម្មវិធីនេះប្រើប្រាស់ទំហំផ្ទុក 75 MiB និង RAM 273MB ជាមួយនឹងពេលវេលាឆ្លើយតបជាមធ្យម 1.03 វិនាទី។",
+    "វាដំណើរការទាំងស្រុងលើឧបករណ៍ដើម្បីលុបបំបាត់ការចំណាយលើម៉ាស៊ីនបម្រើ និងរក្សាឯកជនភាព។"
+   ]
+  },
+  "zh-CN": {
+   "title": "WalawAya：用于端侧检测古兰经诵读和太吉威德错误的资源受限端到端ASR框架",
+   "summary": "研究人员推出了WalawAya，这是一个免费的离线移动应用程序，用于在设备上近乎实时地检测古兰经诵读和太吉威德错误。该框架包含用于准确转录的基础模型以及基于基础模型构建的太吉威德模型，两者均通过Whisper-tiny检查点微调。该应用在Android上使用Flutter部署，完全在本地运行以保护用户隐私并消除服务器成本。",
+   "impact": "该工具可以为缺乏合格教师的学习者提供便捷的发音和太吉威德评估，同时通过离线处理保护用户隐私。开发人员和安全团队可以参考其资源高效的设计，了解如何在移动硬件上本地运行复杂的音频模型。",
+   "keyPoints": [
+    "WalawAya是一个用于端侧诵读评估的离线移动应用程序。",
+    "它包含从Whisper-tiny微调而来的基础转录模型和太吉威德模型。",
+    "在推理过程中，该应用需要75 MiB的存储空间和273MB的内存，平均响应时间为1.03秒。",
+    "它完全在设备上运行，消除了服务器成本并保护了用户隐私。"
+   ]
+  },
+  "ko": {
+   "title": "WalawAya: 쿠란 암송 및 타지위드 오류의 온디바이스 감지를 위한 자원 제약형 엔드투엔드 ASR 프레임워크",
+   "summary": "연구진은 기기에서 직접 쿠란 암송 및 타지위드 오류를 실시간에 가깝게 감지하도록 설계된 무료 오프라인 모바일 애플리케이션인 WalawAya를 발표했습니다. 이 프레임워크는 정확한 전사를 위한 기본 모델과 타지위드 규칙을 식별하는 타지위드 모델로 구성되며, 둘 다 Whisper-tiny 체크포인트에서 미세 조정되었습니다. 안드로이드에서 Flutter를 사용하여 배포된 이 시스템은 사용자 프라이버시를 보호하고 서버 비용을 없애기 위해 완전히 온디바이스로 작동합니다.",
+   "impact": "이 도구는 자격을 갖춘 강사가 부족한 학습자들에게 접근성 높은 발음 및 타지위드 평가를 제공할 수 있으며, 오프라인 처리를 통해 사용자 프라이버시를 유지합니다. 개발자와 보안 팀은 모바일 하드웨어에서 복잡한 오디오 모델을 로컬로 실행하는 효율적인 설계 방식을 참고할 수 있습니다.",
+   "keyPoints": [
+    "WalawAya는 온디바이스 암송 평가를 위한 오프라인 모바일 애플리케이션입니다.",
+    "Whisper-tiny에서 미세 조정된 기본 전사 모델과 타지위드 모델로 구성됩니다.",
+    "추론 중 75 MiB의 저장 공간과 273MB의 RAM이 필요하며, 평균 응답 시간은 1.03초입니다.",
+    "서버 비용을 없애고 프라이버시를 보호하기 위해 완전히 온디바이스로 작동합니다."
+   ]
+  }
+ }
+}

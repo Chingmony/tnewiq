@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "23174ec29ee8718f",
+ "contentHash": "f07f584745901239",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:07:05.265Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Self-Induced Livelock in LLM Agent Harnesses",
+   "summary": "Message compaction in coding agent harnesses can discard files that the language model needs, triggering repetitive cycles of reading and discarding. Researchers tested this phenomenon by replacing the model with a script and analyzing harness code and request sizes. They reproduced loops in six released harnesses and developed a monitor that successfully stopped scripted loops across held-out settings.",
+   "impact": "This issue could impact developers building LLM agents by causing infinite loops, excessive token consumption, and execution failures. Understanding compaction thresholds and using monitors may help teams prevent self-induced livelocks in their agent systems.",
+   "keyPoints": [
+    "Harness message compaction can discard necessary files and trigger self-induced livelock cycles.",
+    "Researchers reproduced loops in six released harnesses, including one instance where Hermes sent 132 million input tokens without result.",
+    "A developed monitor stopped all 48 scripted loops on held-out settings while letting control runs finish.",
+    "Issue reports classified as loop-related more than doubled from 2025Q1 to 2026Q3."
+   ]
+  },
+  "km": {
+   "title": "ការជាប់គាំងដោយខ្លួនឯងនៅក្នុងកម្មវិធីភ្នាក់ងារ LLM",
+   "summary": "ការបង្រួមសារនៅក្នុងកម្មវិធីភ្នាក់ងារសរសេរកូដអាចលុបចោលឯកសារដែលម៉ូដែលភាសាត្រូវការ ដែលនាំឱ្យមានរង្វិលជុំនៃការអាន និងលុបចោលឡើងវិញ។ អ្នកស្រាវជ្រាវបានធ្វើតេស្តបាតុភូតនេះដោយជំនួសម៉ូដែលដោយស្គ្រីបមួយ និងវិភាគកូដកម្មវិធីព្រមទាំងទំហំសំណើ។ ពួកគេបានបង្កើតឡើងវិញនូវរង្វិលជុំនៅក្នុងកម្មវិធីចំនួនប្រាំាំដែលបានចេញផ្សាយ និងបានបង្កើតឧបករណ៍តាមដានដែលអាចបញ្ឈប់រង្វិលជុំស្គ្រីបបានដោយជោគជ័យ។",
+   "impact": "បញ្ហានេះអាចប៉ះពាល់ដល់អ្នកអភិវឌ្ឍន៍ដែលបង្កើតភ្នាក់ងារ LLM ដោយបណ្តាលឱ្យមានរង្វិលជុំគ្មានទីបញ្ចប់ ការប្រើប្រាស់ថូខឹនច្រើនហួសហេតុ និងការបរាជ័យក្នុងការប្រតិបត្តិ។ ការយល់ដឹងអំពីដែនកំណត់នៃការបង្រួមអាចជ่วยឱ្យក្រុមការងារការពារការជាប់គាំងនៅក្នុងប្រព័ន្ធភ្នាក់ងាររបស់ពួកគេ។",
+   "keyPoints": [
+    "ការបង្រួមសារអាចលុបចោលឯកសារចាំបាច់ និងបង្កជាវដ្តនៃការជាប់គាំងដោយខ្លួនឯង។",
+    "អ្នកស្រាវជ្រាវបានបង្កើតរង្វិលជុំឡើងវិញនៅក្នុងកម្មវិធីចំនួនប្រាំមួយដែលបានចេញផ្សាយ។",
+    "ឧបករណ៍តាមដានដែលបានបង្កើតឡើងបានបញ្ឈប់រង្វិលជុំស្គ្រីបទាំងអស់នៅលើការកំណត់ដែលបានរក្សាទុក។",
+    "របាយការណ៍បញ្ហាដែលទាក់ទងនឹងរង្វិលជុំបានកើនឡើងជាងទ្វេដងពីត្រីមាសទី ១ ឆ្នាំ ២០២៥ ដល់ត្រីមាសទី ៣ ឆ្នាំ ២០២៦។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LLM 智能体框架中的自诱导死锁",
+   "summary": "编码智能体框架中的消息压缩可能会丢弃语言模型所需的文件，从而引发读取和丢弃的重复循环。研究人员通过用脚本替换模型并分析框架代码和请求大小来测试这一现象。他们在六个发布的框架中重现了循环，并开发了一个监视器，成功阻止了所有测试设置中的脚本循环。",
+   "impact": "这个问题可能会对构建 LLM 智能体的开发者产生影响，导致无限循环、过多的 Token 消耗以及执行失败。了解压缩阈值并使用监视器可能有助于团队在其智能体系统中防止自诱导死锁。",
+   "keyPoints": [
+    "框架消息压缩可能会丢弃必要的文件并触发自诱导死锁循环。",
+    "研究人员在六个已发布的框架中重现了循环，其中包括 Hermes 发送 1.32 亿个输入 Token 的情况。",
+    "开发的监视器在保留设置上停止了所有 48 个脚本循环，并允许控制运行完成。",
+    "被分类为与循环相关的问题报告份额从 2025 年第一季度到 2026 年第三季度翻了一番多。"
+   ]
+  },
+  "ko": {
+   "title": "LLM 에이전트 하네스의 자체 유도 라이브락",
+   "summary": "코딩 에이전트 하네스의 메시지 압축 기능은 언어 모델에 필요한 파일을 삭제하여 읽기와 삭제의 반복적인 주기를 유발할 수 있습니다. 연구원들은 모델을 스크립트로 교체하고 하네스 코드와 요청 크기를 분석하여 이 현상을 테스트했습니다. 그들은 공개된 6개의 하네스에서 루프를 재현했으며, 분리된 설정에서 스크립트 루프를 모두 차단하는 모니터를 개발했습니다.",
+   "impact": "이 문제는 LLM 에이전트를 구축하는 개발자에게 무한 루프, 과도한 토큰 소비, 실행 실패 등의 영향을 미칠 수 있습니다. 압축 임계값을 이해하고 모니터를 사용하면 팀이 에이전트 시스템에서 자체 유도 라이브락을 방지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "하네스 메시지 압축은 필수 파일을 삭제하고 자체 유도 라이브락 주기를 유발할 수 있습니다.",
+    "연구원들은 공개된 6개의 하네스에서 루프를 재현했습니다.",
+    "개발된 모니터는 분리된 설정에서 모든 48개의 스크립트 루프를 중단시켰습니다.",
+    "루프 관련 문제 보고서의 비중은 2025년 1분기부터 2026년 3분기까지 두 배 이상 증가했습니다."
+   ]
+  }
+ }
+}

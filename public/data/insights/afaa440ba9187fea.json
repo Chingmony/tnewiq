@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "afaa440ba9187fea",
+ "contentHash": "d38b6be85e047785",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:04:54.485Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+   "summary": "Researchers introduced FOCUS, an information-theoretic framework for quantifying observability in offline robot demonstrations. The framework measures whether auxiliary observations provide information about actions beyond policy observations using conditional mutual information. By scoring and filtering demonstrations, FOCUS retains 60 percent of the data while improving closed-loop policy success.",
+   "impact": "This approach could help developers and researchers improve robot imitation learning by efficiently curating demonstration data. Filtering out low-observability data may lead to more reliable closed-loop policies across manipulation tasks.",
+   "keyPoints": [
+    "Introduces FOCUS, a framework for quantifying observability in offline robot demonstrations.",
+    "Uses conditional mutual information between auxiliary observations and actions.",
+    "Improves closed-loop policy success by an average of 20.5 percentage points across six tasks.",
+    "Retains only 60 percent of the demonstrations by filtering out low-observability data."
+   ]
+  },
+  "km": {
+   "title": "អ្វីដែលគោលនយោបាយរបស់អ្នកមិនអាចមើលឃើញ៖ ការគ្រប់គ្រងទិន្នន័យមនុស្សយន្តតាមរយៈការប៉ាន់ស្មានការ observability",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ FOCUS ដែលជាក្របខ័ណ្ឌទ្រឹស្តីព័ត៌មានសម្រាប់វាស់វែងការ observability ក្នុងការបង្ហាញមនុស្សយន្តក្រៅបណ្តាញ។ ក្របខ័ណ្ឌនេះវាស់វែងថាតើការសង្កេតបន្ថែមផ្តល់ព័ត៌មានអំពីសកម្មភាពលើសจากการសង្កេតគោលនយោបាយដែរឬទេ។ តាមរយៈការដាក់ពិន្ទុ និងការត្រងការបង្ហាញ FOCUS រក្សាទុកទិន្នន័យ 60 ភាគរយ ខណៈពេលដែលបង្កើនភាពជោគជ័យនៃគោលនយោបាយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវកែលម្អការរៀនត្រាប់តាមរបស់មនុស្សយន្តតាមរយៈការគ្រប់គ្រងទិន្នន័យបង្ហាញប្រកបដោយប្រសិទ្ធភាព។ ការត្រងចេញទិន្នន័យ observability ទាបអាចនាំឱ្យមានគោលនយោបាយដែលអាចទុកចិត្តបានជាងមុន។",
+   "keyPoints": [
+    "បានណែនាំ FOCUS ដែលជាក្របខ័ណ្ឌសម្រាប់វាស់វែងការ observability ក្នុងការបង្ហាញមនុស្សយន្ត។",
+    "ប្រើប្រាស់ព័ត៌មានទៅវិញទៅមកតាមលក្ខខណ្ឌរវាងការសង្កេតបន្ថែមនិងសកម្មភាព។",
+    "បង្កើនភាពជោគជ័យនៃគោលនយោបាយជាមធ្យម 20.5 ភាគរយនៅទូទាំងភារកិច្ចចំនួនប្រាំុប្រាំ។",
+    "រក្សាទុកត្រឹមតែ 60 ភាគរយនៃការបង្ហាញដោយការត្រងចេញទិន្នន័យ observability ទាប។"
+   ]
+  },
+  "zh-CN": {
+   "title": "你的策略所看不到的：通过可观测性估计进行机器人数据整理",
+   "summary": "研究人员推出了FOCUS，这是一个用于量化离线机器人演示中可观测性的信息论框架。该框架通过条件互信息来测试辅助观测是否提供超出策略观测之外的动作相关信息。通过对演示进行评分和过滤，FOCUS在仅保留60%演示数据的情况下提高了闭环策略的成功率。",
+   "impact": "这种方法可以帮助开发人员和研究人员通过高效整理演示数据来改进机器人模仿学习。过滤掉低可观测性的数据可能会提高各项操作任务中闭环策略的可靠性。",
+   "keyPoints": [
+    "推出了FOCUS框架用于量化离线机器人演示的可观测性。",
+    "利用辅助观测与动作给定策略观测之间的条件互信息。",
+    "在六个操作任务中将闭环策略成功率平均提升了20.5个百分点。",
+    "通过过滤低可观测性数据仅保留了60%的演示。"
+   ]
+  },
+  "ko": {
+   "title": "정책이 볼 수 없는 것: 관측 가능성 추정을 통한 로봇 데이터 큐레이션",
+   "summary": "연구원들은 오프라인 로봇 시연에서 관측 가능성을 정량화하기 위한 정보 이론적 프레임워크인 FOCUS를 도입했습니다. 이 프레임워크는 조건부 상호 정보를 사용하여 보조 관측이 정책 관측을 넘어 행동에 대한 정보를 제공하는지 테스트합니다. 시연에 점수를 매기고 필터링함으로써 FOCUS는 60퍼센트의 데이터만 유지하면서도 폐쇄 루프 정책 성공률을 향상시킵니다.",
+   "impact": "이 접근 방식은 개발자와 연구자들이 시연 데이터를 효율적으로 큐레이션하여 로봇 모방 학습을 개선하는 데 도움을 줄 수 있습니다. 관측 가능성이 낮은 데이터를 필터링하면 조작 작업 전반에서 더 신뢰할 수 있는 폐쇄 루프 정책으로 이어질 수 있습니다.",
+   "keyPoints": [
+    "오프라인 로봇 시연의 관측 가능성을 정량화하는 프레임워크인 FOCUS를 도입했습니다.",
+    "보조 관측과 정책 관측이 주어졌을 때의 행동 간 조건부 상호 정보를 사용합니다.",
+    "6개의 조작 작업에서 폐쇄 루프 정책 성공률을 평균 20.5퍼센트 포인트 향상시켰습니다.",
+    "관측 가능성이 낮은 시연을 필터링하여 시연의 60퍼센트만 유지합니다."
+   ]
+  }
+ }
+}

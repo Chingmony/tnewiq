@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "227f76d5e3d38a9c",
+ "contentHash": "74ccd53a019049ab",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:05:15.263Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+   "summary": "Researchers studied the algorithmic aspects of a generalized front-door criterion proposed by Wu and Robeva, reducing it to d-separation statements. This led to linear-time algorithms for testing, finding, and enumerating minimal front-door adjustment sets, alongside an $O(n(n+m))$ algorithm for minimum-size sets. The authors also extended these algorithms to CPDAGs, MAGs, and PAGs with matching or efficient running times.",
+   "impact": "These algorithms could provide developers and researchers with more efficient tools for causal inference and identifying causal effects from observational data. Security teams and technology users might benefit from improved, faster methods for finding d-separators and covariate adjustment sets in sparse graphs.",
+   "keyPoints": [
+    "A generalized front-door criterion is reduced to d-separation statements, yielding linear-time algorithms for testing and finding adjustment sets.",
+    "An algorithm with $O(n(n+m))$ running time was developed for finding a minimum-size adjustment set.",
+    "The techniques and algorithms were extended to CPDAGs, MAGs, and PAGs.",
+    "The results improve existing algorithms for finding a minimum d-separator or covariate adjustment set."
+   ]
+  },
+  "km": {
+   "title": "សំណុំការកែសម្រួលទ្វារខាងមុខអប្បបរមា៖ ក្បួនដោះស្រាយលឿនសម្រាប់លក្ខខណ្ឌពេញលេញទូទៅ",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីទិដ្ឋភាពក្បួនដោះស្រាយនៃលក្ខខណ្ឌទ្វារខាងមុខទូទៅដែលស្នើឡើងដោយ Wu និង Robeva ដោយកាត់បន្ថយវាទៅជាសេចក្តីថ្លែងការណ៍បំបែក d ។ ការណ៍នេះនាំឱ្យមានក្បួនដោះស្រាយពេលវេលាเชิงបន្ទាត់សម្រាប់ការធ្វើតេស្ត ការស្វែងរក និងការរាយបញ្ជីសំណុំការកែសម្រួលទ្វារខាងមុខអប្បបរមា។",
+   "impact": "ក្បួនដោះស្រាយទាំងនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវឧបករណ៍ដែលមានប្រសិទ្ធភាពជាងមុនសម្រាប់ការសន្និដ្ឋានមូលហេតុពីទិន្នន័យសង្កេត។ ក្រុមការងារសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានផលប្រយោជន៍ពីវិធីសាស្ត្រដែលប្រសើរឡើងសម្រាប់ការស្វែងរកឧបករណ៍បំបែក d និងសំណុំកែសម្រួល covariante ។",
+   "keyPoints": [
+    "លក្ខខណ្ឌទ្វារខាងមុខទូទៅត្រូវបានកាត់បន្ថយទៅជាសេចក្តីថ្លែងការណ៍បំបែក d ។",
+    "ក្បួនដោះស្រាយពេលវេលា $O(n(n+m))$ ត្រូវបានបង្កើតឡើងសម្រាប់ការស្វែងរកសំណុំកែសម្រួលទំហំអប្បបរមា។",
+    "ក្បួនដោះស្រាយត្រូវបានពង្រីកទៅ CPDAGs, MAGs និង PAGs ។",
+    "លទ្ធផលកែលម្អក្បួនដោះស្រាយທີ່ມີស្រាប់សម្រាប់ការស្វែងរកឧបករណ៍បំបែក d អប្បបរមា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "最小前门调整集：广义完全准模型的快速算法",
+   "summary": "研究人员研究了Wu和Robeva提出的广义前门准模型的算法方面，将其简化为d-分离语句。这产生了用于测试、查找和枚举最小前门调整集的线性时间算法，以及用于查找最小大小调整集的 $O(n(n+m))$ 算法。作者还将这些算法扩展到了CPDAG、MAG和PAG，并具有相同的运行时间。",
+   "impact": "这些算法可以为开发人员和研究人员提供更高效的工具，用于因果推断和从观测数据中识别因果效应。安全团队和技术人员可能会受益于在稀疏图中查找d-分离器和协变量调整集的改进且更快速的方法。",
+   "keyPoints": [
+    "广义前门准模型被简化为d-分离语句，从而产生了用于测试和查找调整集的线性时间算法。",
+    "开发了运行时间为 $O(n(n+m))$ 的算法来查找最小大小的调整集。",
+    "该技术和算法已扩展到CPDAG、MAG和PAG。",
+    "这些结果改进了用于查找最小d-分离器或协变量调整集的现有算法。"
+   ]
+  },
+  "ko": {
+   "title": "최소 프론트도어 조정 세트: 일반화된 완전 기준을 위한 고속 알고리즘",
+   "summary": "연구원들은 Wu와 Robeva가 제안한 일반화된 프론트도어 기준의 알고리즘적 측면을 연구하여 이를 d-분리 문으로 환원했습니다. 이는 최소 크기 세트를 찾는 $O(n(n+m))$ 알고리즘과 함께 최소 프론트도어 조정 세트를 테스트, 검색 및 열거하기 위한 선형 시간 알고리즘으로 이어졌습니다. 저자들은 또한 이러한 알고리즘을 CPDAG, MAG 및 PAG로 확장했습니다.",
+   "impact": "이러한 알고리즘은 개발자와 연구원에게 인과 추론 및 관찰 데이터에서 인과 효과를 식별하기 위한 더 효율적인 도구를 제공할 수 있습니다. 보안 팀과 기술 사용자는 희소 그래프에서 d-분리기 및 공변량 조정 세트를 찾는 향상되고 더 빠른 방법의 혜택을 받을 수 있습니다.",
+   "keyPoints": [
+    "일반화된 프론트도어 기준이 d-분리 문으로 환원되어 조정 세트 테스트 및 검색을 위한 선형 시간 알고리즘을 도출했습니다.",
+    "최소 크기의 조정 세트를 찾기 위해 $O(n(n+m))$ 실행 시간의 알고리즘이 개발되었습니다.",
+    "기술과 알고리즘이 CPDAG, MAG, PAG로 확장되었습니다.",
+    "결과는 최소 d-분리기나 공변량 조정 세트를 찾는 기존 알고리즘을 개선합니다."
+   ]
+  }
+ }
+}

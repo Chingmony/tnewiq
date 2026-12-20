@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "626fb22da92bc229",
+ "contentHash": "d056c6a425ac060b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-20T01:10:57.771Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Suppressed, Not Removed: Clean Mentions of a Trigger Raise the Poisoning Threshold but Leave the Backdoor Hidden",
+   "summary": "A study on about 250 poisoned documents shows that adding clean documents containing the trigger followed by ordinary text raises the poisoning threshold significantly. Pretraining models ranging from 70M to 1B parameters revealed that counter-evidence suppresses the backdoor rather than removing it completely. The backdoor can still be revived through reversed triggers, fresh poisons, or minor token alterations, though fine-tuned 7-8B models showed no context that reopens the suppressed backdoor.",
+   "impact": "Security teams and developers should be aware that clean mentions of a trigger only suppress backdoors rather than eliminate them, meaning vulnerabilities can still be revived. Understanding these poisoning thresholds and evaluation confounds may help in designing more robust training and mitigation strategies for large language models.",
+   "keyPoints": [
+    "Clean documents with trigger mentions raise the poisoning threshold steeply.",
+    "Counter-evidence suppresses backdoors rather than completely removing them.",
+    "Reversed triggers, fresh poisons, and extra tokens can revive suppressed backdoors.",
+    "Fine-tuned 7-8B models showed no context that reopens the suppressed backdoor."
+   ]
+  },
+  "km": {
+   "title": "បានត្រឹមដាក់សង្កត់ មិនមែនលុបចោល៖ ការរៀបរាប់ស្អាតពីទ្រីហ្គឺដំឡើងកម្រិតពុល ប៉ុន្តែបន្សល់ទុកប្រហោងខាងក្រោយ",
+   "summary": "ការសិក្សាលើឯកសារពុលប្រហែល ២៥០ បានបង្ហាញថា ការបន្ថែមឯកសារស្អាតដែលមានទ្រីហ្គឺអមដោយអត្ថបទធម្មតា ធ្វើឱ្យកម្រិតពុលឡើងខ្ពស់ខ្លាំង។ ការហ្វឹកហាត់ម៉ូដែលចាប់ពី 70M ដល់ 1B ប៉ារ៉ាម៉ែត្រ បានរកឃើញថាភស្តុតាងបដិសេធត្រឹមតែបង្ក្រាបបេខដូរ (backdoor) ប៉ុណ្ណោះ មិនមែនលុបបំបាត់វាទេ។ បេខដូរនៅតែអាចរស់ឡើងវិញបានតាមរយៈទ្រីហ្គឺបញ្ច្រាស ជាតិពុលថ្មី ឬការបន្ថែមថូខឹនបន្តិចបន្តួច។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍គួរដឹងថាការរៀបរាប់ស្អាតពីទ្រីហ្គឺគ្រាន់តែបង្ក្រាបបេខដូរ មិនមែនលុបបំបាត់វាឡើយ ដែលមានន័យថាភាពងាយរងគ្រោះនៅតែអាចកើតមានឡើងវិញ។ ការស្វែងយល់ពីកម្រិតទាំងនេះអាចជួយក្នុងការរៀបចំយុទ្ធសាស្ត្រការពារដែលកាន់តែរឹងមាំសម្រាប់ម៉ូដែលភាសាខ្នាតធំ។",
+   "keyPoints": [
+    "ឯកសារស្អាតដែលមានការរៀបរាប់ពីទ្រីហ្គឺ ធ្វើឱ្យកម្រិតពុលឡើងខ្ពស់យ៉ាងលឿន។",
+    "ភស្តុតាងបដិសេធត្រឹមតែបង្ក្រាបបេខដូរជាជាងលុបវាចោល។",
+    "ទ្រីហ្គឺបញ្ច្រាស ជាតិពុលថ្មី និងថូខឹនបន្ថែម អាចធ្វើឱ្យបេខដូរដែលត្រូវបង្ក្រាបនោះរស់ឡើងវិញ។",
+    "ម៉ូដែលទំហំ 7-8B ដែលបានលៃតម្រូវរួច មិនបង្ហាញបរិបទណាមួយដែលបើកបេខដូរនោះឡើងវិញទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "被抑制而非移除：触发器的干净提及提高了投毒阈值，但仍使后门保持隐藏",
+   "summary": "一项关于约250份投毒文档的研究表明，添加包含触发器后接普通文本的干净文档会显著提高投毒阈值。对70M到1B参数的预训练模型进行研究发现，反证只是抑制了后门而不是将其移除。通过反向触发器、新鲜投毒或在触发器前增加一个额外的token，仍然可以恢复后门，不过微调后的7-8B模型没有表现出重新开启已被抑制后门的上下文。",
+   "impact": "安全团队和开发者应当注意，触发器的干净提及只能抑制后门而无法将其消除，这意味着漏洞仍然可能被重新激活。理解这些投毒阈值和评估混淆可能有助于为大型语言模型设计更稳健的训练和缓解策略。",
+   "keyPoints": [
+    "包含触发器提及的干净文档会大幅提高投毒阈值。",
+    "反证会抑制后门而不是完全将其移除。",
+    "反向触发器、新鲜投毒以及额外的token可以重新激活后门。",
+    "经过微调的7-8B模型未发现能重新开启被抑制后门的上下文。"
+   ]
+  },
+  "ko": {
+   "title": "제거가 아닌 억제: 트리거에 대한 깨끗한 언급은 포이즈닝 임계값을 높이지만 백도어는 숨겨둔 채 남겨둠",
+   "summary": "약 250개의 포이즈닝된 문서를 대상으로 한 연구에 따르면, 트리거 뒤에 일반 텍스트가 오는 깨끗한 문서를 추가하면 포이즈닝 임계값이 가파르게 상승합니다. 70M에서 1B 매개변수 규모의 모델을 사전 학습한 결과, 반증은 백도어를 완전히 제거하는 것이 아니라 억제하는 것에 그친다는 점이 밝혀졌습니다. 역방향 트리거, 새로운 독성 데이터, 또는 추가 토큰 하나로 백도어를 다시 활성화할 수 있으나, 미세 조정된 7-8B 모델에서는 억제된 백도어를 다시 여는 컨텍스트가 발견되지 않았습니다.",
+   "impact": "보안 팀과 개발자는 트리거에 대한 깨끗한 언급이 백도어를 완전히 없애지 못하고 억제만 한다는 점을 인지해야 하며, 취약성이 다시 살아날 수 있음을 유의해야 합니다. 이러한 포이즈닝 임계값과 평가 혼동 요소를 이해하는 것은 대규모 언어 모델을 위한 더 강력한 학습 및 완화 전략을 설계하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "트리거가 언급된 깨끗한 문서는 포이즈닝 임계값을 급격히 높입니다.",
+    "반증은 백도어를 완전히 제거하는 대신 억제합니다.",
+    "역방향 트리거, 새로운 독성 데이터, 추가 토큰은 억제된 백도어를 부활시킬 수 있습니다.",
+    "미세 조정된 7-8B 모델에서는 억제된 백도어를 다시 여는 컨텍스트가 발견되지 않았습니다."
+   ]
+  }
+ }
+}
