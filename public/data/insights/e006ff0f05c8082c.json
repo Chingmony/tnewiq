@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e006ff0f05c8082c",
+ "contentHash": "0e0edceb3c5a99e4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-21T02:14:39.618Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "summary": "Simon Willison released a new datasette-lite npm package that turns Datasette Lite into a reusable Web Component. The release simplifies self-hosting Datasette Lite, which was previously an undocumented and convoluted process. Additionally, a new configuration tool provides a UI and copy-paste HTML for loading Datasette Lite from UNPKG to display custom data.",
+   "impact": "Developers can now more easily self-host Datasette Lite and embed it into applications using npm or a CDN. The new configuration tool may simplify the process of setting up and displaying custom data.",
+   "keyPoints": [
+    "Datasette Lite runs Datasette entirely in the browser using Pyodide and WebAssembly.",
+    "A new datasette-lite npm package allows it to be used as a reusable Web Component.",
+    "Self-hosting Datasette Lite was previously undocumented and convoluted.",
+    "A configuration tool provides a UI and copy-paste HTML to load it from UNPKG."
+   ]
+  },
+  "km": {
+   "title": "សមាសភាគបណ្តាញ (Datasette Advent Day 20)",
+   "summary": "សាយម៉ុន វីលីសុន (Simon Willison) បានបញ្ចេញកញ្ចប់ npm datasette-lite ថ្មីមួយ ដែលបំប្លែង Datasette Lite ទៅជាសមាសភាគបណ្តាញអាចប្រើឡើងវិញបាន។ ការបញ្ចេញនេះធ្វើឱ្យការបង្ហោះ Datasette Lite ដោយខ្លួនឯងកាន់តែងាយស្រួល ដែលពីមុនជាដំណើរការមិនទាន់បានចងក្រងឯកសារ និងមានភាពស្មុគស្មាញ។ បន្ថែមពីនេះ ឧបករណ៍កំណត់រចនាសម្ព័ន្ធថ្មីផ្តល់នូវចំណុចប្រទាក់អ្នកប្រើ និងកូដ HTML សម្រាប់ចម្លងដាក់ចូល ដើម្បីផ្ទុក Datasette Lite ពី UNPKG និងបង្ហាញទិន្នន័យផ្ទាល់ខ្លួន។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ឥឡូវនេះអាចបង្ហោះ Datasette Lite ដោយខ្លួនឯង និងបង្កប់វាទៅក្នុងកម្មវិធីកាន់តែងាយស្រួលដោយប្រើ npm ឬ CDN។ ឧបករណ៍កំណត់រចនាសម្ព័ន្ធថ្មីអាចជួយសម្រួលដល់ដំណើរការរៀបចំ និងបង្ហាញទិន្នន័យផ្ទាល់ខ្លួន។",
+   "keyPoints": [
+    "Datasette Lite ដំណើរការ Datasette ទាំងស្រុងនៅក្នុងកម្មវិធីរុករកបណ្តាញដោយប្រើ Pyodide និង WebAssembly។",
+    "កញ្ចប់ npm datasette-lite ថ្មីអនុញ្ញាតឱ្យវាត្រូវបានប្រើជាសមាសភាគបណ្តាញអាចប្រើឡើងវិញបាន។",
+    "ការបង្ហោះ Datasette Lite ដោយខ្លួនឯងពីមុនមិនទាន់មានឯកសារចងក្រង និងមានភាពស្មុគស្មាញ។",
+    "ឧបករណ៍កំណត់រចនាសម្ព័ន្ធផ្តល់នូវចំណុចប្រទាក់អ្នកប្រើ និង HTML ដើម្បីផ្ទុកវាពី UNPKG។"
+   ]
+  },
+  "zh-CN": {
+   "title": "网页组件 (Datasette Advent Day 20)",
+   "summary": "Simon Willison 发布了一个新的 datasette-lite npm 软件包，将 Datasette Lite 变成了可重用的网页组件。该发布简化了在自有网站上自行托管 Datasette Lite 的过程，此前这一过程既无文档记录又很复杂。此外，全新的 Datasette Lite 网页组件配置工具提供了一个用户界面以及可直接复制粘贴的 HTML 代码，用于从 UNPKG 加载并显示您自己的数据。",
+   "impact": "开发者现在可以更轻松地自行托管 Datasette Lite，并通过 npm 或 CDN 将其嵌入到应用程序中。新的配置工具可能会简化设置和显示自定义数据的流程。",
+   "keyPoints": [
+    "Datasette Lite 使用 Pyodide 和 WebAssembly 在网页浏览器中完全运行 Datasette。",
+    "新的 datasette-lite npm 软件包将其转变为可重用的网页组件。",
+    "自行托管 Datasette Lite 过去是一个没有文档记录且繁琐的过程。",
+    "配置工具提供了用户界面和可直接复制的 HTML 以从 UNPKG 加载。"
+   ]
+  },
+  "ko": {
+   "title": "웹 컴포넌트 (Datasette Advent Day 20)",
+   "summary": "사이먼 윌리슨(Simon Willison)은 Datasette Lite를 재사용 가능한 웹 컴포넌트로 변환하는 새로운 datasette-lite npm 패키지를 출시했습니다. 이번 표시는 이전에 문서화되지 않고 복잡했던 자체 호스팅 과정을 단순화합니다. 또한 새로운 Datasette Lite 웹 컴포넌트 구성 도구는 UNPKG에서 로드하여 사용자 데이터를 표시할 수 있는 UI와 복사하여 붙여넣을 수 있는 HTML을 제공합니다.",
+   "impact": "개발자들은 이제 npm이나 CDN을 사용하여 Datasette Lite를 더 쉽게 자체 호스팅하고 애플리케이션에 임베드할 수 있습니다. 새로운 구성 도구는 사용자 데이터를 설정하고 표시하는 과정을 단순화할 수 있습니다.",
+   "keyPoints": [
+    "Datasette Lite는 Pyodide와 WebAssembly를 사용하여 웹 브라우저에서 완전히 실행됩니다.",
+    "새로운 datasette-lite npm 패키지는 이를 재사용 가능한 웹 컴포넌트로 전환합니다.",
+    "이전에는 Datasette Lite를 자체 호스팅하는 과정이 문서화되지 않고 복잡했습니다.",
+    "구성 도구는 UNPKG에서 로드하기 위한 UI와 HTML을 제공합니다."
+   ]
+  }
+ }
+}

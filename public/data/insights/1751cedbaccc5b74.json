@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1751cedbaccc5b74",
+ "contentHash": "b489c2e061593ed3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-21T02:15:21.932Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+   "summary": "Following a recent NSA advisory urging a transition to post-quantum cryptography, the Go team recommended updating to Go 1.27.5 and Go 1.26.12. The updates introduce new security measures, such as verifying both legacy Ed25519 and new ML-DSA-44 signatures in the Go Checksum Database transparency log. Additionally, default behaviors in crypto/tls have been updated to prioritize stronger curves like P-384 and P-521 while phasing out certain uses of X25519 and P-256.",
+   "impact": "Developers and security teams may experience increased client CPU usage during TLS handshakes due to the new cryptographic defaults. Teams should evaluate their toolchains, update to the recommended Go versions, and review GODEBUG settings if they need to adjust post-quantum policies or manage latency impacts.",
+   "keyPoints": [
+    "The U.S. NSA issued an advisory urging an immediate transition to post-quantum cryptography on December 2, 2026.",
+    "Go released versions 1.27.5 and 1.26.12 on December 8, 2026, to help protect users.",
+    "The Go Checksum Database transparency log now uses both Ed25519 and ML-DSA-44 signatures.",
+    "Crypto/tls changes increase client CPU usage per handshake by varying degrees depending on the server type."
+   ]
+  },
+  "km": {
+   "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+   "summary": "បន្ទាប់ពីមានការប្រឹក្សាយោបល់ពី NSA ឱ្យមានការផ្លាស់ប្តូរទៅកាន់គ្រីបតូግራាហ្ស៊ីក្រោយសម័យកាលកង់ទិច ក្រុមការងារ Go បានណែនាំឱ្យអាប់ដេតទៅកាន់ Go 1.27.5 និង Go 1.26.12។ ការអាប់ដេតទាំងនេះបាននាំយកមកនូវវិធានការសន្តិសុខថ្មីៗ ដូចជាការផ្ទៀងផ្ទាត់ហត្ថលេខា Ed25519 ចាស់ និងហត្ថលេខា ML-DSA-44 ថ្មីនៅលើកំណត់ហេតុថ្លាថ្លង់របស់ Go Checksum Database។ បន្ថែមពីនេះ អាកប្បកិរិយាលំនាំដើមនៅក្នុង crypto/tls ត្រូវបានកែសម្រួលដើម្បីផ្តល់អាទិភាពដល់ខ្សែកោងខ្លាំងជាងមុន។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍និងសុវត្ថិភាពអាចនឹងជួបប្រទះការប្រើប្រាស់ស៊ីភីយូរបស់អតិថិជនកាន់តែច្រើនឡើងក្នុងអំឡុងពេលធ្វើ χειសស៊ក (handshake) TLS។ ក្រុមការងារគួរតែពិនិត្យមើលឧបករណ៍របស់ពួកគេ និងធ្វើបច្ចុប្បន្នភាពកំណែ Go ដែលបានណែនាំ។",
+   "keyPoints": [
+    "NSA របស់សហរដ្ឋអាមេរិកបានចេញសេចក្តីណែនាំឱ្យផ្លាស់ប្តូរទៅគ្រីបតូግራាហ្ស៊ីក្រោយសម័យកាលកង់ទិចនៅលើថ្ងៃទី ២ ខែធ្នូ ឆ្នាំ ២០២៦។",
+    "Go បានចេញផ្សាយកំណែ 1.27.5 និង 1.26.12 នៅថ្ងៃទី ៨ ខែធ្នូ ឆ្នាំ ២០២៦។",
+    "កំណត់ហេតុថ្លាថ្លង់របស់ Go Checksum Database ឥឡូវនេះមានទាំងហត្ថលេខា Ed25519 និង ML-DSA-44។",
+    "ការផ្លាស់ប្តូរនៅក្នុង crypto/tls បង្កើនការប្រើប្រាស់ស៊ីភីយូរបស់អតិថិជនក្នុងពេលភ្ជាប់ទំនាក់ទំនង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Go、256位ECC与后量子密码学",
+   "summary": "继美国国家安全局于2026年12月2日发布敦促立即向后量子密码学过渡的建议后，Go团队建议升级到2026年12月8日发布的Go 1.27.5和Go 1.26.12。这些更新引入了新的安全措施，例如在Go Checksum Database透明度日志中验证传统的Ed25519签名和新的ML-DSA-44签名。此外，crypto/tls中的默认行为也进行了更改，以优先使用更强大的曲线。",
+   "impact": "开发人员和安全团队在TLS握手期间可能会遇到客户端CPU使用率上升的情况。团队应当评估其工具链，更新至推荐的Go版本，并根据需要检查GODEBUG设置以调整策略。",
+   "keyPoints": [
+    "美国国家安全局于2026年12月2日发布了关于过渡到后量子密码学的建议。",
+    "Go项目于2026年12月8日发布了Go 1.27.5和Go 1.26.12。",
+    "Go Checksum Database透明度日志现在带有Ed25519和ML-DSA-44签名。",
+    "密码学默认行为的更改导致客户端在握手时的CPU开销显著增加。"
+   ]
+  },
+  "ko": {
+   "title": "Go, 256비트 ECC, 그리고 양자 후 암호학",
+   "summary": "미국 국가안보국(NSA)이 양자 후 암호학으로의 즉각적인 전환을 촉구하는 권고안을 발표한 후, Go 팀은 Go 1.27.5 및 Go 1.26.12로 업데이트할 것을 권장했습니다. 이번 업데이트에는 Go 체크섬 데이터베이스(Checksum Database) 투명성 로그에서 기존 Ed25519 서명과 새로운 ML-DSA-44 서명을 모두 검증하는 등의 새로운 보안 조치가 도입되었습니다. 또한 crypto/tls의 기본 동작이 더 강력한 곡선을 우선시하도록 변경되었습니다.",
+   "impact": "개발자와 보안 팀은 새로운 암호화 기본값으로 인해 TLS 핸드셰이크 동안 클라이언트 CPU 사용량이 증가할 수 있습니다. 팀은 툴체인을 평가하고 권장되는 Go 버전으로 업데이트하며 필요한 경우 GODEBUG 설정을 검토해야 합니다.",
+   "keyPoints": [
+    "미국 NSA는 2026년 12월 2일에 양자 후 암호학으로의 즉각적인 전환을 촉구하는 권고를 발행했습니다.",
+    "Go 프로젝트는 사용자 보호를 위해 2026년 12월 8일에 Go 1.27.5와 Go 1.26.12를 출시했습니다.",
+    "Go 체크섬 데이터베이스 투명성 로그는 이제 Ed25519 및 ML-DSA-44 서명을 모두 지원합니다.",
+    "crypto/tls 변경 사항으로 인해 서버 유형에 따라 핸드셰이크당 클라이언트 CPU 사용량이 증가합니다."
+   ]
+  }
+ }
+}

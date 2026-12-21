@@ -1,7 +1,72 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T22:28:04.135Z",
+ "generatedAt": "2026-12-21T02:12:08.210Z",
  "articles": [
+  {
+   "id": "828075cf102cab41",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "gosync 更新公告：v0.14.0 → v0.22.0",
+   "originalUrl": "https://www.oschina.net/news/504414",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "一句话摘要 过去一周，gosync 完成了对上游 rsync 九次增量对齐发布（v0.14.0 至 v0.22.0），关闭了 8 项长期功能缺口，并把交叉编译支持扩展到 plan9 / js / wasip1 等非 Unix 平台。 背景 gosync 采用「检查上游新提交 → 有新提交则对齐、无则不推进」的对齐模式。上游提交按三类处理：非功能语义（CI / 文档 / 测试）...",
+   "publishedAt": "2026-12-21T01:10:36.000Z",
+   "discoveredAt": "2026-12-21T02:12:08.210Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "bb7d780d0206714a"
+  },
+  {
+   "id": "1502e7ab6d694745",
+   "sourceId": "techcrunch-ai",
+   "sourceName": "TechCrunch AI",
+   "originalTitle": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "originalUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "originalLanguage": "en",
+   "originalDescription": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "publishedAt": "2026-12-21T01:00:00.000Z",
+   "discoveredAt": "2026-12-21T02:12:08.210Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "55b215f5e45c3164"
+  },
+  {
+   "id": "925bba83b37d6b33",
+   "sourceId": "aitimes-kr",
+   "sourceName": "AI타임스",
+   "originalTitle": "[AI리더의 서가] LLMOps에서 AgentOps로",
+   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+   "originalLanguage": "ko",
+   "originalDescription": "LLMOps에서 AgentOps로고정완·이나은·이준 | 프리렉2026년 12월 22일추천이유저자는 현장의 혼란에서 출발해 데모 수준의 에이전트를 신뢰할 수 있는 시스템으로 전환하는 실전 운영 기준을 제시합니다. 이 책은 사내 비서 에이전트 프로젝트를 통해 구축, 관측, 통제의 간극을 메우며 AI 백엔드 개발자와 플랫폼 아키텍트가 즉시 적용할 수 있는 보안 거버넌스와 운영 체크리스트를 담았습니다.상세보기 에이전트를 만드는 일은 쉬워졌지만 서비스에 올려 굴리는 일은 전혀 다른 문제다. 오는 22일…",
+   "publishedAt": "2026-12-21T00:00:00.000Z",
+   "discoveredAt": "2026-12-21T02:12:08.210Z",
+   "topics": [
+    "ai"
+   ],
+   "imageUrl": null,
+   "contentHash": "4ecfa79015c6a8c8"
+  },
+  {
+   "id": "e006ff0f05c8082c",
+   "sourceId": "simon-willison",
+   "sourceName": "Simon Willison's Weblog",
+   "originalTitle": "The Web Component (Datasette Advent Day 20)",
+   "originalUrl": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "originalLanguage": "en",
+   "originalDescription": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an…",
+   "publishedAt": "2026-12-20T22:50:17.000Z",
+   "discoveredAt": "2026-12-21T02:12:08.210Z",
+   "topics": [
+    "ai",
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "0e0edceb3c5a99e4"
+  },
   {
    "id": "3c8ab643b440952f",
    "sourceId": "techcrunch-ai",
@@ -371,6 +436,22 @@
    ],
    "imageUrl": null,
    "contentHash": "dbc1715f8c03a6dc"
+  },
+  {
+   "id": "42adc232270c373b",
+   "sourceId": "oschina-news",
+   "sourceName": "开源中国 资讯",
+   "originalTitle": "🔥Jync v2.7.6 · 金仓流式、事件前镜像与 ETL 工作流增强",
+   "originalUrl": "https://www.oschina.net/news/504410",
+   "originalLanguage": "zh-CN",
+   "originalDescription": "本版概要 本版默认启用金仓 syslogical_output 流式复制，新增消息队列事件前镜像、项目级目标标识符大小写与 ETL 工作流节点/调度能力，并加固多引擎 CDC 与页面性能。 新增 金仓 syslogical_output 流式复制：默认通过 kingbase8 驱动逻辑复制 API 使用 START_REPLICATION 推送，降低延迟并在驱动/内核不支持时自动降级...",
+   "publishedAt": "2026-12-20T09:49:34.000Z",
+   "discoveredAt": "2026-12-21T02:12:08.210Z",
+   "topics": [
+    "developer-tools"
+   ],
+   "imageUrl": null,
+   "contentHash": "5f0759ed8b89b7f7"
   },
   {
    "id": "856c729cea433dd4",
@@ -24522,88 +24603,6 @@
    ],
    "imageUrl": null,
    "contentHash": "96deaa99c4283736"
-  },
-  {
-   "id": "b739e894f738c596",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "[게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218353",
-   "originalLanguage": "ko",
-   "originalDescription": "■ 코난테크놀로지(대표 김영섬)는 경남 창원에 '경남 제조AX기술센터'를 개소했다고 밝혔다. 센터는 지역 제조기업의 AI 도입 컨설팅과 기술 실증을 지원하는 거점으로 운영된다. 기업별 AI 우선 적용 업무를 발굴하고, 공정 데이터를 기반으로 적용 타당성과 도입 효과를 검증할 예정이다. 지역 대학·연구기관·기업과는 제조 AI 기술 공동 개발 및 현장 인력 양성을 위한 산학연 협력 체계도 구축한다.■ NC AI(대표 이연수)는 한국능률협회컨설팅(KMAC)과 '제1회 K-뉴딜 아카데미 바르코…",
-   "publishedAt": "2026-12-11T06:00:00.000Z",
-   "discoveredAt": "2026-12-11T10:18:56.255Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "c1e39801b1fee046"
-  },
-  {
-   "id": "320d2e66ccf495d4",
-   "sourceId": "oschina-news",
-   "sourceName": "开源中国 资讯",
-   "originalTitle": "qData 主数据平台（qData-mdm）开源版 v1.0.4 发布：新增文档直达入口，升级任务日志与模型管理",
-   "originalUrl": "https://www.oschina.net/news/504217",
-   "originalLanguage": "zh-CN",
-   "originalDescription": "qData 主数据平台开源版 v1.0.4 正式发布。 本次更新重点完善「查看帮助文档」入口，实现操作页面直达文档中心，同时优化任务日志刷新、检索与下载方式，以及主数据模型信息展示。 开源地址：https://gitee.com/qiantongtech/qData-mdm 01 帮助文档入口完善，操作页面直达文档中心 本次更新完善了页面顶部的「查看帮助文...",
-   "publishedAt": "2026-12-11T05:57:52.000Z",
-   "discoveredAt": "2026-12-11T10:18:56.255Z",
-   "topics": [
-    "developer-tools"
-   ],
-   "imageUrl": null,
-   "contentHash": "8cf0a52999ae2e36"
-  },
-  {
-   "id": "f8940ab7b8b5a580",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "딥시크, IPO 목표 기업가치 330조원...내년 2월 초 상장 신청 전망",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218349",
-   "originalLanguage": "ko",
-   "originalDescription": "딥시크가 기업가치 2500억달러(약 330조원)를 목표로 기업공개(IPO)를 검토 중인 것으로 알려졌다. 불과 두달 전 투자 유치 당시 평가액의 3배에 가까운 규모로, 내년 2월 초 상장을 신청해 내년 중반 증시에 입성한다는 구상이다.로이터는 10일(현지시간) 소식통 2명을 인용, 딥시크가 최근 내부적으로 IPO 목표 기업가치를 논의했으며 내년 2월6일까지 상장 신청서를 제출하는 방안을 검토하고 있다고 보도했다.규제 당국의 심사가 신속하게 이뤄지면 내년 중반 상하이 증권거래소의 기술주 중심…",
-   "publishedAt": "2026-12-11T05:53:00.000Z",
-   "discoveredAt": "2026-12-11T10:18:56.255Z",
-   "topics": [
-    "ai"
-   ],
-   "imageUrl": null,
-   "contentHash": "2e3a028d6a8dacef"
-  },
-  {
-   "id": "8fe8160e374a8750",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "\"GPU 장애, AI한테 맡겨도 될까\"...베슬AI, 장애대응 벤치마크 공개",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218334",
-   "originalLanguage": "ko",
-   "originalDescription": "베슬AI(대표 안재만)는 AI 에이전트의 GPU 클러스터 장애대응 능력을 평가하는 벤치마크 'GC-벤치(GC-Bench)'를 공개했다고 11일 밝혔다.클러스터 내 동일한 'GPU 드라이버 시간 초과 오류' 경고 알림인 경우에도 드라이버 버그, GPU 카드 불량, 최근 승인된 변경 작업, 모니터링 시스템 자체의 오류 등으로 원인이 다양하고, 원인마다 대응책도 달라진다. GC-벤치는 이 같은 상황에서 에이전트가 실제 원인을 찾아내 권한 범위 내에서 조치를 취하며, 보고 내용에 대한 근거를 제시할…",
-   "publishedAt": "2026-12-11T05:44:14.000Z",
-   "discoveredAt": "2026-12-11T10:18:56.255Z",
-   "topics": [
-    "ai",
-    "mobile-hardware"
-   ],
-   "imageUrl": null,
-   "contentHash": "8e9fe392c92e1139"
-  },
-  {
-   "id": "d631f948ae049cc7",
-   "sourceId": "aitimes-kr",
-   "sourceName": "AI타임스",
-   "originalTitle": "클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손",
-   "originalUrl": "https://www.aitimes.com/news/articleView.html?idxno=218352",
-   "originalLanguage": "ko",
-   "originalDescription": "클라이온(대표 김주성)은 GPU 운영관리 솔루션 기업 텐(대표 오세진)과 업무협약(MOU)을 맺고 AIDC 풀스택 사업협력에 나선다고 11일 밝혔다.이번 계약에 따라 클라이온은 텐의 GPU 운영관리 솔루션 'AI펍(Pub)'의 국내 공급 파트너를 맡는다. 양사는 향후 공동 사업 발굴 및 영업, 마케팅, 세미나 개최, 기술 지원 및 교육 등 분야에서 입체적인 협력에 나설 예정이다.AI펍은 GPU 자원을 AI 작업별로 필요한 만큼 할당하고 유휴 자원을 자동으로 회수·재배분하는 솔루션이다. 이…",
-   "publishedAt": "2026-12-11T05:42:26.000Z",
-   "discoveredAt": "2026-12-11T10:18:56.255Z",
-   "topics": [
-    "ai",
-    "mobile-hardware"
-   ],
-   "imageUrl": null,
-   "contentHash": "91d8815aa583dffd"
   }
  ]
 }

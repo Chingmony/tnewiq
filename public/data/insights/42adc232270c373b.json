@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "42adc232270c373b",
+ "contentHash": "5f0759ed8b89b7f7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-21T02:14:51.851Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Jync v2.7.6 Released with Kingbase Streaming, Event Pre-Images, and ETL Workflow Enhancements",
+   "summary": "Jync v2.7.6 introduces default Kingbase syslogical_output streaming replication, message queue event pre-images, project-level target identifier case settings, and enhanced ETL workflow node and scheduling capabilities. It also hardens multi-engine CDC and improves page performance.",
+   "impact": "Developers and database administrators working with multi-engine CDC and Kingbase integrations could experience lower latency and improved reliability. The updates to ETL workflows and identifier handling may streamline data integration processes.",
+   "keyPoints": [
+    "Enabled Kingbase syslogical_output streaming replication by default using kingbase8 driver logical replication API.",
+    "Added message queue event pre-images and project-level target identifier case handling.",
+    "Enhanced ETL workflow nodes and scheduling capabilities while hardening multi-engine CDC and page performance."
+   ]
+  },
+  "km": {
+   "title": "Jync v2.7.6 · ការចម្លងទិន្នន័យស្ទ្រីម Kingbase រូបភាពព្រឹត្តិការណ៍មុន និងការកែលម្អលំហូរការងារ ETL",
+   "summary": "Jync v2.7.6 ដាក់ឱ្យប្រើប្រាស់ជាលំនាំដើមនូវការចម្លងទិន្នន័យស្ទ្រីម Kingbase syslogical_output បន្ថែមរូបភាពព្រឹត្តិការណ៍ជួររង់ចាំសារ ការកំណត់អក្សរតូចធំនៃឧបករណ៍កំណត់គោលដៅកម្រិតគម្រោង និងសមត្ថភាពโหนดលំហូរការងារ ETL ។ វាក៏ពង្រឹង CDC ម៉ាស៊ីនច្រើន និងដំណើរការទំព័រផងដែរ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកគ្រប់គ្រងមូលដ្ឋានទិន្នន័យដែលប្រើប្រាស់ CDC ម៉ាស៊ីនច្រើន និងការរួមបញ្ចូល Kingbase អាចទទួលបានភាពយឺតយ៉ាវទាបជាងមុន។ ការអាប់ដេតលើលំហូរការងារ ETL អាចជួយសម្រួលដល់ដំណើរការរួមបញ្ចូលទិន្នន័យ។",
+   "keyPoints": [
+    "បើកដំណើរការការចម្លងស្ទ្រីម Kingbase syslogical_output ជាលំនាំដើមដោយប្រើ kingbase8 driver logical replication API ។",
+    "បានបន្ថែមរូបភាពព្រឹត្តិការណ៍ជួររង់ចាំសារ និងការគ្រប់គ្រងអក្សរតូចធំនៃឧបករណ៍កំណត់គោលដៅកម្រិតគម្រោង។",
+    "បានកែលម្អโหนดលំហូរការងារ ETL និងសមត្ថភាពកំណត់ពេល រួមទាំងការពង្រឹង CDC ម៉ាស៊ីនច្រើន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "🔥Jync v2.7.6 · 金仓流式、事件前镜像与 ETL 工作流增强",
+   "summary": "Jync v2.7.6 版本默认启用金仓 syslogical_output 流式复制，新增消息队列事件前镜像、项目级目标标识符大小写与 ETL 工作流节点和调度能力。同时，该版本加固了多引擎 CDC 并优化了页面性能。",
+   "impact": "使用多引擎 CDC 和金仓集成的开发人员和技术用户可以体验到更低的延迟与更高的稳定性。ETL 工作流及标识符处理的增强能够简化数据集成与管理流程。",
+   "keyPoints": [
+    "默认通过 kingbase8 驱动逻辑复制 API 使用 START_REPLICATION 推送金仓 syslogical_output 流式复制。",
+    "新增消息队列事件前镜像以及项目级目标标识符大小写设置。",
+    "增强了 ETL 工作流节点和调度能力，并加固了多引擎 CDC 与页面性能。"
+   ]
+  },
+  "ko": {
+   "title": "Jync v2.7.6 · 킹베이스 스트리밍, 이벤트 사전 이미지 및 ETL 워크플로 개선",
+   "summary": "Jync v2.7.6은 킹베이스 syslogical_output 스트리밍 복제를 기본 활성화하며, 메시지 큐 이벤트 사전 이미지, 프로젝트 수준 대상 식별자 대소문자 및 ETL 워크플로 노드와 스케줄링 기능을 추가했습니다. 또한 멀티 엔진 CDC와 페이지 성능을 강화했습니다.",
+   "impact": "멀티 엔진 CDC 및 킹베이스 연동을 사용하는 개발자와 기술 사용자는 지연 시간이 줄어들고 안정성이 향상되는 효과를 얻을 수 있습니다. ETL 워크플로 및 식별자 처리 업데이트는 데이터 통합 프로세스를 간소화할 수 있습니다.",
+   "keyPoints": [
+    "kingbase8 드라이버 논리 복제 API를 사용하여 킹베이스 syslogical_output 스트리밍 복제를 기본 활성화함.",
+    "메시지 큐 이벤트 사전 이미지 및 프로젝트 수준 대상 식별자 대소문자 기능 추가.",
+    "ETL 워크플로 노드 및 스케줄링 기능을 강화하고 멀티 엔진 CDC와 페이지 성능을 보강함."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3e5fdfe834f2445d",
+ "contentHash": "1679c0653ed481c1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-21T02:18:03.174Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+   "summary": "PathMark introduces structured encoding and a two-stage list decoding approach for multi-bit LLM watermarking to improve source tracing. Existing methods can suffer from attribution errors due to single bit errors and exponential overhead. The technique aims to provide reliable recovery of the complete message.",
+   "impact": "This method could improve the reliability of source tracing for LLM outputs by mitigating errors caused by single-bit inaccuracies. Security teams and developers working on model provenance may find this useful for more accurate message recovery.",
+   "keyPoints": [
+    "Focuses on multi-bit LLM watermarking for source tracing.",
+    "Addresses issues where single bit errors lead to incorrect attribution.",
+    "Utilizes structured encoding and two-stage list decoding."
+   ]
+  },
+  "km": {
+   "title": "PathMark: ការអ៊ិនកូដមានរចនាសម្ព័ន្ធ និងការឌិកូដបញ្ជីពីរដំណាក់កាលសម្រាប់ការដាក់ស្លាកទឹក LLM ពហុប៊ីត",
+   "summary": "PathMark ណែនាំអំពីការអ៊ិនកូដមានរចនាសម្ព័ន្ធ និងវិធីសាស្ត្រឌិកូដបញ្ជីពីរដំណាក់កាលសម្រាប់ការដាក់ស្លាកទឹក LLM ពហុប៊ីត ដើម្បីកែលម្អការតាមដានប្រភព។ វិធីសាស្ត្រដែលមានស្រាប់អាចរងការខុសឆ្គងដោយសារតែកំហុសប៊ីតតែមួយ។ បច្ចេកទេសនេះមានគោលបំណងផ្តល់នូវការទាញយកសារពេញលេញឡើងវិញប្រកបដោយភាពជឿជាក់។",
+   "impact": "វិធីសាស្ត្រនេះអាចកែលម្អភាពជឿជាក់នៃការតាមដានប្រភពសម្រាប់ទិន្នផល LLM ដោយកាត់បន្ថយកំហុសដែលបណ្តាលមកពីភាពមិនត្រឹមត្រូវនៃប៊ីតតែមួយ។",
+   "keyPoints": [
+    "ផ្តោតលើការដាក់ស្លាកទឹក LLM ពហុប៊ីតសម្រាប់ការតាមដានប្រភព។",
+    "ដោះស្រាយបញ្ហាកំហុសប៊ីតតែមួយដែលនាំឱ្យមានការកំណត់ប្រភពមិនត្រឹមត្រូវ។",
+    "ប្រើប្រាស់ការអ៊ិនកូដមានរចនាសម្ព័ន្ធ និងការឌិកូដបញ្ជីពីរដំណាក់កាល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "PathMark：用于多比特LLM水印的结构化编码与两阶段列表解码",
+   "summary": "PathMark 引入了结构化编码和两阶段列表解码方法，用于多比特 LLM 水印以改善来源追踪。现有方法可能会因为单比特错误而导致归属错误。该技术旨在提供完整消息的可靠恢复。",
+   "impact": "该方法可以通过减轻由单比特不准确引起的问题，提高 LLM 输出来源追踪的可靠性。从事模型溯源的开发人员和安全团队可能会发现这有助于更准确地恢复消息。",
+   "keyPoints": [
+    "聚焦于用于来源追踪的多比特 LLM 水印。",
+    "解决单比特错误导致归属错误的问题。",
+    "采用结构化编码和两阶段列表解码。"
+   ]
+  },
+  "ko": {
+   "title": "PathMark: 멀티비트 LLM 워터마킹을 위한 구조화된 인코딩 및 2단계 리스트 디코딩",
+   "summary": "PathMark는 소스 추적을 개선하기 위해 멀티비트 LLM 워터마킹을 위한 구조화된 인코딩과 2단계 리스트 디코딩 접근 방식을 도입합니다. 기존 방법들은 단일 비트 오류로 인해 잘못된 귀속을 초래할 수 있습니다. 이 기술은 완전한 메시지의 신뢰할 수 있는 복원을 제공하는 것을 목표로 합니다.",
+   "impact": "이 방법은 단일 비트 오류로 인한 문제를 완화하여 LLM 출력의 소스 추적 신뢰성을 향상시킬 수 있습니다. 모델 출처를 다루는 개발자와 보안 팀은 보다 정확한 메시지 복원에 이를 활용할 수 있습니다.",
+   "keyPoints": [
+    "소스 추적을 위한 멀티비트 LLM 워터마킹에 초점을 둠.",
+    "단일 비트 오류가 잘못된 귀속으로 이어지는 문제를 해결함.",
+    "구조화된 인코딩과 2단계 리스트 디코딩을 활용함."
+   ]
+  }
+ }
+}
