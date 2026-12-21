@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6c96077345de3fa5",
+ "contentHash": "c362c6c5130fd338",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-21T09:07:10.044Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "termlet v0.0.14.2 released, a portable, multi-tabbed character terminal client supporting common protocols and file transfers",
+   "summary": "The termlet terminal client has released version 0.0.14.2, featuring adjustments to the default font for better Windows compatibility. This update follows version 0.0.14.1, which addressed several bugs including address jumping in the address manager and cursor behavior during SSH file transfers. It also fixed progress bar unresponsiveness and unwanted warning outputs for cmd and PowerShell.",
+   "impact": "Users and developers utilizing termlet on Windows may experience improved font compatibility and a more stable terminal interface during SSH file transfers and shell usage.",
+   "keyPoints": [
+    "Version 0.0.14.2 adjusted the default font for better Windows compatibility.",
+    "Version 0.0.14.1 fixed address jumping issues in the address manager.",
+    "Resolved cursor jumping and progress bar unresponsiveness during SSH file uploads and downloads.",
+    "Addressed warning message outputs when opening cmd and PowerShell."
+   ]
+  },
+  "km": {
+   "title": "termlet v0.0.14.2 ត្រូវបានចេញផ្សាយ ដែលជាកម្មវិធីអតិថិជន终端 បុរាណ មានលក្ខណៈងាយស្រួលយកតាមខ្លួន និងផ្ដល់ការគាំទ្រដល់ពិធីការទូទៅ",
+   "summary": "កម្មវិធី termlet បានចេញផ្សាយកំណែ 0.0.14.2 ដោយបានកែសម្រួលពុម្ពអក្សរលំនាំដើម ដើម្បីបង្កើនភាពឆបគ្នានៅលើ Windows។ ការអាប់ដេតនេះកើតឡើងបន្ទាប់ពីកំណែ 0.0.14.1 ដែលបានដោះស្រាយបញ្ហាក្នុងកម្មវិធីគ្រប់គ្រងអាសយដ្ឋាន និងបញ្ហាទាក់ទងនឹងការផ្ទេរឯកសារតាម SSH។ វាក៏បានแก้ปัญหาការបង្ហាញរបារវឌ្ឍនភាព និងការចេញផ្សាយសារព្រមានពេលបើក cmd និង PowerShell ផងដែរ។",
+   "impact": "អ្នកប្រើប្រាស់ដែលប្រើប្រាស់ termlet អាចទទួលបានបទពិសោធន៍ប្រសើរជាងមុនទាក់ទងនឹងភាពឆបគ្នានៃពុម្ពអក្សរនៅលើ Windows និងស្ថិរភាពក្នុងអំឡុងពេលផ្ទេរឯកសារតាម SSH។",
+   "keyPoints": [
+    "កំណែ 0.0.14.2 បានកែសម្រួលពុម្ពអក្សរលំនាំដើមសម្រាប់ Windows។",
+    "កំណែ 0.0.14.1 បានដោះស្រាយបញ្ហាការអូសអាសយដ្ឋាន។",
+    "បានแก้ปัญหาទាក់ទងនឹងរបារវឌ្ឍនភាពពេលផ្ទុកឯកសារឡើងលើ ឬទាញយកតាម SSH។",
+    "បានដោះស្រាយការបង្ហាញសារព្រមានសម្រាប់ cmd និង PowerShell។"
+   ]
+  },
+  "zh-CN": {
+   "title": "termlet v0.0.14.2发布，一个便携级、多标签、支持常见协议和文件传输、界面极简的字符终端客户端软件",
+   "summary": "字符终端客户端软件 termlet 发布了 v0.0.14.2 版本，主要调整了缺省字体以获得更好的 Windows 兼容性。此版本紧随 v0.0.14.1，后者解决了地址管理器中拖动地址引发乱跳、SSH 文件传输时光标乱跳以及进度条没反应等问题。同时，v0.0.14.1 还解决了 cmd 和 PowerShell 打开时的警告信息输出等缺陷。",
+   "impact": "使用 termlet 的开发者和用户可能会在 Windows 环境下获得更好的字体渲染以及更稳定的 SSH 文件传输体验，减少因界面光标乱跳和进度条失灵带来的干扰。",
+   "keyPoints": [
+    "v0.0.14.2 调整了缺省字体以提升 Windows 兼容性。",
+    "v0.0.14.1 解决了地址管理器中拖动地址引发乱跳的问题。",
+    "修复了 SSH 上传或下载文件时激活窗口引发光标乱跳及进度条没反应的故障。",
+    "解决了 cmd 和 PowerShell 打开时的警告信息输出问题。"
+   ]
+  },
+  "ko": {
+   "title": "termlet v0.0.14.2 출시, 휴대용, 다중 탭, 일반 프로토콜 및 파일 전송을 지원하는 미니멀 문자 터미널 클라이언트 소프트웨어",
+   "summary": "터미널 클라이언트 소프트웨어 termlet이 v0.0.14.2 버전을 출시했으며, 더 나은 Windows 호환성을 위해 기본 글꼴을 조정했습니다. 이 업데이트는 주소 관리자의 드래그 문제, SSH 파일 전송 중 커서 튀 현상, 진행률 표시줄 응답 없음 문제 등을 해결한 v0.0.14.1에 이어 제공됩니다. 또한 cmd와 PowerShell 열 때 발생하는 경고 메시지 출력 문제도 해결되었습니다.",
+   "impact": "termlet을 사용하는 개발자와 사용자는 Windows 환경에서 향상된 글꼴 호환성과 더 안정적인 SSH 파일 전송 기능을 경험할 수 있습니다.",
+   "keyPoints": [
+    "v0.0.14.2에서는 Windows 호환성을 개선하기 위해 기본 글꼴이 조정되었습니다.",
+    "v0.0.14.1에서는 주소 관리자 내 주소 드래그 시 발생하는 튀는 현상이 해결되었습니다.",
+    "SSH 파일 업로드 및 다운로드 시 커서 튀 현상과 진행률 표시줄 오류가 수정되었습니다.",
+    "cmd 및 PowerShell 실행 시 불필요한 경고 메시지 출력이 해결되었습니다."
+   ]
+  }
+ }
+}

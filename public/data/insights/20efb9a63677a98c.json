@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "20efb9a63677a98c",
+ "contentHash": "d67af12099bebafd",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-21T09:07:59.326Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "DBCart 5.0.0-beta.2 Released: Backend Permission Layering and System Updates Handled by DBPanel",
+   "summary": "DBCart 5.0.0-beta.2 has been released with backend permissions split into read-only, modifiable, and sensitive actions. Sensitive operations now require current password confirmation before saving, and the store backend only checks and prompts for new versions while actual updates are handled by DBPanel. DBCart is a multilingual cross-border e-commerce system designed for overseas brands, foreign trade retailers, and cross-border sellers supporting private deployment.",
+   "impact": "Administrators and security teams may benefit from the refined permission layering and password confirmation requirements for sensitive actions. Developers and users managing deployments should note the updated process where system updates are handled through DBPanel.",
+   "keyPoints": [
+    "Backend permissions are split into read-only, modifiable, and sensitive actions.",
+    "Sensitive operations require current password confirmation before saving.",
+    "The store backend only checks and prompts for new versions.",
+    "Actual system updates are now handled by DBPanel."
+   ]
+  },
+  "km": {
+   "title": "DBCart 5.0.0-beta.2 ដាក់ឱ្យដំណើរការ៖ ការបែងចែកសិទ្ធិផ្នែកខាងក្រោយ និងការអាប់ដេតប្រព័ន្ធគ្រប់គ្រងដោយ DBPanel",
+   "summary": "DBCart 5.0.0-beta.2 ត្រូវបានដាក់ឱ្យដំណើរការហើយ ដោយកំណែនេះបានបែងចែកសិទ្ធិផ្នែកខាងក្រោយទៅជាសិទ្ធិអានតែប៉ុណ្ណោះ កែប្រែបាន និងសកម្មភាពរសើប។ ប្រតិបត្តិការរសើបឥឡូវនេះទាមទារឱ្យមានការបញ្ជាក់ពាក្យសម្ងាត់បច្ចុប្បន្នមុនពេលរក្សាទុក ហើយផ្នែកខាងក្រោយរបស់ហាងគ្រាន់តែពិនិត្យ និងជូនដំណឹងអំពីកំណែថ្មី ខណៈដែលការអាប់ដេតពិតប្រាកដត្រូវ បានគ្រប់គ្រងដោយ DBPanel។ DBCart គឺជាប្រព័ន្ធផ្សារទំនើបអន្តរជាតិពហុភាសាដែលគាំទ្រដល់ការដាក់ពង្រាយឯកជន។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកគ្រប់គ្រងអាចទទួលបានអត្ថប្រយោជន៍ពីការបែងចែកសិទ្ធិដែលបានកែលម្អ និងតម្រូវការបញ្ជាក់ពាក្យសម្ងាត់សម្រាប់សកម្មភាពរសើប។ អ្នកអភិវឌ្ឍន៍គួរតែចំណាំពីដំណើរការអាប់ដេតប្រព័ន្ធថ្មីតាមរយៈ DBPanel។",
+   "keyPoints": [
+    "សិទ្ធិផ្នែកខាងក្រោយត្រូវបានបែងចែកជាសិទ្ធិអាន កែប្រែ និងសកម្មភាពរសើប។",
+    "ប្រតិបត្តិការរសើបត្រូវការការបញ្ជាក់ពាក្យសម្ងាត់បច្ចុប្បន្នមុនពេលរក្សាទុក។",
+    "ផ្នែកខាងក្រោយរបស់ហាងគ្រាន់តែពិនិត្យ និងជូនដំណឹងអំពីកំណែថ្មីប៉ុណ្ណោះ។",
+    "ការអាប់ដេតប្រព័ន្ធពិតប្រាកដត្រូវបានធ្វើឡើងដោយ DBPanel។"
+   ]
+  },
+  "zh-CN": {
+   "title": "DBCart 5.0.0-beta.2 发布｜后台权限分层，系统更新改由 DBPanel 完成",
+   "summary": "DBCart 5.0.0-beta.2 现已发布。本版本把后台权限拆成只读、可改和敏感动作，敏感操作保存前需再确认当前密码。商城后台只检查并提示新版本，实际更新改由 DBPanel 完成。DBCart 是面向出海品牌、外贸零售商和跨境卖家的多语言跨境商城系统，支持私有化部署。",
+   "impact": "安全团队和管理员可能会受益于细化的后台权限分层以及敏感操作的密码确认机制。开发者和使用者需要注意系统更新方式的变更，实际更新现在由 DBPanel 来完成。",
+   "keyPoints": [
+    "后台权限被拆分为只读、可改和敏感动作。",
+    "敏感操作在保存前需要再次确认当前密码。",
+    "商城后台仅负责检查并提示新版本。",
+    "实际的系统更新改由 DBPanel 完成。"
+   ]
+  },
+  "ko": {
+   "title": "DBCart 5.0.0-beta.2 출시: 백엔드 권한 계층화 및 DBPanel을 통한 시스템 업데이트 처리",
+   "summary": "DBCart 5.0.0-beta.2가 출시되었습니다. 이 버전은 백엔드 권한을 읽기 전용, 수정 가능, 민감한 작업으로 나누었으며, 민감한 작업은 저장하기 전에 현재 비밀번호를 다시 확인해야 합니다. 상점 백엔드는 새 버전을 확인하고 알림만 제공하며, 실제 업데이트는 DBPanel에서 처리합니다. DBCart는 해외 브랜드, 대외 무역 소매업체, 국경 간 판매자를 위한 다국어 국경 간 상점 시스템으로 자체 구축을 지원합니다.",
+   "impact": "관리자와 보안 팀은 세분화된 권한 계층화와 민감한 작업에 대한 비밀번호 확인 요구 사항의 이점을 누릴 수 있습니다. 개발자와 사용자는 DBPanel을 통해 시스템 업데이트가 처리되는 변경된 프로세스를 인지해야 합니다.",
+   "keyPoints": [
+    "백엔드 권한이 읽기 전용, 수정 가능, 민감한 작업으로 분할되었습니다.",
+    "민감한 작업은 저장 전 현재 비밀번호 확인이 필요합니다.",
+    "상점 백엔드는 새 버전을 확인하고 알림만 제공합니다.",
+    "실제 시스템 업데이트는 DBPanel에서 처리됩니다."
+   ]
+  }
+ }
+}
