@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cb3a4c338e6f9761",
+ "contentHash": "0ea5ef4ecb943652",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T22:08:47.965Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "My 2026 in Agents",
+   "summary": "Docker has shifted its approach to AI agents throughout 2026, moving from restricting write access to utilizing autonomous agent teams that push signed commits daily. To achieve this safely, Docker shipped sandboxes running on microVMs, open-source Docker Sandbox Kits, centralized AI Governance controls, cloud sandboxes, and built-in inference with zero data retention. The author notes that while isolation and versioned agent setups are now commodities, challenges remain regarding AI-generated slop and the need for proper agent identities.",
+   "impact": "Security teams and developers may benefit from using sandboxed microVMs, credential proxies, and governance controls to let AI agents perform tasks safely without holding real tokens. However, teams may still need to address the overhead of AI-generated content and establish clear review practices for code and documents.",
+   "keyPoints": [
+    "Docker Sandboxes use microVMs and network/file policies to isolate coding agents and inject credentials without exposing real tokens.",
+    "Docker Sandbox Kits package agent tools and permissions into OCI images, allowing them to be versioned and shared.",
+    "AI Governance features enable organizations to set network, file, credential, and MCP rules across sandboxes, with SIEM audit log streaming.",
+    "Built-in inference was added for open-weight models like GLM, Kimi, and DeepSeek, routing traffic through Docker with zero data retention."
+   ]
+  },
+  "km": {
+   "title": "ឆ្នាំ ២០២៦ របស់ខ្ញុំជាមួយភ្នាក់ងារ AI",
+   "summary": "Docker បានផ្លាស់ប្តូរទស្សនៈរបស់ខ្លួនលើភ្នាក់ងារ AI ពេញមួយឆ្នាំ ២០២៦ ដោយប្តូរពីការមិនឱ្យសរសេរកូដ មកអនុញ្ញាតឱ្យក្រុមភ្នាក់ងារ AI រុញកូដដែលបានចុះហត្ថលេខាចូលទៅក្នុងប្រ៉ូសេតរាល់ថ្ងៃ។ ដើម្បីសុវត្ថិភាព Docker បានបញ្ចេញប្រព័ន្ធ Sandbox ដំណើរការលើ microVMs, Docker Sandbox Kits ប្រភពបើកចំហ, ការគ្រប់គ្រងអភិបាលកិច្ច AI, Cloud Sandboxes និងការសន្និដ្ឋានដែលមានស្រាប់ដោយគ្មានការរក្សាទុកទិន្នន័យ។ អ្នកនិពន្ធបានកត់សម្គាល់ថា ទោះបីជាការដាក់ឱ្យនៅដាច់ដោយឡែកនិងការគ្រប់គ្រងកំណែជាច្រើនត្រូវបានបង្កើតឡើងក៏ដោយ ក៏បញ្ហាទាក់ទងនឹងមាតិកា AI ច្រើនពេកនិងអត្តសញ្ញាណភ្នាក់ងារនៅតែជាកង្វល់។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចទទួលបានផលចំណេញពីការប្រើប្រាស់ microVMs, ការបញ្ជូនសិទ្ធិ និងការគ្រប់គ្រងអភិបាលកិច្ច ដើម្បីអនុញ្ញាតឱ្យភ្នាក់ងារ AI អនុវត្តការងារប្រកបដោយសុវត្ថិភាពដោយមិនកាន់តូកិនពិតប្រាកដ។ ទោះយ៉ាងណា ក្រុមការងារប្រហែលជាត្រូវដោះស្រាយបញ្ហាមាតិកាដែលបង្កើតដោយ AI និងបង្កើតការពិនិត្យឡើងវិញឱ្យបានច្បាស់លាស់។",
+   "keyPoints": [
+    "Docker Sandboxes ប្រើប្រាស់ microVMs និងគោលនយោបាយបណ្តាញដើម្បីផ្ដាច់ភ្នាក់ងារសរសេរកូដ និងបញ្ចូលសិទ្ធិដោយមិនបង្ហាញតូកិនពិតប្រាកដ។",
+    "Docker Sandbox Kits រុំខ្ចប់ឧបករណ៍និងការអនុញ្ញាតរបស់ភ្នាក់ងារជា OCI images ដើម្បីងាយស្រួលគ្រប់គ្រងកំណែនិងចែករំលែក។",
+    "មុខងារអភិបាលកិច្ច AI អនុញ្ញាតឱ្យស្ថាប័នកំណត់ច្បាប់បណ្តាញ ប្រព័ន្ធឯកសារ សិទ្ធិ និងឧបករណ៍ MCP លើ sandbox ទាំងអស់។",
+    "ការសន្និដ្ឋានដែលមានស្រាប់ត្រូវបានបន្ថែមសម្រាប់ម៉ូដែលដូចជា GLM, Kimi និង DeepSeek ដោយបញ្ជូនទិន្នន័យតាមរយៈ Docker ដោយគ្មានការរក្សាទុកទិន្នន័យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "我的2026年：与AI代理同行的日子",
+   "summary": "在整个2026年，Docker对AI代理的态度发生了转变，从最初的禁止写入权限转变为如今让代理团队每天推送已签名的代码提交。为了安全地实现这一点，Docker推出了基于微虚拟机（microVM）的沙箱、开源的Docker Sandbox Kits、集中式AI治理控制、云沙箱以及零数据保留的内置推理功能。作者指出，虽然隔离和版本化的代理设置已经普及，但AI生成内容的泛滥以及对妥善代理身份的需求仍然是需要面对的问题。",
+   "impact": "安全团队和开发人员可以利用沙箱微虚拟机、凭据代理和治理控制，让AI代理在不持有真实令牌的情况下安全执行任务。不过，团队可能仍需应对AI生成内容的额外成本，并为代码和文档建立清晰的审查实践。",
+   "keyPoints": [
+    "Docker Sandboxes使用microVM以及网络和文件策略来隔离编程代理，并在出口处添加凭据，使代理无需持有真实令牌。",
+    "Docker Sandbox Kits将代理的工具、配置和权限打包为普通的OCI镜像，从而实现版本控制和共享。",
+    "AI治理功能允许组织为本地沙箱统一设置网络、文件系统、凭据和MCP工具规则，并向SIEM流式传输审计日志。",
+    "沙箱新增了内置推理功能，支持GLM、Kimi和DeepSeek等开源权重模型，并通过Docker进行路由且零数据保留。"
+   ]
+  },
+  "ko": {
+   "title": "에이전트와 함께한 나의 2026년",
+   "summary": "Docker는 2026년 한 해 동안 AI 에이전트에 대한 접근 방식을 전환하여, 쓰기 권한을 제한하던 것에서 에이전트 팀이 매일 서명된 커밋을 푸시하도록 허용하는 방식으로 발전했습니다. 이를 안전하게 달성하기 위해 Docker는 마이크로VM 기반의 샌드박스, 오픈 소스 Docker Sandbox Kits, 중앙 집중식 AI 거버넌스 제어, 클라우드 샌드박스 및 제로 데이터 보존이 적용된 내장 추론 기능을 출시했습니다. 저자는 격리 및 버전 관리되는 에이전트 설정이 보편화되었음에도 불구하고, AI가 생성한 콘텐츠의 문제와 적절한 에이전트 신원의 필요성은 여전히 과제로 남아있다고 지적합니다.",
+   "impact": "보안 팀과 개발자는 샌드박스 마이크로VM, 자격 증명 프록시, 거버넌스 제어를 활용하여 AI 에이전트가 실제 토큰을 보유하지 않고도 안전하게 작업을 수행하도록 할 수 있습니다. 그러나 팀은 AI가 생성한 콘텐츠의 오버헤드를 해결하고 코드 및 문서에 대한 명확한 검토 관행을 수립해야 할 수도 있습니다.",
+   "keyPoints": [
+    "Docker Sandboxes는 microVM과 네트워크 및 파일 정책을 사용하여 코딩 에이전트를 격리하고, 실제 토큰을 노출하지 않으며 요청에 자격 증명을 추가합니다.",
+    "Docker Sandbox Kits는 에이전트의 도구, 구성, 권한을 일반 OCI 이미지로 패키징하여 버전 관리 및 공유가 가능하게 합니다.",
+    "AI 거버넌스 기능은 조직이 네트워크, 파일 시스템, 자격 증명, MCP 도구에 대한 규칙을 한 번 설정하여 로컬 샌드박스 전체에 적용할 수 있도록 합니다.",
+    "GLM, Kimi, DeepSeek 같은 오픈 웨이트 모델을 위한 내장 추론 기능이 추가되었으며 데이터 보존 없이 Docker를 통해 라우팅됩니다."
+   ]
+  }
+ }
+}

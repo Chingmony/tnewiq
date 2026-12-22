@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "103d800d193f97bd",
+ "contentHash": "597e8cc9a04ff137",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T22:07:58.677Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "summary": "The World Wide Web Consortium (W3C) reset all account passwords after an attacker breached its network via a public HTML validator. The attacker accessed internal systems for 32 hours before being cut off and copied a store of hashed account passwords. The intruder also read or accessed other data during the incident.",
+   "impact": "This security breach could indicate risks associated with public-facing validation tools serving as entry points to internal networks. Organizations may need to review similar validation services to protect user credentials and internal infrastructure.",
+   "keyPoints": [
+    "W3C suffered a network breach through its public HTML validator.",
+    "The attacker maintained access to internal systems for 32 hours.",
+    "Hashed account passwords were stolen during the incident.",
+    "W3C responded by resetting every account password."
+   ]
+  },
+  "km": {
+   "title": "ហacker រំលោភចូល W3C តាមរយៈកំហុស HTML Validator ដ៏គ្រោះថ្នាក់ ដោយលួចកូដសម្ងាត់ពាក្យសម្ងាត់គណនី",
+   "summary": "អង្គការស្តង់ដារបណ្តាញ World Wide Web Consortium (W3C) បានកំណត់ពាក្យសម្ងាត់គណនីឡើងវិញទាំងអស់ បន្ទាប់ពីការវាយប្រហារបានចូលទៅក្នុងប្រព័ន្ធបណ្តាញរបស់ខ្លួនតាមរយៈកម្មវិធីពិនិត្យ HTML ជាសាធារណៈ។ អ្នកវាយប្រហារបានចូលទៅក្នុងប្រព័ន្ធខាងក្នុងរយៈពេល 32 ម៉ោង មុនពេលត្រូវបានកាត់ផ្តាច់ និងបានចម្លងឃ្លាំងទិន្នន័យពាក្យសម្ងាត់ដែលមានកូដហាស់។ អង្គការនេះបានបញ្ជាក់ថា អ្នកវាយប្រហារក៏បានអាន ឬចូលមើលទិន្នន័យផ្សេងទៀតផងដែរ។",
+   "impact": "ឧប្បត្តិហេតុនេះអាចបង្ហាញពីហានិភ័យនៃឧបករណ៍ពិនិត្យសាធារណៈដែលបើកផ្លូវចូលទៅកាន់ប្រព័ន្ធបណ្តាញខាងក្នុង។ ក្រុមការងារផ្នែកសុវត្ថិភាពអាចចាំបាច់ពិនិត្យមើលសេវាកម្មស្រដៀងគ្នានេះ ដើម្បីការពារព័ត៌មានសម្ងាត់របស់អ្នកប្រើប្រាស់។",
+   "keyPoints": [
+    "W3C រងការ breaches ប្រព័ន្ធបណ្តាញតាមរយៈ HTML Validator ជាសាធារណៈ។",
+    "អ្នកវាយប្រហារមានសិទ្ធិចូលប្រើប្រព័ន្ធខាងក្នុងរយៈពេល 32 ម៉ោង។",
+    "ពាក្យសម្ងាត់គណនីដែលបានកូដហាស់ត្រូវបានគេលួច។",
+    "W3C បានកំណត់ពាក្យសម្ងាត់គណនីទាំងអស់ឡើងវិញជាវិធានការឆ្លើយតប។"
+   ]
+  },
+  "zh-CN": {
+   "title": "黑客通过严重的HTML Validator漏洞入侵W3C并窃取账户密码哈希",
+   "summary": "万维网联盟（W3C）表示，在一名攻击者通过其公共HTML validator入侵网络并复制其存储的账户密码哈希后，该组织已重置了所有账户密码。攻击者在上周晚些时候入侵并在内部系统中移动了32小时后才被切断访问。该组织称攻击者在事件期间还读取或访问了其他数据。",
+   "impact": "此次安全事件可能表明面向公众的验证工具存在成为内部网络入侵入口的风险。安全团队和技术组织可能需要重新审视类似服务，以防范凭据泄露并保护内部基础设施。",
+   "keyPoints": [
+    "W3C通过其公共HTML validator遭到网络入侵。",
+    "攻击者在内部系统中活动了32小时才被切断。",
+    "事件期间存储的账户密码哈希被窃取。",
+    "W3C作为回应已重置了所有账户密码。"
+   ]
+  },
+  "ko": {
+   "title": "해커, 치명적인 HTML Validator 결함을 통해 W3C 침해 및 계정 비밀번호 해시 탈취",
+   "summary": "웹 표준 기구인 월드 와이드 웹 콘소시엄(W3C)은 공개 HTML validator를 통해 네트워크에 침입한 공격자가 계정 비밀번호 해시 저장소를 복사해 간 후 모든 계정 비밀번호를 재설정했다고 밝혔습니다. 공격자는 지난주 후반에 침입하여 차단될 때까지 32시간 동안 내부 시스템을 돌아다녔습니다. 공격자는 이 과정에서 다른 데이터를 읽거나 접근하기도 했습니다.",
+   "impact": "이번 보안 침해 사고는 공개된 검증 도구가 내부 네트워크로 향하는 진입점 역할을 할 수 있는 위험을 시사할 수 있습니다. 보안 팀은 사용자 자격 증명과 내부 인프라를 보호하기 위해 유사한 검증 서비스를 검토해야 할 수 있습니다.",
+   "keyPoints": [
+    "W3C가 공개 HTML validator를 통해 네트워크 침해를 당했습니다.",
+    "공격자는 차단되기 전까지 32시간 동안 내부 시스템에 접근했습니다.",
+    "사고 동안 계정 비밀번호 해시가 도난당했습니다.",
+    "W3C는 모든 계정 비밀번호를 재설정하여 대응했습니다."
+   ]
+  }
+ }
+}

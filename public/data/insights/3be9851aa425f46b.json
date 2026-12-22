@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3be9851aa425f46b",
+ "contentHash": "3a10945e88eabb14",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T22:07:14.205Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+   "summary": "AWS has introduced the Harvey Legal AI connector for AWS Quick, making Harvey available as a built-in connector in the AWS Quick industry catalog preview. The integration uses the Model Context Protocol (MCP) to connect AWS Quick's agent workspace with Harvey's legal knowledge and document analysis platform. This allows in-house legal teams to combine Harvey's capabilities with internal business data for chat and workflow automation.",
+   "impact": "Technology users and legal teams could streamline complex document research and drafting by automating workflows directly within their agent workspace. Developers and security teams may benefit from standardized MCP connections that securely link external AI platforms with internal company data while retaining source citations for review.",
+   "keyPoints": [
+    "AWS Quick now features a built-in Harvey Legal AI connector in its industry catalog preview.",
+    "The integration relies on Harvey's Model Context Protocol (MCP) server to connect the agent workspace with legal tools.",
+    "Tools available at launch include ask_harvey, list_vault_projects, ask_about_vault, list_knowledge_sources, and ask_with_knowledge_source.",
+    "Workflows can be saved as reusable Skills to standardize processes like drafting memos and reviewing contract clauses."
+   ]
+  },
+  "km": {
+   "title": "បង្កើតដំណើរការការងារភ្នាក់ងារសម្រាប់ក្រុមច្បាប់ក្នុងផ្ទះជាមួយ AWS Quick និង Harvey",
+   "summary": "AWS បានដាក់បញ្ចូលឧបករណ៍ភ្ជាប់ Harvey Legal AI សម្រាប់ AWS Quick ដោយធ្វើឱ្យ Harvey អាចរកបានជាឧបករណ៍ភ្ជាប់ដែលភ្ជាប់មកជាមួយនៅក្នុងកាតាឡុកឧស្សាហកម្ម AWS Quick ដែលស្ថិតក្នុងដំណាក់កាលមើលជាមុន។ ការរួមបញ្ចូលគ្នានេះប្រើប្រាស់ Model Context Protocol (MCP) ដើម្បីភ្ជាប់កន្លែងធ្វើការភ្នាក់ងាររបស់ AWS Quick ជាមួយនឹងចំណេះដឹងផ្នែកច្បាប់ និងវេទិកាវិភាគឯកសាររបស់ Harvey។ នេះអនុញ្ញាតឱ្យក្រុមច្បាប់ក្នុងផ្ទះរួមបញ្ចូលគ្នានូវសមត្ថភាពរបស់ Harvey ជាមួយនឹងទិន្នន័យអាជីវកម្មផ្ទៃក្នុងសម្រាប់ការជជែក និងស្វ័យប្រវត្តិកម្មដំណើរការការងារ។",
+   "impact": "ក្រុមការងារផ្នែកច្បាប់អាចសម្រួលដល់ការស្រាវជ្រាវឯកសារស្មុគស្មាញ និងការព្រាងតាមរយៈការស្វ័យប្រវត្តិកម្មដំណើរការការងារដោយផ្ទាល់នៅក្នុងកន្លែងធ្វើការភ្នាក់ងាររបស់ពួកគេ។ ការតភ្ជាប់ MCP ស្តង់ដារអាចជួយតភ្ជាប់វេទិកា AI ខាងក្រៅដោយសុវត្ថិភាពជាមួយនឹងទិន្នន័យក្រុមហ៊ុនផ្ទៃក្នុងខណៈពេលដែលរក្សាការដកស្រង់ប្រភពសម្រាប់ការពិនិត្យឡើងវិញ។",
+   "keyPoints": [
+    "AWS Quick ឥឡូវនេះមានឧបករណ៍ភ្ជាប់ Harvey Legal AI ដែលភ្ជាប់មកជាមួយនៅក្នុងកាតាឡុកឧស្សាហកម្មរបស់ខ្លួន។",
+    "ការរួមបញ្ចូលនេះពឹងផ្អែកលើម៉ាស៊ីនមេ Model Context Protocol (MCP) របស់ Harvey ដើម្បីភ្ជាប់កន្លែងធ្វើការភ្នាក់ងារជាមួយឧបករណ៍ច្បាប់។",
+    "ឧបករណ៍ដែលមាននៅពេលចាប់ផ្តើមរួមមាន ask_harvey, list_vault_projects, ask_about_vault, list_knowledge_sources និង ask_with_knowledge_source។",
+    "ដំណើរការការងារអាចត្រូវបានរក្សាទុកជាជំនាញដែលអាចប្រើប្រាស់ឡើងវិញបានដើម្បីស្តង់ដារដំណើរការផ្សេងៗ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 AWS Quick 和 Harvey 为内部法务团队构建智能体工作流",
+   "summary": "AWS 推出了适用于 AWS Quick 的 Harvey Legal AI 连接器，使 Harvey 成为处于预览阶段的 AWS Quick 行业目录中的内置连接器。该集成使用模型上下文协议（MCP）将 AWS Quick 的智能体工作空间与 Harvey 的法律知识和文档分析平台连接起来。这使内部法务团队能够将 Harvey 的功能与内部业务数据相结合，用于聊天和工作流程自动化。",
+   "impact": "技术用户和法务团队可以通过直接在其智能体工作空间内自动执行工作流，简化复杂的文档研究和起草工作。开发人员和安全团队可以受益于标准化的 MCP 连接，该连接在将外部 AI 平台与内部公司数据安全链接的同时，保留源引用以供审核。",
+   "keyPoints": [
+    "AWS Quick 现在在其行业目录预览中提供内置的 Harvey Legal AI 连接器。",
+    "该集成依靠 Harvey 的模型上下文协议（MCP）服务器将智能体工作空间与法律工具连接起来。",
+    "推出时可用的工具包括 ask_harvey、list_vault_projects、ask_about_vault、list_knowledge_sources 和 ask_with_knowledge_source。",
+    "工作流可以保存为可重用的技能，以标准化起草备忘录和审查合同条款等流程。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Quick 및 Harvey를 사용하여 사내 법무팀을 위한 에이전트 워크플로 구축",
+   "summary": "AWS는 AWS Quick용 Harvey Legal AI 커넥터를 도입하여 미리보기 단계인 AWS Quick 산업 카탈로그에 Harvey가 기본 제공 커넥터로 포함되도록 했습니다. 이 통합은 모델 컨텍스트 프로토콜(MCP)을 사용하여 AWS Quick의 에이전트 작업 공간을 Harvey의 법률 지식 및 문서 분석 플랫폼과 연결합니다. 이를 통해 사내 법무팀은 Harvey의 기능을 내부 비즈니스 데이터와 결합하여 채팅 및 워크플로 자동화에 활용할 수 있습니다.",
+   "impact": "기술 사용자 및 법무팀은 에이전트 작업 공간 내에서 직접 워크플로를 자동화하여 복잡한 문서 연구 및 초안 작성을 간소화할 수 있습니다. 개발자와 보안 팀은 외부 AI 플랫폼을 내부 회사 데이터와 안전하게 연결하는 동시에 검토를 위해 출처 인용을 유지하는 표준화된 MCP 연결의 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "AWS Quick은 이제 산업 카탈로그 미리보기에서 기본 제공 Harvey Legal AI 커넥터를 제공합니다.",
+    "이 통합은 Harvey의 모델 컨텍스트 프로토콜(MCP) 서버를 사용하여 에이전트 작업 공간을 법률 도구와 연결합니다.",
+    "출시 시 사용 가능한 도구에는 ask_harvey, list_vault_projects, ask_about_vault, list_knowledge_sources 및 ask_with_knowledge_source가 포함됩니다.",
+    "메모 초안 작성 및 계약 조항 검토와 같은 프로세스를 표준화하기 위해 워크플로를 재사용 가능한 기술로 저장할 수 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8045730627f53b74",
+ "contentHash": "be615af195dc02f6",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T22:04:42.832Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "summary": "Developers can use the writing-agentcore-policy skill within their coding agent to translate natural language rules into Dogwood policies for Amazon Bedrock AgentCore. The skill reads tools and rules from the workspace, maps them to schemas, writes local policy files, and prompts developers for missing details or assumptions. This allows teams to draft and version policies directly alongside their tool code before deploying them to the AgentCore gateway.",
+   "impact": "Security teams and developers could benefit from maintaining governance policies locally with their project code, helping ensure that agent behavior controls are versioned and reviewed interactively during development.",
+   "keyPoints": [
+    "The writing-agentcore-policy skill translates natural language rules into Dogwood policies inside a coding agent session.",
+    "Dogwood is an open-source governance language capable of expressing controls across time, such as rate limits and cumulative caps.",
+    "The skill writes policy files directly into the project workspace so they can be versioned alongside the tool code.",
+    "It interactively prompts developers to resolve missing details rather than making silent assumptions."
+   ]
+  },
+  "km": {
+   "title": "សរសេរគោលនបាយ Dogwood នៅក្នុងភ្នាក់ងារសរសេរកូដរបស់អ្នកសម្រាប់ Amazon Bedrock AgentCore",
+   "summary": "អ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ជំនាញ writing-agentcore-policy នៅក្នុងភ្នាក់ងារសរសេរកូដរបស់ពួកគេ ដើម្បីបម្លែងច្បាប់ភាសាធម្មជាតិទៅជាគោលនបាយ Dogwood សម្រាប់ Amazon Bedrock AgentCore។ ជំនាញនេះអានឧបករណ៍ និងច្បាប់ពីកន្លែងការងារ ផ្គូផ្គងវាទៅនឹងគ្រោងការណ៍ សរសេរឯកសារគោលនបាយក្នុងស្រុក និងសួរបញ្ជាក់អ្នកអភិវឌ្ឍន៍សម្រាប់ព័ត៌មានលម្អិតដែលខ្វះខាត។ នេះអនុញ្ញាតឱ្យក្រុមការងារร่าง និងគ្រប់គ្រងកំណែគោលនបាយដោយផ្ទាល់នៅក្បែរកូដឧបករណ៍របស់ពួកគេមុនពេលដាក់ពង្រាយពួកវា។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចទទួលបានផលប្រយោជន៍ពីការរក្សាគោលនបាយអភិបាលកិច្ចក្នុងមូលដ្ឋានជាមួយកូដគម្រោងរបស់ពួកគេ ដែលជួយធានាថាការគ្រប់គ្រងឥរិយាបថភ្នាក់ងារត្រូវបានគ្រប់គ្រងកំណែ និងពិនិត្យឡើងវិញ.",
+   "keyPoints": [
+    "ជំនាញ writing-agentcore-policy បម្លែងច្បាប់ភាសាធម្មជាតិទៅជាគោលនបាយ Dogwood ក្នុងវគ្គភ្នាក់ងារសរសេរកូដ។",
+    "Dogwood គឺជាភាសាអភិបាលកិច្ចប្រភពបើកចំហដែលអាចបង្ហាញការគ្រប់គ្រងឆ្លងកាត់ពេលវេលា។",
+    "ជំនាញនេះសរសេរឯកសារគោលនបាយដោយផ្ទាល់ទៅក្នុងកន្លែងការងារគម្រោង ដើម្បីឱ្យពួកវាអាចត្រូវបានគ្រប់គ្រងកំណែ។",
+    "វាសួរបញ្ជាក់អ្នកអភិវឌ្ឍន៍អន្តរកម្មដើម្បីដោះស្រាយព័ត៌មានលម្អិតដែលបាត់បង់ជំនួសឱ្យការសន្មត់ដោយស្ងៀមស្ងាត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Amazon Bedrock AgentCore 的编码代理中编写 Dogwood 策略",
+   "summary": "开发人员可以在编码代理中使用 writing-agentcore-policy 技能，将自然语言规则转换为适用于 Amazon Bedrock AgentCore 的 Dogwood 策略。该技能从工作区读取工具和规则，将其映射到架构，编写本地策略文件，并就缺失的细节或假设提示开发人员。这使团队能够在将策略部署到 AgentCore 网关之前，直接与工具代码一起起草和版本控制策略。",
+   "impact": "安全团队和开发人员可以从在本地项目代码中维护治理策略受益，从而有助于确保在开发过程中对代理行为控制进行版本控制和交互式审查。",
+   "keyPoints": [
+    "writing-agentcore-policy 技能在编码代理会话中将自然语言规则转换为 Dogwood 策略。",
+    "Dogwood 是一种开源治理语言，能够表达跨时间的控制（如速率限制和累积上限）。",
+    "该技能直接将策略文件写入项目工作区，以便与工具代码一起进行版本控制。",
+    "它会互动式地提示开发人员解决遗漏的细节，而不是默默做出假设。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock AgentCore용 코딩 에이전트에서 Dogwood 정책 작성",
+   "summary": "개발자는 코딩 에이전트 내에서 writing-agentcore-policy 스킬을 사용하여 자연어 규칙을 Amazon Bedrock AgentCore용 Dogwood 정책으로 변환할 수 있습니다. 이 스킬은 워크스페이스에서 도구와 규칙을 읽고, 이를 스키마에 매핑하며, 로컬 정책 파일을 작성하고, 누락된 세부 정보나 가정에 대해 개발자에게 프롬프트를 표시합니다. 이를 통해 팀은 정책을 AgentCore 게이트웨이에 배포하기 전에 도구 코드와 함께 직접 초안을 작성하고 버전을 관리할 수 있습니다.",
+   "impact": "보안 팀과 개발자는 프로젝트 코드와 함께 거버넌스 정책을 로컬에서 유지 관리하여 에이전트 동작 제어가 버전 관리되고 개발 중에 대화형으로 검토되도록 보장할 수 있습니다.",
+   "keyPoints": [
+    "writing-agentcore-policy 스킬은 코딩 에이전트 세션 내에서 자연어 규칙을 Dogwood 정책으로 변환합니다.",
+    "Dogwood는 속도 제한 및 누적 상한과 같은 시간 경과에 따른 제어를 표현할 수 있는 오픈 소스 거버넌스 언어입니다.",
+    "이 스킬은 정책 파일을 프로젝트 워크스페이스에 직접 작성하여 도구 코드와 함께 버전 관리할 수 있도록 합니다.",
+    "묵시적인 가정을 하는 대신 누락된 세부 정보를 해결하도록 개발자에게 대화형으로 프롬프트를 표시합니다."
+   ]
+  }
+ }
+}

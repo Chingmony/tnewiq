@@ -1,0 +1,58 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9f7bf1184d471a42",
+ "contentHash": "bddefd243cb69afb",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T22:07:03.084Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+   "summary": "AWS and SAP conducted an experimental joint engagement to post-train and evaluate Amazon Nova 2 Lite on ABAP and the proprietary SAP Ariba codebase using Amazon Nova Forge. Because these enterprise technologies are largely absent from public corpora, standard language models struggle with them. The collaboration implemented a two-stage continued pre-training and supervised fine-tuning recipe alongside data preparation and layered evaluation. The project resulted in measurable capability gains, including an increase in single-shot pass rates for ABAP and higher CodeBLEU and LLM-judge pass rates for SAP Ariba.",
+   "impact": "This approach could help organizations overcome the limitations of general-purpose language models when working with proprietary or low-resource enterprise codebases. For developers and security teams, domain-adapted models may eventually offer better assistance with internal APIs, house conventions, and specialized languages like ABAP, though further production-readiness assessments would be needed.",
+   "keyPoints": [
+    "AWS and SAP post-trained and evaluated Amazon Nova 2 Lite on low-resource enterprise code using Amazon Nova Forge.",
+    "The evaluation targeted ABAP, a proprietary language with minimal public data, and the SAP Ariba codebase, a proprietary dialect.",
+    "The training methodology combined data preparation with a two-stage continued pre-training and supervised fine-tuning recipe.",
+    "On SAP Ariba, mean CodeBLEU increased from 0.362 to 0.643 and the LLM-judge pass rate rose from 10 percent to 35 percent.",
+    "On HumanEval-ABAP, the single-shot pass rate improved from 0.6 percent to 6.0 percent, and with compiler feedback from 4.9 percent to 16.5 percent."
+   ]
+  },
+  "km": {
+   "title": "តើ SAP បានបណ្តុះបណ្តាល Amazon Nova ជាបន្តបន្ទាប់សម្រាប់ ABAP និងកូដអាជីវកម្មកម្មសិទ្ធិដោយប្រើ Amazon Nova Forge យ៉ាងដូចម្តេច",
+   "summary": "AWS និង SAP បានធ្វើកិច្ចសហការពិសោធន៍រួមគ្នាដើម្បីបណ្តុះបណ្តាល និងវាយតម្លៃ Amazon Nova 2 Lite លើ ABAP និងកូដ SAP Ariba ដោយប្រើប្រាស់ Amazon Nova Forge ។ បច្ចេកវិទ្យាសហគ្រាសទាំងនេះភាគច្រើនមិនមាននៅក្នុងឃ្លាំងទិន្នន័យសាធារណៈទេ ដែលធ្វើឱ្យម៉ូដែលភាសាធម្មតាមានការលំបាកជាមួយពួកវា។ កិច្ចសហការនេះបានអនុវត្តរូបមន្តបណ្តុះបណ្តាលជាបន្តបន្ទាប់ពីរដំណាក់កាល និងការកែសម្រួលក្រោមការគ្រប់គ្រង រួមជាមួយនឹងការរៀបចំទិន្នន័យ។ លទ្ធផលបង្ហាញពីការកើនឡើងសមត្ថភាពដែលអាចវាស់វែងបាន រួមទាំងអត្រាឆ្លងកាត់សម្រាប់ ABAP និងពិន្ទុ CodeBLEU ខ្ពស់ជាងមុនសម្រាប់ SAP Ariba ។",
+   "impact": "វិធីសាស្រ្តនេះអាចជ่วยឱ្យស្ថាប័ននានាអាចយកឈ្នះលើកម្រិតកំណត់នៃម៉ូដែលភាសាគោលបំណងទូទៅ នៅពេលធ្វើការជាមួយកូដសហគ្រាសដែលមានកម្មសិទ្ធិ ឬធនធានទាប។ សម្រាប់អ្នកអភិវឌ្ឍន៍ ម៉ូដែលដែលសម្របតាមដែនអាចផ្តល់នូវជំនួយកាន់តែប្រសើរឡើងជាមួយ API ផ្ទៃក្នុង និងភាសាឯកទេសដូចជា ABAP ទោះបីជាការវាយតម្លៃបន្ថែមនៅតែត្រូវការក៏ដោយ។",
+   "keyPoints": [
+    "AWS និង SAP បានបណ្តុះបណ្តាល និងវាយតម្លៃ Amazon Nova 2 Lite លើកូដសហគ្រាសធនធានទាបដោយប្រើ Amazon Nova Forge ។",
+    "ការវាយតម្លៃបានផ្តោតលើ ABAP និងកូដ SAP Ariba ដែលកម្រមានទិន្នន័យសាធារណៈ។",
+    "វិធីសាស្រ្តបណ្តុះបណ្តាលបានរួមបញ្ចូលការរៀបចំទិន្នន័យជាមួយរូបមន្តបណ្តុះបណ្តាលពីរដំណាក់កាល។",
+    "នៅលើ SAP Ariba ពិន្ទុ CodeBLEU មធ្យមបានកើនឡើងពី 0.362 ដល់ 0.643 និងអត្រាឆ្លងកាត់ LLM-judge បានកើនឡើងពី 10 ភាគរយដល់ 35 ភាគរយ។",
+    "នៅលើ HumanEval-ABAP អត្រាឆ្លងកាត់ដំបូងបានកើនឡើងពី 0.6 ភាគរយដល់ 6.0 ភាគរយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SAP 如何利用 Amazon Nova Forge 对 Amazon Nova 进行后训练以支持 ABAP 和专有企业代码",
+   "summary": "AWS 与 SAP 开展了一项联合实验合作，使用 Amazon Nova Forge 对 Amazon Nova 2 Lite 进行了后训练，并针对 ABAP 及专有 SAP Ariba 代码库进行了评估。由于这些企业技术在公共语料库中几乎不存在，因此通用语言模型在处理它们时表现较差。该合作实施了两阶段的持续预训练与监督微调方案，并结合了数据准备和分层评估方法。该项目带来了可衡量的能力提升，包括 ABAP 单次通过率的提高以及 SAP Ariba 的 CodeBLEU 和 LLM 评估通过率的上升。",
+   "impact": "当处理专有或低资源的企业代码库时，这种方法可以帮助组织克服通用语言模型的局限性。对于开发人员和安全团队而言，经过领域适应的模型最终可能会为内部 API、内部规范以及像 ABAP 这样的专业语言提供更好的辅助，尽管仍需要进行进一步的生产就绪性评估。",
+   "keyPoints": [
+    "AWS 与 SAP 使用 Amazon Nova Forge 对低资源企业代码上的 Amazon Nova 2 Lite 进行了后训练和评估。",
+    "评估对象针对公开数据极少的专有语言 ABAP 以及专有方言 SAP Ariba 代码库。",
+    "训练方法结合了数据准备与两阶段的持续预训练和监督微调方案。",
+    "在 SAP Ariba 上，平均 CodeBLEU 从 0.362 提高到 0.643，LLM 评判通过率从 10% 提升到 35%。",
+    "在 HumanEval-ABAP 上，单次通过率从 0.6% 提升至 6.0%，在有编译器反馈时从 4.9% 提升至 16.5%。"
+   ]
+  },
+  "ko": {
+   "title": "SAP가 Amazon Nova Forge를 사용하여 ABAP 및 전용 엔터프라이즈 코드를 위해 Amazon Nova를 사후 학습한 방법",
+   "summary": "AWS와 SAP는 Amazon Nova Forge를 사용하여 ABAP 및 전용 SAP Ariba 코드베이스에서 Amazon Nova 2 Lite를 사후 학습하고 평가하기 위한 공동 실험을 진행했습니다. 이러한 엔터프라이즈 기술은 공개 말뭉치에 거의 존재하지 않기 때문에 일반 목적 언어 모델은 이를 처리하는 데 어려움을 겪습니다. 이 협업은 데이터 준비 및 계층화된 평가 방법론과 함께 2단계 지속 사전 학습 및 감독형 미세 조정 레시피를 구현했습니다. 이 프로젝트는 ABAP의 단발성 통과율 증가 및 SAP Ariba의 CodeBLEU 및 LLM 평가 통과율 상승을 포함하여 측정 가능한 성능 향상을 가져왔습니다.",
+   "impact": "이 접근 방식은 조직이 전용 또는 저자원 엔터프라이즈 코드베이스를 다룰 때 범용 언어 모델의 한계를 극복하는 데 도움이 될 수 있습니다. 개발자와 보안 팀에게 도메인에 적응된 모델은 내부 API, 내부 규칙 및 ABAP과 같은 특수 언어에 대한 더 나은 지원을 제공할 수 있지만 추가적인 상용화 준비 평가가 필요할 수 있습니다.",
+   "keyPoints": [
+    "AWS와 SAP는 Amazon Nova Forge를 사용하여 저자원 엔터프라이즈 코드에 대해 Amazon Nova 2 Lite를 사후 학습하고 평가했습니다.",
+    "평가는 공개 데이터가 거의 없는 전용 언어인 ABAP과 전용 방언인 SAP Ariba 코드베이스를 대상으로 했습니다.",
+    "학습 방법론은 데이터 준비와 2단계 지속 사전 학습 및 감독형 미세 조정 레시피를 결합했습니다.",
+    "SAP Ariba에서 평균 CodeBLEU는 0.362에서 0.643으로 증가했으며 LLM 심사위원 통과율은 10%에서 35%로 상승했습니다.",
+    "HumanEval-ABAP에서 단발성 통과율은 0.6%에서 6.0%로 향상되었으며 컴파일러 피드백을 사용할 경우 4.9%에서 16.5%로 증가했습니다."
+   ]
+  }
+ }
+}

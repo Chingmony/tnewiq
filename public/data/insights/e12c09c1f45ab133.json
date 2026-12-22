@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e12c09c1f45ab133",
+ "contentHash": "5ea2d92ca3f76ee7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T22:05:30.503Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "summary": "Cloudflare announced Autonomous WAF, a new capability designed to analyze traffic over time and identify stateful attacks, agentic vulnerability scanning, and anomalies. Traditional web application firewalls struggle against agentic offensive frameworks that rotate tools, IPs, and TLS fingerprints while individual requests appear harmless. The first release is currently in closed beta, alerting application owners and recommending mitigation rules without blocking traffic by default. Future plans aim to fully automate the loop by independently deploying temporary rules.",
+   "impact": "Security teams and developers relying on traditional signature-based WAFs may face challenges detecting sophisticated agentic attacks that span multiple requests and IP addresses. Stateful detection capabilities could help security teams catch distributed scanning and credential stuffing that bypass traditional rate limits and single-request rules.",
+   "keyPoints": [
+    "Agentic offensive frameworks like ARTEX use multi-stage campaigns that rotate IP addresses, TLS fingerprints, and tools to evade traditional WAF signatures.",
+    "Autonomous WAF performs stateful detection by analyzing zone traffic over time to spot anomalies, stateful attacks, and scanning.",
+    "The closed beta release alerts application owners and recommends WAF rules without blocking traffic automatically by default."
+   ]
+  },
+  "km": {
+   "title": "សូមណែនាំ Autonomous WAF៖ ការវាយប្រហារស្ថិតនៅក្នុងលំនាំ",
+   "summary": "Cloudflare បានប្រកាសពី Autonomous WAF ដែលជាសមត្ថភាពថ្មីមួយក្នុងការវិភាគចរាចរណ៍តាមពេលវេលាដើម្បីកំណត់អត្តសញ្ញាណការវាយប្រហារតាមរដ្ឋ ការស្កេនភាពងាយរងគ្រោះដោយភ្នាក់ងារ និងភាពមិនប្រក្រតី។ ជញ្ជាំងភ្លើងកម្មវិធីបណ្តាញបែបប្រពៃណីពិបាកទប់ទល់នឹងក្របខ័ណ្ឌរឹងមាំដែលបង្វិលឧបករណ៍ IP និងស្នាមម្រាមដៃ TLS ខណៈសំណើបុគ្គលមើលទៅគ្មានគ្រោះថ្នាក់។ ការចេញផ្សាយដំបូងគឺស្ថិតក្នុងបេតាបិទជិត ដោយជូនដំណឹងដល់ម្ចាស់កម្មវិធី និងផ្តល់អនុសាសន៍ច្បាប់ទប់ស្កាត់។ ផែនការអនាគតរួមមានការស្វ័យប្រវត្តិកម្មពេញលេញ ដើម្បីដាក់ពង្រាយច្បាប់បណ្តោះអាសន្នដោយឯករាជ្យ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើ WAF បែបប្រពៃណីអាចប្រឈមមុខនឹងការលំបាកក្នុងការរកឃើញការវាយប្រហារដ៏ស្មុគស្មាញដែលលាតសន្ធឹងលើសំណើ និងអាសយដ្ឋាន IP ច្រើន។ សមត្ថភាពตรวจរកតាមរដ្ឋអាចជួយឱ្យក្រុមសន្តិសុខចាប់យកការស្កេន និងការវាយប្រហារដែលឆ្លងកាត់ដែនកំណត់អត្រាធម្មតា។",
+   "keyPoints": [
+    "ក្របខ័ណ្ឌវាយប្រហារភ្នាក់ងារដូចជា ARTEX ប្រើប្រាស់យុទ្ធនាការច្រើនដំណាក់កាលដែលបង្វិលអាសយដ្ឋាន IP និងស្នាមម្រាមដៃ TLS ។",
+    "Autonomous WAF ធ្វើការរកឃើញតាមរដ្ឋដោយវិភាគចរាចរណ៍ដើម្បីស្វែងរកភាពមិនប្រក្រតី និងការស្កេន។",
+    "កំណែបេតាបិទជិតជូនដំណឹងដល់ម្ចាស់កម្មវិធី និងផ្តល់អនុសាសន៍ច្បាប់ WAF ដោយមិនបិទចរាចរណ៍ដោយស្វ័យប្រវត្តិ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "推出 Autonomous WAF：攻击隐藏在模式之中",
+   "summary": "Cloudflare 宣布推出 Autonomous WAF，这是一项旨在随时间分析流量以识别有状态攻击、智能体漏洞扫描和异常的新功能。传统的网络应用防火墙很难应对那些轮换工具、IP地址和 TLS 指纹但单个请求看起来无害的智能体攻击框架。首个版本目前处于封闭测试阶段，会向应用程序所有者发出警报并推荐 WAF 规则，默认情况下不会阻断流量。未来的计划包括通过独立部署临时规则来实现完全自动化的闭环。",
+   "impact": "依赖传统基于签名 WAF 的安全团队和开发人员可能会在检测跨越多个请求和 IP 地址的复杂智能体攻击时面临挑战。有状态检测功能可能有助于安全团队捕获绕过传统速率限制和单请求规则的分布式扫描和撞库攻击。",
+   "keyPoints": [
+    "诸如 ARTEX 之类的智能体攻击框架使用多阶段攻击活动，轮换 IP 地址、TLS 指纹和工具以规避传统 WAF 签名。",
+    "Autonomous WAF 通过随时间分析区域流量来进行有状态检测，以发现异常、有状态攻击和漏洞扫描。",
+    "封闭测试版本会向应用程序所有者发出警报并推荐 WAF 规则，默认情况下不会自动阻断任何流量。"
+   ]
+  },
+  "ko": {
+   "title": "Autonomous WAF 소개: 공격은 패턴 안에 있습니다",
+   "summary": "Cloudflare는 트래픽을 시간에 따라 분석하여 상태 기반 공격, 에이전트 기반 취약점 스캐닝, 이상 징후를 식별하는 새로운 기능인 Autonomous WAF를 발표했습니다. 전통적인 웹 응용 프로그램 방화벽은 개별 요청이 무해해 보이는 동안 도구, IP 및 TLS 지문을 회전시키는 에이전트 기반 공격 프레임워크에 대응하기 어렵습니다. 첫 번째 릴리스는 현재 비공개 베타 버전이며, 기본적으로 트래픽을 차단하지 않고 애플리케이션 소유자에게 경고하고 WAF 규칙을 권장합니다. 향후 계획에는 임시 규칙을 독립적으로 배포하여 루프를 완전히 자동화하는 것이 포함됩니다.",
+   "impact": "전통적인 시그니처 기반 WAF에 의존하는 보안 팀과 개발자는 여러 요청과 IP 주소에 걸쳐 있는 정교한 에이전트 공격을 감지하는 데 어려움을 겪을 수 있습니다. 상태 기반 탐지 기능은 보안 팀이 전통적인 속도 제한 및 단일 요청 규칙을 우회하는 분산 스캐닝 및 크리덴셜 스터핑을 포착하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "ARTEX와 같은 에이전트 공격 프레임워크는 IP 주소, TLS 지문, 도구를 회전시키는 다단계 캠페인을 사용합니다.",
+    "Autonomous WAF는 시간에 따른 영역 트래픽을 분석하여 이상 징후, 상태 기반 공격, 스캐닝을 찾아냅니다.",
+    "비공개 베타 버전은 애플리케이션 소유자에게 경고하고 기본적으로 트래픽을 자동으로 차단하지 않고 WAF 규칙을 권장합니다."
+   ]
+  }
+ }
+}

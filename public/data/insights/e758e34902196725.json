@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e758e34902196725",
+ "contentHash": "b802e8fdb42fd108",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T22:07:36.720Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "summary": "Cloudflare built a network filter using eBPF to protect its Cloudflare Realtime services, including stun.cloudflare.com and turn.cloudflare.com, against UDP flood attacks. The protection drops traffic from very high-rate sources at the edge without introducing latency for other users. Real-time products like multiplayer games and video conferencing rely heavily on UDP, making them frequent targets for denial-of-service attacks. The new low-level filtering mechanism aims to secure these globally distributed WebRTC and STUN/TURN infrastructures.",
+   "impact": "Security teams and developers relying on low-latency, real-time protocols could benefit from understanding how edge filtering mitigates UDP floods without impacting performance. This approach may serve as a reference for securing similar high-throughput UDP services against denial-of-service threats.",
+   "keyPoints": [
+    "Cloudflare Realtime includes the open STUN service and the authenticated TURN service to support low-latency peer-to-peer communication.",
+    "The new UDP protection mechanism uses eBPF technology to drop traffic from high-rate sources at the network edge.",
+    "The protection adds no latency to users, which is critical for real-time services like multiplayer gaming and video conferencing."
+   ]
+  },
+  "km": {
+   "title": "របៀបដែលយើងបានសាងសង់ការការពារការវាយប្រហារ UDP flood សម្រាប់ Cloudflare Realtime",
+   "summary": "Cloudflare បានបង្កើតតម្រងបណ្តាញដោយប្រើប្រាស់បច្ចេកវិទ្យា eBPF ដើម្បីការពារសេវាកម្ម Cloudflare Realtime រួមមាន stun.cloudflare.com និង turn.cloudflare.com ពីការវាយប្រហារបែប UDP flood។ ការការពារនេះទម្លាក់ចរាចរណ៍ពីប្រភពដែលមានអត្រាខ្ពស់ខ្លាំងនៅឯគែមបណ្តាញដោយមិនបន្ថែមភាពយឺតយ៉ាវដល់អ្នកប្រើប្រាស់ផ្សេងទៀត។ ផលិតផលពេលវេលាពិតប្រាកដដូចជាហ្គេមអ្នកលេងច្រើន និងការប្រជុំតាមវីដេអូពឹងផ្អែកខ្លាំងលើ UDP ដែលធ្វើឱ្យពួកវាងាយរងគ្រោះដោយការវាយប្រហារកាត់ផ្ដាច់សេវាកម្ម។ យន្តការចម្រោះកម្រិតទាបថ្មីនេះមានគោលបំណងធានាសុវត្ថិភាពដល់ហេដ្ឋារចនាសម្ព័ន្ធ WebRTC និង STUN/TURN ដែលត្រូវបានចែកចាយជាសកលទាំងនេះ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើពិធីការពេលវេលាពិតប្រាកដដែលមានភាពយឺតយ៉ាវទាប អាចទទួលបានផលប្រយោជន៍ពីការយល់ដឹងអំពីរបៀបដែលការចម្រោះនៅគែមបណ្តាញកាត់បន្ថយការវាយប្រហារ UDP flood ដោយមិនប៉ះពាល់ដល់ដំណើរការ។",
+   "keyPoints": [
+    "Cloudflare Realtime រួមបញ្ចូលសេវាកម្ម STUN បើកចំហ និងសេវាកម្ម TURN ដែលមានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ ដើម្បីគាំទ្រការទំនាក់ទំនងពីឧបករណ៍មួយទៅឧបករណ៍មួយទៀត។",
+    "យន្តការការពារ UDP ថ្មីប្រើប្រាស់បច្ចេកវិទ្យា eBPF ដើម្បីទម្លាក់ចរាចរណ៍ពីប្រភពដែលមានអត្រាខ្ពស់នៅគែមបណ្តាញ។",
+    "ការការពារនេះមិនបន្ថែមភាពយឺតយ៉ាវដល់អ្នកប្រើប្រាស់ ដែលជាកត្តាសំខាន់សម្រាប់សេវាកម្មពេលវេលាពិតប្រាកដ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "我们是如何为 Cloudflare Realtime 构建 UDP 洪泛保护的",
+   "summary": "Cloudflare 构建了一个使用 eBPF 技术的网络过滤器，以保护其 Cloudflare Realtime 服务（包括 stun.cloudflare.com 和 turn.cloudflare.com）免受 UDP 洪泛攻击。该保护机制在边缘丢弃来自极高频率源的流量，同时不会为其他用户引入任何延迟。多人游戏和视频会议等实时产品严重依赖 UDP，这使得它们频频成为拒绝服务攻击的目标。这种新的底层过滤机制旨在保障这些全球分布式 WebRTC 和 STUN/TURN 基础设施的安全。",
+   "impact": "依赖低延迟实时协议的安全团队和开发人员可以从了解边缘过滤如何减轻 UDP 洪泛且不影响性能中受益。这种方法可能成为保护类似的高吞吐量 UDP 服务免受拒绝服务威胁的参考。",
+   "keyPoints": [
+    "Cloudflare Realtime 包含公开的 STUN 服务和经过身份验证的 TURN 服务，以支持低延迟的点对点通信。",
+    "新的 UDP 保护机制利用 eBPF 技术在网络边缘丢弃来自高速率源的流量。",
+    "该保护不会给用户带来延迟，这对于多人游戏和视频会议等实时服务至关重要。"
+   ]
+  },
+  "ko": {
+   "title": "Cloudflare Realtime을 위한 UDP 플러드 보호 기능을 구축한 방법",
+   "summary": "Cloudflare는 UDP 플러드 공격으로부터 stun.cloudflare.com 및 turn.cloudflare.com을 포함한 Cloudflare Realtime 서비스를 보호하기 위해 eBPF를 사용하는 네트워크 필터를 구축했습니다. 이 보호 기능은 다른 사용자에게 지연 시간을 추가하지 않고 엣지에서 매우 높은 비율의 소스에서 오는 트래픽을 차단합니다. 멀티플레이어 게임 및 화상 회의와 같은 실시간 제품은 UDP에 크게 의존하므로 서비스 거부 공격의 빈번한 표적이 됩니다. 이 새로운 저수준 필터링 메커니즘은 이러한 글로벌 분산 WebRTC 및 STUN/TURN 인프라를 보호하는 것을 목표로 합니다.",
+   "impact": "지연 시간이 짧은 실시간 프로토콜에 의존하는 보안 팀과 개발자는 엣지 필터링이 성능에 영향을 주지 않고 UDP 플러드를 완화하는 방법을 이해함으로써 이점을 얻을 수 있습니다. 이 접근 방식은 유사한 고처리량 UDP 서비스를 서비스 거부 위협으로부터 보호하기 위한 참고 자료가 될 수 있습니다.",
+   "keyPoints": [
+    "Cloudflare Realtime에는 저지연 P2P 통신을 지원하기 위한 오픈 STUN 서비스와 인증된 TURN 서비스가 포함되어 있습니다.",
+    "새로운 UDP 보호 메커니즘은 eBPF 기술을 사용하여 네트워크 엣지에서 고속 소스의 트래픽을 차단합니다.",
+    "이 보호 기능은 사용자에게 지연 시간을 추가하지 않으며, 이는 실시간 서비스에 매우 중요합니다."
+   ]
+  }
+ }
+}
