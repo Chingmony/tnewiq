@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "03dbfe890bc660fb",
+ "contentHash": "23a44a77aa85cf85",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T09:04:16.290Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+   "summary": "Meta has introduced the Muse Network, which connects the Muse AI agent with other users' agents to handle tasks like trip planning and schedule coordination. A secondary model is utilized to review outgoing messages to prevent the sharing of unauthorized information. However, this new feature also expands the attack surface for the agent.",
+   "impact": "This integration may introduce new security risks for users since the expanded network increases the attack surface following previous security flaws. Security teams and developers may need to monitor how agent-to-agent communications handle data permissions.",
+   "keyPoints": [
+    "Meta Muse Network connects user agents to coordinate schedules and plan trips.",
+    "A second model checks outgoing messages to block unauthorized data sharing.",
+    "The feature significantly expands the attack surface following recent security flaws."
+   ]
+  },
+  "km": {
+   "title": "ភ្នាក់ងារ AI Meta Muse របស់អ្នកឥឡូវនេះអាចនិយាយផ្ទាល់ជាមួយភ្នាក់ងាររបស់មិត្តភក្តិអ្នកដើម្បីរៀបចំផែនការ",
+   "summary": "Meta បានដាក់ឱ្យប្រើប្រាស់ Muse Network ដែលភ្ជាប់ភ្នាក់ងារ AI Muse ទៅនឹងភ្នាក់ងាររបស់អ្នកប្រើប្រាស់ដទៃទៀតសម្រាប់កិច្ចការដូចជាការសម្របសម្រួលកាលវិភាគ និងការរៀបចំផែនការធ្វើដំណើរ។ ម៉ូដែលទីពីរពិនិត្យមើលរាល់សារដែលផ្ញើចេញសម្រាប់ព័ត៌មានដែលភ្នាក់ងារមិនមានសិទ្ធិចែករំលែក។ ប៉ុន្តែមុខងារនេះក៏ពង្រីកផ្ទៃវាយប្រហារយ៉ាងខ្លាំងផងដែរ។",
+   "impact": "ការដាក់ឱ្យប្រើប្រាស់នេះអាចបង្កើនហានិភ័យសុវត្ថិភាពថ្មីៗដោយសារតែការពង្រីកបណ្តាញទំនាក់ទំនងរវាងភ្នាក់ងារ AI។ អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខអាចចាំបាច់ត្រូវតាមដានពីរបៀបដែលភ្នាក់ងារទាក់ទងគ្នា។",
+   "keyPoints": [
+    "Muse Network ភ្ជាប់ភ្នាក់ងារអ្នកប្រើប្រាស់ដើម្បីសម្របសម្រួលកាលវិភាគ និងផែនការធ្វើដំណើរ។",
+    "ម៉ូដែលទីពីរពិនិត្យសារដែលផ្ញើចេញដើម្បីទប់ស្កាត់ការចែករំលែកព័ត៌មានគ្មានការអនុញ្ញាត។",
+    "មុខងារនេះពង្រីកផ្ទៃវាយប្រហារសម្រាប់ភ្នាក់ងារដែលធ្លាប់មានបញ្ហាខ្សោយសុវត្ថិភាព។"
+   ]
+  },
+  "zh-CN": {
+   "title": "您的 Meta Muse AI 智能体现在可以直接与朋友的智能体对话来安排计划",
+   "summary": "Meta 推出了 Muse Network，将 Muse AI 智能体与其他用户的智能体连接起来，用于协调日程和规划旅行等任务。第二个模型负责检查所有外发消息，以防范智能体无权分享的信息。然而，这一新功能也显著扩大了该智能体的攻击面。",
+   "impact": "由于网络扩展增加了攻击面，这一功能可能会为用户带来新的安全风险。开发人员和安全团队可能需要密切关注智能体之间的通信如何处理数据权限。",
+   "keyPoints": [
+    "Meta Muse Network 连接用户智能体以协调日程和规划旅行。",
+    "第二个模型会检查外发消息以阻止未经授权的数据共享。",
+    "在经历近期安全漏洞后，该功能显著扩大了攻击面。"
+   ]
+  },
+  "ko": {
+   "title": "Meta Muse AI 에이전트가 이제 친구의 에이전트와 직접 대화하여 계획을 조율할 수 있습니다",
+   "summary": "Meta는 Muse AI 에이전트를 다른 사용자의 에이전트와 연결하여 일정 조율 및 여행 계획 등의 작업을 수행하는 Muse Network를 선보였습니다. 두 번째 모델은 에이전트가 공유할 권한이 없는 정보가 포함되어 있는지 모든 발신 메시지를 검사합니다. 그러나 이 기능은 최근 여러 보안 결함이 있었던 에이전트의 공격 표면을 크게 확장시킵니다.",
+   "impact": "이 기능은 에이전트 간 통신으로 인해 공격 표면을 넓히므로 사용자에게 새로운 보안 위험을 가져올 수 있습니다. 개발자와 보안 팀은 에이전트 간 통신이 데이터 권한을 어떻게 처리하는지 모니터링해야 할 수 있습니다.",
+   "keyPoints": [
+    "Meta Muse Network는 일정 조율과 여행 계획을 위해 사용자 에이전트를 서로 연결합니다.",
+    "두 번째 모델은 승인되지 않은 정보 공유를 차단하기 위해 발신 메시지를 검사합니다.",
+    "이 기능은 최근 발생한 보안 결함에 이어 에이전트의 공격 표면을 크게 확장합니다."
+   ]
+  }
+ }
+}
