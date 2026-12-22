@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e648fc3c7fe24039",
+ "contentHash": "4a5dae069663bb54",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T16:55:32.685Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+   "summary": "Amazon Bedrock AgentCore Evaluations has introduced the migrating-evaluators-to-agentcore skill to help teams automate the migration of custom LLM-as-a-Judge and code-based evaluators. The skill is available in the Agent Toolkit for AWS and works with the AgentCore Python SDK and CLI to handle conversion details like input formats and packaging. It also verifies migrated evaluators against original baseline scores to ensure consistency.",
+   "impact": "Developers and security teams working with AI agents could use this migration skill to save time and reduce errors when transitioning custom evaluation scripts to Amazon Bedrock AgentCore. This may help teams maintain specific domain logic and custom metrics without dropping crucial evaluation details during deployment.",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore Evaluations supports built-in, managed third-party, custom LLM-as-a-Judge, and custom code-based evaluators.",
+    "The migrating-evaluators-to-agentcore skill is available in the Agent Toolkit for AWS.",
+    "The skill automates the last mile of bringing existing evaluation scripts into AgentCore using the Python SDK and CLI.",
+    "Prerequisites include Python 3.12+, Node.js 20+, uv, the AgentCore CLI, and appropriate AWS credentials."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់ឱ្យដំណើរការជំនាញ migrating-evaluators-to-agentcore៖ ការ移行ដោយស្វ័យប្រវត្តិនូវកម្មវិធីវាយតម្លៃផ្ទាល់ខ្លួនទៅកាន់ Amazon Bedrock AgentCore",
+   "summary": "Amazon Bedrock AgentCore Evaluations បានដាក់បង្ហាញជំនាញ migrating-evaluators-to-agentcore ដើម្បីជួយក្រុមការងារធ្វើស្វ័យប្រវត្តិកម្មក្នុងការ移行កម្មវិធីវាយតម្លៃផ្ទាល់ខ្លួនប្រភេទ LLM-as-a-Judge និងប្រភេទផ្អែកលើកូដ។ ជំនាញនេះមាននៅលើ Agent Toolkit for AWS និងធ្វើការជាមួយ AgentCore Python SDK និង CLI ដើម្បីจัดการรายละเอียดដូចជាទម្រង់បញ្ចូលនិងការវេចខ្ចប់។ វាក៏ផ្ទៀងផ្ទាត់កម្មវិធីវាយតម្លៃដែលបាន移行ធៀបនឹងពិន្ទុគោលដើមផងដែរ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខដែលធ្វើការជាមួយភ្នាក់ងារ AI អាចប្រើប្រាស់ជំនាញនេះដើម្បីសន្សំសំចៃពេលវេលា និងកាត់បន្ថយបញ្ហាខុសឆ្គងពេល移行ស្គ្រីបវាយតម្លៃផ្ទាល់ខ្លួនទៅកាន់ Amazon Bedrock AgentCore។",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore Evaluations គាំទ្រកម្មវិធីវាយតម្លៃប្រភេទស្រាប់ ភាគីទីបី ប្រភេទ LLM-as-a-Judge ផ្ទាល់ខ្លួន និងប្រភេទផ្អែកលើកូដផ្ទាល់ខ្លួន។",
+    "ជំនាញ migrating-evaluators-to-agentcore មាននៅលើ Agent Toolkit for AWS។",
+    "តម្រូវការជាមុនរួមមាន Python 3.12 ឬខ្ពស់ជាងនេះ Node.js 20 ឬខ្ពស់ជាងនេះ uv និង AgentCore CLI។"
+   ]
+  },
+  "zh-CN": {
+   "title": "推出 migrating-evaluators-to-agentcore 技能：将自定义评估器自动迁移至 Amazon Bedrock AgentCore",
+   "summary": "Amazon Bedrock AgentCore Evaluations 推出了 migrating-evaluators-to-agentcore 技能，旨在帮助团队将自定义的 LLM-as-a-Judge 和基于代码的评估器自动迁移到 Amazon Bedrock AgentCore。该技能可在 Agent Toolkit for AWS 中获取，并与 AgentCore Python SDK 和 CLI 配合使用，以处理输入格式和打包等细节。它还会对照原始基准分数验证迁移后的评估器。",
+   "impact": "使用 AI 代理的开发人员和安全团队可以利用此迁移技能在将自定义评估脚本过渡到 Amazon Bedrock AgentCore 时节省时间并减少错误。这可能有助于团队在部署过程中保留特定的领域逻辑和自定义指标，而不会丢失关键的评估细节。",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore Evaluations 支持内置评估器、托管第三方评估器、自定义 LLM-as-a-Judge 以及自定义基于代码的评估器。",
+    "migrating-evaluators-to-agentcore 技能可在 Agent Toolkit for AWS 中使用。",
+    "该技能使用 Python SDK 和 CLI 将现有评估脚本引入 AgentCore，并验证迁移后的结果。",
+    "前提条件包括 Python 3.12 或更高版本、Node.js 20 或更高版本、uv 以及 AgentCore CLI。"
+   ]
+  },
+  "ko": {
+   "title": "migrating-evaluators-to-agentcore 스킬 소개: Amazon Bedrock AgentCore로의 커스텀 평가기 자동 마이그레이션",
+   "summary": "Amazon Bedrock AgentCore Evaluations는 팀이 커스텀 LLM-as-a-Judge 및 코드 기반 평가기를 Amazon Bedrock AgentCore로 마이그레이션하는 과정을 자동화할 수 있도록 migrating-evaluators-to-agentcore 스킬을 도입했습니다. 이 스킬은 Agent Toolkit for AWS에서 제공되며 AgentCore Python SDK 및 CLI와 연동되어 입력 형식 및 패키징과 같은 세부 사항을 처리합니다. 또한 마이그레이션된 평가기를 원래 기준 점수와 비교하여 검증합니다.",
+   "impact": "AI 에이전트를 다루는 개발자와 보안 팀은 이 마이그레이션 스킬을 사용하여 커스텀 평가 스크립트를 Amazon Bedrock AgentCore로 전환할 때 시간을 절약하고 오류를 줄일 수 있습니다. 이를 통해 팀은 배포 중에 중요한 평가 세부 정보를 누락하지 않고 특정 도메인 로직과 커스텀 지표를 유지할 수 있습니다.",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore Evaluations는 기본 평가기, 관리형 타사 평가기, 커스텀 LLM-as-a-Judge 및 커스텀 코드 기반 평가기를 지원합니다.",
+    "migrating-evaluators-to-agentcore 스킬은 Agent Toolkit for AWS에서 사용할 수 있습니다.",
+    "이 스킬은 Python SDK와 CLI를 사용하여 기존 평가 스크립트를 AgentCore로 가져오는 작업을 자동화합니다.",
+    "사전 요구 사항에는 Python 3.12 이상, Node.js 20 이상, uv, AgentCore CLI 및 적절한 AWS 자격 증명이 포함됩니다."
+   ]
+  }
+ }
+}
