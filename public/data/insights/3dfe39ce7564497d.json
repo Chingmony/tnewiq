@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3dfe39ce7564497d",
+ "contentHash": "0f12795b07f20a76",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:36:34.156Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "summary": "Datasette Files is a plugin that introduces file storage and management capabilities to Datasette. Users can store file content in a BLOB table, directly on the filesystem, or in object storage via plugins like datasette-files-s3. Files can be attached to existing rows or used to automatically populate tables with a row for every file in an uploaded batch.",
+   "impact": "This plugin could provide developers and users with more flexible file handling options within Datasette. The ability to preview files using Datasette Lite may also assist with testing and evaluation.",
+   "keyPoints": [
+    "Datasette Files adds file storage and management to Datasette.",
+    "File content can be stored in a BLOB table, the filesystem, or object storage.",
+    "Files can be attached to existing rows or populate tables automatically from an uploaded batch.",
+    "The plugin can be previewed in a browser using Datasette Lite."
+   ]
+  },
+  "km": {
+   "title": "ឯកសារ Datasette (Datasette Advent Day 21)",
+   "summary": "datasette-files គឺជា ප្លាកដ (plugin) មួយដែលបន្ថែមការផ្ទុកឯកសារ និងការគ្រប់គ្រងទៅក្នុង Datasette។ មាតិកាឯកសារត្រូវបានរក្សាទុកក្នុងតារាង BLOB នៅលើប្រព័ន្ធឯកសារ ឬក្នុងកន្លែងផ្ទុកវត្ថុដោយប្រើប្រាស់ផ្លាកដដូចជា datasette-files-s3។ ឯកសារអាចត្រូវបានភ្ជាប់ទៅនឹងជួរដេកដែលមានស្រាប់ ឬអ្នកអាចបំពេញតារាងដោយស្វ័យប្រវត្តិតាមរយៈជួរដេកសម្រាប់រាល់ឯកសារដែលបានផ្ទុកឡើង។",
+   "impact": "វាអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់នូវមធ្យោបាយបន្ថែមក្នុងការគ្រប់គ្រង និងផ្ទុកឯកសារ។ ការមើលជាមុនតាមរយៈ Datasette Lite អាចជួយក្នុងការសាកល្បងបាន។",
+   "keyPoints": [
+    "datasette-files បន្ថែមការផ្ទុកឯកសារ និងការគ្រប់គ្រងទៅក្នុង Datasette។",
+    "មាតិកាឯកសារអាចរក្សាទុកក្នុងតារាង BLOB ប្រព័ន្ធឯកសារ ឬកន្លែងផ្ទុកវត្ថុ។",
+    "ឯកសារអាចភ្ជាប់ទៅជួរដេកដែលមានស្រាប់ ឬបង្កើតជួរដេកដោយស្វ័យប្រវត្តិពីបណ្តុំដែលបានផ្ទុកឡើង។",
+    "អាចមើលជាមុនក្នុងកម្មវិធីរុករកដោយប្រើ Datasette Lite។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "summary": "datasette-files 是一个为 Datasette 添加文件存储和管理功能的插件。文件内容可以存储在 BLOB 表、文件系统中，或通过诸如 datasette-files-s3 等插件存储在对象存储中。文件可以附加到现有行，或者可以通过上传的批处理自动为每个文件填充一行。",
+   "impact": "这可能会为开发人员和用户提供在 Datasette 中处理文件的更多灵活性。用户还可以通过 Datasette Lite 在浏览器中预览该插件。",
+   "keyPoints": [
+    "datasette-files 为 Datasette 增加了文件存储和管理功能。",
+    "文件内容可存储在 BLOB 表、文件系统或对象存储中。",
+    "文件可附加到现有行或根据上传批处理自动填充表格。",
+    "可以使用 Datasette Lite 在浏览器中进行预览。"
+   ]
+  },
+  "ko": {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "summary": "datasette-files는 Datasette에 파일 저장 및 관리 기능을 추가하는 플러그인입니다. 파일 콘텐츠는 BLOB 테이블, 파일 시스템 또는 datasette-files-s3와 같은 플러그인을 사용하는 오브젝트 스토리지에 저장됩니다. 파일은 기존 행에 첨부하거나 업로드된 배치 내의 각 파일마다 행을 생성하여 테이블을 자동으로 채우는 데 사용할 수 있습니다.",
+   "impact": "개발자와 사용자는 이를 통해 Datasette 내에서 보다 유연하게 파일을 관리할 수 있습니다. Datasette Lite를 사용해 브라우저에서 미리 볼 수도 있습니다.",
+   "keyPoints": [
+    "datasette-files는 Datasette에 파일 저장 및 관리 기능을 추가합니다.",
+    "파일 콘텐츠는 BLOB 테이블, 파일 시스템, 오브젝트 스토리지에 저장 가능합니다.",
+    "기존 행에 파일을 첨부하거나 업로드된 배치 파일로 테이블을 자동 채울 수 있습니다.",
+    "Datasette Lite를 사용하여 브라우저에서 미리 볼 수 있습니다."
+   ]
+  }
+ }
+}

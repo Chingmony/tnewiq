@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a64b981f74fa1d8f",
+ "contentHash": "fb0feaa3edf8b0b7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:40:56.864Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+   "summary": "Businesses often struggle to combine multi-system financial documents into Audit Packets because they lack common identifiers, layouts, or terminologies. To solve this, a new architectural pattern uses generative AI once on sample data to discover document linkage rules, which are then validated by experts. These approved rules are encoded as versioned SQL in Amazon Redshift and executed on a schedule using Amazon Managed Workflows for Apache Airflow. Amazon Textract and Claude on Amazon Bedrock handle the extraction and normalization of fields from new documents.",
+   "impact": "This approach could help developers and security teams avoid the high costs and inconsistent results of repeatedly calling generative AI for every transaction. By shifting to deterministic SQL execution for routine linkage, systems may achieve better audit traceability, lower operational costs, and more reliable compliance reporting.",
+   "keyPoints": [
+    "Financial transactions span multiple systems, generating documents that rarely share common identifiers or formats.",
+    "Generative AI is used only once on sample data to discover linkage rules, avoiding repeated inference costs.",
+    "Approved rules are encoded as versioned SQL in Amazon Redshift and executed on a schedule.",
+    "Amazon Textract and Claude on Amazon Bedrock extract and normalize fields from incoming documents."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់កូដច្បាប់ភ្ជាប់ឯកសារដែលរកឃើញដោយ AI ជាមួយ Amazon Bedrock និង Amazon Redshift",
+   "summary": "អាជីវកម្មច្រើនតែជួបការលំបាកក្នុងការបង្រួបបង្រួមឯកសារហិរញ្ញវត្ថុពីប្រព័ន្ធជាច្រើនចូលទៅក្នុងកញ្ចប់សវនកម្មដោយសារតែខ្វះ معرف ឬទម្រង់ទូទៅ។ ដើម្បីដោះស្រាយបញ្ហានេះ គំរូស្ថាបត្យកម្មថ្មីមួយប្រើប្រាស់ AI បង្កើតឡើងម្តងគត់លើទំរង់គំរូដើម្បីស្វែងរកច្បាប់ភ្ជាប់ឯកសារ ដែលត្រូវបានផ្ទៀងផ្ទាត់ដោយអ្នកជំនាញ។ ច្បាប់ទាំងនេះត្រូវបានដាក់កូដជា SQL ដែលមានកំណែក្នុង Amazon Redshift និងដំណើរការតាមកាលវិភាគដោយប្រើ Amazon Managed Workflows for Apache Airflow។ Amazon Textract និង Claude នៅលើ Amazon Bedrock គ្រប់គ្រងការទាញយក និងកំណត់ស្តង់ដារវាលពីឯកសារថ្មីៗ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការជៀសវាងថ្លៃដើមខ្ពស់ និងលទ្ធផលមិនស៊ីសង្វាក់គ្នាจากการហៅ AI ម្តងហើយម្តងទៀតសម្រាប់រាល់ប្រតិបត្តិការ។ ការប្តូរទៅជាការប្រតិបត្តិ SQL កំណត់សម្រាប់ទំនាក់ទំនងជាប្រចាំអាចនាំឱ្យមានការតាមដានសវនកម្មកាន់តែប្រសើរឡើង និងកាត់បន្ថយការចំណាយប្រតិបត្តិការ។",
+   "keyPoints": [
+    "ប្រតិបត្តិការហិរញ្ញវត្ថុឆ្លងកាត់ប្រព័ន្ធជាច្រើន ដោយបង្កើតឯកសារដែលកម្រមានຕົວអត្តសញ្ញាណរួម.",
+    "AI ត្រូវបានប្រើប្រាស់ម្តងគត់លើទំរង់គំរូដើម្បីស្វែងរកច្បាប់ភ្ជាប់ ដោយជៀសវាងការចំណាយលើការសន្និដ្ឋានម្តងហើយម្តងទៀត.",
+    "ច្បាប់ដែលបានอนุมัติត្រូវបានកូដជា SQL ក្នុង Amazon Redshift និងដំណើរការតាមកាលវិភាគ.",
+    "Amazon Textract និង Claude នៅលើ Amazon Bedrock ទាញយក និងធ្វើស្តង់ដារវាលពីឯកសារចូល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 Amazon Bedrock 和 Amazon Redshift 编码 AI 发现的文档链接规则",
+   "summary": "企业在将多个系统中的财务文档组合成审计包时常常遇到困难，因为这些文档缺乏通用的标识符、布局或术语。为了解决这一问题，一种新的架构模式使用生成式 AI 在样本数据上运行一次来发现文档链接规则，并由专家进行验证。这些获批的规则被编码为 Amazon Redshift 中的版本化 SQL，并通过 Amazon Managed Workflows for Apache Airflow 按计划运行。Amazon Textract 和 Amazon Bedrock 上的 Claude 负责从新文档中提取和规范化字段。",
+   "impact": "这种方法可以帮助开发人员和安全团队避免因对每笔交易重复调用生成式 AI 而产生的高昂成本和不一致的结果。通过转向确定性的 SQL 执行来处理常规链接，系统可以实现更好的审计可追溯性、更低的运营成本以及更可靠的合规报告。",
+   "keyPoints": [
+    "金融交易跨越多个系统，生成的文档很少共享通用的标识符或格式。",
+    "生成式 AI 仅在样本数据上使用一次以发现链接规则，从而避免了重复的推理成本。",
+    "获批的规则被编码为 Amazon Redshift 中的版本化 SQL 并按计划执行。",
+    "Amazon Textract 和 Amazon Bedrock 上的 Claude 提取并规范化来自传入文档的字段。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock 및 Amazon Redshift를 사용하여 AI가 발견한 문서 연결 규칙 인코딩",
+   "summary": "기업은 공통 식별자, 레이아웃 또는 용어가 부족하기 때문에 여러 시스템의 재무 문서를 감사 패키지로 결합하는 데 어려움을 겪는 경우가 많습니다. 이를 해결하기 위해 새로운 아키텍처 패턴은 샘플 데이터에서 생성형 AI를 한 번 사용하여 문서 연결 규칙을 발견하고 전문가의 검증을 거칩니다. 승인된 규칙은 Amazon Redshift에 버전 관리되는 SQL로 인코딩되며 Amazon Managed Workflows for Apache Airflow를 사용하여 일정에 따라 실행됩니다. Amazon Textract와 Amazon Bedrock의 Claude는 새 문서에서 필드를 추출하고 정규화하는 작업을 처리합니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀이 모든 거래에 대해 생성형 AI를 반복적으로 호출할 때 발생하는 높은 비용과 일관되지 않은 결과를 피하는 데 도움이 될 수 있습니다. 일상적인 연결을 위해 결정론적 SQL 실행으로 전환함으로써 시스템은 더 나은 감사 추적성, 더 낮은 운영 비용 및 더 안정적인 규정 준수 보고를 달성할 수 있습니다.",
+   "keyPoints": [
+    "금융 거래는 여러 시스템에 걸쳐 있으며 공통 식별자나 형식을 거의 공유하지 않는 문서를 생성합니다.",
+    "생성형 AI는 연결 규칙을 발견하기 위해 샘플 데이터에서 한 번만 사용되므로 반복적인 추론 비용이 절감됩니다.",
+    "승인된 규칙은 Amazon Redshift에서 버전 관리되는 SQL로 인코딩되어 일정에 따라 실행됩니다.",
+    "Amazon Textract와 Amazon Bedrock의 Claude는 들어오는 문서에서 필드를 추출하고 정규화합니다."
+   ]
+  }
+ }
+}

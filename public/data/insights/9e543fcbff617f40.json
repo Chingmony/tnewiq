@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9e543fcbff617f40",
+ "contentHash": "e535e002271addf0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:39:36.504Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "summary": "SnapLogic has introduced the SnapLogic Intelligent Modernizer (SLIM), built on Amazon Bedrock and Amazon Bedrock AgentCore, to help enterprises migrate legacy ETL workflows from platforms like Informatica PowerCenter and IBM DataStage. SLIM uses AI agents powered by Anthropic Claude models to analyze, generate, test, and document integration code automatically. Customer feedback indicates that the tool can reduce migration costs by up to 80 percent and shorten migration time by about 50 percent.",
+   "impact": "Development and security teams dealing with legacy technical debt may find that using managed AI agent runtimes accelerates cloud migrations while keeping customer metadata under internal IAM controls. This approach could reduce reliance on scarce legacy platform experts and lower project costs.",
+   "keyPoints": [
+    "SLIM uses AI agents to automate the analysis, generation, testing, and documentation of legacy integrations.",
+    "The tool reduces migration costs by up to 80 percent and cuts migration time by about 50 percent.",
+    "SnapLogic built SLIM using Amazon Bedrock AgentCore for an isolated, managed agent runtime.",
+    "Anthropic Claude models on Amazon Bedrock handle the code reasoning, analysis, and generation."
+   ]
+  },
+  "km": {
+   "title": "ការបម្លែងទិន្នន័យ ETL ចាស់ដោយប្រើ SnapLogic និង Amazon Bedrock AgentCore",
+   "summary": "ក្រុមហ៊ុន SnapLogic បានបង្កើតឧបករណ៍ SnapLogic Intelligent Modernizer (SLIM) នៅលើ Amazon Bedrock និង Amazon Bedrock AgentCore ដើម្បីជួយសហគ្រាសក្នុងការបម្លែងប្រព័ន្ធផ្ទេរទិន្នន័យចាស់ៗ។ SLIM ប្រើប្រាស់ភ្នាក់ងារ AI ដើម្បីវិភាគ បង្កើត សាកល្បង និងកត់ត្រាកូដintegration ដោយស្វ័យប្រវត្តិ។ មតិកែលម្អពីអតិថិជនបង្ហាញថា SLIM អាចកាត់បន្ថយការចំណាយលើការបម្លែងរហូតដល់ ៨០ ភាគរយ និងពេលវេលាប្រមាណ ៥០ ភាគរយ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍និងសុវត្ថិភាពដែលជួបប្រទះបញ្ហាបច្ចេកវិទ្យាចាស់ៗអាចប្រើប្រាស់ប្រព័ន្ធគ្រប់គ្រងភ្នាក់ងារ AI ដើម្បីពន្លឿនការបម្លែងទៅប្រព័ន្ធពពក ខណៈពេលដែលរក្សាការគ្រប់គ្រងទិន្នន័យផ្ទាល់ខ្លួន។ វិធីសាស្ត្រនេះអាចជួយកាត់បន្ថយការចំណាយនិងការពឹងផ្អែកលើអ្នកជំនាញប្រព័ន្ធចាស់។",
+   "keyPoints": [
+    "SLIM ប្រើប្រាស់ភ្នាក់ងារ AI ដើម្បីស្វ័យប្រវត្តិកម្មការវិភាគ និងបង្កើតកូដ integration ។",
+    "ឧបករណ៍នេះកាត់បន្ថយការចំណាយលើការបម្លែងរហូតដល់ ៨០ ភាគរយ។",
+    "SnapLogic បានប្រើប្រាស់ Amazon Bedrock AgentCore សម្រាប់ដំណើរការភ្នាក់ងារ AI ។",
+    "ម៉ូដែល Anthropic Claude ត្រូវបានប្រើប្រាស់សម្រាប់ការវិភាគនិងបង្កើតកូដ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 SnapLogic 和 Amazon Bedrock AgentCore 进行传统 ETL 迁移",
+   "summary": "SnapLogic 推出了基于 Amazon Bedrock 和 Amazon Bedrock AgentCore 构建的 SnapLogic Intelligent Modernizer (SLIM)，旨在帮助企业将 Informatica PowerCenter 和 IBM DataStage 等平台上的传统集成工作流进行迁移。SLIM 利用 AI 代理来分析传统集成、生成相应的 SnapLogic 等效代码，并进行测试和文档记录。早期客户反馈表明，SLIM 将迁移成本降低了高达 80%，并将迁移时间缩短了约 50%。",
+   "impact": "处理传统技术债务的开发和安全团队可能会发现，利用托管的 AI 代理运行时能够加快云迁移速度，同时将客户元数据保留在内部控制之下。这种方法可能有助于减少对稀缺传统平台专家的依赖并降低项目成本。",
+   "keyPoints": [
+    "SLIM 使用 AI 代理来分析、生成、测试和记录传统集成代码。",
+    "该工具可将迁移成本降低高达 80%，并将迁移时间缩短约 50%。",
+    "SnapLogic 使用 Amazon Bedrock AgentCore 实现了隔离且托管的代理运行时。",
+    "Amazon Bedrock 上的 Anthropic Claude 模型负责代码推理、分析和生成工作。"
+   ]
+  },
+  "ko": {
+   "title": "SnapLogic 및 Amazon Bedrock AgentCore를 활용한 레거시 ETL 마이그레이션",
+   "summary": "SnapLogic은 Informatica PowerCenter 및 IBM DataStage와 같은 플랫폼의 레거시 통합 워크플로를 마이그레이션할 수 있도록 지원하는 SnapLogic Intelligent Modernizer (SLIM)를 Amazon Bedrock 및 Amazon Bedrock AgentCore 기반으로 구축했습니다. SLIM은 AI 에이전트를 사용하여 레거시 통합을 분석하고, 동등한 SnapLogic 코드를 생성하며, 결과물에 대한 테스트와 문서화를 수행합니다. 초기 고객 피드백에 따르면 SLIM은 마이그레이션 비용을 최대 80%까지 절감하고 소요 시간을 약 50% 단축합니다.",
+   "impact": "레거시 기술 부채를 다루는 개발 및 보안 팀은 관리형 AI 에이전트 런타임을 활용하여 클라우드 마이그레이션을 가속화하고 고객 메타데이터를 내부 제어 하에 유지할 수 있음을 확인하게 될 것입니다. 이러한 접근 방식은 구형 플랫폼 전문가에 대한 의존도를 줄이고 프로젝트 비용을 낮추는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "SLIM은 AI 에이전트를 사용하여 레거시 통합의 분석, 생성, 테스트 및 문서화를 자동화합니다.",
+    "이 도구는 마이그레이션 비용을 최대 80%까지 줄이고 마이그레이션 시간을 약 50% 단축합니다.",
+    "SnapLogic은 격리된 관리형 에이전트 런타임을 위해 Amazon Bedrock AgentCore를 사용하여 SLIM을 구축했습니다.",
+    "Amazon Bedrock의 Anthropic Claude 모델이 코드 추론, 분석 및 생성을 처리합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2994e65661c99dac",
+ "contentHash": "66df86e8b4b1eb82",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:31:06.860Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+   "summary": "AWS Deadline Cloud has updated its cost tracking to include worker compute costs that accrue outside of job sessions, such as startup, shutdown, and idle time. Previously, the service only reported compute costs incurred during active job sessions. Render farm administrators and finance teams can now view idle worker costs separately from in-session costs using the usage explorer. Additionally, the budget manager factors these costs into budget spend and threshold alerts.",
+   "impact": "This update could provide teams with a more complete view of fleet expenses, allowing administrators and finance teams to better plan and control their spending. The visibility into idle costs may help organizations optimize their render farm operations.",
+   "keyPoints": [
+    "AWS Deadline Cloud now tracks worker costs during startup, shutdown, and idle time.",
+    "Usage explorer allows teams to view idle worker costs separately from active job session costs.",
+    "Budget manager incorporates idle worker costs into budget spending and threshold alerts.",
+    "The new tracking feature is available in all AWS Regions where Deadline Cloud operates."
+   ]
+  },
+  "km": {
+   "title": "AWS Deadline Cloud ឥឡូវនេះរួមបញ្ចូលទាំងថ្លៃដើមកម្មករដែលទំនេរនៅក្នុងកម្មវិធីរុករកការប្រើប្រាស់ និងកម្មវិធីគ្រប់គ្រងថវិកា",
+   "summary": "AWS Deadline Cloud បានធ្វើបច្ចុប្បន្នភាពការតាមដានការចំណាយរបស់ខ្លួនដើម្បីរួមបញ្ចូលទាំងថ្លៃដើមគណនាការងាររបស់កម្មករដែលកើតឡើងនៅខាងក្រៅវគ្គការងារ ដូចជាការចាប់ផ្តើម ការបិទ និងពេលវេលាទំនេររវាងវគ្គ។ មុននេះ សេវាកម្មនេះបានរាយការណ៍តែថ្លៃដើមគណនាដែលកើតឡើងក្នុងអំឡុងពេលវគ្គការងារសកម្មប៉ុណ្ណោះ។ អ្នកគ្រប់គ្រងកសិដ្ឋាន റെបឌឺ និងក្រុមហិរញ្ញវត្ថុឥឡូវនេះអាចមើលថ្លៃដើមកម្មករទំនេរដាច់ដោយឡែកពីថ្លៃដើមក្នុងវគ្គដោយប្រើកម្មវិធីរុករកការប្រើប្រាស់។",
+   "impact": "ការអាប់ដេតនេះអាចផ្តល់ឱ្យក្រុមការងារនូវទិដ្ឋភាពពេញលេញជាងមុននៃការចំណាយលើកងនាវា ដែលអនុញ្ញាតឱ្យអ្នកគ្រប់គ្រង និងក្រុមហិរញ្ញវត្ថុរៀបចំផែនការ និងគ្រប់គ្រងការចំណាយកាន់តែប្រសើរ។ ភាពមើលឃើញនៃការចំណាយទំនេរអាចជួយឱ្យអង្គការបង្កើនប្រសិទ្ធភាពប្រតិបត្តិការរេនដឺរបស់ពួកគេ។",
+   "keyPoints": [
+    "AWS Deadline Cloud ឥឡូវនេះតាមដានថ្លៃដើមកម្មករក្នុងអំឡុងពេលចាប់ផ្តើម ការបិទ និងពេលវេលាទំនេរ។",
+    "កម្មវិធីរុករកការប្រើប្រាស់អនុញ្ញាតឱ្យក្រុមការងារមើលថ្លៃដើមកម្មករទំនេរដាច់ដោយឡែកពីថ្លៃដើមវគ្គការងារសកម្ម។",
+    "កម្មវិធីគ្រប់គ្រងថវិកាបញ្ចូលថ្លៃដើមកម្មករទំនេរទៅក្នុងការចំណាយថវិកា និងការជូនដំណឹងកម្រិត όριο។",
+    "មុខងារតាមដានថ្មីនេះមាននៅក្នុងគ្រប់តំបន់ AWS ដែល Deadline Cloud ដំណើរការ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Deadline Cloud 现在在使用管理器和预算管理器中包含空闲工作节点成本",
+   "summary": "AWS Deadline Cloud 已经更新了其成本跟踪功能，现在可以记录在作业会话之外产生的计算成本，包括启动、关闭以及会话之间的空闲时间。在此之前，该服务仅记录活动作业会话期间的计算成本。渲染农场管理员和财务团队现在可以通过使用管理器单独查看空闲工作节点成本，并将其与会话内成本区分开来。",
+   "impact": "这一更新可以为团队提供更全面的集群费用视图，使管理员和财务团队能够更有信心地规划和控制开支。对空闲成本的透明度或许有助于组织优化其渲染农场运营。",
+   "keyPoints": [
+    "AWS Deadline Cloud 现在可以跟踪启动、关闭和空闲时间内的计算成本。",
+    "使用管理器允许团队将空闲工作节点成本与活动作业会话成本分开查看。",
+    "预算管理器将这些空闲成本计入预算支出和阈值警报中。",
+    "空闲工作节点成本跟踪功能已在 Deadline Cloud 可用的所有 AWS 区域上线。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Deadline Cloud, 이제 사용량 탐색기와 예산 관리자에 유휴 작업자 비용 포함",
+   "summary": "AWS Deadline Cloud가 작업 세션 외에 발생하는 작업자 컴퓨팅 비용(시작, 종료, 세션 간 유휴 시간 포함)을 추적하도록 비용 추적 기능을 업데이트했습니다. 이전에 이 서비스는 활성 작업 세션 동안 발생한 컴퓨팅 비용만 기록했습니다. 이제 렌더 팜 관리자와 재무 팀은 사용량 탐색기를 통해 유휴 작업자 비용을 세션 내 비용과 별도로 확인할 수 있습니다.",
+   "impact": "이번 업데이트를 통해 팀은 클러스터 비용에 대한 더 완전한 보기를 얻을 수 있으며, 관리자와 재무 팀이 자신 있게 지출을 계획하고 제어할 수 있게 됩니다. 유휴 비용에 대한 가시성은 조직이 렌더 팜 운영을 최적화하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "AWS Deadline Cloud는 이제 시작, 종료 및 유휴 시간 동안의 작업자 비용을 추적합니다.",
+    "사용량 탐색기를 사용하면 팀이 유휴 작업자 비용을 활성 작업 세션 비용과 분리하여 볼 수 있습니다.",
+    "예산 관리자는 이러한 비용을 예산 지출 및 임계값 알림에 반영합니다.",
+    "유휴 작업자 비용 추적 기능은 Deadline Cloud를 사용할 수 있는 모든 AWS 리전에서 제공됩니다."
+   ]
+  }
+ }
+}

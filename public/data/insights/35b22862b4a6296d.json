@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "35b22862b4a6296d",
+ "contentHash": "db6051e8880f0d90",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:34:34.873Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "summary": "Amazon Bedrock AgentCore evaluation has launched dataset generation in public preview to help teams align LLM judges with human experts. The feature allows users to turn stored agent sessions from observability traces into datasets by filtering attributes, specific sessions, or evaluation scores. Teams can then use these calibration sets to check if an LLM judge matches subject matter expert evaluations.",
+   "impact": "This feature could help development and security teams ensure that automated LLM evaluations accurately reflect real business requirements and domain expertise. By streamlining dataset creation, teams may more easily detect miscalibrated judges and maintain reliable standards during agent iteration.",
+   "keyPoints": [
+    "Dataset generation in Amazon Bedrock AgentCore evaluation is available in public preview.",
+    "Users can turn stored agent sessions into calibration datasets by filtering attributes, specific sessions, or scores.",
+    "Calibration sets help compare LLM judge scores against subject matter expert judgments to detect miscalibration."
+   ]
+  },
+  "km": {
+   "title": "ក្រិតឧបករណ៍វាយតម្លៃ LLM ជាមួយអ្នកជំនាញមនុស្សដោយប្រើការបង្កើតសំណុំទិន្នន័យក្នុងការវាយតម្លៃ Amazon Bedrock AgentCore",
+   "summary": "ការវាយតម្លៃ Amazon Bedrock AgentCore បានដាក់ឱ្យដំណើរការការបង្កើតសំណុំទិន្នន័យក្នុងការមើលជាមុនជាសាធារណៈ ដើម្បីជួយក្រុមការងារតម្រឹមឧបករណ៍វាយតម្លៃ LLM ជាមួយអ្នកជំនាញមនុស្ស។ លក្ខណៈពិសេសនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ប្តូរសម័យសវនកម្មភ្នាក់ងារដែលបានរក្សាទុកទៅជាសំណុំទិន្នន័យ។ ក្រុមការងារអាចប្រើប្រាស់សំណុំទិន្នន័យក្រិតនេះដើម្បីពិនិត្យមើលថាតើឧបករណ៍វាយតម្លៃ LLM ត្រូវគ្នាទៅនឹងការវាយតម្លៃរបស់អ្នកជំនាញដែរឬទេ។",
+   "impact": "មុខងារនេះអាចជួយក្រុមអភិវឌ្ឍន៍ធានាថាការវាយតម្លៃ LLM ដោយស្វ័យប្រវត្តិឆ្លុះបញ្ចាំងពីតម្រូវការអាជីវកម្មជាក់ស្តែង។ វាក៏អាចធ្វើឱ្យការរកឃើញភាពខុសគ្នានៃការវាយតម្លៃកាន់តែងាយស្រួលផងដែរ។",
+   "keyPoints": [
+    "ការបង្កើតសំណុំទិន្នន័យក្នុងការវាយតម្លៃ Amazon Bedrock AgentCore ស្ថិតក្នុងការមើលជាមុនជាសាធារណៈ។",
+    "អ្នកប្រើប្រាស់អាចប្តូរសម័យភ្នាក់ងារទៅជាសំណុំទិន្នន័យក្រិតតាមរយៈការច្រោះលក្ខណៈពិសេស។",
+    "សំណុំទិន្នន័យក្រិតជួយប្រៀបធៀបពិន្ទុឧបករណ៍វាយតម្លៃ LLM ជាមួយការវិនិច្ឆ័យរបស់អ្នកជំនាញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Amazon Bedrock AgentCore 评估中使用数据集生成功能，通过人类专家校准大语言模型裁判",
+   "summary": "Amazon Bedrock AgentCore 评估推出了处于公开预览阶段的数据集生成功能，以帮助团队将大语言模型裁判与人类专家相校准。该功能允许用户将可观测性中保存的代理会话通过特定属性、会话或分数筛选转换为数据集。团队随后可利用这些校准集来检查大语言模型裁判的分数是否与主题专家的判断相符。",
+   "impact": "此功能可以帮助开发和安全团队确保自动化的评估能够准确反映真实的业务需求和领域专长。通过简化数据集的创建，团队可能会更容易地检测出校准不当的裁判，并在代理迭代期间维持可靠的标准。",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore 评估中的数据集生成功能目前处于公开预览阶段。",
+    "用户可以通过筛选属性、特定会话或评估分数，将保存的代理会话转换为测试场景。",
+    "校准集有助于将大语言模型裁判的分数与主题专家分数进行比较，从而检测校准偏差。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock AgentCore 평가의 데이터셋 생성을 사용하여 인간 전문가와 LLM 심사위원 보정",
+   "summary": "Amazon Bedrock AgentCore 평가는 팀이 LLM 심사위원을 인간 전문가와 일치시키도록 돕기 위해 퍼블릭 프리뷰로 데이터셋 생성을 출시했습니다. 이 기능을 사용하면 속성, 특정 세션 또는 평가 점수를 기준으로 저장된 에이전트 세션을 데이터셋으로 전환할 수 있습니다. 팀은 이러한 보정 세트를 사용하여 LLM 심사위원의 점수가 주제 전문가의 판단과 일치하는지 확인할 수 있습니다.",
+   "impact": "이 기능은 개발 및 보안 팀이 자동화된 LLM 평가가 실제 비즈니스 요구 사항과 도메인 전문 지식을 정확히 반영하는지 확인하는 데 도움이 될 수 있습니다. 데이터셋 생성을 간소화함으로써 팀은 보정되지 않은 심사위원을 더 쉽게 감지하고 에이전트 반복 중에 신뢰할 수 있는 표준을 유지할 수 있습니다.",
+   "keyPoints": [
+    "Amazon Bedrock AgentCore 평가의 데이터셋 생성 기능이 퍼블릭 프리뷰로 제공됩니다.",
+    "사용자는 속성, 특정 세션 또는 점수를 필터링하여 저장된 에이전트 세션을 데이터셋으로 바꿀 수 있습니다.",
+    "보정 세트는 LLM 심사위원 점수를 주제 전문가 점수와 비교하여 잘못된 보정을 감지하는 데 도움을 줍니다."
+   ]
+  }
+ }
+}

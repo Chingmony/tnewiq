@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "618f0366361ce0a8",
+ "contentHash": "9b9971e6ed3bd06c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:36:08.259Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+   "summary": "Docker has introduced Docker Sandboxes, which run the same microVM both locally on laptops and in the cloud. The system helps developers split tasks into inner-loop work, such as interactive agent pairing on a laptop, and outer-loop work, such as long-running delegated jobs in the cloud. Using the sbx move command, developers can transfer sandboxes between environments while maintaining consistent isolation and CLI usage.",
+   "impact": "Developers and engineering teams may find it easier to integrate AI agents into their workflows by matching task types to the appropriate environment, potentially improving performance for interactive coding and long background jobs alike.",
+   "keyPoints": [
+    "Inner-loop agent tasks run best locally for fast feedback, context access, and zero cost.",
+    "Outer-loop agent tasks run best in the cloud for long-running, unsupervised execution up to 24 hours.",
+    "The sbx move command allows moving sandboxes between local laptops and the cloud.",
+    "Local sandboxes support strict outbound network policies filtered by HTTP method and path."
+   ]
+  },
+  "km": {
+   "title": "Docker Sandboxes ក្នុងមូលដ្ឋានទល់នឹងពពក៖ កន្លែងដែលភារកិច្ចភ្នាក់ងារនីមួយៗគួរដំណើរការ",
+   "summary": "Docker បានដាក់ឱ្យដំណើរការ Docker Sandboxes ដែលដំណើរការ microVM ដូចគ្នានៅលើកុំព្យូទ័រយួរដៃនិងក្នុងពពក។ ប្រព័ន្ធនេះជួយឱ្យអ្នកអភិវឌ្ឍន៍បែងចែកការងារទៅជាការងាររង្វិលជុំខាងក្នុងដូចជាការផ្គូផ្គងភ្នាក់ងារអន្តរកម្ម និងការងាររង្វិលជុំខាងក្រៅដូចជាកិច្ចការផ្ទៃខាងក្រោយវែងឆ្ងាយ។ តាមរយៈការប្រើប្រាស់បញ្ជា sbx move អ្នកអភិវឌ្ឍន៍អាចផ្ទេរ sandbox រវាងបរិស្ថានដោយរក្សាបាននូវភាពឯកោដដែល។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងក្រុមវិស្វកម្មអាចនឹងងាយស្រួលជាងមុនក្នុងការដាក់បញ្ចូលភ្នាក់ងារ AI ទៅក្នុងដំណើរការការងាររបស់ពួកគេដោយផ្គូផ្គងប្រភេទភារកិច្ចទៅនឹងបរិស្ថានសមស្រប។",
+   "keyPoints": [
+    "ភារកិច្ចភ្នាក់ងាររង្វិលជុំខាងក្នុងដំណើរការល្អបំផុតក្នុងមូលដ្ឋានសម្រាប់ការឆ្លើយតបលឿន។",
+    "ភារកិច្ចភ្នាក់ងាររង្វិលជុំខាងក្រៅដំណើរការល្អបំផុតក្នុងពពកសម្រាប់ការប្រតិបត្តិរយៈពេលយូររហូតដល់ ២៤ ម៉ោង។",
+    "បញ្ជា sbx move អនុញ្ញាតឱ្យផ្លាស់ទី sandbox រវាងកុំព្យូទ័រយួរដៃនិងពពក។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Docker Sandboxes 本地与云端：每个代理任务应在哪里运行",
+   "summary": "Docker 推出了 Docker Sandboxes，它在笔记本电脑本地和云端运行相同的 microVM。该系统帮助开发者将任务拆分为内部循环工作（如在笔记本上与代理进行交互式结对）和外部循环工作（如在云端运行长时间的后台任务）。使用 sbx move 命令，开发者可以在本地和云端之间传输沙箱，同时保持一致的隔离性。",
+   "impact": "开发者和工程团队可以通过将任务类型匹配到合适的环境，更轻松地将 AI 代理集成到工作流中，从而可能提升交互式编码和长时间后台任务的效率。",
+   "keyPoints": [
+    "内部循环代理任务最适合在本地运行，以获得快速反馈、上下文访问和零成本。",
+    "外部循环代理任务最适合在云端运行，支持长达 24 小时的无人值守执行。",
+    "sbx move 命令允许在笔记本电脑和云端之间复制沙箱。"
+   ]
+  },
+  "ko": {
+   "title": "Docker Sandboxes 로컬 대 클라우드: 각 에이전트 작업이 실행되어야 하는 곳",
+   "summary": "Docker는 노트북 로컬 환경과 클라우드 모두에서 동일한 microVM을 실행하는 Docker Sandboxes를 선보였습니다. 이 시스템은 개발자가 작업을 노트북에서의 대화형 에이전트 페어링 같은 내부 루프 작업과 클라우드의 장기 백그라운드 작업 같은 외부 루프 작업으로 분할할 수 있도록 돕습니다. sbx move 명령을 사용하여 개발자는 동일한 격리 및 CLI를 유지하면서 환경 간에 샌드박스를 이동할 수 있습니다.",
+   "impact": "개발자와 엔지니어링 팀은 작업 유형을 적절한 환경에 일치시켜 AI 에이전트를 워크플로우에 더 쉽게 통합할 수 있으며, 이를 통해 대화형 코딩과 장기 백그라운드 작업의 효율성이 향상될 수 있습니다.",
+   "keyPoints": [
+    "내부 루프 에이전트 작업은 빠른 피드백과 제로 비용을 위해 로컬에서 실행하는 것이 가장 좋습니다.",
+    "외부 루프 에이전트 작업은 최대 24시간 동안 실행되는 장기 작업을 위해 클라우드에서 실행하는 것이 가장 좋습니다.",
+    "sbx move 명령을 사용하면 노트북과 클라우드 간에 샌드박스를 이동할 수 있습니다."
+   ]
+  }
+ }
+}

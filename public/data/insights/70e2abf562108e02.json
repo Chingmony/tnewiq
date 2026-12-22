@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "70e2abf562108e02",
+ "contentHash": "892f5e52293b5d7b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:38:36.506Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+   "summary": "Amazon Connect Customer Profiles now supports global resiliency, allowing customer data configuration, calculated attribute definitions, and layouts to be copied from a source Region to a replica Region. Profile data replicates bidirectionally so that agents in either Region maintain a consistent view of customer profiles. This data consistency is maintained whether both Regions handle live traffic or one Region manages the full workload for business continuity.",
+   "impact": "This feature could help developers and administrators ensure seamless business continuity and consistent agent workspaces across multiple regions. Organizations may benefit from improved data synchronization and operational reliability during regional failovers or multi-region deployments.",
+   "keyPoints": [
+    "Configuration is set up once in a source Region and copied to a replica Region.",
+    "Profile data replicates bidirectionally for consistent views in both Regions.",
+    "Available in US East (N. Virginia) and US West (Oregon) linked Regions."
+   ]
+  },
+  "km": {
+   "title": "Amazon Connect Customer Profiles ឥឡូវនេះគាំទ្រ Amazon Connect Customer Global Resiliency",
+   "summary": "Amazon Connect Customer Profiles ឥឡូវនេះគាំទ្រភាពធន់ជាសកល ដែលអនុញ្ញាតឱ្យការកំណត់រចនាសម្ព័ន្ធទិន្នន័យអតិថិជន ការកំណត់គុណលក្ខណៈ និងប្លង់ត្រូវបានចម្លងពីតំបន់ប្រភពទៅកាន់តំបន់ចម្លង។ ទិន្នន័យ פרופיל ចម្លងទៅវិញទៅមក ដូច្នេះភ្នាក់ងារនៅតំបន់ណាមួយអាចរក្សាបាននូវទិដ្ឋភាពដូចគ្នានៃប្រវត្តិរូបអតិថិជន។ ភាពស៊ីសង្វាក់គ្នានេះត្រូវបានរក្សាទុកមិនថាឧបករណ៏ទាំងពីរដំណើរការចរាចរណ៍ផ្ទាល់ឬតំបន់មួយគ្រប់គ្រងបន្ទុកការងារពេញលេញទេ។",
+   "impact": "លក្ខណៈពិសេសនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកគ្រប់គ្រងធានានូវបន្តអាជីវកម្មដោយគ្មានការរំខាន និងកន្លែងធ្វើការរបស់ភ្នាក់ងារដែលមានភាពស៊ីសង្វាក់គ្នានៅទូទាំងតំបន់ច្រើន។",
+   "keyPoints": [
+    "ការកំណត់រចនាសម្ព័ន្ធត្រូវបានបង្កើតឡើងម្តងនៅក្នុងតំបន់ប្រភព និងចម្លងទៅតំបន់ចម្លង។",
+    "ទិន្នន័យប្រវត្តិរូបចម្លងទៅវិញទៅមកសម្រាប់ការមើលប្រកបដោយភាពស៊ីសង្វាក់គ្នាក្នុងតំបន់ទាំងពីរ។",
+    "មាននៅក្នុងតំបន់ដែលបានតភ្ជាប់ US East (N. Virginia) និង US West (Oregon)។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Connect Customer Profiles 现已支持 Amazon Connect Customer Global Resiliency",
+   "summary": "Amazon Connect Customer Profiles 现已支持全局弹性，允许将存储在 Amazon Connect Customer 中的客户数据配置、计算属性定义和布局从源区域复制到副本区域。配置文件数据双向复制，使任一区域的代表在客服工作区中对同一客户资料拥有一致的视图。无论两个区域都承载实时流量还是一个区域处理全部工作负载以支持业务连续性，都可以保持这种一致性。",
+   "impact": "此功能可以帮助开发人员和安全团队确保跨多个区域的无缝业务连续性和一致的坐席工作区。组织可能会受益于在区域故障转移或多区域部署期间改善的数据同步和运营可靠性。",
+   "keyPoints": [
+    "在源区域配置一次客户资料，服务会自动将其复制到副本区域。",
+    "配置文件数据实现双向复制，确保两个区域的代表看到相同的客户资料。",
+    "该功能目前在 US East (N. Virginia) 和 US West (Oregon) 关联区域可用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Connect Customer Profiles, Amazon Connect Customer Global Resiliency 지원 추가",
+   "summary": "Amazon Connect Customer Profiles가 글로벌 복원력을 지원하여 소스 리전의 고객 데이터 구성, 계산된 속성 정의 및 레이아웃을 복제본 리전으로 복사할 수 있게 되었습니다. 프로필 데이터가 양방향으로 복제되므로 양쪽 리전의 상담원이 에이전트 워크스페이스에서 동일한 고객 프로필을 일관되게 볼 수 있습니다. 두 리전 모두 라이브 트래픽을 처리하든 한 리전이 비즈니스 연속성을 위해 전체 워크로드 를 처리하든 이러한 일관성이 유지됩니다.",
+   "impact": "이 기능은 개발자와 운영 팀이 여러 리전에서 원활한 비즈니스 연속성과 일관된 상담원 워크스페이스를 보장하는 데 도움을 줄 수 있습니다. 조직은 리전 장애 조치나 멀티 리전 배포 시 향상된 데이터 동기화 및 운영 안정성의 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "소스 리전에서 한 번 구성하면 서비스가 복제본 리전으로 구성을 복사합니다.",
+    "프로필 데이터가 양방향으로 복제되어 양쪽 리전에서 동일한 뷰를 유지합니다.",
+    "US East (N. Virginia) 및 US West (Oregon) 연결 리전에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

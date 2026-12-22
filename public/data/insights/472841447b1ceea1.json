@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "472841447b1ceea1",
+ "contentHash": "bb4ff346878c54d0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-22T01:35:08.981Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+   "summary": "Running Claude Code with permission prompts disabled via a flag allows it to complete tasks unattended, but requires a secure sandbox to protect the host machine. A Claude Code sandbox needs to contain shell commands, file edits, MCP servers, and hooks. Options like microVMs offer deep isolation using a dedicated kernel, unlike containers that share the host kernel.",
+   "impact": "Developers and security teams could benefit from using microVM-based sandboxes like Docker Sandboxes to safely run autonomous AI coding agents without risking host credentials or files.",
+   "keyPoints": [
+    "Claude Code can run unattended using the --dangerously-skip-permissions flag.",
+    "A complete sandbox must cover shell commands, file edits, MCP servers, and hooks.",
+    "Docker Sandboxes runs Claude Code in a microVM with its own kernel for deeper isolation."
+   ]
+  },
+  "km": {
+   "title": "របៀបដាក់ Claude Code ក្នុង Sandbox៖ ដំណើរការវាដោយគ្មានមនុស្សមើលថែ និងដោយសុវត្ថិភាព",
+   "summary": "ការដំណើរការ Claude Code ដោយបិទការសួរបញ្ជាក់អនុញ្ញាតឱ្យវាធ្វើការងារដោយខ្លួនឯង ប៉ុន្តែទាមទារឱ្យមាន sandbox ដើម្បីការពារម៉ាស៊ីនផ្ទាល់ខ្លួន។ Sandbox សម្រាប់ Claude Code ត្រូវតែគ្របដណ្តប់លើពាក្យបញ្ជា shell ការកែសម្រួលឯកសារ សេវាកម្ម MCP និង hooks។ ជម្រើសដូចជា microVM ផ្តល់នូវភាពឯកោស៊ីជម្រៅដោយប្រើ kernel ដាច់ដោយឡែកពីគ្នា។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍និងសុវត្ថិភាពអាចប្រើប្រាស់ sandbox ប្រភេទ microVM ដើម្បីដំណើរការភ្នាក់ងារសរសេរកូដដោយសុវត្ថិភាពដោយមិនប៉ះពាល់ដល់ឯកសារ ឬអត្តសញ្ញាណប័ណ្ណនៅលើម៉ាស៊ីន។",
+   "keyPoints": [
+    "Claude Code អាចដំណើរការដោយខ្លួនឯងដោយប្រើ flag --dangerously-skip-permissions។",
+    "Sandbox ពេញលេញត្រូវតែគ្របដណ្តប់លើពាក្យបញ្ជា shell ការកែសម្រួលឯកសារ សេវាកម្ម MCP និង hooks។",
+    "Docker Sandboxes ដំណើរការ Claude Code ក្នុង microVM ដែលមាន kernel ផ្ទាល់ខ្លួនសម្រាប់ភាពឯកោប្រសើរជាងមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "如何对 Claude Code 进行沙箱隔离：安全地无人值守运行",
+   "summary": "通过特定的标志禁用权限提示可以让 Claude Code 无人值守完成任务，但这需要一个安全的沙箱来保护主机。Claude Code 沙箱需要包含 shell 命令、文件编辑、MCP 服务器和钩子。与共享主机内核的容器不同，microVM 等选项使用专用内核提供更深层次的隔离。",
+   "impact": "开发人员和安全团队可以利用基于 microVM 的沙箱（例如 Docker Sandboxes）来安全地运行自主编码代理，而不会危及主机凭据或文件。",
+   "keyPoints": [
+    "使用 --dangerously-skip-permissions 标志可以使 Claude Code 独立运行。",
+    "完整的沙箱必须涵盖 shell 命令、文件编辑、MCP 服务器和钩子。",
+    "Docker Sandboxes 在带有自己内核的 microVM 中运行 Claude Code，以实现更强的隔离性。"
+   ]
+  },
+  "ko": {
+   "title": "Claude Code 샌드박스 설정 방법: 안전하게 무인 실행하기",
+   "summary": "플래그를 사용하여 권한 프롬프트를 비활성화하고 Claude Code를 실행하면 무인으로 작업을 완료할 수 있지만 호스트 머신을 보호하기 위한 안전한 샌드박스가 필요합니다. Claude Code 샌드박스는 셸 명령, 파일 편집, MCP 서버 및 훅을 모두 포함해야 합니다. microVM과 같은 옵션은 호스트 커널을 공유하는 컨테이너와 달리 전용 커널을 사용하여 더 깊은 격리를 제공합니다.",
+   "impact": "개발자와 보안 팀은 Docker Sandboxes와 같은 microVM 기반 샌드박스를 사용하여 호스트 자격 증명이나 파일을 위험에 빠뜨리지 않고 자율 코딩 에이전트를 안전하게 실행할 수 있습니다.",
+   "keyPoints": [
+    "--dangerously-skip-permissions 플래그를 사용하면 Claude Code가 스스로 작업을 수행할 수 있습니다.",
+    "완전한 샌드박스는 셸 명령, 파일 편집, MCP 서버, 훅을 모두 커버해야 합니다.",
+    "Docker Sandboxes는 자체 커널이 있는 microVM에서 Claude Code를 실행하여 더 깊은 격리를 제공합니다."
+   ]
+  }
+ }
+}
