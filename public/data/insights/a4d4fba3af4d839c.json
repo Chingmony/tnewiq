@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a4d4fba3af4d839c",
+ "contentHash": "2f857c68235d6cc9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T17:30:12.404Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "summary": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to set the password of other local user accounts, including the highly privileged Global Owner. Tracked as CVE-2026-155101, the flaw impacts installations with self-registration enabled for new users. MongoDB disclosed the issue after identifying that the default configuration leaves systems exposed.",
+   "impact": "Security teams and administrators using MongoDB Ops Manager may need to review self-registration settings to protect against unauthorized account takeovers. This vulnerability could allow attackers to gain high-privileged access if installations are left in their default configuration.",
+   "keyPoints": [
+    "A critical flaw tracked as CVE-2026-155101 affects MongoDB Ops Manager.",
+    "Unauthenticated attackers can reset passwords for local users, including the Global Owner.",
+    "The vulnerability impacts installations where new users can register themselves by default."
+   ]
+  },
+  "km": {
+   "title": "កំហុសឆ្គងដ៏ធ្ងន់ធ្ងរនៅក្នុង MongoDB Ops Manager អនុញ្ញាតឱ្យពួកហกឃ័រគ្មានការផ្ទៀងផ្ទាត់កំណត់ពាក្យសម្ងាត់អ្នកគ្រប់គ្រងឡើងវិញ",
+   "summary": "កំហុសឆ្គងដ៏ធ្ងន់ធ្ងរមួយនៅក្នុង MongoDB Ops Manager អនុញ្ញាតឱ្យអ្នកវាយប្រហារដែលគ្មានការចូលគណនី កំណត់ពាក្យសម្ងាត់របស់អ្នកប្រើប្រាស់ក្នុងស្រុកផ្សេងទៀត រួមទាំងគណនីដែលមានឯកសិទ្ធិខ្ពស់បំផុត Global Owner។ បញ្ហានេះត្រូវបានតាមដានក្រោមលេខ CVE-2026-155101 ហើយវាប៉ះពាល់ដល់ការដំឡើងដែលអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ថ្មីចុះឈ្មោះដោយខ្លួនឯង ដែលជាការកំណត់លំនាំដើមរបស់ក្រុមហ៊ុន។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកគ្រប់គ្រងប្រព័ន្ធអាចត្រូវការពិនិត្យមើលការកំណត់ចុះឈ្មោះដោយខ្លួនឯង ដើម្បីការពារប្រឆាំងនឹងការគ្រប់គ្រងគណនីដោយគ្មានការអនុញ្ញាត។ ចន្លោះប្រហោងនេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារទទួលបានសិទ្ធិអំណាចខ្ពស់ប្រសិនបើការដំឡើងនៅតែស្ថិតក្នុងការកំណត់លំនាំដើម។",
+   "keyPoints": [
+    "កំហុសឆ្គងធ្ងន់ធ្ងរដែលមានលេខសម្គាល់ CVE-2026-155101 ប៉ះពាល់ដល់ MongoDB Ops Manager។",
+    "អ្នកវាយប្រហារដែលគ្មានការផ្ទៀងផ្ទាត់អាចកំណត់ពាក្យសម្ងាត់ឡើងវិញសម្រាប់អ្នកប្រើប្រាស់ក្នុងស្រុក រួមទាំង Global Owner។",
+    "ភាពងាយរងគ្រោះនេះប៉ះពាល់ដល់ការដំឡើងដែលអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ថ្មីចុះឈ្មោះដោយខ្លួនឯងតាមលំនាំដើម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "MongoDB Ops Manager 存在严重漏洞，允许未授权攻击者重置管理员密码",
+   "summary": "MongoDB Ops Manager 中存在一个严重漏洞，允许没有登录的攻击者设置其他本地用户帐户的密码，包括具有最高权限的 Global Owner。该漏洞被追踪为 CVE-2026-155101，MongoDB 于昨天披露了该漏洞，并表示它会影响允许新用户自行注册的安装，该公司称此设置为了默认设置。",
+   "impact": "使用 MongoDB Ops Manager 的安全团队和技术人员可能需要检查自注册设置，以防止未授权的帐户接管。如果安装保持默认配置，此漏洞可能会使攻击者获得高权限访问权限。",
+   "keyPoints": [
+    "被追踪为 CVE-2026-155101 的严重漏洞影响 MongoDB Ops Manager。",
+    "未授权的攻击者可以重置本地用户的密码，包括 Global Owner。",
+    "该漏洞影响默认允许新用户自行注册的安装配置。"
+   ]
+  },
+  "ko": {
+   "title": "MongoDB Ops Manager의 치명적인 결함으로 인증되지 않은 공격자가 관리자 비밀번호 재설정 가능",
+   "summary": "MongoDB Ops Manager의 치명적인 결함으로 인해 로그인이 없는 공격자도 Global Owner를 포함한 다른 로컬 사용자 계정의 비밀번호를 설정할 수 있게 됩니다. CVE-2026-155101로 추적되는 이 결함은 어제 공개되었으며, 회사가 기본값이라고 부르는 신규 사용자 자체 등록을 허용하는 설치 환경에 영향을 미칩니다.",
+   "impact": "보안 팀과 기술 사용자들은 무단 계정 탈취를 방지하기 위해 자체 등록 설정을 검토해야 할 수 있습니다. 설치가 기본 설정으로 유지될 경우 이 취약점으로 인해 공격자가 높은 권한의 액세스 권한을 획득할 수 있습니다.",
+   "keyPoints": [
+    "CVE-2026-155101로 추적되는 치명적인 결함이 MongoDB Ops Manager에 영향을 미칩니다.",
+    "인증되지 않은 공격자가 Global Owner를 포함한 로컬 사용자의 비밀번호를 재설정할 수 있습니다.",
+    "이 취약점은 신규 사용자가 자체 등록할 수 있도록 허용하는 설치 환경에 영향을 줍니다."
+   ]
+  }
+ }
+}
