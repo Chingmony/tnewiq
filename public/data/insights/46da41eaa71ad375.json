@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "46da41eaa71ad375",
+ "contentHash": "3acd741b7bcac6b9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T02:35:15.285Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "GPUWorks Open Source Edition v26.13.0 Released!",
+   "summary": "GPUWorks has released version v26.13.0, which expands the built-in model catalog and domestic computing power adaptation. New features include support for Moore Threads MTT S4000, Iluvatar CoreX MR-V100, MetaX MXC550 single cards, and NVIDIA Ampere FP8 quantization inference. It also adds options to set CPU and memory limits for inference containers, import templates online across channels, filter custom target chips, open AI assistants and MCP for platform management operations, and introduce two-step verification for accounts.",
+   "impact": "Developers and technology users working with AI inference and domestic computing hardware could benefit from the expanded hardware support and container resource limits. Security teams may find the addition of two-step verification useful for account protection.",
+   "keyPoints": [
+    "Added support for Moore Threads MTT S4000, Iluvatar CoreX MR-V100, MetaX MXC550 single cards, and NVIDIA Ampere FP8 quantization inference.",
+    "Supported setting CPU and memory limits for inference containers.",
+    "Introduced account two-step verification and opened AI assistants and MCP for platform management operations."
+   ]
+  },
+  "km": {
+   "title": "ការចេញផ្សាយ GPUWorks កំណែប្រភពបើកចំហ v26.13.0!",
+   "summary": "GPUWorks បានដាក់ឱ្យដំណើរការកំណែ v26.13.0 ដែលពង្រីកកាតាឡុកម៉ូដែលខាងក្នុង និងការសម្របសម្រួលកម្លាំងគណនា្នក្នុងស្រុក។ ការអាប់ដេតនេះបន្ថែមការគាំទ្រសម្រាប់ Moore Threads MTT S4000, Iluvatar CoreX MR-V100, MetaX MXC550 និង NVIDIA Ampere FP8 ក៏ដូចជាការកំណត់កម្រិត CPU និងអង្គចងចាំសម្រាប់កុងតឺន័រអនុមានផងដែរ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានផលប្រយោជន៍ពីការគាំទ្រផ្នែករឹងដែលបានពង្រីក និងការគ្រប់គ្រងគណនីដែលមានសុវត្ថិភាពជាងមុន។",
+   "keyPoints": [
+    "បានបន្ថែមការគាំទ្រដល់កាត Moore Threads MTT S4000, Iluvatar CoreX MR-V100 និង MetaX MXC550។",
+    "គាំទ្រការកំណត់កម្រិត CPU និងអង្គចងចាំសម្រាប់កុងតឺន័រអនុមាន។",
+    "បានបន្ថែមការផ្ទៀងផ្ទាត់ពីរជំហានសម្រាប់គណនី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GPUWorks 开源版 v26.13.0 版本发布！",
+   "summary": "GPUWorks v26.13.0 相比 v26.12.0 重点扩展了内置模型目录与国产算力适配，新增支持摩尔线程 MTT S4000、天数智芯 MR-V100、沐曦 MXC550 单卡及 NVIDIA Ampere FP8 量化推理。同时，新版本支持为推理容器设置 CPU 与内存上限、跨渠道在线导入模板及自定义关注芯片筛选，开放 AI 助手与 MCP 对平台的管理操作，并新增账号两步验证。",
+   "impact": "开发者和技术用户可以通过新增的国产算力和硬件适配更好地进行 AI 推理任务，容器资源限制与账号两步验证则有助于提升系统的可控性与安全性。",
+   "keyPoints": [
+    "新增支持摩尔线程 MTT S4000、天数智芯 MR-V100、沐曦 MXC550 单卡及 NVIDIA Ampere FP8 量化推理。",
+    "支持为推理容器设置 CPU 与内存上限。",
+    "新增账号两步验证及开放 AI 助手与 MCP 对平台的管理操作。"
+   ]
+  },
+  "ko": {
+   "title": "GPUWorks 오픈소스 버전 v26.13.0 출시!",
+   "summary": "GPUWorks v26.13.0은 v26.12.0에 비해 내장 모델 카탈로그와 국산 연산력 적응성을 중점적으로 확장했습니다. Moore Threads MTT S4000, Iluvatar CoreX MR-V100, MetaX MXC550 단일 카드 및 NVIDIA Ampere FP8 양자화 추론에 대한 지원이 추가되었습니다. 또한 추론 컨테이너의 CPU 및 메모리 상한 설정, 채널 간 온라인 템플릿 가져오기, 사용자 정의 칩 필터링을 지원하며, 플랫폼 관리 작업을 위한 AI 어시스턴트와 MCP 개방 및 계정 2단계 인증이 추가되었습니다.",
+   "impact": "개발자와 기술 사용자는 확장된 하드웨어 지원과 컨테이너 리소스 제한 기능을 활용할 수 있으며, 보안 팀은 2단계 인증 도입을 통해 계정 보호를 강화할 수 있습니다.",
+   "keyPoints": [
+    "Moore Threads MTT S4000, Iluvatar CoreX MR-V100, MetaX MXC550 단일 카드 및 NVIDIA Ampere FP8 양자화 추론 지원 추가",
+    "추론 컨테이너의 CPU 및 메모리 상한 설정 지원",
+    "계정 2단계 인증 추가 및 플랫폼 관리를 위한 AI 어시스턴트와 MCP 개방"
+   ]
+  }
+ }
+}

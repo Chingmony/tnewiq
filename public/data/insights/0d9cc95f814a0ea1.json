@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0d9cc95f814a0ea1",
+ "contentHash": "bdf96e73b842eaa4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T02:30:44.156Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Cognito now supports shared managed login branding",
+   "summary": "Amazon Cognito now allows a single managed login branding style and set of terms documents to be assigned to multiple application clients within a user pool. Previously, branding styles and terms were restricted to a single app client, requiring duplicate settings and deletion to change styles. Users can now create a style once, assign it to up to 100 app clients, and update it centrally.",
+   "impact": "This update could simplify user interface management for developers handling multiple application clients by reducing repetitive configuration tasks. It may also help organizations maintain consistent branding and terms across different web, mobile, and partner app clients.",
+   "keyPoints": [
+    "Amazon Cognito supports shared managed login branding and terms documents across multiple app clients.",
+    "A single style can now be assigned to up to 100 app clients in a user pool.",
+    "App clients can be switched to different styles or terms without deleting existing branding.",
+    "The feature is available in all AWS Regions where Cognito managed login is offered."
+   ]
+  },
+  "km": {
+   "title": "Amazon Cognito ឥឡូវនេះគាំទ្រការដាក់ស្លាកសញ្ញាចូលរួមដែលបានគ្រប់គ្រងរួមគ្នា",
+   "summary": "Amazon Cognito ឥឡូវនេះអនុញ្ញាតឱ្យកំណត់រចនាប័ទ្មដាក់ស្លាកសញ្ញាចូល និងឯកសារលក្ខខណ្ឌតែមួយ ទៅកាន់អតិថិជនកម្មវិធីជាច្រើនក្នុងអាងអ្នកប្រើប្រាស់។ កាលពីមុន រចនាប័ទ្មនីមួយៗគឺសម្រាប់តែអតិថិជនកម្មវិធីមួយប៉ុណ្ណោះ។ ឥឡូវនេះអ្នកអាចបង្កើតរចនាប័ទ្មម្តង និងកំណត់វាដល់អតិថិជនកម្មវិធីរហូតដល់ ១០០។",
+   "impact": "ការអាប់ដេតនេះអាចជួយសម្រួលដល់ការគ្រប់គ្រងចំណុចប្រទាក់សម្រាប់អ្នកអភិវឌ្ឍន៍ ដោយកាត់បន្ថយការកំណត់ម្តងហើយម្តងទៀត និងជួយរក្សាឈ្មោះម៉ាកឱ្យដូចគ្នា។",
+   "keyPoints": [
+    "Amazon Cognito គាំទ្រការចែករំលែករចនាប័ទ្មចូលរួម។",
+    "អាចកំណត់រចនាប័ទ្មមួយទៅឱ្យអតិថិជនកម្មវិធីរហូតដល់ ១០០។",
+    "អាចប្តូររចនាប័ទ្មដោយមិនចាំបាច់លុបរចនាប័ទ្មចាស់ចោល។",
+    "មាននៅលើគ្រប់តំបន់ AWS ដែល Amazon Cognito ដំណើរការ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Cognito 现已支持共享托管登录品牌化",
+   "summary": "Amazon Cognito 现在支持将一个托管登录品牌化样式和一组条款文档分配给用户池中的多个应用程序客户端。此前，每个样式和条款文档仅属于单个应用客户端，这意味着需要为每个客户端复制相同设置。现在，您可以创建一次样式，将其分配给多达100个应用客户端，并进行集中更新。",
+   "impact": "这一更新可以简化开发人员管理多个应用客户端的流程，减少重复的配置任务。它还有助于组织在不同的Web、移动和合作伙伴应用客户端之间保持一致的品牌形象。",
+   "keyPoints": [
+    "Amazon Cognito 支持在多个应用客户端之间共享托管登录品牌化样式和条款文档。",
+    "单个样式现在可以分配给用户池中的多达100个应用客户端。",
+    "无需删除现有品牌样式即可将应用客户端切换到其他样式或条款文档。",
+    "该功能可在提供 Amazon Cognito 托管登录的所有 AWS 区域使用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Cognito, 이제 공유 관리형 로그인 브랜딩 지원",
+   "summary": "Amazon Cognito는 이제 사용자 풀 내의 여러 애플리케이션 클라이언트에 단일 관리형 로그인 브랜딩 스타일과 한 세트의 약관 문서를 할당할 수 있도록 지원합니다. 이전에는 각 스타일과 약관이 단일 앱 클라이언트에만 속해 설정을 복제해야 했습니다. 이제 스타일을 한 번 생성하여 최대 100개의 앱 클라이언트에 할당하고 일괄 업데이트할 수 있습니다.",
+   "impact": "이번 업데이트를 통해 개발자는 여러 앱 클라이언트를 관리할 때 반복적인 설정 작업을 줄이고 인터페이스 관리를 간소화할 수 있습니다. 또한 웹, 모바일, 파트너 앱 클라이언트 전반에서 일관된 브랜딩을 유지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "Amazon Cognito는 여러 앱 클라이언트 간의 공유 관리형 로그인 브랜딩 및 약관 문서를 지원합니다.",
+    "이제 하나의 스타일을 사용자 풀 내 최대 100개의 앱 클라이언트에 할당할 수 있습니다.",
+    "기존 브랜딩 스타일을 삭제하지 않고도 앱 클라이언트를 다른 스타일이나 약관으로 전환할 수 있습니다.",
+    "이 기능은 Amazon Cognito 관리형 로그인이 제공되는 모든 AWS 리전에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

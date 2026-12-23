@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bdcad7ef360c846e",
+ "contentHash": "fd63444c83389558",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T02:27:25.894Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS Account Management now supports self-service account reopening",
+   "summary": "AWS Account Management has introduced self-service account reopening for AWS accounts. Users can now reopen standalone, management, or member accounts that they closed themselves during the post-closure period by using the AWS Management Console as the root user. Previously, reopening a closed account required contacting AWS Support.",
+   "impact": "This feature could save time for administrators and users who need to restore recently closed accounts without waiting for support intervention. Organizations may also use service control policies to manage and restrict member account reopening capabilities.",
+   "keyPoints": [
+    "Self-service account reopening is available for standalone, management, and member accounts closed by the user during the post-closure period.",
+    "Users must sign in as the root user and select Reopen account on the Account page of the AWS Management Console.",
+    "Linked AWS GovCloud (US) accounts will also reopen if the primary account reopens.",
+    "Management accounts can use service control policies to prevent member accounts from reopening themselves."
+   ]
+  },
+  "km": {
+   "title": "ការគ្រប់គ្រងគណនី AWS ឥឡូវនេះគាំទ្រការបើកគណនីឡើងវិញដោយខ្លួនឯង",
+   "summary": "ការគ្រប់គ្រងគណនី AWS បានប្រកាសពីការបើកគណនី AWS ឡើងវិញដោយខ្លួនឯង។ ឥឡូវនេះ អ្នកអាចបើកគណនីដាច់ដោយឡែក គណនីគ្រប់គ្រង ឬគណនីសមាជិកដែលអ្នកបានបិទដោយខ្លួនឯងឡើងវិញក្នុងអំឡុងពេលក្រោយការបិទ។ កាលពីមុន អ្នកត្រូវទាក់ទងផ្នែកជំនួយរបស់ AWS ដើម្បីបើកគណនីដែលបានបិទឡើងវិញ។",
+   "impact": "មុខងារនេះអាចជួយសន្សំសំចៃពេលវេលាសម្រាប់អ្នកប្រើប្រាស់ និងអ្នកគ្រប់គ្រងក្នុងការស្តារគណនីឡើងវិញ។ អង្គការនានាក៏អាចប្រើប្រាស់គោលការណ៍គ្រប់គ្រងសេវាកម្មដើម្បីទប់ស្កាត់មិនឱ្យគណនីសមាជិកបើកឡើងវិញដោយខ្លួនឯងផងដែរ។",
+   "keyPoints": [
+    "ការបើកគណនីឡើងវិញដោយខ្លួនឯងមានសម្រាប់គណនីដាច់ដោយឡែក គណនីគ្រប់គ្រង ឬគណនីសមាជិក។",
+    "អ្នកត្រូវចូលជាអ្នកប្រើប្រាស់ root ហើយជ្រើសរើស បើកគណនីឡើងវិញ នៅលើទំព័រគណនីនៃ AWS Management Console។",
+    "គណនី AWS GovCloud (US) ដែលបានតភ្ជាប់នឹងត្រូវបើកឡើងវិញផងដែរ ប្រសិនបើអាច។",
+    "គណនីគ្រប់គ្រងអាចដាក់កម្រិតលើការបើកគណនីសមាជិកឡើងវិញតាមរយៈគោលការណ៍គ្រប់គ្រងសេវាកម្ម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS Account Management 现已支持自助重新激活账户",
+   "summary": "AWS Account Management 宣布推出 AWS 账户自助重新激活功能。您现在可以在关闭后的期间内，自行重新激活由您自己关闭的独立账户、管理账户或成员账户。在此之前，您需要联系 AWS Support 才能重新激活已关闭的账户。",
+   "impact": "此功能可以帮助用户和管理员更高效地恢复最近关闭的账户，而无需等待技术支持介入。组织还可以通过服务控制策略来限制成员账户自行重新激活。",
+   "keyPoints": [
+    "支持自助重新激活在关闭期内由用户自行关闭的独立账户、管理账户或成员账户。",
+    "用户需要以根用户身份登录 AWS Management Console 的账户页面并选择重新激活账户。",
+    "如果关联了 AWS GovCloud (US) 账户，该账户也会一同重新激活。",
+    "管理账户可以通过附加服务控制策略来防止成员账户自行重新激活。"
+   ]
+  },
+  "ko": {
+   "title": "AWS Account Management, 셀프 서비스 계정 재개 기능 지원",
+   "summary": "AWS Account Management는 AWS 계정에 대한 셀프 서비스 계정 재개 기능을 발표했습니다. 이제 폐쇄 후 기간 동안 직접 폐쇄한 독립형, 관리 또는 멤버 계정을 직접 다시 열 수 있습니다. 이전에 폐쇄된 계정을 다시 열려면 AWS Support에 문의해야 했습니다.",
+   "impact": "이 기능은 지원 팀의 개입 없이 최근 폐쇄된 계정을 복원하려는 관리자와 사용자에게 시간을 절약해 줄 수 있습니다. 조직에서는 서비스 제어 정책을 사용하여 멤버 계정이 스스로 다시 열리지 않도록 제한할 수도 있습니다.",
+   "keyPoints": [
+    "사용자가 직접 폐쇄한 독립형, 관리 또는 멤버 계정에 대해 셀프 서비스 계정 재개가 가능합니다.",
+    "루트 사용자로 로그인하여 AWS Management Console의 계정 페이지에서 계정 재개를 선택하면 됩니다.",
+    "연결된 AWS GovCloud (US) 계정이 있는 경우 함께 다시 열립니다.",
+    "관리 계정 사용자는 서비스 제어 정책을 첨부하여 멤버 계정의 자체 재개를 방지할 수 있습니다."
+   ]
+  }
+ }
+}

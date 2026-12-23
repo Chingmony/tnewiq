@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3a8ca996351b1452",
+ "contentHash": "e2b75cde484f0406",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T02:29:05.329Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "summary": "The AWS Machine Learning Blog released a deployable reference implementation for a self-correcting Text-to-SQL agent built using the Strands Agents SDK and Amazon Bedrock. Hosted on Amazon Bedrock AgentCore runtime with AgentCore observability, the solution uses a single AWS CloudFormation template to provision infrastructure including a semantic cache. The agent generates, validates, and executes SQL from natural language, self-corrects upon errors up to three times, and employs a two-stage semantic cache using Amazon MemoryDB (Valkey).",
+   "impact": "Developers and technology teams looking to deploy production-ready Text-to-SQL systems could use this reference implementation and its infrastructure-as-code to reduce setup time and handle query errors or repeated questions efficiently. The pluggable connector pattern may also allow teams to integrate the agent with multiple database engines such as Amazon Redshift, Amazon RDS, and Snowflake.",
+   "keyPoints": [
+    "Deploys a self-correcting Text-to-SQL agent using Strands Agents SDK and Amazon Bedrock in under 30 minutes via AWS CloudFormation.",
+    "Features an error-classification and retry loop that attempts to fix failed queries up to three times.",
+    "Includes a two-stage semantic cache backed by Amazon MemoryDB for fast retrieval of repeated or paraphrased questions.",
+    "Supports pluggable database connectors for Amazon Redshift, Amazon RDS for PostgreSQL and MySQL, and Snowflake."
+   ]
+  },
+  "km": {
+   "title": "កសាងភ្នាក់ងារ Text-to-SQL ដែលអាចកែតម្រូវខ្លួនឯងដោយមានឃ្លាំងសម្ងាត់ semantique លើ Amazon Bedrock",
+   "summary": "ប្លុក AWS Machine Learning បានចេញផ្សាយការអនុវត្តយោងដែលអាចដាក់ពង្រាយបានសម្រាប់ភ្នាក់ងារ Text-to-SQL ដែលអាចកែតម្រូវខ្លួនឯង ដែលត្រូវបានបង្កើតឡើងដោយប្រើ Strands Agents SDK និង Amazon Bedrock។ ដំណោះស្រាយនេះដំណើរការលើ Amazon Bedrock AgentCore runtime និងប្រើប្រាស់គំរូ AWS CloudFormation តែមួយដើម្បីផ្តល់នូវហេដ្ឋារចនាសម្ព័ន្ធ រួមទាំងឃ្លាំងសម្ងាត់ semantique ផងដែរ។ ភ្នាក់ងារនេះបង្កើត ផ្ទៀងផ្ទាត់ និងប្រតិបត្តិ SQL ពីភាសាធម្មជាតិ ព្រមទាំងអាចកែតម្រូវកំហុសដោយខ្លួនឯងរហូតដល់បីដង។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យានិងអ្នកអភិវឌ្ឍន៍ដែលចង់ដាក់ពង្រាយប្រព័ន្ធ Text-to-SQL អាចប្រើប្រាស់ការអនុវត្តយោងនេះដើម្បីកាត់បន្ថយពេលវេលារៀបចំ និងគ្រប់គ្រងកំហុសសំណួរប្រកបដោយប្រសិទ្ធភាព។ គំរូឧបករណ៍ភ្ជាប់ក៏អាចអនុញ្ញាតឱ្យក្រុមការងាររួមបញ្ចូលភ្នាក់ងារជាមួយម៉ាស៊ីនមូលដ្ឋានទិន្នន័យជាច្រើនផងដែរ។",
+   "keyPoints": [
+    "ដាក់ពង្រាយភ្នាក់ងារ Text-to-SQL ដោយប្រើ Strands Agents SDK និង Amazon Bedrock ក្នុងពេលតិចជាង 30 នាទីតាមរយៈ AWS CloudFormation។",
+    "មានរង្វិលជុំចាត់ថ្នាក់កំហុសនិងព្យាយាមម្តងទៀតរហូតដល់បីដង។",
+    "រួមបញ្ចូលឃ្លាំងសម្ងាត់ semantique ពីរដំណាក់កាលដែលគាំទ្រដោយ Amazon MemoryDB។",
+    "គាំទ្រឧបករណ៍ភ្ជាប់មូលដ្ឋានទិន្នន័យដែលអាចដោតបានសម្រាប់ Amazon Redshift, Amazon RDS និង Snowflake។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Amazon Bedrock 上构建带有语义缓存的自纠错 Text-to-SQL 智能体",
+   "summary": "AWS Machine Learning 博客发布了一个可部署的参考实现，用于构建使用 Strands Agents SDK 和 Amazon Bedrock 的自纠错 Text-to-SQL 智能体。该方案托管在 Amazon Bedrock AgentCore 运行时上，并借助单一的 AWS CloudFormation 模板来配置包括语义缓存和向量存储在内的支持基础设施。智能体能够从自然语言生成、验证并执行 SQL，在遇到错误时能进行最多三次的分类重试，并通过 Amazon MemoryDB 实现两阶段的语义缓存。",
+   "impact": "寻求部署生产级 Text-to-SQL 系统的开发人员和技术团队可以利用此参考实现及基础设施即代码来缩短设置时间，并高效处理查询错误或重复问题。其可插拔的连接器模式还可能允许团队将智能体与 Amazon Redshift、Amazon RDS 以及 Snowflake 等多种数据库引擎配合使用。",
+   "keyPoints": [
+    "使用 Strands Agents SDK 和 Amazon Bedrock 在 30 分钟内通过 AWS CloudFormation 部署自纠错 Text-to-SQL 智能体。",
+    "具备错误分类和重试循环机制，可在查询出错时重试最多三次。",
+    "采用由 Amazon MemoryDB 支持的两阶段语义缓存层，用于拦截并加速重复或改写过的问题。",
+    "支持针对 Amazon Redshift、Amazon RDS 及 Snowflake 的可插拔数据库连接器。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Bedrock에서 시맨틱 캐싱을 지원하는 자체 교정 Text-to-SQL 에이전트 구축",
+   "summary": "AWS Machine Learning 블로그는 Strands Agents SDK와 Amazon Bedrock을 사용하여 구축된 자체 교정 Text-to-SQL 에이전트를 위한 배포 가능한 참조 구현을 공개했습니다. Amazon Bedrock AgentCore 런타임에서 호스팅되는 이 솔루션은 단일 AWS CloudFormation 템플릿을 통해 시맨틱 캐시를 포함한 인프라를 프로비저닝합니다. 에이전트는 자연어로부터 SQL을 생성, 검증 및 실행하며, 오류 발생 시 최대 세 번까지 스스로 오류를 분류하고 재시도합니다.",
+   "impact": "프로덕션 수준의 Text-to-SQL 시스템을 배포하고자 하는 개발자와 보안 팀은 이 참조 구현과 인프라 코드를 활용하여 설정 시간을 단축하고 쿼리 오류나 반복되는 질문을 효율적으로 처리할 수 있습니다. 또한 플러그인 커넥터 패턴을 통해 Amazon Redshift, Amazon RDS 및 Snowflake 등 다양한 데이터베이스 엔진과 연동할 수 있습니다.",
+   "keyPoints": [
+    "AWS CloudFormation을 통해 30분 이내에 Strands Agents SDK 및 Amazon Bedrock 기반 Text-to-SQL 에이전트 배포",
+    "실패한 쿼리에 대해 오류 유형을 분류하고 최대 세 번까지 재시도하는 자체 교정 루프 탑재",
+    "Amazon MemoryDB 기반의 2단계 시맨틱 캐시를 사용하여 반복되거나 재작성된 질문을 빠르게 처리",
+    "Amazon Redshift, Amazon RDS, Snowflake를 위한 플러그인 방식의 데이터베이스 커넥터 지원"
+   ]
+  }
+ }
+}

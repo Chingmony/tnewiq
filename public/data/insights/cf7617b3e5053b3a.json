@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cf7617b3e5053b3a",
+ "contentHash": "723f4afab7d1c5a8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T02:28:44.545Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "summary": "Nice One, a Saudi Arabian beauty and personal care ecommerce platform, replaced its traditional keyword search with an AI-powered semantic search solution on Amazon Bedrock and Amazon OpenSearch Service. The system interprets natural everyday Arabic queries, slang, and misspellings to understand customer intent rather than relying on exact product names. Using fully managed AWS services, the architecture handles over a million daily searches by combining query rewriting, hybrid retrieval, and relevance reranking.",
+   "impact": "Technology teams and developers dealing with complex languages like Arabic could use this approach to improve search relevance and prevent sales loss from failed queries. Security and infrastructure teams may note the use of fully managed services, which removes the need to maintain underlying machine learning infrastructure.",
+   "keyPoints": [
+    "Nice One serves over a million daily visitors with a catalog of more than 20,000 products.",
+    "Traditional keyword search failed because customers use natural Arabic, slang, and colloquialisms.",
+    "Anthropic Claude Haiku on Amazon Bedrock interprets customer intent and normalizes misspellings.",
+    "Amazon OpenSearch Service performs hybrid retrieval using embeddings from Amazon Titan Text Embeddings V2, and Cohere Rerank reorders the results."
+   ]
+  },
+  "km": {
+   "title": "ពីពាក្យគន្លឹះទៅកាន់ចេតនា៖ របៀបដែល Nice One បង្កើតការស្វែងរកផលិតផលភាសាអារ៉ាប់ដែលបំពាក់ដោយ AI នៅលើ Amazon Bedrock",
+   "summary": "Nice One ដែលជាវេទិកាពាណិជ្ជកម្មអេឡិចត្រូនិកសម្រស់ និងថែទាំផ្ទាល់ខ្លួននៅប្រទេសអារ៉ាប៊ីសាអូឌីត បានជំនួសការស្វែងរកតាមពាក្យគន្លឹះបែបប្រពៃណីរបស់ខ្លួនជាមួយនឹងដំណោះស្រាយស្វែងរកអត្ថន័យដែលបំពាក់ដោយ AI នៅលើ Amazon Bedrock និង Amazon OpenSearch Service។ ប្រព័ន្ធនេះបកស្រាយសំណួរភាសាអារ៉ាប់ធម្មតាប្រចាំថ្ងៃ ពាក្យស្លោក និងការสะกดខុស ដើម្បីស្វែងយល់ពីចេតនារបស់អតិថិជន។ ដោយប្រើប្រាស់សេវាកម្មគ្រប់គ្រងពេញលេញរបស់ AWS ស្ថាបត្យកម្មនេះគ្រប់គ្រងការស្វែងរកជាងមួយលានដងក្នុងមួយថ្ងៃ។",
+   "impact": "ក្រុមបច្ចេកវិទ្យា និងអ្នកអភិវឌ្ឍន៍ដែលដោះស្រាយភាសាស្មុគស្មាញដូចជាភាសាអារ៉ាប់ អាចប្រើប្រាស់វិធីសាស្ត្រនេះដើម្បីកែលម្អភាពពាក់ព័ន្ធនៃការស្វែងរក និងការពារការបាត់បង់ការលក់ពីសំណួរដែលបរាជ័យ។ ក្រុមសុវត្ថិភាព និងហេដ្ឋារចនាសម្ព័ន្ធអាចកត់សម្គាល់ពីការប្រើប្រាស់សេវាកម្មដែលគ្រប់គ្រងយ៉ាងពេញលេញ ដែលកាត់បន្ថយតម្រូវការក្នុងការថែទាំហេដ្ឋារចនាសម្ព័ន្ធរៀនម៉ាស៊ីន។",
+   "keyPoints": [
+    "Nice One បម្រើអ្នកទស្សនាជាងមួយលាននាក់ក្នុងមួយថ្ងៃជាមួយនឹងកាតាឡុកផលិតផលជាង ២០,000 ។",
+    "ការស្វែងរកតាមពាក្យគន្លឹះបែបប្រពៃណីបានបរាជ័យព្រោះអតិថិជនប្រើប្រាស់ភាសាអារ៉ាប់ធម្មជាតិ និងពាក្យស្លោក។",
+    "Anthropic Claude Haiku នៅលើ Amazon Bedrock បកស្រាយចេតនារបស់អតិថិជន និងកែតម្រូវការสะกดខុស។",
+    "Amazon OpenSearch Service អនុវត្តការទាញយកបែបកូនកាត់ដោយប្រើការฝังពី Amazon Titan Text Embeddings V2 និង Cohere Rerank រៀបចំលទ្ធផលឡើងវិញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "从关键词到意图：Nice One 如何在 Amazon Bedrock 上构建由 AI 驱动的阿拉伯语产品搜索",
+   "summary": "沙特阿拉伯美妆与个人护理电商平台 Nice One 使用 Amazon Bedrock 和 Amazon OpenSearch Service 上的 AI 语义搜索替代了传统的关键词搜索。该系统能够解读日常阿拉伯语查询、俚语和拼写错误，从而理解客户意图，而不仅依赖准确的产品名称。该架构采用完全托管的 AWS 服务，能够处理每天超过一百万次的搜索请求。",
+   "impact": "处理阿拉伯语等复杂语言的技术团队和开发人员可以借鉴此方法来提高搜索相关性并防止因查询失败而造成的销售损失。安全和基础设施团队可能会注意到对完全托管服务的使用，这消除了维护底层机器学习基础设施的需求。",
+   "keyPoints": [
+    "Nice One 拥有超过 20,000 种产品的目录，每天为一百多万访问者提供服务。",
+    "传统的关键词搜索由于客户使用自然阿拉伯语和俚语而失效。",
+    "Amazon Bedrock 上的 Anthropic Claude Haiku 负责解释客户意图并规范拼写错误。",
+    "Amazon OpenSearch Service 结合 Amazon Titan Text Embeddings V2 的嵌入进行混合检索，并通过 Cohere Rerank 对结果进行重新排序。"
+   ]
+  },
+  "ko": {
+   "title": "키워드에서 의도로: Nice One이 Amazon Bedrock에서 AI 기반 아라بی어 상품 검색을 구축한 방법",
+   "summary": "사우디아라비아의 뷰티 및 퍼스널 케어 이커머스 플랫폼인 Nice One은 Amazon Bedrock과 Amazon OpenSearch Service를 기반으로 하는 AI 구동 의미 검색으로 기존 키워드 검색을 대체했습니다. 이 시스템은 정확한 상품명에 의존하는 대신 자연스러운 일상 아랍어 쿼리, 속어, 오탈자를 해석하여 고객의 의도를 파악합니다. 완전 관리형 AWS 서비스를 활용하는 이 아키텍처는 하루에 100만 건이 넘는 검색을 처리합니다.",
+   "impact": "아랍어와 같이 복잡한 언어를 다루는 기술 팀과 개발자는 이 접근 방식을 사용하여 검색 관련성을 개선하고 실패한 쿼리로 인한 판매 손실을 방지할 수 있습니다. 보안 및 인프라 팀은 기본 머신러닝 인프라를 유지 관리할 필요가 없는 완전 관리형 서비스의 사용에 주목할 수 있습니다.",
+   "keyPoints": [
+    "Nice One은 20,000개 이상의 상품 카탈로그를 갖추고 매일 100만 명 이상의 방문자에게 서비스를 제공합니다.",
+    "고객이 자연스러운 아랍어와 속어를 사용하기 때문에 기존 키워드 검색은 실패했습니다.",
+    "Amazon Bedrock의 Anthropic Claude Haiku는 고객의 의도를 해석하고 오탈자를 정규화합니다.",
+    "Amazon OpenSearch Service는 Amazon Titan Text Embeddings V2의 임베딩을 사용하여 하이브리드 검색을 수행하며, Cohere Rerank가 결과를 재정렬합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f4b33855187dd6d1",
+ "contentHash": "b14a3a02cfdfd89f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T02:28:11.581Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "asgi-gzip 0.4",
+   "summary": "The asgi-gzip library has been updated to version 0.4. It imitates gzip compression support from Starlette using a scraping technique to track changes in that library. This release incorporates Starlette's most recent implementation updates.",
+   "impact": "Developers using asgi-gzip may benefit from alignment with Starlette's latest compression techniques, including threaded execution for large responses except on Pyodide.",
+   "keyPoints": [
+    "Released version 0.4 of the asgi-gzip library.",
+    "Imitates gzip compression support from Starlette.",
+    "Runs compression tasks for large responses in a thread, except in Pyodide."
+   ]
+  },
+  "km": {
+   "title": "asgi-gzip 0.4",
+   "summary": "ไลบรารี asgi-gzip 0.4 ត្រូវបានចេញផ្សាយដោយเลียนแบบการบีบอัด gzip จาก Starlette รุ่นนี้ปรับปรุงตามการใช้งานล่าสุดของ Starlette รวมถึงการรันงานบีบอัดสำหรับการตอบกลับขนาดใหญ่ในเธรด ยกเว้นบน Pyodide",
+   "impact": "นักพัฒนาอาจได้รับประโยชน์จากการอัปเดตการบีบอัดใหม่และการทำงานในเธรดสำหรับไฟล์ขนาดใหญ่",
+   "keyPoints": [
+    "การเปิดตัว asgi-gzip เวอร์ชัน 0.4",
+    "เลียนแบบการสนับสนุนการบีบอัด gzip ของ Starlette",
+    "รันงานบีบอัดในเธรดสำหรับคำตอบขนาดใหญ่ ยกเว้น Pyodide"
+   ]
+  },
+  "zh-CN": {
+   "title": "asgi-gzip 0.4",
+   "summary": "asgi-gzip 库发布了 0.4 版本。该库使用抓取技术模仿 Starlette 的 gzip 压缩支持，以跟踪该库的变化。此版本赶上了 Starlette 最新的实现。",
+   "impact": "开发者可以利用该版本同步 Starlette 的最新压缩实现，并在除 Pyodide 之外的平台上使用线程处理大型响应。",
+   "keyPoints": [
+    "发布了 asgi-gzip 0.4 版本。",
+    "模仿 Starlette 的 gzip 压缩支持。",
+    "在线程中运行大型响应的压缩任务（Pyodide 除外）。"
+   ]
+  },
+  "ko": {
+   "title": "asgi-gzip 0.4",
+   "summary": "asgi-gzip 라이브러리 0.4 버전이 출시되었습니다. 이 라이브러리는 스크래핑 기법을 사용하여 Starlette의 gzip 압축 지원을 모방하며 최신 구현을 따라잡았습니다.",
+   "impact": "개발자들은 Starlette의 최신 압축 구현을 반영한 업데이트를 활용할 수 있으며, Pyodide를 제외한 환경에서 대용량 응답에 대한 스레드 압축을 사용할 수 있습니다.",
+   "keyPoints": [
+    "asgi-gzip 0.4 버전 출시",
+    "Starlette의 gzip 압축 지원 모방",
+    "Pyodide를 제외하고 대용량 응답 압축 작업을 스레드에서 실행"
+   ]
+  }
+ }
+}
