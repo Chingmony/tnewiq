@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "11948973777a4f3b",
+ "contentHash": "3286727933110b15",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T23:07:20.482Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "summary": "OpenAI recently released GPT-6.3 Astra with persistent mode for long-running agents, a voice-optimized Computer Use product named Skydive, and dots personal agents. Vaibhav “VB” Srivastav discussed best practices for long-running agentic workloads in GPT-6.3, including how persistent mode handles tasks as a singular gigantic turn instead of multiple lossy turns. Use cases for persistent mode include tasks like code migration, security audits, and cleaning up legacy code bases.",
+   "impact": "Developers working with long-running agent workloads could benefit from persistent mode by maintaining context across hours of independent work. However, they may need to invest more upfront effort in defining clear verification checks and expected outputs for complex tasks like code refactoring.",
+   "keyPoints": [
+    "OpenAI released GPT-6.3 Astra, featuring a new persistent mode for long-running agents.",
+    "Persistent mode spans an entire task into one singular gigantic turn to avoid losing context between turns.",
+    "Practical use cases include code migration, upgrading code bases, and security audits.",
+    "Developers must put upfront effort into defining good and bad outputs for verification during long tasks."
+   ]
+  },
+  "km": {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "summary": "OpenAI បានបញ្ចេញ GPT-6.3 Astra ដែលមានមុខងារ persistent mode សម្រាប់ភ្នាក់ងារដំណើរការយូរ Skydive ដែលជាផលិតផលប្រើប្រាស់កុំព្យូទ័របង្កើនប្រសិទ្ធភាពសំឡេង និង dots។ លោក Vaibhav “VB” Srivastav បានពិភាក្សាអំពីការអនុវត្តល្អបំផុតសម្រាប់ភ្នាក់ងារដំណើរការយូរនៅក្នុង GPT-6.3 និងរបៀបដែល persistent mode ដោះស្រាយភារកិច្ចក្នុងមួយវេនតែមួយ។ ករណីប្រើប្រាស់រួមមានការ移行កូដ ការធ្វើសវនកម្មសុវត្ថិភាព និងការសម្អាតកូដចាស់ៗ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ដែលធ្វើការជាមួយភ្នាក់ងារដំណើរការយូរអាចទទួលបានប្រយោជន៍ពី persistent mode ដើម្បីរក្សាបរិបទអំឡុងពេលធ្វើការដោយឯករាជ្យ។ ទោះជាយ៉ាងណាក៏ដោយ ពួកគេប្រហែលជាត្រូវចំណាយពេលបន្ថែមលើការកំណត់ការត្រួតពិនិត្យ និងលទ្ធផលរំពឹងទុកសម្រាប់កិច្ចការស្មុគស្មាញ។",
+   "keyPoints": [
+    "OpenAI បានបញ្ចេញ GPT-6.3 Astra ជាមួយ persistent mode សម្រាប់ភ្នាក់ងារដំណើរការយូរ។",
+    "Persistent mode បំប្លែងភារកិច្ចទាំងមូលទៅជាវេនតែមួយដើម្បីជៀសវាងការបាត់បង់បរិបទ។",
+    "ករណីប្រើប្រាស់ជាក់ស្តែងរួមមានការ移行កូដ ការអាប់ដេតកូដ និងសវនកម្មសុវត្ថិភាព។",
+    "អ្នកអភិវឌ្ឍន៍ត្រូវកំណត់លទ្ធផលល្អ និងអាក្រក់ឱ្យបានច្បាស់លាស់សម្រាប់ការផ្ទៀងផ្ទាត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OpenAI 针对持久模式、Skydive 和 Dots 的最佳实践",
+   "summary": "OpenAI 近期发布了 GPT-6.3 Astra，其中包括用于长期运行代理的持久模式、名为 Skydive 的语音优化计算机使用产品以及个人代理 dots。Vaibhav “VB” Srivastav 讨论了 GPT-6.3 中长期代理工作负载的最佳实践，以及持久模式如何将任务作为单个巨大回合处理，而不是通过多个有损回合。持久模式的用例包括代码迁移、升级代码库和安全审计。",
+   "impact": "使用长期代理工作负载的开发人员可能会从持久模式中受益，从而在数小时的独立工作中保持上下文。但是，他们可能需要投入更多前期精力来为代码重构等复杂任务定义清晰的验证检查和预期输出。",
+   "keyPoints": [
+    "OpenAI 发布了带有持久模式的 GPT-6.3 Astra，用于长期运行的代理。",
+    "持久模式将整个任务跨度合并为一个巨大的回合，以避免在回合之间丢失上下文。",
+    "实际用例包括代码迁移、升级代码库以及执行安全审计。",
+    "开发人员必须花前期精力明确定义长期任务中良好和不良的输出标准。"
+   ]
+  },
+  "ko": {
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "summary": "OpenAI는 장기 실행 에이전트를 위한 지속 모드(persistent mode)가 포함된 GPT-6.3 Astra와 음성 최적화 컴퓨터 사용 제품인 Skydive, 그리고 개인 에이전트 dots를 출시했습니다. Vaibhav “VB” Srivastav는 GPT-6.3의 장기 실행 에이전트 워크로드를 위한 모범 사례에 대해 논의했으며, 지속 모드가 여러 번의 손실이 발생하는 턴 대신 하나의 거대한 턴으로 작업을 처리하는 방식을 설명했습니다. 지속 모드의 사용 사례에는 코드 마이그레이션, 코드 베이스 업그레이드, 보안 감사 등이 포함됩니다.",
+   "impact": "장기 실행 에이전트 워크로드를 다루는 개발자는 지속 모드를 통해 몇 시간 동안의 독립적인 작업 과정에서 컨텍스트를 유지하는 이점을 얻을 수 있습니다. 그러나 코드 리팩토링과 같은 복잡한 작업에 대해 명확한 검증 확인 사항과 예상 출력을 정의하는 데 더 많은 사전 노력을 기울여야 할 수 있습니다.",
+   "keyPoints": [
+    "OpenAI는 장기 실행 에이전트를 위한 새로운 지속 모드가 포함된 GPT-6.3 Astra를 출시했습니다.",
+    "지속 모드는 턴 간의 컨텍스트 손실을 방지하기 위해 전체 작업을 하나의 거대한 턴으로 확장합니다.",
+    "실제 사용 사례로는 코드 마이그레이션, 코드 베이스 업그레이드, 보안 감사 등이 있습니다.",
+    "개발자는 장기 작업 중 검증을 위해 좋은 출력과 나쁜 출력이 무엇인지 정의하는 데 사전 노력을 기울여야 합니다."
+   ]
+  }
+ }
+}

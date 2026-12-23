@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "06bbdc7dd2993926",
+ "contentHash": "2d7fc51933493310",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T23:11:02.112Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "summary": "According to incident response firm NebuSec, the attacker who breached Scylla Cloud last week managed to regain access on Saturday using stolen credentials. These credentials had already been deleted by ScyllaDB from its Jenkins build server. However, the services that issued the credentials still accepted them.",
+   "impact": "This incident highlights the importance of ensuring that credential revocation propagates across all issuing services and not just centralized management servers. Security teams may need to verify that deleted tokens are fully invalidated system-wide.",
+   "keyPoints": [
+    "An attacker regained access to Scylla Cloud using stolen credentials.",
+    "The credentials had already been deleted from the Jenkins build server by ScyllaDB.",
+    "The services that originally issued the credentials still accepted them.",
+    "NebuSec, an incident response firm, investigated the breach."
+   ]
+  },
+  "km": {
+   "title": "ជនវាយប្រហារ Scylla បានចូលមកវិញដោយប្រើប្រាស់ព័ត៌មានសម្ងាត់ដែលត្រូវបានលួចដែល ScyllaDB បានលុបចេញពី Jenkins រួចហើយ",
+   "summary": "យោងតាមក្រុមហ៊ុនឆ្លើយតបឧប្បត្តិហេតុ NebuSec បានឱ្យដឹងថា ជនវាយប្រហារដែលបានទម្លុះចូល Scylla Cloud កាលពីសប្តាហ៍មុន បានចូលមកវិញកាលពីថ្ងៃសៅរ៍ដោយប្រើប្រាស់ព័ត៌មានសម្ងាត់ដែលបានលួច។ ព័ត៌មានសម្ងាត់ទាំងនោះត្រូវបានលុបចេញពីម៉ាស៊ីនបម្រើកសាង Jenkins របស់ខ្លួនរួចហើយដោយ ScyllaDB។ ប៉ុន្តែ សេវាកម្មដែលបានចេញព័ត៌មានសម្ងាត់ទាំងនោះនៅតែទទួលយកពួកវា។",
+   "impact": "ឧប្បត្តិហេតុនេះបង្ហាញពីសារៈសំខាន់នៃការធានាថាការលុបចោលព័ត៌មានសម្ងាត់ត្រូវបានផ្សព្វផ្សាយឆ្លងកាត់រាល់សេវាកម្មចេញផ្ដល់ មិនមែនត្រឹមតែម៉ាស៊ីនបម្រើគ្រប់គ្រងកណ្តាលនោះទេ។ ក្រុមសន្តិសុខប្រហែលជាត្រូវផ្ទៀងផ្ទាត់ថាតើថូខឹនដែលបានលុបត្រូវបាន无效化ពេញលេញទូទាំងប្រព័ន្ធដែរឬទេ។",
+   "keyPoints": [
+    "ជនវាយប្រហារបានចូលទៅក្នុង Scylla Cloud វិញដោយប្រើប្រាស់ព័ត៌មានសម្ងាត់ដែលត្រូវបានលួច។",
+    "ព័ត៌មានសម្ងាត់ត្រូវបានលុបចេញពីម៉ាស៊ីនបម្រើកសាង Jenkins រួចហើយដោយ ScyllaDB។",
+    "សេវាកម្មដែលចេញព័ត៌មានសម្ងាត់ទាំងនោះនៅតែទទួលយកពួកវាដដែល។",
+    "ក្រុមហ៊ុន NebuSec គឺជាអ្នកស៊ើបអង្កេតលើឧប្បត្តិហេតុនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Scylla 攻击者使用 ScyllaDB 已从 Jenkins 中删除的被盗凭据再次入侵",
+   "summary": "根据负责调查此事的应急响应公司 NebuSec 称，上周入侵 Scylla Cloud 的攻击者于周六使用被盗凭据再次进入。ScyllaDB 此前已经从其 Jenkins 构建服务器中删除了这些凭据。然而，曾颁发这些凭据的服务仍然接受了它们。",
+   "impact": "这起事件凸显了确保凭据撤销操作在所有颁发服务中同步生效的重要性，不仅仅是集中管理服务器。安全团队可能需要验证被删除的令牌是否已在整个系统中彻底失效。",
+   "keyPoints": [
+    "攻击者使用被盗凭据重新进入了 Scylla Cloud。",
+    "ScyllaDB 此前已从 Jenkins 构建服务器中删除了这些凭据。",
+    "最初颁发这些凭据的服务仍然接受了它们。",
+    "应急响应公司 NebuSec 参与了调查。"
+   ]
+  },
+  "ko": {
+   "title": "Scylla 공격자가 ScyllaDB가 Jenkins에서 이미 삭제한 도난당한 자격 증명으로 다시 침입함",
+   "summary": "사고 대응 기업인 NebuSec에 따르면, 지난주 Scylla Cloud를 해킹했던 공격자가 토요일에 도난당한 자격 증명을 사용하여 다시 시스템에 진입했습니다. ScyllaDB는 이미 Jenkins 빌드 서버에서 해당 자격 증명을 삭제한 상태였습니다. 그러나 해당 자격 증명을 발급했던 서비스들은 여전히 그것을 수락했습니다.",
+   "impact": "이번 사건은 중앙 관리 서버뿐만 아니라 모든 발급 서비스 전반에 걸쳐 자격 증명 폐기가 확실하게 전파되도록 하는 것의 중요성을 보여줍니다. 보안 팀은 삭제된 토큰이 시스템 전체에서 완전히 무효화되었는지 확인해야 할 수 있습니다.",
+   "keyPoints": [
+    "공격자가 도난당한 자격 증명을 사용하여 Scylla Cloud에 다시 접근했습니다.",
+    "해당 자격 증명은 ScyllaDB에 의해 Jenkins 빌드 서버에서 이미 삭제된 상태였습니다.",
+    "자격 증명을 발급했던 서비스들은 여전히 그것을 수락했습니다.",
+    "사고 대응 기업인 NebuSec이 조사를 진행했습니다."
+   ]
+  }
+ }
+}

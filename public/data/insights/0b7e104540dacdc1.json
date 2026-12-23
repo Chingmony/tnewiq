@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0b7e104540dacdc1",
+ "contentHash": "0b5a6799fd0341c8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T23:07:10.097Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Coding agents can pause their own work to rewrite the software that runs them",
+   "summary": "Microsoft researchers have developed an AI coding agent named Boxbox that can rework its own harness on the fly. During tests on real-world software projects, the agent generated faster code at a lower cost compared to most alternatives. However, the system currently lacks the necessary safeguards to operate in production environments.",
+   "impact": "This capability could change how development environments and AI agents interact, potentially offering more efficient and cost-effective code generation. However, security teams and developers may need to exercise caution due to the lack of production safeguards.",
+   "keyPoints": [
+    "Microsoft researchers created Boxbox, an AI coding agent.",
+    "The agent can pause its work to rework its own harness on the fly.",
+    "It produced faster code at a lower cost than most alternatives in real-world tests.",
+    "It currently lacks the safeguards required for production use."
+   ]
+  },
+  "km": {
+   "title": "ភ្នាក់ងារសរសេរកូដអាចផ្អាកការងាររបស់ខ្លួនដើម្បីសរសេរកម្មវិធីឡើងវិញដែលដំណើរការពួកវា",
+   "summary": "អ្នកស្រាវជ្រាវរបស់ Microsoft បានបង្កើតភ្នាក់ងារសរសេរកូដ AI ដែលមានឈ្មោះថា Boxbox ដែលមានសមត្ថភាពកែច្នៃរចនាសម្ព័ន្ធផ្ទាល់ខ្លួនរបស់វាភ្លាមៗ។ ក្នុងការធ្វើតេស្តលើគម្រោងកម្មវិធីក្នុងពិភពពិត ភ្នាក់ងារនេះបានផលិតកូដលឿនជាងមុនក្នុងតម្លៃទាបជាងជម្រើសភាគច្រើន។ ប៉ុន្តែវាខ្វះខាតនូវសុវត្ថិភាពដែលវាត្រូវការដើម្បីដំណើរការក្នុងផលិតកម្ម។",
+   "impact": "សមត្ថភាពនេះអាចផ្លាស់ប្តូររបៀបដែលបរិយាកាសអភិវឌ្ឍន៍ និងភ្នាក់ងារ AI ធ្វើអន្តរកម្ម ដែលអាចផ្តល់នូវការបង្កើតកូដប្រកបដោយប្រសិទ្ធភាព និងសន្សំសំចៃជាងមុន។ ទោះយ៉ាងណាក៏ដោយ ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ប្រហែលជាត្រូវប្រុងប្រយ័ត្នដោយសារតែការខ្វះខាតនូវការការពារផលិតកម្ម។",
+   "keyPoints": [
+    "អ្នកស្រាវជ្រាវរបស់ Microsoft បានបង្កើត Boxbox ដែលជាភ្នាក់ងារសរសេរកូដ AI។",
+    "ភ្នាក់ងារនេះអាចផ្អាកការងាររបស់ខ្លួនដើម្បីកែសម្រួលរចនាសម្ព័ន្ធរបស់វាភ្លាមៗ។",
+    "វាបានផលិតកូដលឿនជាងមុនក្នុងតម្លៃទាបជាងជម្រើសភាគច្រើនក្នុងការធ្វើតេស្តជាក់ស្តែង។",
+    "បច្ចុប្បន្នវាខ្វះខាតនូវសុវត្ថិភាពដែលត្រូវការសម្រាប់ការប្រើប្រាស់ក្នុងផលិតកម្ម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "编码智能体可以暂停自己的工作以重写运行它们的软件",
+   "summary": "微软研究人员开发了一个名为Boxbox的人工智能编码智能体，使其能够在运行过程中动态修改自身的代码框架。在真实世界的软件项目测试中，该智能体以更低的成本产出了速度更快的代码。但它目前仍缺乏在生产环境中运行所需的保护措施。",
+   "impact": "这项功能可能会改变开发环境与AI智能体交互的方式，从而有可能提供更高效、更具成本效益的代码生成方案。然而，由于缺乏生产环境的保护措施，开发人员和安全团队在使用时可能需要谨慎对待。",
+   "keyPoints": [
+    "微软研究人员创建了名为Boxbox的AI编码智能体。",
+    "该智能体能够暂停工作并实时重写其运行框架。",
+    "在真实软件项目测试中，其产出速度更快且成本更低。",
+    "该系统目前尚不具备在生产环境中运行所需的保障措施。"
+   ]
+  },
+  "ko": {
+   "title": "코딩 에이전트가 자신을 실행하는 소프트웨어를 다시 쓰기 위해 작업을 일시 중지할 수 있습니다",
+   "summary": "마이크로소프트 연구원들은 AI 코딩 에이전트인 Boxbox에 실시간으로 자체 하네스를 수정할 수 있는 기능을 부여했습니다. 실제 소프트웨어 프로젝트 테스트에서 이 에이전트는 대부분의 대안보다 더 낮은 비용으로 더 빠른 코드를 생성했습니다. 그러나 아직 프로덕션 환경에서 실행하는 데 필요한 안전장치가 부족합니다.",
+   "impact": "이러한 기능은 개발 환경과 AI 에이전트의 상호 작용 방식에 변화를 주어 더 효율적이고 비용 적인 코드 생성을 가능하게 할 수 있습니다. 하지만 프로덕션 안전장치가 부족하기 때문에 보안 팀과 개발자는 주의를 기울여야 할 수 있습니다.",
+   "keyPoints": [
+    "마이크로소프트 연구원들이 AI 코딩 에이전트 Boxbox를 개발했습니다.",
+    "에이전트는 작업을 일시 중지하고 실시간으로 자체 하네스를 수정할 수 있습니다.",
+    "실제 소프트웨어 프로젝트 테스트에서 대부분의 대안보다 더 빠르고 저렴한 코드를 생성했습니다.",
+    "현재 프로덕션 환경에 필요한 안전장치가 부족합니다."
+   ]
+  }
+ }
+}

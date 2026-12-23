@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d8c3119d64c6f2b4",
+ "contentHash": "462676790d520aa4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T23:08:55.860Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "summary": "Redis stated that credentials exposed during a breach of its development systems last week were used to gain unauthorized access. The company has restricted the unauthorized access it discovered, though it continues to observe attempts to use the compromised credentials. At this time, no additional affected customers have been identified.",
+   "impact": "Developers and technology users might be affected if further systems are compromised, though Redis has currently identified no additional affected customers. Security teams should monitor for unauthorized credential use as attempts to use the exposed credentials persist.",
+   "keyPoints": [
+    "Credentials exposed in a recent breach of Redis development systems were used for unauthorized access.",
+    "Redis has restricted the discovered unauthorized access.",
+    "The company continues to see attempts using the exposed credentials.",
+    "No additional affected customers have been identified so far."
+   ]
+  },
+  "km": {
+   "title": "Redis បញ្ជាក់ថាព័ត៌មានសម្ងាត់ដែលត្រូវលួចត្រូវបានប្រើប្រាស់ដើម្បីទទួលបានការចូលប្រើប្រាស់ដោយគ្មានការអនុញ្ញាតបន្ទាប់ពីការផ្ទុះទិន្នន័យ",
+   "summary": "Redis បានប្រកាសថាព័ត៌មានសម្ងាត់ដែលបានធ្លាយក្នុងការផ្ទុះទិន្នន័យលើប្រព័ន្ធអភិវឌ្ឍន៍របស់ខ្លួនកាលពីសប្តាហ៍មុន ត្រូវបានគេប្រើប្រាស់ដើម្បីទទួលបានការចូលប្រើប្រាស់ដោយគ្មានការអនុញ្ញាត។ ក្រុមហ៊ុនបានដាក់កំហិតលើការចូលប្រើប្រាស់ដែលខ្លួនបានរកឃើញ ប៉ុន្តែនៅតែបន្តឃើញមានការព្យាយាមប្រើប្រាស់ព័ត៌មានសម្ងាត់ដែលបានធ្លាយនោះ។ រហូតមកទល់ពេលនេះ មិនទាន់មានអតិថិជនរងផលប៉ះពាល់បន្ថែមណាមួយត្រូវបានរកឃើញនោះទេ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចប្រឈមមុខនឹងហានិភ័យ ប្រសិនបើប្រព័ន្ធផ្សេងទៀតត្រូវបានរំលោភបំពាន ទោះបីជា Redis មិនទាន់រកឃើញអតិថិជនរងផលប៉ះពាល់បន្ថែមណាមួយក៏ដោយ។ ក្រុមសន្តិសុខគួរតែតាមដានការប្រើប្រាស់ព័ត៌មានសម្ងាត់ដែលគ្មានការអនុញ្ញាត ដោយសារការព្យាយាមប្រើប្រាស់ទិន្នន័យដែលធ្លាយនោះនៅតែបន្តកើតមាន។",
+   "keyPoints": [
+    "ព័ត៌មានសម្ងាត់ដែលបានធ្លាយក្នុងការផ្ទុះទិន្នន័យប្រព័ន្ធអភិវឌ្ឍន៍ Redis ត្រូវបានប្រើប្រាស់សម្រាប់ការចូលដោយគ្មានការអនុញ្ញាត។",
+    "Redis បានដាក់កំហិតលើការចូលប្រើប្រាស់ដោយគ្មានការអនុញ្ញាតដែលខ្លួនបានរកឃើញ។",
+    "ក្រុមហ៊ុននៅតែបន្តឃើញមានការព្យាយាមប្រើប្រាស់ព័ត៌មានសម្ងាត់ដែលបានធ្លាយ។",
+    "មិនមានអតិថិជនរងផលប៉ះពាល់បន្ថែមត្រូវបានកំណត់អត្តសញ្ញាណនៅឡើយទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Redis 确认泄露的凭据在遭攻击后被用于未经授权的访问",
+   "summary": "Redis 表示，在上周 Redis 开发系统遭泄露事件中暴露的凭据已被用于获取未经授权的访问。该公司已经限制了所发现的未经授权访问，但仍在看到尝试使用这些泄露凭据的行为。目前尚未发现其他受影响的客户。",
+   "impact": "如果更多系统受到破坏，开发人员和技术用户可能会受到影响，尽管 Redis 目前尚未发现其他受影响的客户。由于尝试使用泄露凭据的行为仍在持续，安全团队可能需要监控未经授权的凭据使用情况。",
+   "keyPoints": [
+    "Redis 开发系统上周遭泄露事件中暴露的凭据已被用于未经授权的访问。",
+    "Redis 已经限制了所发现的未经授权访问。",
+    "该公司仍在监测到使用暴露凭据的尝试行为。",
+    "目前尚未识别出其他受影响的客户。"
+   ]
+  },
+  "ko": {
+   "title": "Redis, 유출된 자격 증명이 침해 사고 후 무단 액세스에 사용되었음을 확인",
+   "summary": "Redis는 지난주 개발 시스템 침해 사고로 노출된 자격 증명이 무단 액세스를 얻는 데 사용되었다고 밝혔습니다. 회사는 발견한 무단 액세스를 제한했으며, 노출된 자격 증명을 사용하려는 시도가 여전히 관찰되고 있습니다. 현재까지 추가로 영향을 받은 고객은 확인되지 않았습니다.",
+   "impact": "Redis가 현재 추가로 영향을 받은 고객을 확인하지는 않았지만, 추가 시스템이 손상될 경우 개발자와 기술 사용자에게 영향을 미칠 수 있습니다. 보안 팀은 노출된 자격 증명을 사용하려는 시도가 지속됨에 따라 무단 자격 증명 사용을 모니터링해야 할 수 있습니다.",
+   "keyPoints": [
+    "최근 Redis 개발 시스템 침해 사고에서 유출된 자격 증명이 무단 액세스에 사용되었습니다.",
+    "Redis는 발견된 무단 액세스를 제한했습니다.",
+    "회사는 노출된 자격 증명을 사용하려는 시도를 계속해서 목격하고 있습니다.",
+    "현재까지 추가로 영향을 받은 고객은 확인되지 않았습니다."
+   ]
+  }
+ }
+}

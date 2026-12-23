@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4664bbacdfcd35bb",
+ "contentHash": "be05f68b2a763c84",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T23:06:31.067Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "summary": "Grafana Labs has released a security patch for a critical vulnerability in its monitoring and dashboard software. According to the company advisory, the flaw could potentially crash a server and allow arbitrary code execution under the Grafana process. The vulnerability can be reached by users with the Viewer role and by unauthenticated visitors without accounts.",
+   "impact": "This security issue could pose a significant risk to development and security teams, as unauthenticated visitors and low-privilege viewers may exploit the flaw to execute arbitrary code or crash servers. Organizations using Grafana should review the advisory and apply the patch to mitigate potential system compromises.",
+   "keyPoints": [
+    "Grafana Labs patched a critical vulnerability in Grafana monitoring and dashboard software.",
+    "The flaw could crash a server or execute arbitrary code as the Grafana process.",
+    "The issue is accessible to users with the Viewer role and unauthenticated visitors."
+   ]
+  },
+  "km": {
+   "title": "Grafana ជួសជុលចំណុចខ្សោយ SQL Expressions ដ៏គ្រោះថ្នាក់ដែលអាចអនុញ្ញាតឱ្យអ្នកមើលបញ្ជាកូដតាមអំពើចិត្ត",
+   "summary": "ក្រុមហ៊ុន Grafana Labs បានចេញបَច្ចទប្ចកម្មជួសជុលចំណុចខ្សោយដ៏គ្រោះថ្នាក់មួយនៅក្នុងកម្មវិធីតាមដាន និងផ្ទាំងគ្រប់គ្រង Grafana ។ យោងតាមសេចក្តីជូនដំណឹងរបស់ក្រុមហ៊ុន ចំណុចខ្សោយនេះអាចបង្កឱ្យម៉ាស៊ីនមេគាំង និងអាចត្រូវបានប្រើប្រាស់ដើម្បីប្រតិបត្តិូកូដតាមអំពើចិត្តក្រោមដំណើរការរបស់ Grafana ។ បញ្ហានេះអាចត្រូវរងផលប៉ះពាល់ដោយអ្នកប្រើប្រាស់ដែលមានតួនាទីជាអ្នកមើល និងអ្នកទស្សនាដែលគ្មានគណនី។",
+   "impact": "បញ្ហាសុវត្ថិភាពនេះអាចមានសារៈសំខាន់សម្រាប់ក្រុមសុវត្ថិភាព និងអ្នកអភិវឌ្ឍន៍ ព្រោះអ្នកទស្សនាដែលគ្មានគណនី និងអ្នកមើលដែលមានសិទ្ធិទាបអាចទាញយកប្រយោជន៍ពីចំណុចខ្សោយនេះ។ អង្គភាពដែលប្រើប្រាស់ Grafana គួរតែពិនិត្យមើលសេចក្តីជូនដំណឹង និងអនុវត្តបច្ចប្បន្នភាពដើម្បីការពារប្រព័ន្ធ។",
+   "keyPoints": [
+    "Grafana Labs បានជួសជុលចំណុចខ្សោយដ៏គ្រោះថ្នាក់នៅក្នុងកម្មវិធី Grafana ។",
+    "ចំណុចខ្សោយនេះអាចធ្វើឱ្យម៉ាស៊ីនមេគាំង ឬប្រតិបត្តិូកូដតាមអំពើចិត្ត។",
+    "បញ្ហានេះអាចចូលទៅដល់បានដោយអ្នកប្រើប្រាស់ដែលមានតួនាទីជាអ្នកមើល និងអ្នកទស្សនាគ្មានគណនី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Grafana 修复严重 SQL 表达式漏洞，该漏洞可能允许查看者执行任意代码",
+   "summary": "Grafana Labs 在其监控和仪表板软件 Grafana 中修复了一个严重漏洞，该公司在昨天的公告中表示，该漏洞可能会导致服务器崩溃，并“可能被用来以 Grafana 进程身份执行任意代码”。拥有 Viewer 角色的用户以及没有账号的访客都可以触及此漏洞。",
+   "impact": "该安全问题可能对开发和安全团队构成重大风险，因为低权限的查看者和未授权的访客可能会利用该漏洞执行任意代码或导致服务器崩溃。使用 Grafana 的组织应查看官方公告并及时应用补丁以降低潜在的安全风险。",
+   "keyPoints": [
+    "Grafana Labs 为其监控和仪表板软件 Grafana 修复了一个严重漏洞。",
+    "该漏洞可能会使服务器崩溃，或以 Grafana 进程身份执行任意代码。",
+    "拥有 Viewer 角色的用户和没有账号的访客均可触及该漏洞。"
+   ]
+  },
+  "ko": {
+   "title": "Grafana, 뷰어가 임의 코드 실행할 수 있는 치명적 SQL 표현식 취약점 패치",
+   "summary": "Grafana Labs는 모니터링 및 대시보드 소프트웨어인 Grafana의 치명적인 취약점에 대한 보안 패치를 발표했습니다. 회사의 공지에 따르면 이 취약점은 서버를 다운시키고 Grafana 프로세스로 임의의 코드를 실행하는 데 악용될 수 있습니다. 이 취약점은 대시보드를 편집할 수 없는 Viewer 역할을 가진 사용자 및 계정이 없는 방문자에 의해 도달될 수 있습니다.",
+   "impact": "이 보안 문제는 인증되지 않은 방문자와 권한이 낮은 뷰어가 임의 코드를 실행하거나 서버를 다운시키는 데 악용될 수 있으므로 개발 및 보안 팀에게 중요한 위험이 될 수 있습니다. Grafana를 사용하는 조직은 공지를 검토하고 패치를 적용하여 시스템 손상을 완화해야 합니다.",
+   "keyPoints": [
+    "Grafana Labs가 Grafana 모니터링 및 대시보드 소프트웨어의 치명적인 취약점을 패치했습니다.",
+    "이 취약점은 서버를 다운시키거나 Grafana 프로세스로 임의 코드를 실행할 수 있습니다.",
+    "Viewer 역할을 가진 사용자 및 계정이 없는 방문자가 이 문제에 접근할 수 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c15c7b0015660e5a",
+ "contentHash": "659ddac3b257483a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T23:07:49.941Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "summary": "A vulnerability in DNSSEC validation affected BIND, Knot Resolver, and PowerDNS Recursor, allowing them to return forged addresses for nonexistent names and mark them as authenticated. Attackers could use their own DNSSEC-signed domain to make vulnerable resolvers serve these forged answers for nonexistent names in the parent zone above it. This attack could be performed without traffic interception.",
+   "impact": "Security teams and technology users relying on affected DNS resolvers could face risks of forged DNS responses being treated as authenticated. This may impact the integrity of name resolution for parent zones.",
+   "keyPoints": [
+    "A flaw affected BIND, Knot Resolver, and PowerDNS Recursor.",
+    "Vulnerable resolvers returned forged addresses for nonexistent names and marked them authenticated.",
+    "An attacker needed only their own DNSSEC-signed domain to execute the trick.",
+    "The attack did not require traffic interception."
+   ]
+  },
+  "km": {
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "summary": "ពិការភាពមួយក្នុងការផ្ទៀងផ្ទាត់ DNSSEC បានអនុញ្ញាតឱ្យ DNS resolvers ចំនួនបីគឺ BIND, Knot Resolver និង PowerDNS Recursor បង្ហាញអាសយដ្ឋានក្លែងក្លាយសម្រាប់ឈ្មោះដែលមិនមាននិងសម្គាល់ចម្លើយទាំងនោះថាបានផ្ទៀងផ្ទាត់។ អ្នកវាយប្រហារត្រូវការតែដែនដែលបានចុះហត្ថលេខាដោយ DNSSEC ផ្ទាល់ខ្លួនដើម្បីធ្វើឱ្យ resolver រងគ្រោះផ្តល់ចម្លើយក្លែងក្លាយសម្រាប់ឈ្មោះដែលមិនមាននៅក្នុង zone ម្តាយខាងលើវា។ ការវាយប្រហារនេះអាចធ្វើឡើងដោយមិនបាច់ស្ទាក់ចាប់ចរាចរណ៍ឡើយ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលពឹងផ្អែកលើ DNS resolvers ដែលរងផលប៉ះពាល់អាចប្រឈមនឹងហានិភ័យដែលការឆ្លើយតប DNS ក្លែងក្លាយត្រូវបានចាត់ទុកថាជាការផ្ទៀងផ្ទាត់។ នេះអាចប៉ះពាល់ដល់ភាពត្រឹមត្រូវនៃការបسرសេវាកម្មឈ្មោះសម្រាប់ parent zones។",
+   "keyPoints": [
+    "ពិការភាពមួយបានប៉ះពាល់ដល់ BIND, Knot Resolver និង PowerDNS Recursor។",
+    "Resolvers ដែលរងគ្រោះបានត្រឡប់អាសយដ្ឋានក្លែងក្លាយសម្រាប់ឈ្មោះដែលមិនមាន និងបានសម្គាល់ថាបានផ្ទៀងផ្ទាត់។",
+    "អ្នកវាយប្រហារត្រូវការត្រឹមតែដែនដែលបានចុះហត្ថលេខាដោយ DNSSEC ផ្ទាល់ខ្លួនប៉ុណ្ណោះ។",
+    "ការវាយប្រហារមិនទាមទារឱ្យមានការស្ទាក់ចាប់ចរាចរណ៍ឡើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "summary": "DNSSEC验证中的一个漏洞导致BIND、Knot Resolver和PowerDNS Recursor这三个广泛使用的DNS解析器能够为不存在的名称返回伪造的地址，并将这些答案标记为已验证。攻击者只需要拥有一个自己经过DNSSEC签名的域，就可以让存在漏洞的解析器为它上方父区域中不存在的名称提供伪造的答案。该攻击无需拦截流量即可完成。",
+   "impact": "依赖受影响DNS解析的安全团队和技术用户可能会面临伪造的DNS响应被视为已验证的风险。这可能会影响父区域名称解析的完整性。",
+   "keyPoints": [
+    "该漏洞影响BIND、Knot Resolver和PowerDNS Recursor。",
+    "存在漏洞的解析器为不存在的名称返回伪造地址并将其标记为已验证。",
+    "攻击者仅需其自己的DNSSEC签名域即可利用。",
+    "攻击不需要拦截流量。"
+   ]
+  },
+  "ko": {
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "summary": "DNSSEC 검증의 결함으로 인해 널리 사용되는 세 가지 DNS 리졸버인 BIND, Knot Resolver, PowerDNS Recursor가 존재하지 않는 이름에 대해 위조된 주소를 반환하고 해당 답변을 인증된 것으로 표시하는 문제가 발생했습니다. 공격자는 트래픽을 가로채지 않고도 자신의 DNSSEC 서명 도메인만 사용하여 취약한 리졸버가 상위 부모 영역의 존재하지 않는 이름에 대해 위조된 답변을 제공하도록 만들 수 있었습니다.",
+   "impact": "영향을 받는 DNS 리졸버에 의존하는 보안 팀과 기술 사용자는 위조된 DNS 응답이 인증된 것으로 처리되는 위험에 직면할 수 있습니다. 이는 상위 영역의 이름 해결 무결성에 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "BIND, Knot Resolver 및 PowerDNS Recursor가 결함의 영향을 받았습니다.",
+    "취약한 리졸버는 존재하지 않는 이름에 대한 위조된 주소를 반환하고 이를 인증된 것으로 표시했습니다.",
+    "공격자는 자신만의 DNSSEC 서명 도메인만 있으면 공격을 수행할 수 있었습니다.",
+    "이 공격에는 트래픽 가로채기가 필요하지 않았습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "17f69ff73463cb61",
+ "contentHash": "91a1b954bcbf58c1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T23:08:29.824Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "OpenCode Core Team Open Sources Blood Programming Language: No Lifetime Annotations, No GC, Extremely Fast",
+   "summary": "Anomaly, the team behind the AI programming tool OpenCode, has open-sourced the system programming language Blood. Officially stated to contain 3.6 million lines of code, the Blood compiler is written in Blood itself and bootstrapped. Blood is positioned as an extremely fast programming language for building anything, targeting native code and WebAssembly.",
+   "impact": "This release could offer developers a new systems programming option that provides memory safety without garbage collection or manual lifetime annotations. It may impact performance-critical development targeting native code and WebAssembly.",
+   "keyPoints": [
+    "OpenCode team Anomaly open-sourced Blood.",
+    "The codebase is officially stated to be 3.6 million lines.",
+    "The compiler is written in Blood and bootstrapped.",
+    "Blood targets native code and WebAssembly with memory safety, no GC, and no lifetime annotations."
+   ]
+  },
+  "km": {
+   "title": "ក្រុមការងារស្នូល OpenCode ប្រកាសបើកកូដ Blood ជាភាសាសរសេរកម្មវិធី៖ គ្មានការកំណត់អាយុកាល គ្មាន GC លឿនខ្លាំង",
+   "summary": "ក្រុម Anomaly ដែលនៅពីក្រោយឧបករណ៍សរសេរកម្មវិធី AI OpenCode បានបើកកូដភាសាសរសេរកម្មវិធីប្រព័ន្ធ Blood ។ តាមការបញ្ជាក់ជាផ្លូវការ វាមានកូដទំហំ 3.6 លានបន្ទាត់ ហើយ compiler ផ្ទាល់ត្រូវបានសរសេរដោយប្រើ Blood និងធ្វើការ bootstrap ។ Blood ត្រូវបានកំណត់ទីតាំងជាភាសាសរសេរកម្មវិធីលឿនបំផុតសម្រាប់បង្កើតអ្វីៗគ្រប់យ៉ាង ដោយមានគោលដៅទៅលើកូដដើមនិង WebAssembly ។",
+   "impact": "វាអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវជម្រើសសរសេរកម្មវិធីប្រព័ន្ធថ្មី ដែលផ្តល់នូវសុវត្ថិភាពអង្គចងចាំដោយគ្មាន garbage collector ឬការកំណត់អាយុកាលដោយដៃ។ វាអាចមានឥទ្ធិពលលើការអភិវឌ្ឍន៍ដែលទាមទារដំណើរការលឿនទៅលើកូដដើមនិង WebAssembly ។",
+   "keyPoints": [
+    "ក្រុម Anomaly នៃ OpenCode បានបើកកូដ Blood ។",
+    "កូដមានទំហំ 3.6 លានបន្ទាត់តាមការប្រកាសផ្លូវការ។",
+    "Compiler ត្រូវបានសរសេរជា Blood និង bootstrap ។",
+    "Blood មានគោលដៅទៅលើកូដដើម និង WebAssembly ដែលមានសុវត្ថិភាពអង្គចងចាំ គ្មាន GC និងគ្មានការកំណត់អាយុកាល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
+   "summary": "AI 编程工具 OpenCode 背后的团队 Anomaly 开源了系统编程语言 Blood。官方称其代码量达 360 万行，编译器本身用 Blood 编写并自举。Blood 定位为为构建任何东西而生的极快速编程语言，编译目标为原生代码和 WebAssembly。",
+   "impact": "该语言可能会为开发者提供一种新的系统编程选择，在没有垃圾回收器或手动生命周期标注的情况下实现内存安全。它可能对面向原生代码和 WebAssembly 的高性能开发产生影响。",
+   "keyPoints": [
+    "OpenCode 团队 Anomaly 开源了 Blood 编程语言。",
+    "官方称代码量达到 360 万行。",
+    "编译器由 Blood 编写并实现自举。",
+    "支持内存安全、无垃圾回收器、无生命周期标注，编译目标为原生代码和 WebAssembly。"
+   ]
+  },
+  "ko": {
+   "title": "OpenCode 핵심 팀, Blood 프로그래밍 언어 오픈소스 공개: 수명 주기 주석 없음, GC 없음, 극도로 빠른 속도",
+   "summary": "AI 프로그래밍 도구 OpenCode의 개발사인 Anomaly가 시스템 프로그래밍 언어 Blood를 오픈소스화했습니다. 공식 발표에 따르면 코드 양은 360만 줄에 달하며, 컴파일러 자체는 Blood로 작성되어 부트스트랩되었습니다. Blood는 무엇이든 구축하기 위한 극도로 빠른 프로그래밍 언어로 포지셔닝되어 있으며, 네이티브 코드와 WebAssembly를 컴파일 목표로 합니다.",
+   "impact": "이 언어는 개발자들에게 가비지 컬렉터나 수동 수명 주기 주석 없이도 메모리 안전성을 제공하는 새로운 시스템 프로그래밍 선택지를 제공할 수 있습니다. 네이티브 코드와 WebAssembly를 대상으로 하는 성능 중심 개발에 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "OpenCode 팀 Anomaly가 Blood를 오픈소스화함.",
+    "공식적으로 360만 줄의 코드로 구성됨.",
+    "컴파일러는 Blood로 작성되었고 부트스트랩됨.",
+    "메모리 안전성을 제공하며 GC와 수명 주기 주석이 없고 네이티브 코드 및 WebAssembly를 타겟으로 함."
+   ]
+  }
+ }
+}
