@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ada9291918532909",
+ "contentHash": "e52cc84030cb9175",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-23T10:19:31.605Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Hidden Positives: Code Retrieval Benchmarks Underestimate Model Performance",
+   "summary": "Maria Ivanova and colleagues examine how code retrieval benchmarks underestimate model performance due to missing alternative implementations. The authors analyzed 11,861 query-code pairs across six benchmarks from CoSQA. The study shows that existing annotations may omit valid working code solutions that solve the user's problem.",
+   "impact": "Developers and researchers may need to account for benchmark limitations when evaluating code retrieval models, as valid alternative solutions could be incorrectly marked. This may affect how model accuracy and performance are measured.",
+   "keyPoints": [
+    "Code retrieval benchmarks can underestimate model performance by missing alternative implementations.",
+    "The study sampled 11,861 query-code pairs from six benchmarks.",
+    "Different valid coding approaches to the same problem may not both receive scoring."
+   ]
+  },
+  "km": {
+   "title": "Positives លាក់កំបាំង៖ ស្តង់ដារទាញយកកូដវាយតម្លៃកម្រិតសមត្ថភាពម៉ូដែលទាបជាងការពិត",
+   "summary": "លោក Maria Ivanova និងសហការីបានពិនិត្យមើលពីរបៀបដែលស្តង់ដារទាញយកកូដវាយតម្លៃសមត្ថភាពម៉ូដែលទាបជាងការពិត ដោយសារការខកខានមិនបានរាប់បញ្ចូលនូវការអនុវត្តជំនួស។ ក្រុមការងារបានពិនិត្យមើលគូសំណសួរនិងកូដចំនួន ១១.៨៦១ ពីស្តង់ដារចំនួនប្រាំពីរ។ ការសិក្សានេះបង្ហាញថាការកំណត់ចំណាំដែលមានស្រាប់អាចនឹងខកខានដំណោះស្រាយកូដដែលអាចដំណើរការបានត្រឹមត្រូវ។",
+   "impact": "ក្រុមអ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវប្រហែលជាត្រូវគិតគូរពីដែនកំណត់នៃស្តង់ដារ នៅពេលវាយតម្លៃម៉ូដែលទាញយកកូដ ព្រោះដំណោះស្រាយជំនួសដែលអាចប្រើបានប្រហែលជាត្រូវដាក់ពិន្ទុខុស។ វាម៉្យាងទៀតអាចប៉ះពាល់ដល់ការវាស់វែងភាពត្រឹមត្រូវរបស់ម៉ូដែល។",
+   "keyPoints": [
+    "ស្តង់ដារទាញយកកូដអាចវាយតម្លៃសមត្ថភាពម៉ូដែលទាបជាងការពិត។",
+    "ការសិក្សាបានគំរូគូសំណសួរនិងកូដចំនួន ១១.៨៦១ ពីស្តង់ដារចំនួនប្រាំពីរ។",
+    "វិធីសាស្ត្រសរសេរកូដផ្សេងៗគ្នាសម្រាប់បញ្ហាដូចគ្នាប្រហែលជាមិនទទួលបានពិន្ទុទាំងអស់គ្នាទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Hidden Positives：代码检索基准低估了模型表现",
+   "summary": "Maria Ivanova 等人通过研究指出，由于遗漏了可用的替代实现，现有的代码检索基准低估了模型的实际表现。研究团队从 CoSQA 的六个基准中抽查了 11,861 对查询和代码。分析表明，现有标注可能会忽略解决问题的其他有效代码实现方式。",
+   "impact": "开发者和技术团队在评估代码检索模型时，可能需要考虑到基准测试存在的局限性，因为有效的替代实现可能未被正确计分。这可能会对模型准确性的衡量标准产生影响。",
+   "keyPoints": [
+    "代码检索基准可能因遗漏替代实现而低估模型表现。",
+    "研究团队抽查了来自六个基准的 11,861 对查询和代码。",
+    "解决同一问题的不同有效代码段可能不会同时被基准计分。"
+   ]
+  },
+  "ko": {
+   "title": "Hidden Positives: 코드 검색 벤치마크가 모델 성능을 과소평가하다",
+   "summary": "Maria Ivanova 연구팀은 대체 구현의 누락으로 인해 코드 검색 벤치마크가 모델 성능을 과소평가하는 방식을 조사했다. 연구진은 CoSQA의 6개 벤치마크에서 11,861개의 쿼리-코드 쌍을 표본 조사했다. 이번 연구는 기존 주석이 사용자의 문제를 해결하는 유효한 대체 코드 구현을 누락할 수 있음을 보여준다.",
+   "impact": "개발자와 보안 팀은 유효한 대체 솔루션이 잘못 채점될 수 있으므로 코드 검색 모델을 평가할 때 벤치마크의 한계를 고려해야 할 수 있다. 이는 모델 정확도와 성능이 측정되는 방식에 영향을 미칠 수 있다.",
+   "keyPoints": [
+    "코드 검색 벤치마크는 대체 구현을 누락하여 모델 성능을 과소평가할 수 있다.",
+    "연구팀은 6개 벤치마크에서 11,861개의 쿼리-코드 쌍을 조사했다.",
+    "동일한 문제에 대한 다른 유효한 코딩 접근 방식이 모두 점수를 받지 못할 수 있다."
+   ]
+  }
+ }
+}
