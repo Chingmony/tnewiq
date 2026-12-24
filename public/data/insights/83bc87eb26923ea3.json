@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "83bc87eb26923ea3",
+ "contentHash": "f3277e3c160bdd2d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T03:21:28.337Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Microsoft releases LiteBox 0.2: redesigned pagination and execution security hardening targeting speculation",
+   "summary": "Microsoft has released LiteBox 0.2, about two months after its initial launch in October. Positioned as a security-focused library OS, LiteBox supports execution in both kernel and user modes. It significantly reduces the interfaces exposed to the host machine to shrink the attack surface.",
+   "impact": "Security teams and developers may benefit from the reduced attack surface and execution security hardening, though integration requires working with the north-facing Rust-style nix or rustix interfaces and the south-facing Platform interface.",
+   "keyPoints": [
+    "Microsoft released LiteBox 0.2 approximately two months after its October debut.",
+    "It is a security-focused library OS supporting both kernel and user mode execution.",
+    "The project minimizes exposed host interfaces to compress the attack surface.",
+    "It provides a north-facing Rust-style nix/rustix interface and a south-facing Platform interface."
+   ]
+  },
+  "km": {
+   "title": "ម៉ាក្រូសូហ្វ បញ្ចេញ LiteBox 0.2៖ រចនាមុខងារទំព័រ និងការបង្កើនសុវត្ថិភាពការប្រតិបត្តិ",
+   "summary": "ម៉ាក្រូសូហ្វ បានបញ្ចេញ LiteBox 0.2 ដែលមានរយៈពេលប្រហែលពីរខែបន្ទាប់ពីការបញ្ចេញដំបូងក្នុងខែតុលា។ គម្រោងនេះត្រូវបានកំណត់ទីតាំងជា library OS ដែលផ្តោតលើសុវត្ថិភាព និងគាំទ្រទាំងការប្រតិបត្តិក្នុងកម្រិត kernel និង user mode។ វាបានកាត់បន្ថយចំណុចប្រទាក់ដែលបង្ហាញទៅកាន់ម៉ាស៊ីន host យ៉ាងច្រើន ដើម្បីកាត់បន្ថយផ្ទៃនៃការវាយប្រហារ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចទទួលបានផលប្រយោជន៍ពីការកាត់បន្ថយផ្ទៃនៃការវាយប្រហារនិងការបង្កើនសុវត្ថិភាព ប៉ុន្តែការរួមបញ្ចូលទាមទារការធ្វើការជាមួយចំណុចប្រទាក់ nix ឬ rustix បែប Rust និងចំណុចប្រទាក់ Platform។",
+   "keyPoints": [
+    "ម៉ាក្រូសូហ្វ បានបញ្ចេញ LiteBox 0.2 ប្រហែលពីរខែបន្ទាប់ពីការបង្ហាញខ្លួនក្នុងខែតុលា។",
+    "វាគឺជា library OS ដែលផ្តោតលើសុវត្ថិភាព និងគាំទ្រការប្រតិបត្តិទាំងក្នុង kernel និង user mode។",
+    "គម្រោងនេះកាត់បន្ថយចំណុចប្រទាក់ host ដើម្បីបង្រួមផ្ទៃវាយប្រហារ។",
+    "វាផ្តល់នូវចំណុចប្រទាក់ nix/rustix បែប Rust នៅផ្នែកខាងជើង និងចំណុចប្រទាក់ Platform នៅផ្នែកខាងត្បូង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "微软发布 LiteBox 0.2：重做分页管理、执行安全加固瞄准推测",
+   "summary": "微软发布了 LiteBox 0.2，距离 10 月的首次发布约两个月。该项目定位是以安全为核心的 library OS，同时支持内核态与用户态执行。它通过大幅削减暴露给宿主机的接口来压缩攻击面。",
+   "impact": "开发人员和安全团队可以利用该项目缩减攻击面并获得安全加固，但需要适配其南北向的接口组合方式。",
+   "keyPoints": [
+    "微软发布了 LiteBox 0.2 版本，距离 10 月首次发布约两个月。",
+    "该项目定位为以安全为核心的 library OS，支持内核态与用户态执行。",
+    "通过大幅削减暴露给宿主机的接口来压缩攻击面。",
+    "北向提供 Rust 风格的 nix/rustix 接口，南向接受 Platform 接口。"
+   ]
+  },
+  "ko": {
+   "title": "마이크로소프트, LiteBox 0.2 출시: 페이징 관리 재설계 및 실행 보안 강화 적용",
+   "summary": "마이크로소프트가 10월 첫 출시 이후 약 두 달 만에 LiteBox 0.2를 출시했습니다. 이 프로젝트는 보안 중심의 library OS로 포지셔닝되어 있으며 커널 모드와 유저 모드 실행을 모두 지원합니다. 호스트 기기에 노출되는 인터페이스를 대폭 줄여 공격 표면을 압축하는 것이 특징입니다.",
+   "impact": "개발자와 보안 팀은 공격 표면이 줄어들고 보안이 강화된 점의 혜택을 받을 수 있으며, 북쪽의 Rust 스타일 nix/rustix 인터페이스와 남쪽의 Platform 인터페이스 조합을 통해 연동할 수 있습니다.",
+   "keyPoints": [
+    "마이크로소프트가 10월 첫 공개 이후 약 두 달 만에 LiteBox 0.2를 출시함.",
+    "보안에 초점을 맞춘 library OS로 커널 모드와 유저 모드 실행을 모두 지원함.",
+    "호스트에 노출되는 인터페이스를 대폭 줄여 공격 표면을 압축함.",
+    "북쪽 방향의 Rust 스타일 nix/rustix 인터페이스와 남쪽 방향의 Platform 인터페이스를 제공함."
+   ]
+  }
+ }
+}

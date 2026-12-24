@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9f2cdcf7c3e80380",
+ "contentHash": "1219d8a5c086a166",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T03:25:59.042Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Techniques Outlast Timelines: How Attacker Knowledge Shapes the Resilience of APT Forensic Reconstruction",
+   "summary": "Researchers evaluated three forensic reconstruction methods on 51 attack episodes from the Windows-APT 2025 dataset to measure how reconstruction degrades when attackers target specific log records. The evaluation tested random record loss alongside an attacker-knowledge ladder that included deleting own traces, deleting valuable traces, and white-box optimisation. Findings show that technique and tactic coverage are more resilient than timelines, and event ordering remains largely accurate despite data loss. Most damage from an informed attacker stems from deleting their own footprint, while method-specific optimisation impacted some systems more than others.",
+   "impact": "Security teams and developers working on forensic tools could use these insights to understand how log deletion strategies affect APT reconstruction. The findings suggest that focusing on technique and tactic coverage may provide better resilience than strict timeline retention when evidence is compromised.",
+   "keyPoints": [
+    "Tested three reconstruction methods on 51 attack episodes from the Windows-APT 2025 dataset.",
+    "Technique and tactic coverage showed higher resilience than timelines under data loss.",
+    "Most damage from an informed attacker resulted from deleting their own footprint.",
+    "Graph gap repair traded precision on intact evidence but became beneficial beyond roughly 20% loss."
+   ]
+  },
+  "km": {
+   "title": "បច្ចេកទេសគឺស្ថិតស្ថេរជាងបន្ទាត់ពេលវេលា៖ របៀបដែលចំណេះដឹងរបស់អ្នកវាយប្រហារកំណត់ភាពធន់នៃការសាងសង់ឡើងវិញនូវភស្តុតាង APT",
+   "summary": "អ្នកស្រាវជ្រាវបានវាយតម្លៃវិធីសាស្ត្រសាងសង់ឡើងវិញផ្នែកកោសល្យវិច្ច័យចំនួនបីលើវគ្គវាយប្រហារចំនួន 51 ពីសំណុំទិន្នន័យ Windows-APT 2025 ដើម្បីវាស់ស្ទង់ថាតើការសាងសង់ឡើងវិញធ្លាក់ចុះកម្រិតណានៅពេលដែលអ្នកវាយប្រហារកំណត់គោលដៅលើកំណត់ត្រាលុកជាក់លាក់។ ការវាយតម្លៃនេះបានសាកល្បងការបាត់បង់កំណត់ត្រាដោយចៃដន្យ រួមជាមួយនឹងកាំជណ្តើរចំណេះដឹងរបស់អ្នកវាយប្រហារដូចជា ការលុបដានខ្លួនឯង ការលុបដានដែលមានតម្លៃ និងការបង្កើនប្រសិទ្ធភាពប្រអប់ស។ លទ្ធផលបង្ហាញថាការគ្របដណ្តប់លើបច្ចេកទេស និងយុទ្ធសាស្ត្រមានភាពធន់ជាងបន្ទាត់ពេលវេលា ហើយលំដាប់នៃព្រឹត្តិការណ៍ដែលបានសង្គ្រោះគឺស្ទើរតែមិនដែលខុសនោះទេ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើឧបករណ៍កោសល្យវិច្ច័យអាចប្រើប្រាស់ការយល់ដឹងទាំងនេះដើម្បីយល់ពីរបៀបដែលយុទ្ធសាស្ត្រលុបលុកប៉ះពាល់ដល់ការសាងសង់ឡើងវិញនូវ APT ។ ការរកឃើញនេះបង្ហាញថាការផ្តោតលើការគ្របដណ្តប់បច្ចេកទេសអាចផ្តល់នូវភាពធន់ល្អជាងការរក្សាបន្ទាត់ពេលវេលាដ៏តឹងរឹងនៅពេលដែលភស្តុតាងរងការខូចខាត។",
+   "keyPoints": [
+    "បានសាកល្បងវិធីសាស្ត្រសាងសង់ឡើងវិញចំនួនបីនៅលើវគ្គវាយប្រហារចំនួន 51 ពីសំណុំទិន្នន័យ Windows-APT 2025 ។",
+    "ការគ្របដណ្តប់លើបច្ចេកទេស និងយុទ្ធសាស្ត្របានបង្ហាញពីភាពធន់ខ្ពស់ជាងបន្ទាត់ពេលវេលាក្រោមការបាត់បង់ទិន្នន័យ។",
+    "ការខូចខាតភាគច្រើនពីអ្នកវាយប្រហារដែលមានចំណេះដឹងបានមកពីការលុបដានជើងរបស់ខ្លួនឯង។",
+    "ការជួសជុលចន្លោះប្រហោងក្នុងក្រាហ្វបានបាត់បង់ភាពជាក់លាក់បន្តិចលើភស្តុតាងដែលនៅដដែល ប៉ុន្តែមានប្រយោជន៍លើសពីការបាត់បង់ប្រហែល 20%។"
+   ]
+  },
+  "zh-CN": {
+   "title": "技术长于时间线：攻击者知识如何塑造APT取证重建的韧性",
+   "summary": "研究人员在Windows-APT 2025数据集的51个攻击事件中评估了三种取证重建方法，以衡量当攻击者针对特定日志记录时重建会退化多少。评估测试了随机记录丢失以及攻击者知识阶梯，包括删除自己的痕迹、删除最有价值的痕迹以及白盒优化。研究结果表明，技术和战术覆盖范围比时间线更具韧性，并且恢复事件的顺序几乎从未出错。知情攻击者造成的损害大部分来自删除其自身的足迹，而针对特定方法的优化对某些系统的影响大于其他系统。",
+   "impact": "从事取证工具开发的安全团队和开发人员可以利用这些见解来了解日志删除策略如何影响APT重建。研究结果表明，在证据受损时，专注于技术和战术覆盖范围可能比严格保留时间线提供更好的韧性。",
+   "keyPoints": [
+    "在Windows-APT 2025数据集的51个攻击事件上测试了三种重建方法。",
+    "在数据丢失的情况下，技术和战术覆盖范围显示出比时间线更高的韧性。",
+    "知情攻击者造成的大部分损害都来自于删除他们自己的足迹。",
+    "图缺口修复牺牲了完整证据的一点精确度，但在大约20%的损失之后得到了回报。"
+   ]
+  },
+  "ko": {
+   "title": "기기술이 타임라인보다 오래 남는다: 공격자의 지식이 APT 포렌식 복원의 회복력에 미치는 영향",
+   "summary": "연구원들은 Windows-APT 2025 데이터셋의 51개 공격 에피소드에서 세 가지 포렌식 복원 방법을 평가하여 공격자가 특정 로그 레코드를 대상으로 할 때 복원이 얼마나 저하되는지 측정했습니다. 이번 평가는 무작위 레코드 손실과 함께 자신의 흔적 삭제, 가장 가치 있는 흔적 삭제, 화이트박스 최적화를 포함한 공격자 지식 사다리를 테스트했습니다. 연구 결과 기술 및 전술 커버리지는 타임라인보다 더 회복력이 높았으며 복구된 이벤트의 순서는 거의 틀리지 않는 것으로 나타났습니다. 정보가 있는 공격자로 인한 피해의 대부분은 자신의 흔적을 삭제하는 것에서 비롯되었습니다.",
+   "impact": "포렌식 도구를 개발하는 보안 팀과 개발자는 이러한 통찰력을 사용하여 로그 삭제 전략이 APT 복원에 미치는 영향을 이해할 수 있습니다. 연구 결과에 따르면 증거가 손상되었을 때 엄격한 타임라인 유지보다 기술 및 전술 커버리지에 집중하는 것이 더 나은 회복력을 제공할 수 있습니다.",
+   "keyPoints": [
+    "Windows-APT 2025 데이터셋의 51개 공격 에피소드에서 세 가지 복원 방법을 테스트했습니다.",
+    "기술 및 전술 커버리지는 데이터 손실 상황에서 타임라인보다 더 높은 회복력을 보였습니다.",
+    "정보가 있는 공격자로 인한 피해의 대부분은 자신의 흔적을 지우는 것에서 발생했습니다.",
+    "그래프 간격 복구는 손상되지 않은 증거에 대해 약간의 정밀도를 희생하지만 약 20% 이상의 손실에서 효과를 보였습니다."
+   ]
+  }
+ }
+}

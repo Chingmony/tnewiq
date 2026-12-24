@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "399018544775f092",
+ "contentHash": "36c95b8e4eea9683",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T03:24:56.421Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Computationally Efficient Optimal Mechanism Design for Locally Private Parametric Estimation",
+   "summary": "Researchers proposed a computationally efficient approach to optimal mechanism design for scalar parametric estimation under local differential privacy by exploiting the structure of the scalar score. They showed that score-threshold randomized response is sufficient at every privacy level, reducing mechanism design to an interval partitioning problem. This approach uses a polynomial-time dynamic program with a certified stopping rule and provides a computable bound on information loss from score quantization.",
+   "impact": "This research could help developers and researchers implement locally private parametric estimation more efficiently by overcoming previous computational challenges. The proposed methods may reduce the complexity of optimal mechanism design in practical applications.",
+   "keyPoints": [
+    "Optimal private Fisher information depends only on the score distribution.",
+    "Score-threshold randomized response suffices at every privacy level.",
+    "A polynomial-time dynamic program enables efficient interval partitioning.",
+    "An STRR-based two-stage estimation procedure attains optimal asymptotic precision."
+   ]
+  },
+  "km": {
+   "title": "ការរចនាវិធីសាស្ត្រប្រសើរបំផុតដែលមានប្រសិទ្ធភាពក្នុងការគណនាសម្រាប់ការប៉ាន់ប្រមាណប៉ារ៉ាម៉ែត្រឯកជនក្នុងស្រុក",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើវិធីសាស្ត្រដែលមានប្រសិទ្ធភាពក្នុងការគណនាសម្រាប់ការរចនាវិធីសាស្ត្រប្រសើរបំផុតក្នុងការប៉ាន់ប្រមាណប៉ារ៉ាម៉ែត្រស្កាឡា។ វិធីសាស្ត្រនេះកាត់បន្ថយការរចនាវិធីសាស្ត្រទៅជាបញ្ហាបែងចែក διάστημα ដោយប្រើប្រាស់រចនាសម្ព័ន្ធពិន្ទុស្កាឡា។ លទ្ធផលបង្ហាញពីការសន្សំសំចៃការគណនាដ៏ច្រើននិងដំណើរការប៉ាន់ប្រមាណដ៏ល្អប្រសើរ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខដោះស្រាយបញ្ហាប្រឈមក្នុងការគណនា និងអនុវត្តការប៉ាន់ប្រមាណប៉ារ៉ាម៉ែត្រឯកជនបានកាន់តែមានប្រសិទ្ធភាព។",
+   "keyPoints": [
+    "ព័ត៌មាន Fisher ឯកជនប្រសើរបំផុតអាស្រ័យតែលើការចែកចាយពិន្ទុប៉ុណ្ណោះ។",
+    "ការកាត់បន្ថយការរចនាវិធីសាស្ត្រទៅជាបញ្ហាបែងចែក διάστημα។",
+    "ការប្រើប្រាស់កម្មវិធីថាមវន្តពេលវេលាពហុធាជាមួយវិធានបញ្ឈប់ដែលបានបញ្ជាក់។",
+    "លទ្ធផល数字បង្ហាញពីការសន្សំសំចៃការគណនាដ៏ច្រើន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "面向本地差分私有参数估计的计算高效最优机制设计",
+   "summary": "研究人员通过利用标量分数的结构，提出了一种面向本地差分隐私下标量参数估计的计算高效的最优机制设计方法。他们证明了在每个隐私级别下，分数阈值随机响应就足够了，从而将机制设计简化为了区间划分问题。该方法利用具有经认证停止规则的多项式时间动态规划，推导出了可计算的信息损失界限。",
+   "impact": "这项研究可以帮助开发人员和安全团队克服先前的计算挑战，从而更高效地实现本地私有参数估计。所提出的方法可能会降低实际应用中优化机制设计的复杂性。",
+   "keyPoints": [
+    "最优私有 Fisher 信息仅取决于分数分布。",
+    "分数阈值随机响应在每个隐私级别下都足够使用。",
+    "多项式时间动态规划支持高效的区间划分。",
+    "基于 STRR 的两阶段估计程序可达到渐进最优精度。"
+   ]
+  },
+  "ko": {
+   "title": "로컬 프라이빗 모수 추정을 위한 계산 효율적인 최적 메커니즘 설계",
+   "summary": "연구원들은 스칼라 스코어의 구조를 활용하여 순차적 대화형 로컬 차분 프라이버시 하에서의 스칼라 모수 추정을 위한 계산 효율적인 최적 메커니즘 설계 접근 방식을 제안했습니다. 모든 프라이버시 수준에서 스코어 임계값 무작위 응답이 충분함을 보여주었으며, 이를 통해 메커니즘 설계를 구간 분할 문제로 축소했습니다. 이 접근 방식은 인증된 중단 규칙이 있는 다항 시간 동적 계획법을 활용합니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 이전의 계산상의 과제를 극복하고 로컬 프라이빗 모수 추정을 보다 효율적으로 구현하는 데 도움을 줄 수 있습니다. 제안된 방법은 실제 응용 프로그램에서 최적 메커니즘 설계의 복잡성을 줄일 수 있습니다.",
+   "keyPoints": [
+    "최적 프라이빗 Fisher 정보는 스코어 분포에만 의존합니다.",
+    "스코어 임계값 무작위 응답은 모든 프라이버시 수준에서 충분합니다.",
+    "다항 시간 동적 계획법을 통해 효율적인 구간 분할이 가능합니다.",
+    "STRR 기반 2단계 추정 절차는 점근적 최적 정밀도를 달성합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "181027c54adc5a21",
+ "contentHash": "55303d85fa780621",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T03:27:21.902Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Energy Consumption Benchmark of 7 Python Logging Libraries, from 10 to 1000 Messages Per Second",
+   "summary": "Researchers Anusha Waseem and Shaiful Chowdhury from the University of Manitoba used hardware power meters to measure total system power consumption, comparing 7 Python logging implementations including the standard logging library, Picologging, and Loguru. The study ran a total of 5,290 tests covering 6 write frequencies and 6 message lengths. The findings show that if a Python service only writes a few log lines per second, switching logging libraries specifically to save power may yield negligible visible effects.",
+   "impact": "This research could help developers and technology users understand the real-world energy impact of different Python logging libraries under various workloads. It may influence performance optimization choices for high-throughput Python services.",
+   "keyPoints": [
+    "Researchers tested 7 Python logging implementations including logging, Picologging, and Loguru.",
+    "The study utilized hardware power meters to measure total system power consumption.",
+    "A total of 5,290 tests were run across 6 write frequencies and 6 message lengths."
+   ]
+  },
+  "km": {
+   "title": "ការវាស់វែងការប្រើប្រាស់ថាមពលនៃបណ្ណាល័យកំណត់ហេតុ Python ចំនួន ៧ ពី ១០ ទៅ ១០០០ សារក្នុងមួយវិនាទី",
+   "summary": "អ្នកស្រាវជ្រាវ Anusha Waseem និង Shaiful Chowdhury មកពីសាកលវិទ្យាល័យ Manitoba បានប្រើប្រាស់ឧបករណ៍វាស់ថាមពលផ្នែករឹងដើម្បីវាស់ការប្រើប្រាស់ថាមពលសរុបរបស់ប្រព័ន្ធ ដោយប្រៀបធៀបការអនុវត្តបណ្ណាល័យកំណត់ហេតុ Python ចំនួន ៧ រួមមានបណ្ណាល័យស្តង់ដារ logging, Picologging និង Loguru ។ ការសិក្សានេះបានដំណើរការតេស្តសរុបចំនួន 5290 ដង ដោយគ្របដណ្តប់លើប្រេកង់សរសេរចំនួន 6 កម្រិត និងប្រវែងសារចំនួន 6 ប្រភេទ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍យល់ដឹងពីផលប៉ះពាល់ថាមពលជាក់ស្តែងនៃបណ្ណាល័យកំណត់ហេតុ Python ក្រោមបន្ទុកការងារផ្សេងៗគ្នា ដែលអាចមានប្រយោជន៍សម្រាប់ការបង្កើនប្រសិទ្ធភាពកូដ។",
+   "keyPoints": [
+    "អ្នកស្រាវជ្រាវបានធ្វើតេស្តបណ្ណាល័យកំណត់ហេតុ Python ចំនួន ៧ ។",
+    "ការសិក្សានេះបានប្រើប្រាស់ឧបករណ៍វាស់ថាមពលផ្នែករឹងដើម្បីវាស់ការប្រើប្រាស់ថាមពល។",
+    "ការធ្វើតេស្តសរុបចំនួន 5290 ដងត្រូវបានដំណើរការក្នុងអំឡុងពេលស្រាវជ្រាវ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条",
+   "summary": "来自加拿大曼尼托巴大学的 Anusha Waseem 和 Shaiful Chowdhury 使用硬件功率计测量整机耗电量，对比了 Python 标准库 logging、Picologging、Loguru 等 7 种日志库实现。研究总共运行了 5290 次测试，涵盖 6 档写入频率和 6 种消息长度。结果表明，如果 Python 服务每秒只写几条日志，为了省电而更换日志库可能很难看出效果。",
+   "impact": "这项研究可以帮助开发者和技术用户了解不同 Python 日志库在各种工作负载下的实际能耗表现。它可能会为高吞吐量 Python 服务的性能和能效优化提供参考。",
+   "keyPoints": [
+    "研究对比了 Python 标准库 logging、Picologging、Loguru 等 7 种日志库实现。",
+    "研究人员使用硬件功率计来测量整机耗电量。",
+    "研究共运行 5290 次测试，覆盖 6 档写入频率和 6 种消息长度。"
+   ]
+  },
+  "ko": {
+   "title": "초당 10개에서 1000개까지, 7가지 Python 로깅 라이브러리 에너지 소비 실측",
+   "summary": "캐나다 매니토바 대학의 Anusha Waseem과 Shaiful Chowdhury는 하드웨어 전력 측정기를 사용하여 시스템 전체의 전력 소비량을 측정하고, Python 표준 라이브러리 logging, Picologging, Loguru 등 7가지 구현을 비교했습니다. 이 연구는 6가지 쓰기 빈도와 6가지 메시지 길이를 포함하여 총 5,290회의 테스트를 실행했습니다. 연구 결과에 따르면 Python 서비스가 초당 몇 줄의 로그만 작성하는 경우 절전을 위해 로깅 라이브러리를 교체해도 효과를 보기 어려울 수 있습니다.",
+   "impact": "이번 연구는 개발자와 기술 사용자가 다양한 부하 상황에서 Python 로깅 라이브러리의 실제 에너지 영향을 이해하는 데 도움을 줄 수 있습니다. 고처리량 Python 서비스의 최적화 결정에 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "연구진은 logging, Picologging, Loguru를 포함한 7가지 Python 로깅 구현을 테스트했습니다.",
+    "하드웨어 전력 측정기를 사용하여 시스템 전체의 전력 소비량을 측정했습니다.",
+    "6가지 쓰기 빈도와 6가지 메시지 길이를 걸쳐 총 5,290회의 테스트가 실행되었습니다."
+   ]
+  }
+ }
+}

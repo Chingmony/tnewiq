@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d0213ad6afe0cdc0",
+ "contentHash": "1f3eda6bbcae5b74",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T03:29:48.541Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Adaptive Extraction Window Length for Quantum Random Number Generators under Non-Stationary Min-Entropy",
+   "summary": "This study introduces an adaptive method for quantum random number generators to address changing entropy source statistical properties, which can cause fixed-window methods to over-extract. The researchers propose a between-block heterogeneity index to select observation and extraction window sizes, along with an output-length correction term. Testing against eight types of simulated data showed that the proposed method increased total accepted output by 7.2% to 12.1% compared to fixed-window methods. Additionally, applying the correction term reduced the total number of windows flagged for over-extraction from 282 to 130.",
+   "impact": "This research could help developers and security teams improve the reliability and efficiency of quantum random number generators by mitigating the risks of over-extraction caused by non-stationary min-entropy. The proposed methods may increase the total accepted output while better suppressing excessive output lengths under varying conditions.",
+   "keyPoints": [
+    "Fixed-window methods in quantum random number generators can lead to excessive output lengths when the source's min-entropy per bit decreases.",
+    "The proposed approach uses a between-block heterogeneity index to select window sizes and includes an output-length correction term.",
+    "Simulated testing across eight data types showed the proposed method's total accepted output exceeded the fixed-window method by 7.2% to 12.1%.",
+    "Applying the correction term decreased the total number of windows flagged for over-extraction from 282 to 130."
+   ]
+  },
+  "km": {
+   "title": "ប្រវែងបង្អួចទាញយកសម្របខ្លួនសម្រាប់ម៉ាស៊ីនបង្កើតលេខចៃដន្យ ക്ୱាន់តូម ក្រោម entropy អប្បបរមាដែលមិនស្ថិតស្ថេរ",
+   "summary": "ការសិក្សានេះណែនាំអំពីវិធីសាស្ត្រសម្របខ្លួនសម្រាប់ម៉ាស៊ីនបង្កើតលេខចៃដន្យ ക്ୱាន់តូម ដើម្បីដោះស្រាយបញ្ហាការផ្លាស់ប្តូរលក្ខណៈសម្បត្តិស្ថិតិប្រភព entropy ដែលអាចបណ្តាលឱ្យវិធីសាស្ត្របង្អួចថេរទាញយកលើសកម្រិត។ អ្នកស្រាវជ្រាវបានស្នើឱ្យប្រើប្រាស់សន្ទស្សន៍ភាពខុសគ្នារវាងប្លុកដើម្បីជ្រើសរើសទំហំបង្អួចសង្កេតនិងទាញយក រួមទាំងពាក្យកែតម្រូវប្រវែងលទ្ធផល។ ការធ្វើតេស្តប្រៀបធៀបជាមួយទ្និន័យត្រាប់តាមប្រាំបីប្រភេទបានបង្ហាញថាវិធីសាស្ត្រដែលបានស្នើឡើងបានបង្កើនទិន្នផលសរុបដែលបានទទួលយកពី 7.2% ទៅ 12.1%។ បន្ថែមពីនេះ ការអនុវត្តពាក្យកែតម្រូវបានកាត់បន្ថយចំនួនបង្អួចសរុបដែលត្រូវបាន标记ថាទាញយកលើសពី 282 មកត្រឹម 130។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការបង្កើនភាពជឿជាក់និងប្រសិទ្ធភាពនៃម៉ាស៊ីនបង្កើតលេខចៃដន្យ ക്ୱាន់តូម ដោយកាត់បន្ថយហានិភ័យនៃការទាញយកលើសកម្រិត។ វិធីសាស្ត្រដែលបានស្នើឡើងអាចបង្កើនទិន្នផលសរុបដែលបានទទួលយកខណៈពេលដែលទប់ស្កាត់ប្រវែងលទ្ធផលលើសកម្រិតក្រោមលក្ខខណ្ឌប្រែប្រួល។",
+   "keyPoints": [
+    "វិធីសាស្ត្របង្អួចថេរនៅក្នុងម៉ាស៊ីនបង្កើតលេខចៃដន្យ ക്ୱាន់តូម អាចនាំឱ្យមានប្រវែងលទ្ធផលលើសកម្រិតនៅពេលដែល min-entropy ក្នុងមួយប៊ីតរបស់ប្រភពថយចុះ។",
+    "វិធីសាស្រ្តដែលបានស្នើឡើងប្រើសន្ទស្សន៍ភាពខុសគ្នារវាងប្លុកដើម្បីជ្រើសរើសទំហំបង្អួច និងរួមបញ្ចូលពាក្យកែតម្រូវប្រវែងលទ្ធផល។",
+    "ការធ្វើតេស្តត្រាប់តាមលើទិន្ន័យប្រាំបីប្រភេទបានបង្ហាញថាទិន្នផលសរុបដែលបានទទួលយកលើសពីវិធីសាស្ត្របង្អួចថេរពី 7.2% ដល់ 12.1%។",
+    "ការអនុវត្តពាក្យកែតម្រូវបានកាត់បន្ថយចំនួនបង្អួចដែលត្រូវបាន标记ថាទាញយកលើសពី 282 មកត្រឹម 130។"
+   ]
+  },
+  "zh-CN": {
+   "title": "非平稳最小熵下量子随机数发生器的自适应提取窗口长度",
+   "summary": "本研究为量子随机数发生器引入了一种自适应方法，以应对熵源统计特性的变化，这种变化可能导致固定窗口方法过度提取。研究人员提出了一种块间异质性指数来选择观测和提取窗口大小，并辅以输出长度修正项。通过对八种模拟数据进行测试，结果表明，与固定窗口方法相比，所提出的方法的总接受输出量增加了7.2%至12.1%。此外，应用修正项使被标记为过度提取的窗口总数从282个减少到130个。",
+   "impact": "这项研究可以帮助开发人员和安全团队通过减轻非平稳最小熵引起的过度提取风险，来提高量子随机数发生器的可靠性和效率。在不同条件下，所提出的方法可能在更好地抑制过长输出的同时增加总接受输出量。",
+   "keyPoints": [
+    "当量子随机数发生器中源的每比特最小熵减小时，固定窗口方法可能导致输出长度过多。",
+    "所提出的方法使用块间异质性指数来选择窗口大小，并包含一个输出长度修正项。",
+    "对八种数据类型的模拟测试表明，所提方法的总接受输出超过固定窗口方法7.2%至12.1%。",
+    "应用修正项后，被标记为过度提取的窗口总数从282个减少到130个。"
+   ]
+  },
+  "ko": {
+   "title": "비정상 최소 엔트로피 환경에서의 양자 난수 생성기를 위한 적응형 추출 윈도우 길이",
+   "summary": "본 연구는 엔트로피 소스의 통계적 특성이 변화할 때 고정 윈도우 방식이 과도한 추출을 유발할 수 있는 문제를 해결하기 위해 양자 난수 생성기를 위한 적응형 방식을 도입합니다. 연구진은 블록 간 이질성 지수를 계산하여 관측 및 추출 윈도우 크기를 선택하고 출력 길이 보정 항을 적용하는 방식을 제안했습니다. 소스의 통계적 특성이 일정하거나 시간에 따라 변하는 8가지 시뮬레이션 데이터를 사용하여 비교한 결과, 제안된 방식의 총 수용된 출력은 고정 윈도우 방식보다 7.2%에서 12.1% 더 많았습니다. 또한 보정 항을 적용한 후 과도한 추출로 플래그된 윈도우의 총 수는 282개에서 130개로 감소했습니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 비정상 최소 엔트로피로 인한 과도한 추출 위험을 완화하여 양자 난수 생성기의 신뢰성과 효율성을 향상시키는 데 도움을 줄 수 있습니다. 제안된 방법은 다양한 조건에서 과도한 출력을 억제하는 동시에 총 수용된 출력을 증가시킬 수 있습니다.",
+   "keyPoints": [
+    "양자 난수 생성기에서 소스의 비트당 최소 엔트로피가 감소하면 고정 윈도우 방식이 과도한 출력 길이로 이어질 수 있습니다.",
+    "제안된 방법은 블록 간 이질성 지수를 사용하여 윈도우 크기를 선택하고 출력 길이 보정 항을 포함합니다.",
+    "8가지 시뮬레이션 데이터 유형에 대한 테스트 결과, 제안된 방식의 총 수용된 출력이 고정 윈도우 방식보다 7.2%에서 12.1% 초과했습니다.",
+    "보정 항을 적용한 결과 과도한 추출로 플래그된 윈도우의 총 수가 282개에서 130개로 감소했습니다."
+   ]
+  }
+ }
+}

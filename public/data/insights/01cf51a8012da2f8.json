@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "01cf51a8012da2f8",
+ "contentHash": "96df89f199fe68e4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T03:23:49.698Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+   "summary": "Kubernetes v1.38 introduces an Alpha feature allowing individual Pods to set their own process ID limits via spec.resources.limits.pids. This feature builds upon node-level PID limiting to provide finer granularity for mixed workloads. The kubelet enforces the lower of the Pod limit and the node-level ceiling.",
+   "impact": "Developers and security teams could use this feature to better isolate untrusted workloads like AI agent sandboxes while ensuring infrastructure components retain necessary headroom. It may help prevent fork bombs from exhausting node-wide process IDs in multi-tenant clusters.",
+   "keyPoints": [
+    "Per-Pod PID limits are available in Alpha starting with Kubernetes v1.38.",
+    "Limits are set using spec.resources.limits.pids, whereas requests.pids are not supported.",
+    "The kubelet enforces whichever is lower between the Pod's limit and the node's podPidsLimit.",
+    "Requires Kubernetes v1.38, the PerPodPIDLimit feature gate enabled on kube-apiserver and kubelet, Linux with cgroup v2."
+   ]
+  },
+  "km": {
+   "title": "Kubernetes v1.38៖ ការកំណត់ដែនកំណត់ PID ក្នុងកម្រិត Pod ក្នុងដំណាក់កាល Alpha",
+   "summary": "Kubernetes v1.38 បានដាក់ឱ្យប្រើប្រាស់នូវមុខងារ Alpha ដែលអនុញ្ញាតឱ្យ Pod នីមួយៗអាចកំណត់ដែនកំណត់លេខសម្គាល់ដំណើរការ (PID) ផ្ទាល់ខ្លួនតាមរយៈ spec.resources.limits.pids។ មុខងារនេះសាងសង់ឡើងលើការកំណត់ដែនកំណត់ PID កម្រិត node ដែលមានស្រាប់ ដើម្បីផ្តល់នូវភាពម៉ត់ចត់ជាងមុនសម្រាប់បន្ទុកការងារចម្រុះ។ Kubelet នឹងអនុវត្តដែនកំណត់ណាដែលទាបជាងរវាងដែនកំណត់របស់ Pod និងដែនកំណត់របស់ node។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខអាចប្រើប្រាស់មុខងារនេះដើម្បីញែកបន្ទុកការងារដែលមិនទុកចិត្តដូចជា sandbox របស់ AI agent កាន់តែប្រសើរឡើង ខណៈពេលធានាថាគ្រឿងផ្សំផ្នែករដ្ឋបាលទទួលបានទំហំគ្រប់គ្រាន់។ វាអាចជួយការពារកុំឱ្យដំណើរការ fork bombs បំផ្លាញ PID ទាំងមូលរបស់ node នៅក្នុង cluster ដែលមានអ្នកប្រើប្រាស់ច្រើន។",
+   "keyPoints": [
+    "ដែនកំណត់ PID ក្នុងកម្រិត Pod គឺមាននៅក្នុងដំណាក់កាល Alpha ចាប់ពី Kubernetes v1.38 ឡើងទៅ។",
+    "ដែនកំណត់ត្រូវបានកំណត់ដោយប្រើ spec.resources.limits.pids ចំណែកឯ requests.pids មិនត្រូវបានគាំទ្រទេ។",
+    "Kubelet អនុវត្តដែនកំណត់ណាដែលទាបជាងរវាងដែនកំណត់របស់ Pod និង podPidsLimit របស់ node។",
+    "តម្រូវឱ្យមាន Kubernetes v1.38, ការបើកដំណើរការ PerPodPIDLimit feature gate នៅលើ kube-apiserver និង kubelet ក៏ដូចជា Linux ដែលប្រើ cgroup v2។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Kubernetes v1.38：推出 Alpha 版本的 Pod 级 PID 限制",
+   "summary": "Kubernetes v1.38 引入了一项 Alpha 功能，允许各个 Pod 通过 spec.resources.limits.pids 设置自己的进程 ID (PID) 限制。该功能建立在节点级 PID 限制的基础上，为混合工作负载提供了更细粒度的控制。kubelet 会强制执行 Pod 限制与节点级上限中较低的一个。",
+   "impact": "开发人员和安全团队可以利用此功能更好地隔离不受信任的工作负载（如 AI 代理沙箱），同时确保基础设施组件保留必要的空间。这可能有助于防止在多租户集群中发生 fork 炸耗尽节点范围的进程 ID。",
+   "keyPoints": [
+    "从 Kubernetes v1.38 开始，Pod 级 PID 限制以 Alpha 阶段推出。",
+    "通过 spec.resources.limits.pids 设置限制，不支持 requests.pids。",
+    "kubelet 会在 Pod 的限制与节点的 podPidsLimit 之间强制执行较低的值。",
+    "要求使用 Kubernetes v1.38，在 kube-apiserver 和 kubelet 上启用 PerPodPIDLimit 功能开关，且节点必须运行支持 cgroup v2 的 Linux。"
+   ]
+  },
+  "ko": {
+   "title": "Kubernetes v1.38: 파드별 PID 제한 알파 버전 도입",
+   "summary": "Kubernetes v1.38은 개별 파드가 spec.resources.limits.pids를 통해 자체 프로세스 ID(PID) 제한을 설정할 수 있는 알파 기능을 도입했습니다. 이 기능은 기존 노드 수준의 PID 제한을 기반으로 구축되어 혼합된 워크로드에 더 세밀한 제어를 제공합니다. kubelet은 파드 제한과 노드 수준 상한선 중 더 낮은 값을 적용합니다.",
+   "impact": "개발자와 보안 팀은 이 기능을 사용하여 AI 에이전트 샌드박스와 같이 신뢰할 수 없는 워크로드를 더 잘 격리하는 동시에 인프라 구성 요소가 필요한 여유 공간을 확보할 수 있습니다. 멀티 테넌트 클러스터에서 런어웨이 프로세스가 노드 전체의 프로세스 ID를 고갈시키는 것을 방지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "파드별 PID 제한은 Kubernetes v1.38부터 알파 버전으로 제공됩니다.",
+    "제한은 spec.resources.limits.pids를 사용하여 설정하며 requests.pids는 지원되지 않습니다.",
+    "kubelet은 파드의 요청 제한과 노드의 podPidsLimit 중 더 낮은 값을 적용합니다.",
+    "Kubernetes v1.38 이상, kube-apiserver 및 kubelet에 PerPodPIDLimit 기능 게이트 활성화, cgroup v2를 실행하는 Linux 노드가 필요합니다."
+   ]
+  }
+ }
+}

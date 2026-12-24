@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4a0a3e1b15ca4c2d",
+ "contentHash": "0147415547a37af4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T03:26:11.519Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Query-Free Adversarial Face Generation via Reference-Conditioned Composition",
+   "summary": "Researchers studied query-free adversarial face generation using a public gallery and accessible recognition models as surrogates for an unseen target model. The goal is to generate a face with a chosen race or gender different from a reference while ensuring the target model still accepts it as the reference identity. The new representation is formed through reference-conditioned composition by ranking the chosen-class gallery by similarity to the reference and composing the nearest representations. This attack reaches success rates up to 94.3% on AWS Rekognition and 95.0% on Tencent Cloud at default thresholds.",
+   "impact": "Security teams and developers working on face recognition systems may need to account for query-free adversarial attacks that exploit public galleries and surrogate models to bypass identity verification while altering protected attributes. The demonstrated success rates on major cloud platforms indicate that current thresholds might remain vulnerable to such compositions.",
+   "keyPoints": [
+    "The attack aims to produce a face with a chosen race or gender different from a reference while being accepted as the reference identity.",
+    "A new representation is formed via reference-conditioned composition by ranking the chosen-class gallery by similarity to the reference.",
+    "Aggregating surrogate rankings improves transfer across independently trained models.",
+    "Success rates reach up to 94.3% on AWS Rekognition and 95.0% on Tencent Cloud at default thresholds."
+   ]
+  },
+  "km": {
+   "title": "ការបង្កើតមុខ adversarial បែប query-free តាមរយៈ reference-conditioned composition",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីការបង្កើតមុខ adversarial បែប query-free ដោយប្រើវិចិត្រសាលសាធារណៈ និងម៉ូដែលស្គាល់មុខដែលអាចចូលដំណើរការបាន ដើម្បីធ្វើជាតំណាងឱ្យម៉ូដែលគោលដៅដែលមិនស្គាល់។ គោលដៅគឺដើម្បីស្វែងរកការបង្ហាញដែលបង្កើតបានមុខដែលមានជាតិសាសន៍ ឬភេទដែលបានជ្រើសរើសខុសពីឯកសារយោង ខណៈពេលដែលម៉ូដែលគោលដៅទទួលយកវាជាអត្តសញ្ញាណឯកសារយោង។ ការវាយប្រហារនេះទទួលបានអត្រាជោគជ័យរហូតដល់ 94.3% នៅលើ AWS Rekognition និង 95.0% នៅលើ Tencent Cloud នៅកម្រិតកំណត់លំនាំដើម។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើប្រព័ន្ធស្គាល់មុខអាចនឹងត្រូវពិចារណាលើការវាយប្រហារ adversarial បែប query-free ដែលប្រើប្រាស់វិចិត្រសាលសាធារណៈ និងម៉ូដែលជំនួសដើម្បីឆ្លងកាត់ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ។ អត្រាជោគជ័យដែលបានបង្ហាញនៅលើវេទិកាពពកធំៗបង្ហាញថាកម្រិតកំណត់បច្ចុប្បន្នអាចនឹងនៅតែងាយរងគ្រោះចំពោះការផ្សំទាំងនេះ។",
+   "keyPoints": [
+    "ការវាយប្រហារមានគោលដៅបង្កើតមុខដែលមានជាតិសាសន៍ ឬភេទខុសពីឯកសារយោង ប៉ុន្តែត្រូវបានទទួលយកជាអត្តសញ្ញាណឯកសារយោង។",
+    "ការបង្ហាញថ្មីត្រូវបានបង្កើតឡើងតាមរយៈ reference-conditioned composition ដោយតម្រៀបវិចិត្រសាលតាមភាពស្រដៀងគ្នាទៅនឹងឯកសារយោង។",
+    "អត្រាជោគជ័យឡើងដល់ 94.3% នៅលើ AWS Rekognition និង 95.0% នៅលើ Tencent Cloud នៅកម្រិតលំនាំដើម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过参考条件组合实现的无查询对抗性人脸生成",
+   "summary": "研究人员使用公共图库和可访问的识别模型作为未见目标模型的替代品，研究了无查询对抗性人脸生成。其目标是找到一种表示，生成具有与参考不同且自主选择的种族或性别的人脸，同时目标模型仍将其接受为参考身份。通过参考条件组合形成新的表示，对所选类别的图库按与参考的相似度进行排序并组合最近的表示。该攻击在AWS Rekognition和Tencent Cloud的默认阈值下，成功率分别高达94.3%和95.0%。",
+   "impact": "从事人脸识别系统的安全团队和开发人员可能需要防范利用公共图库和替代模型绕过身份验证并更改受保护属性的无查询对抗性攻击。在主要云平台上展示的高成功率表明，当前的阈值可能仍然容易受到此类组合的影响。",
+   "keyPoints": [
+    "该攻击旨在生成具有与参考不同的种族或性别且被接受为参考身份的人脸。",
+    "通过参考条件组合，对所选类别的图库按与参考的相似度排序来形成新表示。",
+    "在AWS Rekognition和Tencent Cloud的默认阈值下成功率分别达到94.3%和95.0%。"
+   ]
+  },
+  "ko": {
+   "title": "레퍼런스 조건부 구성을 통한 쿼리 프리 적대적 얼굴 생성",
+   "summary": "연구원들은 공개 갤러리와 접근 가능한 인식 모델을 보이지 않는 타겟 모델의 대리 모델로 사용하여 쿼리 프리 적대적 얼굴 생성을 연구했습니다. 목표는 레퍼런스와는 다른 선택된 인종 또는 성별을 가진 얼굴을 생성하면서 타겟 모델이 이를 레퍼런스 신원으로 수락하도록 하는 것입니다. 선택된 클래스 갤러리를 레퍼런스와의 유사성에 따라 정렬하고 가장 가까운 표현들을 결합하는 레퍼런스 조건부 구성을 통해 새로운 표현이 형성됩니다. 이 공격은 기본 임계값에서 AWS Rekognition에서 최대 94.3%, Tencent Cloud에서 최대 95.0%의 성공률을 기록합니다.",
+   "impact": "얼굴 인식 시스템을 다루는 보안 팀과 개발자는 공개 갤러리와 대리 모델을 악용하여 보호된 속성을 변경하면서 신원 확인을 우회하는 쿼리 프리 적대적 공격을 고려해야 할 수 있습니다. 주요 클라우드 플랫폼에서 입증된 성공률은 현재의 임계값이 이러한 구성에 여전히 취약할 수 있음을 시사합니다.",
+   "keyPoints": [
+    "이 공격은 레퍼런스와는 다른 인종 또는 성별을 가지면서도 레퍼런스 신원으로 수락되는 얼굴을 생성하는 것을 목표로 합니다.",
+    "선택된 클래스 갤러리를 레퍼런스와의 유사성에 따라 순위를 매기고 가장 가까운 표현들을 결합하여 새로운 표현이 형성됩니다.",
+    "기본 임계값에서 AWS Rekognition과 Tencent Cloud에서 각각 최대 94.3% 및 95.0%의 성공률에 도달합니다."
+   ]
+  }
+ }
+}
