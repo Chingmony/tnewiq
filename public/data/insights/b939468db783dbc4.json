@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b939468db783dbc4",
+ "contentHash": "9539132767eb0b75",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T11:38:27.647Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Processing only 192 out of 60,000 conversations, Farsight lets databases invoke LLMs on demand",
+   "summary": "Researchers from the University of California, Irvine, including Ashwin Gerard Colaco, performed a deduplication query on the AirDialogue dataset containing 361,822 aviation service dialogues. The system processed only 192 records to achieve the same result as a full computation. This early stopping occurred because the possible categories of processing results were predefined.",
+   "impact": "This approach could help developers and technology users optimize database queries involving large language models by reducing processing overhead and resource consumption.",
+   "keyPoints": [
+    "Tested on the AirDialogue dataset containing hundreds of thousands of aviation service dialogues.",
+    "Achieved identical results to full computation by processing only 192 records.",
+    "Query could stop early because the optional categories of processing results were predetermined."
+   ]
+  },
+  "km": {
+   "title": "ដំណើរការតែ ១៩២ ការសន្ទនា ក្នុងចំណោម ៦ ម៉ឺន Farsight អនុញ្ញាតឱ្យមូលដ្ឋានទិន្នន័យហៅ LLMs តាមតម្រូវការ",
+   "summary": "អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យ California, Irvine រួមទាំង Ashwin Gerard Colaco បានធ្វើការសំណួរដកស្ទួនលើសំណុំទិន្នន័យ AirDialogue ដែលមានការសន្ទនាសេវាកម្មអាកាសចរណ៍ជាង ៣៦១.៨២២។ ប្រព័ន្ធនេះបានដំណើរការកំណត់ត្រាតែ ១៩២ ប៉ុណ្ណោះដើម្បីទទួលបានលទ្ធផលដូចគ្នានឹងការគណនាពេញលេញ។ ការបញ្ឈប់មុនកាលកំណត់នេះកើតឡើងព្រោះប្រភេទលទ្ធផលដែលអាចកើតមានត្រូវបានកំណត់ទុកជាមុន។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការបង្កើនប្រសិទ្ធភាពសំណួរមូលដ្ឋានទិន្នន័យដែលពាក់ព័ន្ធនឹងគំរូភាសាខ្នាតធំដោយកាត់បន្ថយបន្ទុកនៃការដំណើរការ។",
+   "keyPoints": [
+    "បានសាកល្បងនៅលើសំណុំទិន្នន័យ AirDialogue ដែលមានការសន្ទនាសេវាកម្មអាកាសចរណ៍រាប់រយពាន់។",
+    "សម្រេចបានលទ្ធផលដូចគ្នាបេះបិទទៅនឹងការគណនាពេញលេញដោយដំណើរការកំណត់ត្រាតែ ១៩២។",
+    "សំណួរអាចឈប់មុនពេលកំណត់ព្រោះប្រភេទជម្រើសនៃលទ្ធផលដំណើរការត្រូវបានកំណត់ទុកជាមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "6 万条对话只处理 192 条，Farsight 让数据库按需调用大模型",
+   "summary": "加州大学欧文分校的 Ashwin Gerard Colaco 等人在 AirDialogue 数据集上进行了一次去重查询，该数据集包含 361,822 段航空服务对话。系统仅处理了 192 条记录就获得了与全量计算相同的结果。这次查询能够提前停止，关键在于处理结果的可选类别事先已经确定。",
+   "impact": "这种方法可以帮助开发者和技术用户优化涉及大语言模型的数据库查询，从而减少处理开销和资源消耗。",
+   "keyPoints": [
+    "在包含数十万条航空服务对话的 AirDialogue 数据集上进行了测试。",
+    "仅处理 192 条记录就实现了与全量计算相同的去重查询结果。",
+    "查询能够提前停止是因为处理结果的可选类别事先已确定。"
+   ]
+  },
+  "ko": {
+   "title": "6만 개의 대화 중 192개만 처리, Farsight가 데이터베이스에서 필요에 따라 LLM을 호출하도록 허용",
+   "summary": "어바인 캘리포니아 대학교의 Ashwin Gerard Colaco 등 연구진은 361,822개의 항공 서비스 대화가 포함된 AirDialogue 데이터셋에서 중복 제거 쿼리를 수행했습니다. 시스템은 전체 계산과 동일한 결과를 얻기 위해 192개의 레코드만 처리했습니다. 이러한 조기 중단은 처리 결과의 선택 가능한 범주가 사전에 결정되어 있었기 때문에 가능했습니다.",
+   "impact": "이 접근 방식은 개발자와 기술 사용자가 대규모 언어 모델과 관련된 데이터베이스 쿼리를 최적화하고 처리 오버헤드를 줄이는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "수십만 개의 항공 서비스 대화가 포함된 AirDialogue 데이터셋에서 테스트됨.",
+    "192개의 레코드만 처리하여 전체 계산과 동일한 결과를 달성함.",
+    "처리 결과의 선택 가능한 범주가 사전에 결정되어 쿼리를 일찍 중단할 수 있었음."
+   ]
+  }
+ }
+}

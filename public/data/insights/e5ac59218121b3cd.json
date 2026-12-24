@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e5ac59218121b3cd",
+ "contentHash": "c0f6f1eb801bd42b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T11:42:55.706Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Can AI write code, but does it know what code to delete?",
+   "summary": "Researchers from the National University of Singapore and Peking University created RepoDiet, a benchmark featuring 164 cleanup tasks across 128 Python projects. The benchmark tests whether programming agents can identify and remove obsolete code without being given specific files or functions to target. Agents are provided with a code snapshot prior to maintainer intervention and a working test environment.",
+   "impact": "This evaluation could help developers and security teams understand the capability of programming agents to safely perform repository maintenance and code reduction tasks. It may also highlight the limitations of AI models in deciding what code is truly obsolete.",
+   "keyPoints": [
+    "Researchers Bowen Qin from the National University of Singapore and Yi Xie from Peking University built the RepoDiet evaluation.",
+    "The benchmark compiles 164 cleanup tasks from historical commits of 128 Python projects.",
+    "Agents are tasked with cleaning up obsolete code without specific instructions on files or functions.",
+    "The evaluation setup includes a code snapshot before maintainers made changes and a functional test environment."
+   ]
+  },
+  "km": {
+   "title": "AI អាចសរសេរកូដ ប៉ុន្តែតើវាដឹងទេថាកូដណាមួយគួរលុបចោល?",
+   "summary": "អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យជាតិសិង្ហបុរី និងសាកលវិទ្យាល័យប៉េកាំងបានបង្កើតការវាយតម្លៃ RepoDiet ដែលមានភារកិច្ចសម្អាតចំនួន ១៦៤ ពីគម្រោង Python ចំនួន ១២៨។ ការវាយតម្លៃនេះសាកល្បងថាតើភ្នាក់ងារសរសេរកម្មវិធីអាចកំណត់អត្តសញ្ញាណ និងលុបកូដដែលលែងប្រើប្រាស់ដោយមិនចាំបាច់បញ្ជាក់ឯកសារ ឬមុខងារជាក់លាក់ដែរឬទេ។ ភ្នាក់ងារទទួលបានរូបថតថតទុកនៃកូដមុនពេលអ្នកថែទាំធ្វើការកែប្រែ និងបរិយាកាសសាកល្បងដែលអាចដំណើរការបាន។",
+   "impact": "ការវាយតម្លៃនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខយល់ដឹងពីសមត្ថភាពរបស់ភ្នាក់ងារសរសេរកម្មវិធីក្នុងការថែទាំបណ្តុំកូដ និងកិច្ចការកាត់បន្ថយកូដដោយសុវត្ថិភាព។ វាថែមទាំងអាចបង្ហាញពីដែនកំណត់នៃគំរូ AI ក្នុងការសម្រេចចិត្តថាតើកូដណាមួយដែលលែងប្រើប្រាស់ពិតប្រាកដ។",
+   "keyPoints": [
+    "អ្នកស្រាវជ្រាវ Bowen Qin មកពីសាកលវិទ្យាល័យជាតិសិង្ហបុរី និង Yi Xie មកពីសាកលវិទ្យាល័យប៉េកាំងបានបង្កើតការវាយតម្លៃ RepoDiet។",
+    "ការវាយតម្លៃនេះប្រមូលផ្តុំភារកិច្ចសម្អាតចំនួន ១៦៤ ពីការដាក់ស្នើប្រវត្តិសាស្ត្រនៃគម្រោង Python ចំនួន ១២៨។",
+    "ភ្នាក់ងារត្រូវបានចាត់តាំងឱ្យសម្អាតកូដដែលលែងប្រើប្រាស់ដោយគ្មានការណែនាំជាក់លាក់លើឯកសារ ឬមុខងារឡើយ។",
+    "ការរៀបចំការវាយតម្លៃរួមមានរូបថតកូដមុនពេលអ្នកថែទាំធ្វើការផ្លាស់ប្តូរ និងបរិយាកាសតេស្តដែលមានមុខងារ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AI 会写代码，但它知道哪些代码该删吗？",
+   "summary": "新加坡国立大学的 Bowen Qin 和北京大学的 Yi Xie 从 128 个 Python 项目的历史提交中整理出 164 个清理任务，建立了 RepoDiet 评测。该评测旨在测试编程智能体在不指定文件和函数的情况下，清理过时代码的能力。智能体在测试时会拿到维护者动手之前的代码快照以及可运行的测试环境。",
+   "impact": "这项评测可以帮助开发人员和安全团队了解编程智能体安全执行代码仓库维护和清理任务的能力。它也可能突显出 AI 模型在判断哪些代码真正过时时的局限性。",
+   "keyPoints": [
+    "新加坡国立大学的 Bowen Qin 和北京大学的 Yi Xie 建立了 RepoDiet 评测。",
+    "该评测包含从 128 个 Python 项目历史提交中整理出的 164 个清理任务。",
+    "智能体需在不指定文件和函数的情况下清理过时代码。",
+    "测试环境提供维护者修改之前的代码快照以及可运行的测试环境。"
+   ]
+  },
+  "ko": {
+   "title": "AI는 코드를 작성할 수 있지만, 어떤 코드를 삭제해야 하는지 알고 있을까요?",
+   "summary": "싱가포르 국립대학의 Bowen Qin과 베이징 대학의 Yi Xie는 128개의 Python 프로젝트 히스토리 커밋에서 164개의 정리 작업을 선별하여 RepoDiet 평가를 구축했습니다. 이 평가는 파일이나 함수를 지정하지 않은 상태에서 프로그래밍 에이전트가 오래된 코드를 식별하고 정리할 수 있는지 테스트합니다. 에이전트에게는 메인테이너가 손대기 이전의 코드 스냅샷과 실행 가능한 테스트 환경이 제공됩니다.",
+   "impact": "이번 평가는 개발자와 보안 팀이 저장소 유지 관리 및 코드 축소 작업을 안전하게 수행하는 프로그래밍 에이전트의 능력을 이해하는 데 도움을 줄 수 있습니다. 또한 어떤 코드가 진정으로 쓸모없어졌는지 판단하는 AI 모델의 한계를 조명할 수도 있습니다.",
+   "keyPoints": [
+    "싱가포르 국립대학의 Bowen Qin과 베이징 대학의 Yi Xie가 RepoDiet 평가를 구축했습니다.",
+    "이 평가는 128개의 Python 프로젝트의 과거 커밋에서 수집된 164개의 정리 작업으로 구성됩니다.",
+    "에이전트는 파일이나 함수에 대한 구체적인 지시 없이 오래된 코드를 청소하는 임무를 맡습니다.",
+    "평가 환경에는 메인테이너가 변경 작업을 수행하기 전의 코드 스냅샷과 작동하는 테스트 환경이 포함됩니다."
+   ]
+  }
+ }
+}
