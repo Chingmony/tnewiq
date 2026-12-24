@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "63084063eea8eaeb",
+ "contentHash": "f4490a0eb1a74a67",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:37:06.249Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+   "summary": "Recent defences against poisoned passages in retrieval-augmented models include stating the model's closed-book answer in the prompt. While this helps on questions the model already knows, it can pull the model away from correct passages when the closed-book answer is an error. Testing ten open-weight models from 1B to 70B parameters showed that this defence rescues known questions but harms unknown questions. Overall averages can dilute these specific losses, hiding the negative impacts on unknown questions.",
+   "impact": "Security teams and developers relying on closed-book answers as a defence mechanism may inadvertently harm accuracy on unknown questions when corpuses are not heavily poisoned. Evaluations should report accuracy separately for known and unknown questions to account for this trade-off.",
+   "keyPoints": [
+    "Stating a model's closed-book answer in the prompt raises accuracy on known questions by up to 0.43 on nine models when passages are poisoned.",
+    "The defence lowers accuracy on unknown questions by up to 0.16 on seven models when every passage is correct.",
+    "Averaging performance over all questions dilutes the observed losses, making them appear smaller than they are.",
+    "Whether the defence is beneficial depends on the deployed model, the share of unknown questions, and corpus poisoning levels."
+   ]
+  },
+  "km": {
+   "title": "តម្លៃលាក់កំបាំងនៃការប្រាប់ម៉ូដែលពង្រីកការទាញយកនូវចម្លើយផ្ទាល់ខ្លួន",
+   "summary": "ការការពារថ្មីៗប្រឆាំងនឹងសម្រង់ពុលនៅក្នុងម៉ូដែលពង្រីកការទាញយក រួមបញ្ចូលទាំងការបញ្ជាក់ចម្លើយសៀវភៅបិទរបស់ម៉ូដែលនៅក្នុងសំណួរ។ ខណៈពេលដែលវាជួយលើសំណួរដែលម៉ូដែលដឹងស្រាប់ វាអាចទាញម៉ូដែលចេញពីសម្រង់ត្រឹមត្រូវ នៅពេលដែលចម្លើយសៀវភៅបិទជាកំហុស។ ការសាកល្បងម៉ូដែលបើកចំហរចំនួនដប់បានបង្ហាញថាការការពារនេះជួយសង្គ្រោះសំណួរដែលដឹង ប៉ុន្តែបង្កគ្រោះថ្នាក់ដល់សំណួរដែលមិនស្គាល់។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើការការពារនេះ អាចប៉ះពាល់ដោយអចេតនាដល់ភាពត្រឹមត្រូវលើសំណួរដែលមិនស្គាល់ នៅពេលដែលឃ្លាំងទិន្នន័យមិនត្រូវបានបំពុលខ្លាំង។ ការវាយតម្លៃគួរតែរាយការណ៍ពីភាពត្រឹមត្រូវដាច់ដោយឡែកសម្រាប់សំណួរដែលដឹង និងមិនស្គាល់។",
+   "keyPoints": [
+    "ការបញ្ជាក់ចម្លើយរបស់ម៉ូដែលលើកកម្ពស់ភាពត្រឹមត្រូវលើសំណួរដែលដឹងរហូតដល់ 0.43 នៅលើម៉ូដែលប្រាំបួន។",
+    "ការការពារនេះកាត់បន្ថយភាពត្រឹមត្រូវលើសំណួរដែលមិនស្គាល់រហូតដល់ 0.16 នៅលើម៉ូដែលចំនួនប្រាំពីរ។",
+    "ការគណនាជាមធ្យមលើគ្រប់សំណួរទាំងអស់ធ្វើឱ្យបាត់បង់ការខាតបង់ជាក់លាក់ទាំងនេះ។",
+    "ថាតើការការពារមានប្រយោជន៍ឬអត់ អាស្រ័យលើម៉ូដែល សមាមាត្រនៃសំណួរដែលមិនស្គាល់ និងកម្រិតនៃការបំពុល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "告诉检索增强模型其自身答案的隐藏代价",
+   "summary": "针对检索增强模型中投毒段落的近期防御方法包括在提示词中陈述模型的闭卷答案。虽然这有助于模型已知的问题，但在闭卷答案本身是错误的时候，它会把模型从正确的段落中拉开。对十个开源模型的测试表明，这种防御挽救了已知问题，但损害了未知问题。对所有问题取平均值会掩盖这种损失。",
+   "impact": "依赖闭卷答案作为防御机制的安全团队和开发者，在语料库未被严重投毒时，可能会无意中损害未知问题的准确性。评估应当分别报告已知问题和未知问题的准确性以说明这种权衡。",
+   "keyPoints": [
+    "在提示词中陈述模型的闭卷答案在九个模型上将已知问题的准确率提高了多达0.43。",
+    "当所有段落都正确时，该防御在七个模型上将未知问题的准确率降低了多达0.16。",
+    "对所有问题进行平均使七个模型的损失表现为仅0.02到0.11。",
+    "防御是否划算取决于部署的模型、未知问题的比例以及语料库被投毒的程度。"
+   ]
+  },
+  "ko": {
+   "title": "검색 증강 모델에 자체 답변을 알려주는 것의 숨겨진 비용",
+   "summary": "검색 증강 모델의 오염된 구문에 대응하기 위한 최근 방어 기법에는 프롬프트에 모델의 자체 폐쇄형 답변을 명시하는 것이 포함됩니다. 이는 모델이 아는 질문에는 도움이 되지만, 폐쇄형 답변 자체가 오류일 경우 모델을 올바른 구문에서 멀어지게 할 수 있습니다. 1B에서 70B 매개변수에 이르는 10개의 공개 가중치 모델을 테스트한 결과, 이 방어 기법은 아는 질문에는 도움이 되지만 모르는 질문에는 손해를 끼치는 것으로 나타났습니다.",
+   "impact": "폐쇄형 답변을 방어 메커니즘으로 의존하는 보안 팀과 개발자는 코퍼스가 심하게 오염되지 않은 경우 모르는 질문에 대한 정확도를 무의식적으로 떨어뜨릴 수 있습니다. 평가에서는 이러한 상충 관계를 설명하기 위해 아는 질문과 모르는 질문의 정확도를 각각 나누어 보고해야 합니다.",
+   "keyPoints": [
+    "프롬프트에 모델의 답변을 명시하면 9개 모델에서 아는 질문의 정확도가 최대 0.43 향상됩니다.",
+    "모든 구문이 올바를 때 이 방어 기법은 7개 모델에서 모르는 질문의 정확도를 최대 0.16 낮춥니다.",
+    "모든 질문에 대한 평균값은 이러한 손실을 가려 실제보다 작아 보이게 만듭니다.",
+    "방어 기법의 유효성은 배포된 모델, 모르는 질문의 비중, 그리고 코퍼스의 오염 정도에 따라 달라집니다."
+   ]
+  }
+ }
+}

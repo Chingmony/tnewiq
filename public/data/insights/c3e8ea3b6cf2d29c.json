@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c3e8ea3b6cf2d29c",
+ "contentHash": "693e0b1c1b0639f2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:35:54.811Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+   "summary": "Researchers have formulated a method to derive communication, navigation, and surveillance (CNS) requirements for uncrewed aerial vehicles (UAVs) by targeting a loss-of-separation probability of no more than 10^-3. The approach uses mixed-variable level-set estimation with a Gaussian process to identify valid performance combinations. Evaluations through simulations identified key constraints such as velocity accuracy, reception probability, and surveillance range.",
+   "impact": "This framework could provide a useful system-design tool for developers and engineers to determine joint CNS requirements based on specific conflict detection and resolution systems, uncertainty models, and encounter domains.",
+   "keyPoints": [
+    "Targeted loss-of-separation probability does not exceed 10^-3 across a specified encounter domain.",
+    "Method utilizes level-set estimation with a mixed-variable Gaussian process.",
+    "Velocity accuracy emerged as the principal constraint in the simulation campaign.",
+    "A practical specification was identified including a reception probability of at least 0.8 and a surveillance range of at least 1.25 km."
+   ]
+  },
+  "km": {
+   "title": "ការទាញយកតម្រូវការទំនាក់ទំនង ការរុករក និងការឃ្លាំមើលពីគោលដៅនៃការបាត់បង់ការឃ្លាតឆ្ងាយ៖ ការប៉ាន់ប្រមាណកម្រិតអចិន្ត្រៃយ៍អថេរចម្រុះសម្រាប់ការធានាការឃ្លាតឆ្ងាយរបស់ UAV ដែលមានលក្ខណៈវិមជ្ឈការ",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្កើតវិធីសាស្ត្រមួយដើម្បីទាញយកតម្រូវការទំនាក់ទំនង ការរុករក និងការឃ្លាំមើលសម្រាប់យានអាកាសគ្មានមនុស្សបើកដោយកំណត់គោលដៅប្រូបាប៊ីលីតេនៃការបាត់បង់ការឃ្លាតឆ្ងាយមិនឱ្យលើសពី 10^-3។ វិធីសាស្ត្រនេះប្រើប្រាស់ការប៉ាន់ប្រមាណកម្រិតអចិន្ត្រៃយ៍អថេរចម្រុះជាមួយនឹងដំណើរការ Gaussian ដើម្បីកំណត់បន្សំសមត្ថភាពដែលមានសុពលភាព។ ការវាយតម្លៃតាមរយៈការក្លែងធ្វើបានកំណត់អត្តសញ្ញាណកម្រិតកំណត់សំខាន់ៗដូចជា ភាពត្រឹមត្រូវនៃល្បឿន ប្រូបាប៊ីលីតេនៃការទទួល និងចន្លោះនៃការឃ្លាំមើល។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចផ្តល់នូវឧបករណ៍រចែសប្រព័ន្ធដ៏មានប្រយោជន៍សម្រាប់អ្នកអភិវឌ្ឍន៍ក្នុងការកំណត់តម្រូវការទំនាក់ទំនង ការរុករក និងការឃ្លាំមើលរួមគ្នាដោយផ្អែកលើប្រព័ន្ធរកឃើញ និងដោះស្រាយជម្លោះជាក់លាក់។",
+   "keyPoints": [
+    "ប្រូបាប៊ីលីតេគោលដៅនៃការបាត់បង់ការឃ្លាតឆ្ងាយមិនលើសពី 10^-3 ទេ។",
+    "វិធីសាស្ត្រនេះប្រើប្រាស់ការប៉ាន់ប្រមាណកម្រិតអចិន្ត្រៃយ៍ជាមួយនឹងដំណើរការ Gaussian អថេរចម្រុះ។",
+    "ភាពត្រឹមត្រូវនៃល្បឿនបានក្លាយជាកម្រិតកំណត់ដ៏សំខាន់នៅក្នុងការក្លែងធ្វើ។",
+    "ការបញ្ជាក់ជាក់ស្តែងមួយត្រូវបានកំណត់ដោយរួមបញ្ចូលទាំងប្រូបាប៊ីលីតេនៃការទទួលយ៉ាងហោចណាស់ 0.8 និងចន្លោះឃ្លាំមើលយ៉ាងហោចណាស់ 1.25 គីឡូម៉ែត្រ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "从防撞目标推导通信、导航和监视要求：用于去中心化UAV间隔保证的混合变量水平集估计",
+   "summary": "研究人员提出了一种方法，通过将失距概率设定为不超过10^-3，来为无人机推导通信、导航和监视要求。该方法使用带有混合变量高斯过程的水平集估计来识别有效的性能组合。通过模拟评估，识别出了诸如速度准确性、接收概率和监视范围等关键约束条件。",
+   "impact": "该框架可以为开发人员提供一个实用的系统设计工具，用于根据特定的冲突检测和解决系统、不确定性模型以及相遇域来确定联合通信、导航和监视要求。",
+   "keyPoints": [
+    "目标失距概率在指定的相遇域内不超过10^-3。",
+    "该方法利用具有混合变量高斯过程的水平集估计。",
+    "速度准确性是模拟活动中的主要约束条件。",
+    "确定了一个实际规范，其接收概率至少为0.8，监视范围至少为1.25公里。"
+   ]
+  },
+  "ko": {
+   "title": "분리 손실 목표로부터 통신, 항법 및 감시 요구사항 도출: 탈중앙화 UAV 분리 보장을 위한 혼합 변수 레벨 셋 추정",
+   "summary": "연구원들은 분리 손실 확률이 지정된 조우 도메인에서 10^-3을 초과하지 않도록 목표로 설정하여 무인 항공기용 통신, 항법 및 감시 요구사항을 도출하는 방법을 수립했습니다. 이 접근 방식은 혼합 변수 가우스 과정과 함께 레벨 셋 추정을 사용하여 유효한 성능 조합을 식별합니다. 시뮬레이션을 통한 평가는 속도 정확도, 수신 확률, 감시 범위와 같은 주요 제약 조건을 식별했습니다.",
+   "impact": "이 프레임워크는 개발자가 특정 충돌 감지 및 해결 시스템, 불확실성 모델, 조우 도메인을 기반으로 공동 통신, 항법 및 감시 요구사항을 결정하는 데 유용한 시스템 설계 도구를 제공할 수 있습니다.",
+   "keyPoints": [
+    "목표 분리 손실 확률은 지정된 조우 도메인에서 10^-3을 넘지 않습니다.",
+    "이 방법은 혼합 변수 가우스 과정과 레벨 셋 추정을 활용합니다.",
+    "시뮬레이션 캠페인에서 속도 정확도가 주요 제약 조건으로 나타났습니다.",
+    "수신 확률 0.8 이상, 감시 범위 1.25 km 이상을 포함하는 실용적인 사양이 선택되었습니다."
+   ]
+  }
+ }
+}

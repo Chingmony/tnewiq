@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "182864c417f6c0d3",
+ "contentHash": "54033fcbc67bb5c1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:36:05.216Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+   "summary": "Researchers present EditRL, a method that adapts coding agents to proprietary code using reinforcement learning on tasks mined from developer-agent sessions. It synthesizes tests and verifies them through execution, combining static codebase type checking with dynamic tests as a reward. In tests on an industrial monorepo, EditRL raised the share of edits passing both checks from 71.7% to 85.4% while using fewer tokens.",
+   "impact": "This approach could help development teams adapt coding agents to proprietary codebases where traditional test suites are lacking. It may improve the accuracy of automated code editing tasks by combining static and dynamic checks.",
+   "keyPoints": [
+    "EditRL uses agentic RL on tasks mined from real developer-agent sessions.",
+    "The reward mechanism requires edits to pass both a static type check and a dynamic synthesized test.",
+    "EditRL raised the share of successful edits from 71.7% to 85.4% on held-out tasks from a large industrial monorepo.",
+    "Gains over the starting model reached 17.4 points on the largest edits while using fewer tokens."
+   ]
+  },
+  "km": {
+   "title": "EditRL: ការសម្របសម្រួលភ្នាក់ងារសរសេរកូដទៅនឹងកូដកម្មសិទ្ធិបញ្ញាដោយប្រើការវិភាគឋិតិវន្តនិងមតិត្រឡប់នៃការប្រតិបត្តិ",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញ EditRL ដែលជាវិធីសាស្ត្រសម្របសម្រួលភ្នាក់ងារសរសេរកូដទៅនឹងកូដកម្មសិទ្ធិបញ្ញាដោយប្រើការរៀនពង្រឹងលើភារកិច្ចដែលបានមកពីវគ្គអ្នកអភិវឌ្ឍន៍និងភ្នាក់ងារ។ វាសំយោគការសាកល្បងនិងផ្ទៀងផ្ទាត់តាមរយៈការប្រតិបត្តិដោយបញ្ចូលការពិនិត្យមើលប្រភេទកូដឋិតិវន្តជាមួយនឹងការសាកល្បងថាមវន្តជាង្វាន់។ វាយតម្លៃលើកូដឧស្សាហកម្ម EditRL បានបង្កើនភាគរយនៃការកែសម្រួលដែលឆ្លងកាត់ការពិនិត្យទាំងពីរពី 71.7% ដល់ 85.4% ដោយប្រើប្រាស់ថូខឹនតិចជាងមុន។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយក្រុមអភិវឌ្ឍន៍ក្នុងការសម្របសម្រួលភ្នាក់ងារសរសេរកូដទៅនឹងកូដដែលខ្វះខាតការសាកល្បងបែបប្រពៃណី។ វាអាចបង្កើនភាពត្រឹមត្រូវនៃភារកិច្ចកែសម្រួលកូដស្វ័យប្រវត្តិដោយការរួមបញ្ចូលការពិនិត្យឋិតិវន្តនិងថាមវន្ត។",
+   "keyPoints": [
+    "EditRL ប្រើប្រាស់ការរៀនពង្រឹងលើភារកិច្ចដែលបានទាញយកពីវគ្គអ្នកអភិវឌ្ឍន៍និងភ្នាក់ងារពិតប្រាកដ។",
+    "យន្តការង្វាន់តម្រូវឱ្យការកែសម្រួលឆ្លងកាត់ទាំងការពិនិត្យប្រភេទឋិតិវន្តនិងការសាកល្បងថាមវន្តដែលបានសំយោគ។",
+    "EditRL បានបង្កើនភាគរយនៃការកែសម្រួលដែលជោគជ័យពី 71.7% ដល់ 85.4% លើភារកិច្ចដែលបានរក្សាទុកពីកូដម៉ូណូរីប៉ូឧស្សាហកម្មធំមួយ។",
+    "ការកើនឡើងលើម៉ូដែលចាប់ផ្ដើមបានឈានដល់ 17.4 ពិន្ទុលើការកែសម្រួលធំបំផុតខណៈពេលដែលប្រើប្រាស់ថូខឹនតិចជាងមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "EditRL：利用静态分析和执行反馈将编码智能体适配到专有代码",
+   "summary": "研究人员提出了 EditRL，这是一种通过对从真实开发者-智能体交互会话中挖掘的任务进行强化学习，将编码智能体适配到专有代码的方法。它合成测试并通过执行进行验证，将静态代码库类型检查与动态测试结合作为奖励。在大型工业单体仓库的保留编辑任务上，EditRL 将通过两项检查的编辑比例从 71.7% 提升至 85.4%，同时消耗更少的 Token。",
+   "impact": "这种方法可以帮助开发团队将编码智能体适配到缺乏传统测试套件的专有代码库中。通过结合静态和动态检查，它可能会提高自动化代码编辑任务的准确性。",
+   "keyPoints": [
+    "EditRL 在从真实开发者-智能体交互中挖掘的任务上使用智能体强化学习。",
+    "奖励机制要求编辑同时通过静态类型检查和动态合成测试。",
+    "在大型工业单体仓库的保留编辑任务中，EditRL 将成功编辑的比例从 71.7% 提升至 85.4%。",
+    "在最大规模的编辑中，相比起始模型的收益达到了 17.4 个百分点，同时使用了更少的 Token。"
+   ]
+  },
+  "ko": {
+   "title": "EditRL: 정적 분석 및 실행 피드백을 통한 코딩 에이전트의 프라이어티 코드 적응",
+   "summary": "연구원들은 실제 개발자-에이전트 세션에서 마이닝된 작업에 대한 강화 학습을 통해 코딩 에이전트를 프라이어티 코드에 적응시키는 방법인 EditRL을 선보였습니다. 이 방식은 테스트를 합성하고 실행을 통해 검증하며, 정적 코드베이스 타입 체커와 동적 합성 테스트를 결합하여 보상으로 사용합니다. 대규모 산업용 모노레포의 보류된 편집 작업에서 EditRL은 두 검사를 모두 통과한 편집 비율을 71.7%에서 85.4%로 높이며 더 적은 토큰을 사용했습니다.",
+   "impact": "이 접근 방식은 전통적인 테스트 스위트가 부족한 프라이어티 코드베이스에 개발 팀이 코딩 에이전트를 적응시키는 데 도움을 줄 수 있습니다. 정적 및 동적 검사를 결합하여 자동화된 코드 편집 작업의 정확도를 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "EditRL은 실제 개발자-에이전트 세션에서 마이닝된 작업에 에이전트 강화 학습을 사용합니다.",
+    "보상 메커니즘은 편집이 정적 타입 검사와 동적으로 합성된 테스트를 모두 통과하도록 요구합니다.",
+    "EditRL은 대규모 산업용 모노레포의 보류된 작업에서 성공적인 편집 비율을 71.7%에서 85.4%로 높였습니다.",
+    "가장 큰 편집 작업에서 초기 모델 대비 17.4 포인트 향상되었으며 더 적은 토큰을 사용했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "82f39acf1ef8677f",
+ "contentHash": "fbaef07bf5462340",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:36:14.844Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+   "summary": "Researchers introduced ResearchTree to evaluate how well language models can reconstruct existing human research by turning papers into trees of self-contained problems. Tested across 40 recent theoretical papers and ten models, the strongest systems solved almost every atomic step but recovered less of whole papers. The evaluation measures include the research horizon, decomposition curve, and deficit. Additionally, the authors propose Curriculum RL, a training environment that trains models bottom-up through the trees.",
+   "impact": "This research could help developers better understand the limits of language models in conducting research. The introduced training environment, Curriculum RL, may offer improved methods for training models on complex tasks.",
+   "keyPoints": [
+    "ResearchTree converts research papers into trees of problems ranging from main results to atomic steps.",
+    "The research horizon measures the problem size in atomic steps where a model's expected score falls to half.",
+    "Curriculum RL trains models bottom-up through the trees and outperforms standard mixed-batch RL.",
+    "ResearchTree is released as a public dataset containing 40 trees, 2,065 problems, 20,650 answers, and 62,540 judgments."
+   ]
+  },
+  "km": {
+   "title": "ResearchTree៖ ការវាស់វែងផ្ទាំងទស្សនវិស័យស្រាវជ្រាវរបស់ម៉ូដែលភាសា",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ ResearchTree ដើម្បីវាយតម្លៃពីរបៀបដែលម៉ូដែលភាសាអាចបង្កើតការស្រាវជ្រាវរបស់មនុស្សឡើងវិញដោយបំប្លែងឯកសារទៅជាដើមឈើនៃបញ្ហា។ ការធ្វើតេស្តត្រូវបានធ្វើឡើងលើឯកសារទ្រឹស្តីចំនួន ៤០ និងម៉ូដែលចំនួនដប់ ដែលបង្ហាញពីសមត្ថភាពរបស់ម៉ូដែលនីមួយៗ។ ឧបករណ៍នេះក៏រួមបញ្ចូលផងដែរនូវបរិយាកាសបណ្តុះបណ្តាលដែលហៅថា Curriculum RL។",
+   "impact": "វាអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍យល់កាន់តែច្បាស់អំពីដែនកំណត់របស់ម៉ូដែលភាសាក្នុងការធ្វើការស្រាវជ្រាវ។",
+   "keyPoints": [
+    "ResearchTree បំប្លែងឯកសារស្រាវជ្រាវទៅជាដើមឈើនៃបញ្ហា។",
+    "វាវាស់វែងកម្រិតបញ្ហាដែលម៉ូដែលអាចដោះស្រាយបាន។",
+    "Curriculum RL ត្រូវាបានស្នើឡើងសម្រាប់ការបណ្តុះបណ្តាលម៉ូដែល។",
+    "វាត្រូវបានចេញផ្សាយជាชุดទិន្នន័យសាធារណៈ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ResearchTree：衡量语言模型的研究视野",
+   "summary": "研究人员推出了ResearchTree，通过将研究论文转化为独立问题树来评估语言模型自主重建人类研究的能力。该研究在40篇最近的理论论文和十个模型上进行了测试，最强的模型能够解决几乎所有原子步骤，但恢复整篇论文的能力较弱。此外，研究人员还提出了Curriculum RL训练环境，通过树结构自下而上训练模型。",
+   "impact": "这项工作可以帮助开发人员更好地理解语言模型在执行研究任务时的局限性。所提出的Curriculum RL可能为复杂任务的模型训练提供改进的方法。",
+   "keyPoints": [
+    "ResearchTree将研究论文转换为从主要结果到原子步骤的问题树。",
+    "研究视野衡量了模型期望得分降至一半时的原子步骤问题规模。",
+    "Curriculum RL通过树结构自下而上训练模型，表现优于标准混合批次RL。",
+    "ResearchTree作为一个公共数据集发布，包含40个树、2,065个问题、20,650个答案和62,540个判定。"
+   ]
+  },
+  "ko": {
+   "title": "ResearchTree: 언어 모델의 연구 지평 측정",
+   "summary": "연구자들은 논문을 자율적인 문제 트리로 변환하여 언어 모델이 인간의 기존 연구를 얼마나 재구성할 수 있는지 평가하는 ResearchTree를 소개했습니다. 40개의 최근 이론 논문과 10개의 모델을 대상으로 테스트한 결과, 가장 강력한 모델은 거의 모든 원자 단계를 해결했지만 전체 논문은 훨씬 적게 복원했습니다. 또한 연구진은 트리 구조를 통해 상향식으로 모델을 학습시키는 Curriculum RL 환경을 제안했습니다.",
+   "impact": "이 연구는 개발자들이 연구 수행 시 언어 모델의 한계를 더 잘 이해하는 데 도움을 줄 수 있습니다. 제안된 Curriculum RL은 복잡한 작업에 대한 모델 학습 방법을 개선하는 데 기여할 수 있습니다.",
+   "keyPoints": [
+    "ResearchTree는 연구 논문을 주요 결과에서 원자 단계까지의 문제 트리로 변환합니다.",
+    "연구 지평은 모델의 기대 점수가 절반으로 떨어지는 원자 단계의 문제 크기를 측정합니다.",
+    "Curriculum RL은 트리를 통해 모델을 상향식으로 학습시키며 표준 혼합 배치 RL보다 성능이 뛰어납니다.",
+    "ResearchTree는 40개의 트리, 2,065개의 문제, 20,650개의 답변, 62,540개의 판정을 포함하는 공개 데이터셋으로 배포됩니다."
+   ]
+  }
+ }
+}

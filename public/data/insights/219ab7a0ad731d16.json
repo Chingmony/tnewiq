@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "219ab7a0ad731d16",
+ "contentHash": "bc835966c179639d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:35:03.432Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+   "summary": "Researchers studied large language model serving on chiplet-based GPUs and identified architectural root causes for performance anomalies during concurrent computation and communication. They proposed three design guidelines for chiplet-aware LLM serving and built a prototype atop vLLM. Evaluated on an eight-GPU MI300X server across four LLMs, the system achieved up to 5.08x the throughput and 16.3x lower tail latency compared to colocated serving.",
+   "impact": "This research could help developers and technology users improve LLM serving efficiency on modern chiplet GPUs by addressing cross-chiplet bottlenecks and resource contention. Security and technology teams may also benefit from the elimination of runtime crashes under tensor-parallel serving.",
+   "keyPoints": [
+    "Identified four architectural root causes of performance anomalies in chiplet GPUs.",
+    "Proposed three design guidelines for chiplet-aware LLM serving.",
+    "Built a prototype atop vLLM and tested it on an eight-GPU MI300X server.",
+    "Achieved up to 5.08x throughput and 16.3x lower tail latency."
+   ]
+  },
+  "km": {
+   "title": "ការកំណត់លក្ខណៈ និងការបង្កើនប្រសិទ្ធភាពការបម្រើ LLM លើ GPU ប្រភេទ Chiplet",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីការបម្រើគំរូភាសាខ្នាតធំលើ GPU ប្រភេទ chiplet និងបានកំណត់ពីមូលហេតុឫសគល់ស្ថាបត្យកម្មសម្រាប់ភាពមិនប្រក្រតីនៃការអនុវត្ត។ ពួកគេបានស្នើគោលការណ៍ណែនាំចំនួនបីសម្រាប់ការបម្រើ LLM ដែលគិតគូរពី chiplet និងបានសាងសង់ប្រព័ន្ធគំរូមួយនៅលើ vLLM។ ការវាយតម្លៃបង្ហាញថាប្រព័ន្ធនេះទទួលបានទិន្នផលខ្ពស់រហូតដល់ 5.08 ដង និងភាពយឺតយ៉ាវកន្ទុយទាបជាង 16.3 ដង។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការកែលម្អប្រសិទ្ធភាពការបម្រើ LLM នៅលើ GPU ប្រភេទ chiplet ទំនើបៗ ដោយដោះស្រាយបញ្ហាគងស្ទះ និងការដណ្តើមធនធាន។ ក្រុមការងារផ្នែកសុវត្ថិភាពក៏អាចទទួលបានអត្ថប្រយោជន៍ពីការលុបបំបាត់ការគាំងពេលកំពុងដំណើរការផងដែរ។",
+   "keyPoints": [
+    "បានកំណត់មូលហេតុឫសគល់ស្ថាបត្យកម្មចំនួនបួននៃភាពមិនប្រក្រតីនៃការអនុវត្តលើ chiplet GPU ។",
+    "បានស្នើគោលការណ៍ណែនាំរចនាចំនួនបីសម្រាប់ការបម្រើ LLM ។",
+    "បានសាងសង់ប្រព័ន្ធគំរូមួយនៅលើ vLLM និងបានសាកល្បងនៅលើម៉ាស៊ីនបម្រើ MI300X ចំនួនប្រាំបី GPU ។",
+    "ទទួលបានទិន្នផលរហូតដល់ 5.08 ដង និងកាត់បន្ថយភាពយឺតយ៉ាវបាន 16.3 ដង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Chiplet GPU 上表征与优化 LLM 服务",
+   "summary": "研究人员研究了基于 chiplet 的 GPU 上的大语言模型服务，并找出了并发计算与通信期间性能异常的架构根本原因。他们提出了三项针对 chiplet 感知的 LLM 服务设计准则，并在 vLLM 之上构建了一个原型系统。在配备八个 GPU 的 MI300X 服务器上对四个 LLM 进行评估后，该系统实现了高达 5.08 倍的吞吐量和低 16.3 倍的尾延迟。",
+   "impact": "这项研究可能有助于开发者和技术用户在现代 chiplet GPU 上提高 LLM 服务效率，通过解决跨 chiplet 瓶颈和资源争用问题来优化性能。技术团队也可能从消除张量并行服务下的运行时崩溃中受益。",
+   "keyPoints": [
+    "识别出 chiplet GPU 中性能异常的四种架构根本原因。",
+    "提出了三项针对 chiplet 感知的 LLM 服务设计准则。",
+    "在 vLLM 之上构建了原型系统并在八 GPU 的 MI300X 服务器上进行评估。",
+    "实现了高达 5.08 倍的吞吐量和低 16.3 倍的尾延迟。"
+   ]
+  },
+  "ko": {
+   "title": "칩ლეტ GPU에서 LLM 서빙의 특성 분석 및 최적화",
+   "summary": "연구진은 칩ლეტ 기반 GPU에서의 대규모 언어 모델 서빙을 연구하고 동시 연산 및 통신 중 발생하는 성능 이상 현상의 아키텍처 근본 원인을 파악했습니다. 이들은 칩ლეტ 인식 LLM 서빙을 위한 세 가지 설계 지침을 제안하고 vLLM 상에 프로토타입을 구축했습니다. 8개의 GPU가 탑재된 MI300X 서버에서 4개의 LLM을 평가한 결과, 이 시스템은 최대 5.08배의 처리량과 16.3배 낮은 테일 레이턴시를 달성했습니다.",
+   "impact": "이번 연구는 개발자와 기술 사용자가 칩ლეტ 간 병목 현상과 자원 경합을 해결하여 최신 칩ლეტ GPU에서 LLM 서빙 효율성을 향상시키는 데 도움을 줄 수 있습니다. 보안 및 기술 팀도 텐서 병렬 서빙 중 발생하는 런타임 크래시 제거로 혜택을 볼 수 있습니다.",
+   "keyPoints": [
+    "칩ლეტ GPU 성능 이상 현상의 4가지 아키텍처 근본 원인 규명",
+    "칩ლეტ 인식 LLM 서빙을 위한 3가지 설계 지침 제안",
+    "vLLM 상에 프로토타입을 구축하고 8개 GPU MI300X 서버에서 평가",
+    "최대 5.08배의 처리량과 16.3배 낮은 테일 레이턴시 달성"
+   ]
+  }
+ }
+}

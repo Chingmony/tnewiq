@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "24dee59c41bb2b6b",
+ "contentHash": "dfbe6372be6d81a0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:36:46.280Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+   "summary": "This paper introduces Session Master Kit, an open-source coordination kit designed to keep autonomous loops of large language model coding agents running across multiple sessions. The system uses a long-lived master session for planning and review, worker agents for implementation, and human oversight. It features persistent ledger-based task tracking and token management mechanisms to reduce context overhead and handle session limits.",
+   "impact": "This approach could help developers maintain continuity in long-running coding tasks without hitting context window limitations. Security teams and technology users may benefit from structured multi-agent coordination that keeps persistent records of tasks, questions, and answers.",
+   "keyPoints": [
+    "Session Master Kit is an open-source coordination kit for long-lived autonomous LLM coding agent loops.",
+    "Tasks, questions, and answers persist in an append-only ledger.",
+    "Token usage is managed through context limits, a short start load, a search index, and model tiers.",
+    "Average context per request of main sessions fell from about 380k to 185k tokens between two recorded periods."
+   ]
+  },
+  "km": {
+   "title": "Session Master Kit: ការដំណើរការរង្វិលជុំស្វយ័តដែលមានអាយុកាលវែង",
+   "summary": "អត្ថបទនេះបង្ហាញពី Session Master Kit ដែលជាបណ្តុំសម្របសម្រួលប្រភពបើកចំហរ រក្សារង្វិលជុំស្វយ័តនៃភ្នាក់ងារកូដ LLM ឱ្យដំណើរការឆ្លងកាត់សម័យកាលជាច្រើន។ ប្រព័ន្ធនេះប្រើប្រាស់សម័យកាលមេសម្រាប់ការរៀបចំផែនការ និងការពិនិត្យឡើងវិញ ភ្នាក់ងារកម្មករសម្រាប់ការអនុវត្ត និងការសម្រេចចិត្តដោយមនុស្ស។ វាមានលក្ខណៈពិសេសតាមដានភារកិច្ចអចិន្ត្រៃយ៍ និងការគ្រប់គ្រងថូខឹនដើម្បីកាត់បន្ថយបរិបទលើសចំណុះ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍រក្សាភាពបន្តបន្ទាប់គ្នាក្នុងភារកិច្ចសរសេរកូដរយៈពេលវែងដោយមិនប៉ះពាល់ដល់ដែនកំណត់បរិបទ។",
+   "keyPoints": [
+    "Session Master Kit គឺជាបណ្តុំសម្របសម្រួលប្រភពបើកចំហរ។",
+    "ភារកិច្ច សំណួរ និងចម្លើយត្រូវបានរក្សាទុកក្នុងបញ្ជីកត់ត្រា។",
+    "ការប្រើប្រាស់ថូខឹនត្រូវបានគ្រប់គ្រងតាមរយៈដែនកំណត់បរិបទ និងលិបិក្រមស្វែងរក។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Session Master Kit：运行长期自主循环",
+   "summary": "本文介绍了Session Master Kit，这是一个开源协调工具包，可使基于大语言模型的编码智能体在多个会话中保持自主循环运行。该系统使用一个长寿的主会话进行计划和审查，来自多个提供商的工作智能体实现更改，并由人类进行决策。它通过追加写入账本持久化决策，并通过多种机制管理词元使用以应对会话限制。",
+   "impact": "这种方法可以帮助开发者在长时间的编码任务中保持连续性，而不会触及上下文窗口限制。技术用户和安全团队可能会受益于结构化的多智能体协调。",
+   "keyPoints": [
+    "Session Master Kit是一个用于长期自主LLM编码智能体循环的开源协调工具包。",
+    "任务、问题和答案持久化存储在仅追加的账本中。",
+    "通过上下文限制、短启动负载、搜索索引和模型层级来管理词元使用。",
+    "主会话中每次请求的平均上下文在两个记录时期之间从约380k降至185k词元。"
+   ]
+  },
+  "ko": {
+   "title": "Session Master Kit: 장기 실행 자율 루프 실행",
+   "summary": "이 논문은 대규모 언어 모델 기반 코딩 에이전트의 자율 루프가 여러 세션에 걸쳐 계속 실행되도록 유지하는 오픈 소스 조정 키트인 Session Master Kit을 소개합니다. 이 시스템은 계획 및 검토를 위한 장기 마스터 세션, 변경을 구현하는 작업자 에이전트, 그리고 인간의 결정을 사용합니다. 추가 전용 원장에 작업을 유지하고 컨텍스트 제한을 관리하여 토큰 오버헤드를 줄입니다.",
+   "impact": "이 접근 방식은 개발자가 컨텍스트 창 제한에 도달하지 않고 장기 코딩 작업에서 연속성을 유지하는 데 도움이 될 수 있습니다. 기술 사용자와 보안 팀은 작업과 답변의 지속적인 기록을 유지하는 구조화된 다중 에이전트 조정의 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "Session Master Kit은 장기 실행 자율 LLM 코딩 에이전트 루프를 위한 오픈 소스 조정 키트입니다.",
+    "작업, 질문 및 답변은 추가 전용 원장에 유지됩니다.",
+    "토큰 사용량은 컨텍스트 제한, 짧은 시작 로드, 검색 색인 및 모델 계층을 통해 관리됩니다.",
+    "기록된 두 기간 사이에서 메인 세션의 요청당 평균 컨텍스트가 약 380k에서 185k 토큰으로 감소했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "44db430605cca4cd",
+ "contentHash": "75ac4760afecd6c6",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:36:25.414Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+   "summary": "Researchers introduce a factorized spatiotemporal masked autoencoder for intracranial EEG (iEEG) foundation modeling to address challenges with irregular electrode placement and transferability. The model learns two complementary summary representations during pretraining: temporal summary tokens for within-channel aggregation and spatial summary tokens for cross-channel aggregation. An information bottleneck during pretraining enforces reconstruction through these tokens, encouraging them to capture temporal and population-level structure. Results show that the model outperforms prior iEEG foundation models across diverse datasets and tasks.",
+   "impact": "This approach could improve how developers and researchers handle transfer learning in neurotechnology applications where labeled data are scarce. The ability of these summary representations to selectively aggregate relevant signals may provide better performance for downstream decoding tasks across different spatial requirements.",
+   "keyPoints": [
+    "Introduces a factorized spatiotemporal masked autoencoder for iEEG foundation modeling.",
+    "Learns temporal summary tokens and spatial summary tokens during pretraining.",
+    "Uses an information bottleneck to enforce reconstruction through summary representations.",
+    "Outperforms prior iEEG foundation models across diverse datasets and decoding tasks."
+   ]
+  },
+  "km": {
+   "title": "ការតំណាងលំហ និងពេលពេលវេលាដ៏តូចតាចតាមរយៈថូខឹនសង្ខេបសម្រាប់ការថតខួរក្បាលមនុស្ស",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំម៉ូដែលស្វ័យប្រវត្តិបិទបាំងលំហ និងពេលវេលា ដែលមានកត្តាសម្រាប់គំរូគ្រឹះ iEEG ដើម្បីដោះស្រាយបញ្ហាប្រឈមជាមួយការដាក់អេឡិចត្រូតមិនទៀងទាត់ និងលទ្ធភាពផ្ទេរ។ ម៉ូដែលនេះរៀនការតំណាងសង្ខេបបំពេញបន្ថែមចំនួនពីរក្នុងអំឡុងពេល προტრេនីញ៉ង គឺថូខឹនសង្ខេបតាមពេលវេលា និងថូខឹនសង្ខេបតាមលំហ។ ឧបសគ្គព័ត៌មានក្នុងអំឡុងពេល προტრេនីញ៉ង បង្ខំឱ្យមានការបង្កើតឡើងវិញតាមរយៈថូខឹនសង្ខេបទាំងនេះ ដោយលើកទឹកចិត្តពួកវាឱ្យចាប់យកโครงสร้างតាមពេលវេលា និងកម្រិតប្រជាសាស្ត្រ។ លទ្ធផលបង្ហាញថា ម៉ូដែលនេះមានដំណើរការល្អជាងម៉ូដែលគ្រឹះ iEEG មុនៗនៅលើชุดข้อมูล និងភារកិច្ចចម្រុះ។",
+   "impact": "វិធីសាស្ត្រនេះអាចធ្វើឱ្យប្រសើរឡើងនូវរបៀបដែលអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវจัดการការរៀនផ្ទេរនៅក្នុងកម្មវិធីបច្ចេកវិទ្យាប្រព័ន្ធប្រសាទដែលទិន្នន័យមានស្លាកមានកម្រិត។ សមត្ថភាពនៃការតំណាងសង្ខេបទាំងនេះក្នុងការប្រមូលផ្តុំសញ្ញាពាក់ព័ន្ធដែលបានជ្រើសរើសអាចផ្តល់នូវដំណើរការកាន់តែប្រសើរឡើងសម្រាប់ភារកិច្ចถอดรหัสปลายทางឆ្លងកាត់តម្រូវការលំហផ្សេងៗគ្នា។",
+   "keyPoints": [
+    "ណែនាំម៉ូដែលស្វ័យប្រវត្តិបិទបាំងលំហ និងពេលវេលាដែលមានកត្តាសម្រាប់គំរូគ្រឹះ iEEG ។",
+    "រៀនថូខឹនសង្ខេបតាមពេលវេលា និងថូខឹនសង្ខេបតាមលំហក្នុងអំឡុងពេល προტრេនីញ៉ង។",
+    "ប្រើប្រាស់ឧបសគ្គព័ត៌មានដើម្បីบังคับការបង្កើតឡើងវិញតាមរយៈការតំណាងសង្ខេប។",
+    "ដំណើរការល្អជាងម៉ូដែលគ្រឹះ iEEG មុនៗឆ្លងកាត់ชุดข้อมูล និងភារកិច្ចถอดរหัสចម្រុះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "基于摘要标记的人类颅内记录紧凑时空表示",
+   "summary": "研究人员为颅内脑电图(iEEG)基础建模引入了一种因式分解的时空掩码自编码器，以解决电极放置不规则和跨任务迁移的复杂性。该模型在预训练期间学习两种互补的摘要表示：用于聚合通道内信息的的时间摘要标记和用于跨通道聚合信息的空间摘要标记。预训练期间的信息瓶颈强制通过这些摘要标记进行重建，明确鼓励它们捕获时间和群体级别的结构。结果表明，该模型在各种iEEG数据集和解码任务上优于先前的iEEG基础模型。",
+   "impact": "这种方法可以改善开发人员和研究人员处理神经技术应用中迁移学习的方式，特别是在标记数据有限的情况下。这些摘要表示选择性聚合相关信号的能力，可能会为不同空间要求的下游解码任务提供更好的性能。",
+   "keyPoints": [
+    "引入了用于iEEG基础建模的因式分解时空掩码自编码器。",
+    "在预训练期间学习时间摘要标记和空间摘要标记。",
+    "使用信息瓶颈通过摘要表示强制重建。",
+    "在多样化的iEEG数据集和解码任务中优于先前的iEEG基础模型。"
+   ]
+  },
+  "ko": {
+   "title": "인간 두개내 기록을 위한 요약 토큰 기반의 컴팩트한 시공간 표현",
+   "summary": "연구자들은 불규칙한 전극 배치와 과제 간 전이의 복잡성 문제를 해결하기 위해 iEEG(두개내 뇌전증 기록술) 파운데이션 모델링을 위한 팩터화된 시공간 마스크 오토인코더를 도입했습니다. 이 모델은 사전 학습 중에 채널 내 정보를 집계하는 시간적 요약 토큰과 채널 간 정보를 집계하는 공간적 요약 토큰이라는 두 가지 상보적인 요약 표현을 학습합니다. 사전 학습 중의 정보 병목 현상은 이러한 요약 토큰을 통한 재구성을 강제하여 시간 및 집단 수준의 구조를 포착하도록 명시적으로 유도합니다. 결과는 이 모델이 다양한 iEEG 데이터셋과 디코딩 과제에서 이전 iEEG 파운데이션 모델보다 성능이 우수함을 보여줍니다.",
+   "impact": "이 접근 방식은 개발자와 연구자들이 레이블이 지정된 데이터가 부족한 신경 기술 응용 프로그램에서 전이 학습을 처리하는 방식을 개선할 수 있습니다. 이러한 요약 표현이 관련 신호를 선택적으로 집계하는 능력은 다양한 공간 요구 사항에 걸친 다운스트림 디코딩 작업에 더 나은 성능을 제공할 수 있습니다.",
+   "keyPoints": [
+    "iEEG 파운데이션 모델링을 위한 팩터화된 시공간 마스크 오토인코더 도입.",
+    "사전 학습 중 시간적 요약 토큰과 spatial 요약 토큰 학습.",
+    "요약 표현을 통한 재구성을 강제하기 위해 정보 병목 현상 사용.",
+    "다양한 iEEG 데이터셋 및 디코딩 과제에서 이전 iEEG 파운데이션 모델 능가."
+   ]
+  }
+ }
+}

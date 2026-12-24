@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4906a94ba58e2ca6",
+ "contentHash": "c3cf4cca4cb2a6c3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:39:22.261Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "The Geometry of Action-Induced Change in World Models",
+   "summary": "Researchers explore the geometry of action-induced change in world models for visual planning, showing that immediate action-induced latent responses are locally low-dimensional despite high-dimensional states. Motivated by this, they introduce the Locally Linear WM (L^2WM), which maintains the full latent state via a residual connection while factoring transitions into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. Experiments across four benchmarks show that L^2WM achieves a 93.3% average planning success rate and cuts mean planning latency significantly.",
+   "impact": "This approach could help developers and researchers build faster and more accurate world models by exploiting the low-dimensional geometry of action responses. Security teams and technology users may benefit from improved efficiency and planning success in visual control systems.",
+   "keyPoints": [
+    "Immediate action-induced latent responses are locally low-dimensional while states are high-dimensional.",
+    "L^2WM preserves full latent state through a residual connection and factors transitions into a low-rank update subspace and a coordinate mixer.",
+    "L^2WM reaches 93.3% average planning success across three seeds and improves on LeWM.",
+    "Holding the learned update subspace fixed along a rollout lowers planning success by 5.9 percentage points."
+   ]
+  },
+  "km": {
+   "title": "ធរណីមាត្រនៃការផ្លាស់ប្តូរដែលបង្កឡើងដោយសកម្មភាពនៅក្នុង World Models",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលធរណីមាត្រនៃការផ្លាស់ប្តូរដែលបង្កឡើងដោយសកម្មភាពនៅក្នុង World Models សម្រាប់ការរៀបចំផែនការមើលឃើញ ដោយបង្ហាញថាការឆ្លើយតបឡាតង់ដែលមានមូលដ្ឋានលើសកម្មភាពមានវិមាត្រទាបក្នុងស្រុកទោះបីជាស្ថានភាពមានវិមាត្រខ្ពស់ក៏ដោយ។ ពួកគេបានណែនាំ Locally Linear WM (L^2WM) ដែលរក្សាស្ថានភាពឡាតង់ពេញលេញតាមរយៈការតភ្ជាប់សំណល់ និងបែងចែកការផ្លាស់ប្តូរទៅជាកន្លែងរងបច្ចុប្បន្នភាពចំណាត់ថ្នាក់ទាប និងឧបករណ៍លាយកូអរដោនេ។ ការពិសោធន៍បានបង្ហាញថា L^2WM សម្រេចបាននូវភាពជោគជ័យនៃការរៀបចំផែនការមធ្យម 93.3% និងកាត់បន្ថយភាពយឺតយ៉ាវយ៉ាងច្រើន។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍បង្កើត World Models ដែលលឿន និងមានភាពជាក់លាក់ជាងមុន ដោយទាញយកប្រយោជន៍ពីធរណីមាត្រវិមាត្រទាបនៃការឆ្លើយតបសកម្មភាព។ ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថប្រយោជន៍ពីប្រសិទ្ធភាពដែលបានកሻ្ចស់ឡើង។",
+   "keyPoints": [
+    "ការឆ្លើយតបឡាតង់ដែលបង្កឡើងដោយសកម្មភាពភ្លាមៗមានវិមាត្រទាបក្នុងស្រុកទោះបីជាស្ថានភាពមានវិមាត្រខ្ពស់ក៏ដោយ។",
+    "L^2WM រក្សាស្ថានភាពឡាតង់ពេញលេញតាមរយៈការតភ្ជាប់សំណល់។",
+    "L^2WM សម្រេចបានភាពជោគជ័យនៃការរៀបចំផែនការមធ្យម 93.3% លើគ្រាប់ពូជចំនួនបី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "世界模型中动作引起变化的几何学",
+   "summary": "研究人员探讨了视觉规划世界模型中动作引起变化的几何学，表明尽管状态具有高维性，但即時动作引起的潜在响应在局部是低维的。受此启发，他们引入了局部线性世界模型（Locally Linear WM，简称L^2WM），该模型通过残差连接保留完整的潜在状态，并将每次转换分解为历史条件低秩更新子空间和动作依赖的坐标混合器。在四个基准测试上的实验表明，L^2WM平均规划成功率达到了93.3%，并大幅降低了平均规划延迟。",
+   "impact": "这种方法可以帮助开发人员和研究人员利用动作响应的低维几何特性来构建更快、更准确的世界模型。安全团队和技术用户可能会从视觉控制系统中更高的效率和规划成功率中受益。",
+   "keyPoints": [
+    "即时动作引起的潜在响应在局部是低维的，而状态则是高维的。",
+    "L^2WM通过残差连接保留完整的潜在状态。",
+    "L^2WM在三个种子测试中平均规划成功率达到了93.3%。",
+    "沿展开固定学习到的更新子空间会使规划成功率下降5.9个百分点。"
+   ]
+  },
+  "ko": {
+   "title": "월드 모델에서의 행동 유발 변화 기하학",
+   "summary": "연구원들은 시각적 계획을 위한 월드 모델에서 행동으로 인한 변화의 기하학을 탐구하여, 상태가 고차원임에도 불구하고 즉각적인 행동 유발 잠재 응답이 국소적으로 저차원임을 밝혔습니다. 이에 착안하여 저자들은 잔차 연결을 통해 전체 잠재 상태를 유지하고 각 전환을 이력 조건부 저랭크 업데이트 부분공간과 행동 의존적 좌표 믹서로 인수분해하는 Locally Linear WM(L^2WM)을 도입했습니다. 4개의 벤치마크 실험에서 L^2WM은 평균 93.3%의 계획 성공률을 달성하고 평균 계획 지연 시간을 크게 줄였습니다.",
+   "impact": "이 접근 방식은 개발자와 연구원들이 행동 응답의 저차원 기하학을 활용하여 더 빠르고 정확한 월드 모델을 구축하는 데 도움을 줄 수 있습니다. 보안 팀과 기술 사용자는 시각적 제어 시스템의 향상된 효율성과 계획 성공률로부터 혜택을 받을 수 있습니다.",
+   "keyPoints": [
+    "상태가 고차원인 것과 달리 즉각적인 행동 유발 잠재 응답은 국소적으로 저차원입니다.",
+    "L^2WM은 잔차 연결을 통해 전체 잠재 상태를 보존합니다.",
+    "L^2WM은 세 가지 시드에서 평균 93.3%의 계획 성공률을 기록했습니다.",
+    "학습된 업데이트 부분공간을 고정하면 계획 성공률이 5.9퍼센트포인트 감소합니다."
+   ]
+  }
+ }
+}

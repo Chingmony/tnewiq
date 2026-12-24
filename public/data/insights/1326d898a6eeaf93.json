@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1326d898a6eeaf93",
+ "contentHash": "07fcbbec1722a4ad",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:39:32.449Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Finding the Zeitgeist in Time Series Foundation Models",
+   "summary": "Researchers conducted the first large-scale exploration of time series foundation model (TSFM) internal representations using sparse autoencoders (SAEs) to uncover sparse features aligning with interpretable temporal patterns. To structure the large latent space, they established Zeitgeist, an unsupervised method for fully automated characterization of individual latent features. This approach creates an atlas of activating geometries, captions, frequency, locality, and positional affinity to describe TSFM inner workings. The study demonstrates Zeitgeist's generality across 9 TSFMs spanning 3 architectural families and shows how internal representations can be leveraged for targeted interventions.",
+   "impact": "This research could help developers and technology users better understand the opaque internal representations of time series foundation models. By enabling targeted interventions on model activations, it may provide a foundation for steering downstream applications more effectively.",
+   "keyPoints": [
+    "Conducted the first large-scale exploration of TSFM internal representations using sparse autoencoders.",
+    "Established Zeitgeist, an unsupervised method for fully automated characterization of individual latent features.",
+    "Demonstrated Zeitgeist's generality across 9 TSFMs across 3 architectural families.",
+    "Showed that internal representations can be used for targeted interventions on TSFM activations."
+   ]
+  },
+  "km": {
+   "title": "ការស្វែងរក Zeitgeist នៅក្នុងម៉ូដែលមូលដ្ឋានស៊េរីពេលវេលា",
+   "summary": "អ្នកស្រាវជ្រាវបានធ្វើការស្វែងរកខ្នាតធំដំបូងគេលើការតំណាងខាងក្នុងនៃម៉ូដែលមូលដ្ឋានស៊េរីពេលវេលា ដោយប្រើប្រាស់ sparse autoencoders ដើម្បីស្វែងរកលក្ខណៈពិសេសដែលស្របតាមលំនាំបណ្តោះអាសន្នដែលអាចបកស្រាយបាន។ ដើម្បីរៀបចំលំហអសកម្មរបស់ពួកគេ ពួកគេបានបង្កើតវិធីសាស្ត្រ Zeitgeist សម្រាប់ការកំណត់លក្ខណៈស្វ័យប្រវត្តិពេញលេញនៃលក្ខណៈពិសេសអសកម្មនីមួយៗ។ វិធីសាស្ត្រនេះបង្ហាញពីលក្ខណៈទូទៅនៅទូទាំង 9 ម៉ូដែលមូលដ្ឋានស៊េរីពេលវេលា និងផ្តល់នូវការយល់ដឹងថ្មីៗអំពីភាពខុសគ្នារបស់ពួកវា។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍យល់កាន់តែច្បាស់អំពីដំណើរការខាងក្នុងនៃម៉ូដែលមូលដ្ឋានស៊េរីពេលវេលា និងអាចអនុញ្ញាតឱ្យមានការអន្តរាគមន៍គោលដៅលើសកម្មភាពរបស់ម៉ូដែល។",
+   "keyPoints": [
+    "បានធ្វើការស្វែងរកខ្នាតធំលើការតំណាងខាងក្នុងនៃម៉ូដែលមូលដ្ឋានស៊េរីពេលវេលា។",
+    "បានបង្កើតវិធីសាស្ត្រ Zeitgeist សម្រាប់ការកំណត់លក្ខណៈលក្ខណៈពិសេសអសកម្ម។",
+    "បានបង្ហាញពីលក្ខណៈទូទៅនៅទូទាំង 9 ម៉ូដែលមូលដ្ឋានស៊េរីពេលវេលា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在时间序列基础模型中寻找时代精神",
+   "summary": "研究人员使用稀疏自编码器对时间序列基础模型（TSFM）的内部表征进行了首次大规模探索，揭示了与可解释时间模式相一致的稀疏特征。为了构建庞大的潜在空间，他们建立了 Zeitgeist，这是一种用于完全自动表征单个潜在特征的无监督方法。该方法创建了一个包含激活几何形状、文本说明、频率、局部性和位置亲和力的图谱，展示了 TSFM 的内部运作机制。研究证明了 Zeitgeist 在跨越 3 个架构系列的 9 个 TSFM 上的通用性。",
+   "impact": "这项研究可能帮助开发人员和技术用户更好地理解时间序列基础模型的内部运作机制。通过对模型激活进行有针对性的干预，它可能为引导下游应用提供坚实的基础。",
+   "keyPoints": [
+    "使用稀疏自编码器对时间序列基础模型内部表征进行了首次大规模探索。",
+    "建立了 Zeitgeist，一种用于完全自动表征单个潜在特征的无监督方法。",
+    "证明了 Zeitgeist 跨越 3 个架构系列的 9 个 TSFM 的通用性。",
+    "展示了内部表征可用于对 TSFM 激活进行有针对性的干预。"
+   ]
+  },
+  "ko": {
+   "title": "시계열 파운데이션 모델에서 시대정신 찾기",
+   "summary": "연구진은 스파스 오토인코더를 사용하여 시계열 파운데이션 모델(TSFM)의 내부 표현에 대한 최초의 대규모 탐색을 수행하여 해석 가능한 시간적 패턴과 일치하는 스파스 특징을 밝혔습니다. 방대한 잠재 공간을 구조화하기 위해 개별 잠재 특징을 완전히 자동화된 방식으로 특성화하는 비지도 방법인 Zeitgeist를 확립했습니다. 이 방법은 TSFM의 내부 작동을 설명하기 위해 활성화 기하학, 캡션, 빈도, 지역성 및 위치 친화력의 특성화 아틀라스를 생성합니다. 연구진은 3개의 아키텍처 제품군에 걸쳐 9개의 TSFM에서 Zeitgeist의 일반성을 입증했습니다.",
+   "impact": "이번 연구는 개발자와 기술 사용자가 시계열 파운데이션 모델의 내부 작동을 더 잘 이해하는 데 도움이 될 수 있습니다. 모델 활성화에 대한 표적 개입을 가능하게 함으로써 다운스트림 애플리케이션을 제어할 수 있는 기반을 제공할 수 있습니다.",
+   "keyPoints": [
+    "스파스 오토인코더를 사용하여 시계열 파운데이션 모델 내부 표현에 대한 최초의 대규모 탐색을 수행함.",
+    "개별 잠재 특징을 완전히 자동화된 방식으로 특성화하는 비지도 방법인 Zeitgeist를 확립함.",
+    "3개의 아키텍처 제품군에 걸쳐 9개의 TSFM에서 Zeitgeist의 일반성을 입증함.",
+    "내부 표현이 TSFM 활성화에 대한 표적 개입에 활용될 수 있음을 보여줌."
+   ]
+  }
+ }
+}

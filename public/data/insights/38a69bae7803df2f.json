@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "38a69bae7803df2f",
+ "contentHash": "02639ecf79ac48b2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:34:40.119Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+   "summary": "Researchers introduce DESA, a spectral merging method designed for reinforcement learning with verifiable rewards (RLVR) updates. Existing merging methods fail to account for RLVR task vector properties like low-precision sparsity and update energy heterogeneity. DESA addresses this by reallocating expert-level delivered energy while preserving a shared spectral frame, utilizing controlled budget equalization and retention floors. The method outperforms strong baselines across language and vision-language RLVR expert pools.",
+   "impact": "This method could help developers merge reinforcement learning experts more effectively without retraining or increasing inference costs. Security teams and technology users may benefit from improved accuracy and recovery when combining specialized AI models.",
+   "keyPoints": [
+    "RLVR task vectors show apparent sparsity under low-precision and substantial update energy heterogeneity.",
+    "Existing spectral methods cause uneven, supply-determined allocation of delivered energy.",
+    "DESA introduces controlled budget equalization and retention floors to prevent under-allocation.",
+    "Source code for DESA has been released on GitHub."
+   ]
+  },
+  "km": {
+   "title": "DESA៖ ការបែងចែកវិសាលគមថាមពលដែលបានបញ្ជូនសម្រាប់ការបញ្ចូលគ្នានូវអ្នកជំនាញដែលបានពង្រឹង",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ DESA ដែលជាវិធីសាស្ត្របញ្ចូលគ្នានូវវិសាលគមដែលត្រូវបានបង្កើតឡើងសម្រាប់ការធ្វើបច្ចុប្បន្នភាពការរៀនពង្រឹងជាមួយរង្វាន់ដែលអាចផ្ទៀងផ្ទាត់បាន។ វិធីសាស្ត្របច្ចុប្បន្នមិនគិតពីលក្ខណៈវ៉ិចទ័រភារកិច្ច RLVR ដូចជាភាពស្តើងនៃភាពជាក់លាក់ទាបនិងភាពខុសគ្នានៃថាមពលធ្វើបច្ចុប្បន្នភាពនោះទេ។ DESA ដោះស្រាយបញ្ហានេះដោយ reallocation ថាមពលកម្រិតអ្នកជំនាញខណៈពេលដែលរក្សាក្របខ័ណ្ឌវិសាលគមរួម។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍បញ្ចូលគ្នានូវអ្នកជំនាញការរៀនពង្រឹងបានកាន់តែមានប្រសិទ្ធភាពដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញ។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថប្រយោជន៍ពីភាពត្រឹមត្រូវនិងការស្តារឡើងវិញដែលប្រសើរឡើង។",
+   "keyPoints": [
+    "វ៉ិចទ័រភារកិច្ច RLVR បង្ហាញពីភាពស្តើងក្រោមភាពជាក់លាក់ទាបនិងភាពខុសគ្នានៃថាមពល។",
+    "វិធីសាស្ត្រវិសាលគមដែលមានស្រាប់បណ្តាលឱ្យមានការបែងចែកថាមពលមិនស្មើគ្នា។",
+    "DESA ណែនាំការស្មើគ្នានៃថវិកាដែលបានគ្រប់គ្រងដើម្បីការពារការបែងចែកទាប។",
+    "កូដប្រភពសម្រាប់ DESA ត្រូវបានបញ្ចេញនៅលើ GitHub ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "DESA: 用于合并强化专家的交付能量谱分配",
+   "summary": "研究人员提出了 DESA，这是一种专为带有可验证奖励的强化学习更新设计的谱合并方法。现有的合并方法未能考虑 RLVR 任务向量的低精度稀疏性和更新能量异质性等独特性质。DESA 通过重新分配专家级交付能量同时保留共享谱框架来解决这一问题，它引入了受控的预算均衡和保留底线。该方法在语言和视觉语言 RLVR 专家池中均优于强基线。",
+   "impact": "该方法可能帮助开发人员更有效地合并强化学习专家，而无需重新训练或增加推理成本。安全团队和技术人员可能会从结合专用 AI 模型时提高的准确性和恢复能力中受益。",
+   "keyPoints": [
+    "RLVR 任务向量在低精度下表现出明显的稀疏性以及显著的更新能量异质性。",
+    "现有的谱方法会导致不均匀的、由供应决定的交付能量分配。",
+    "DESA 引入了受控的预算均衡和保留底线，以防止对预算敏感的专家分配不足。",
+    "DESA 的源代码已在 GitHub 上发布。"
+   ]
+  },
+  "ko": {
+   "title": "DESA: 강화된 전문가 병합을 위한 전달 에너지 스펙트럼 할당",
+   "summary": "연구원들은 검증 가능한 보상을 통한 강화 학습 업데이트를 위해 설계된 스펙트럼 병합 방법인 DESA를 소개합니다. 기존의 병합 방법들은 저정밀도 희소성 및 업데이트 에너지 이질성과 같은 RLVR 작업 벡터의 고유한 특성을 고려하지 않습니다. DESA는 공유 스펙트럼 프레임을 유지하면서 전문가 수준의 전달 에너지를 재할당하여 이 문제를 해결하며, 제어된 예산 균등화와 보존 하한선을 도입합니다.",
+   "impact": "이 방법은 개발자들이 재학습이나 추론 비용 증가 없이 강화 학습 전문가를 더 효과적으로 병합하는 데 도움을 줄 수 있습니다. 보안 팀과 기술 사용자들은 AI 모델을 결합할 때 향상된 정확도와 복구력으로부터 혜택을 받을 수 있습니다.",
+   "keyPoints": [
+    "RLVR 작업 벡터는 저정밀도 하에서 뚜렷한 희소성과 상당한 업데이트 에너지 이질성을 보여줍니다.",
+    "기존의 스펙트럼 방법은 불균등하고 공급에 의해 결정되는 전달 energy 할당을 유발합니다.",
+    "DESA는 예산 부족을 방지하기 위해 제어된 예산 균등화와 보존 하한선을 도입합니다.",
+    "DESA의 소스 코드가 GitHub에 공개되었습니다."
+   ]
+  }
+ }
+}

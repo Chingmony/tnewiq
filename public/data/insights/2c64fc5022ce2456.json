@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2c64fc5022ce2456",
+ "contentHash": "12cadb3e5d6cf18d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:39:12.023Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+   "summary": "Researchers introduce SPAR, a Structured Peer-Agreement-based Risk estimator for fixed-focal selective prediction in vision-language models. The method addresses the limitation of common multi-VLM uncertainty scores by decomposing focal disagreement into focal isolation and peer ambiguity, combined with relative peer confidence. Using percentile-rank alignment, SPAR allows a single risk scorer to be applied across different models and datasets without changes. The code for SPAR has been released on GitHub.",
+   "impact": "This method could help developers and technology users improve the reliability of vision-language models by deciding whether to accept or abstain on answers. It may provide a faster and more transferable risk estimation signal across different settings and model shifts compared to existing alternatives.",
+   "keyPoints": [
+    "SPAR decomposes focal disagreement into focal isolation and peer ambiguity.",
+    "Percentile-rank alignment allows continuous features to be comparable across different models and datasets.",
+    "The approach achieves the best aggregate AURC across five focal VLMs and three multimodal benchmarks.",
+    "SPAR reduces macro-AURC by 7.05% under simultaneous model-family and dataset shift over the strongest baseline."
+   ]
+  },
+  "km": {
+   "title": "SPAR៖ ការរៀនពីហានិភ័យ VLM តាមរយៈកិច្ចព្រមព្រៀងមិត្តភក្តិមានរចនាសម្ព័ន្ធ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ SPAR ដែលជាឧបករណ៍ប៉ាន់ប្រមាណហានិភ័យផ្អែកលើកិច្ចព្រមព្រៀងមិត្តភក្តិមានរចនាសម្ព័ន្ធ សម្រាប់ការទายើសើសរើសគោលដៅคงថេរក្នុងម៉ូដែលចក្ខុវិស័យនិងភាសា។ វិធីសាស្ត្រនេះដោះស្រាយដែនកំណត់ពិន្ទុមិនប្រាកដប្រជាពហុ VLM ទូទៅ ដោយបំបែកការមិនយល់ស្របទៅជាភាពឯកោ និងភាពមិនច្បាស់លាស់របស់មិត្តភក្តិ។ វាប្រើប្រាស់ការតម្រឹមភាគរយដើម្បីធ្វើឱ្យមុខងារបន្តបន្ទាប់អាចប្រៀបធៀបបាននៅទូទាំងម៉ូដែល និងชุดទិន្នន័យផ្សេងៗគ្នា។ កូដសម្រាប់ SPAR ត្រូវបានចេញផ្សាយនៅលើ GitHub ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជ່ວຍអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការពង្រឹងភាពជឿជាក់នៃម៉ូដែលចក្ខុវិស័យ និងភាសាដោយសម្រេចចិត្តថាតើគួរទទួលយក ឬបដិសេធចម្លើយ។ វាអាចផ្តល់នូវសញ្ញាប៉ាន់ប្រមាណហានិភ័យលឿនជាងមុន និងអាចផ្ទេរបានទូទាំងការកំណត់ផ្សេងៗគ្នា។",
+   "keyPoints": [
+    "SPAR បំបែកការមិនយល់ស្របជាភាពឯកោរបស់គោលដៅ និងភាពមិនច្បាស់លាស់របស់មិត្តភក្តិ។",
+    "ការតម្រឹមភាគរយធ្វើឱ្យមុខងារបន្តបន្ទាប់អាចប្រៀបធៀបបាននៅទូទាំងម៉ូដែលផ្សេងៗ។",
+    "វិធីសាស្ត្រនេះទទួលបាន AURC ប្រមូលផ្តុំល្អបំផុតលើ VLM គោលដៅចំនួនប្រាំ។",
+    "កូដត្រូវបានចេញផ្សាយនៅលើ GitHub ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SPAR：通过结构化同伴一致性学习 VLM 风险",
+   "summary": "研究人员介绍了 SPAR，这是一种用于视觉语言模型固定焦点选择性预测的基于结构化同伴一致性的风险估计器。该方法通过将焦点分歧分解为焦点隔离和同伴歧义，并结合相对同伴置信度，解决了常见的多 VLM 不确定性分数的问题。利用百分位排名对齐，单个风险评分器可以在不同的模型和数据集上保持不变地应用。代码已在 GitHub 上发布。",
+   "impact": "该方法可能帮助开发人员和技术用户通过决定是否接受或放弃答案来提高视觉语言模型的可靠性。与现有替代方案相比，它可能在不同的设置和模型转换中提供更快、更具可迁移性的风险估计信号。",
+   "keyPoints": [
+    "SPAR 将焦点分歧分解为焦点隔离和同伴歧义。",
+    "百分位排名对齐使得连续特征在不同模型和数据集之间具有可比性。",
+    "该方法在五个焦点 VLM 和三个多模态基准测试中实现了最佳的总体 AURC。",
+    "代码已发布在 GitHub 上。"
+   ]
+  },
+  "ko": {
+   "title": "SPAR: 구조화된 동료 합의를 통한 VLM 위험 학습",
+   "summary": "연구원들은 시각-언어 모델의 고정 초점 선택적 예측을 위한 구조화된 동료 합의 기반 위험 추정기인 SPAR를 소개합니다. 이 방법은 초점 불일치를 초점 고립과 동료 모호성으로 분해하고 상대적 동료 신뢰도를 결합하여 기존 다중 VLM 불확실성 점수의 한계를 해결합니다. 백분위수 순위 정렬을 통해 단일 위험 채점자가 다양한 모델과 데이터셋에 걸쳐 변경 없이 적용될 수 있습니다. SPAR 코드는 GitHub에 공개되었습니다.",
+   "impact": "이 방법은 개발자와 기술 사용자가 답변을 수락할지 기권할지 결정함으로써 시각-언어 모델의 신뢰성을 향상시키는 데 도움을 줄 수 있습니다. 기존 대안에 비해 다양한 설정과 모델 전환 전반에 걸쳐 더 빠르고 전송 가능한 위험 추정 신호를 제공할 수 있습니다.",
+   "keyPoints": [
+    "SPAR는 초점 불일치를 초점 고립과 동료 모호성으로 분해합니다.",
+    "백분위수 순위 정렬은 연속적인 특징을 모델과 데이터셋 간에 비교 가능하게 만듭니다.",
+    "이 접근 방식은 5개의 초점 VLM과 3개의 멀티모달 벤치마크에서 최고의 종합 AURC를 달성합니다.",
+    "코드는 GitHub에 공개되어 있습니다."
+   ]
+  }
+ }
+}

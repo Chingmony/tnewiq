@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "aba933fee96ae845",
+ "contentHash": "4051a29b7961b113",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:36:36.138Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+   "summary": "Researchers investigated what adding curated resources like the Gene Ontology (GO) and UniProt to protein language models (pLMs) actually achieves. They tested ESM-2 (8M parameters) and a k-mer encoder across four tasks using three knowledge sources. The results showed that what knowledge adds depends heavily on its provenance and what the encoder can already compute.",
+   "impact": "Developers and researchers working with protein language models may need to carefully evaluate the provenance of external data sources. The findings suggest that incorporating domain knowledge does not always guarantee performance gains, and evaluation methods like knowledge-only baselines could be important.",
+   "keyPoints": [
+    "Tested ESM-2 (8M parameters) and a k-mer encoder with three knowledge sources across four tasks.",
+    "GO did not help ESM-2 with localisation, but multiplied a k-mer encoder's precision-recall curve area on EC numbers by 3.6.",
+    "UniProt features raised the weighted F1 score on localisation from 92.5 to 96.9 with ESM-2 and 78.3 to 98.8 with the k-mer encoder.",
+    "The authors recommend knowledge-only baselines, removal of label-derived fields, and provenance statements for every input."
+   ]
+  },
+  "km": {
+   "title": "តើចំណេះដឹងដែនបន្ថែមអ្វីខ្លះដល់ម៉ូដែលភាសាសាច់ប្រូតេអ៊ីនខ្នាតតូច?",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលពីអ្វីដែលការបន្ថែមធនធានដែលបាន curate ដូចជា Gene Ontology (GO) និង UniProt ទៅក្នុងម៉ូដែលភាសាសាច់ប្រូតេអ៊ីន (pLMs) ទទួលបានជាក់ស្តែង។ ពួកគេបានធ្វើតេស្ត ESM-2 (ប៉ារ៉ាម៉ែត្រ 8M) និង k-mer encoder លើកិច្ចការបួនដោយប្រើប្រាស់ប្រភពចំណេះដឹងបី។ លទ្ធផលបានបង្ហាញថា អ្វីដែលចំណេះដឹងបន្ថែមគឺអាស្រ័យទៅលើប្រភពដើម និងអ្វីដែល encoder អាចគណនារួចហើយ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការជាមួយម៉ូដែលភាសាសាច់ប្រូតេអ៊ីនអាចនឹងត្រូវវាយតម្លៃដោយប្រុងប្រយ័ត្ននូវប្រភពដើមនៃទិន្នន័យខាងក្រៅ។ ការរកឃើញទាំងនេះបង្ហាញថា ការបញ្ចូលចំណេះដឹងដែនមិនតែងតែធានានូវការកើនឡើងនូវសមត្ថភាពនោះទេ ហើយវិធីសាស្ត្រវាយតម្លៃអាចមានសារៈសំខាន់។",
+   "keyPoints": [
+    "បានធ្វើតេស្ត ESM-2 (ប៉ារ៉ាម៉ែត្រ 8M) និង k-mer encoder ជាមួយនឹងប្រភពចំណេះដឹងចំនួនបីលើកិច្ចការចំនួនបួន។",
+    "GO មិនបានជួយ ESM-2 ជាមួយនឹងការកំណត់ទីតាំងនោះទេ ប៉ុន្តែបានបង្កើនតំបន់ខ្សែកោង precision-recall របស់ k-mer encoder លើលេខ EC ចំនួន 3.6 ដង។",
+    "លក្ខណៈពិសេសរបស់ UniProt បានដំឡើងពិន្ទុ F1 លើការកំណត់ទីតាំងពី 92.5 ទៅ 96.9 ជាមួយ ESM-2 និងពី 78.3 ទៅ 98.8 ជាមួយ k-mer encoder។",
+    "អ្នកនិពន្ធណែនាំឱ្យប្រើប្រាស់ baseline ដែលមានចំណេះដឹងសុទ្ធសាធ ការដកចេញនូវវាលដែលបានមកពីស្លាក និងសេចក្តីថ្លែងការណ៍អំពីប្រភពដើមសម្រាប់រាល់ការបញ្ចូលទាំងអស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "领域知识为小型蛋白质语言模型带来了什么？",
+   "summary": "研究人员探讨了将基因本体论（GO）和UniProt等策划资源添加到蛋白质语言模型（pLMs）中实际起到了什么作用。他们在四项任务中测试了ESM-2（8M参数）和一个k-mer编码器，使用了三种知识源。结果表明，知识所增加的内容很大程度上取决于其来源以及编码器已经能够计算的内容。",
+   "impact": "从事蛋白质语言模型开发的开发人员和研究人员可能需要仔细评估外部数据源的来源。这些发现表明，整合领域知识并不总能保证性能提升，诸如纯知识基线之类的评估方法可能非常重要。",
+   "keyPoints": [
+    "测试了带有三个知识源的ESM-2（8M参数）和一个k-mer编码器，共执行四项任务。",
+    "GO对ESM-2的定位没有帮助，但使k-mer编码器在EC编号上的精确度-召回率曲线下面积增加了3.6倍。",
+    "UniProt特征将ESM-2的定位加权F1分数从92.5提高到96.9，将k-mer编码器的加权F1分数从78.3提高到98.8。",
+    "作者建议采用纯知识基线、移除标签派生字段以及为每个输入提供来源说明。"
+   ]
+  },
+  "ko": {
+   "title": "도메인 지식은 소형 단백질 언어 모델에 무엇을 더해주는가?",
+   "summary": "연구자들은 Gene Ontology (GO) 및 UniProt과 같은 선별된 리소스를 단백질 언어 모델(pLMs)에 추가하는 것이 실제로 어떤 역할을 하는지 조사했다. 그들은 세 가지 지식 출처를 사용하여 네 가지 작업에서 ESM-2(8M 파라미터)와 k-mer 인코더를 테스트했다. 결과는 지식이 더해주는 내용이 그 출처와 인코더가 이미 계산할 수 있는 내용에 크게 의존한다는 것을 보여주었다.",
+   "impact": "단백질 언어 모델을 다루는 개발자와 연구원은 외부 데이터 소스의 출처를 신중하게 평가해야 할 수 있다. 이번 연구 결과는 도메인 지식의 통합이 항상 성능 향상을 보장하지는 않으며 순수 지식 기반 베이스라인과 같은 평가 방법이 중요할 수 있음을 시사한다.",
+   "keyPoints": [
+    "세 가지 지식 출처를 사용하여 네 가지 작업에서 ESM-2(8M 파라미터)와 k-mer 인코더를 테스트함.",
+    "GO는 위치 파악에서 ESM-2에 도움을 주지 않았지만, EC 번호에서 k-mer 인코더의 정밀도-재현율 곡선 아래 면적을 3.6배 곱함.",
+    "UniProt 특성은 위치 파악에 대한 가중 F1 점수를 ESM-2의 경우 92.5에서 96.9로, k-mer 인코더의 경우 78.3에서 98.8로 높임.",
+    "저자들은 지식 전용 베이스라인, 레이블 파생 필드 제거, 모든 입력에 대한 출처 명시를 권장함."
+   ]
+  }
+ }
+}

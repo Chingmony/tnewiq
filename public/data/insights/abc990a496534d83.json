@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "abc990a496534d83",
+ "contentHash": "607c04a698b4a495",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:37:55.131Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+   "summary": "Researchers studied LLM answer instability by sampling repeated generations across six models, five benchmarks, and various temperature and top-$p$ values. They found that while benchmark accuracy stays nearly flat when temperatures are between 0 and 1, the fraction of prompts with inconsistent answers increases by an average of 48 percentage points. The study also shows that future instability can be predicted using pre-generation features alone, allowing for a selective self-consistency policy that reduces wall-clock time by 27% on average.",
+   "impact": "This research suggests that developers and security teams should consider answer instability alongside accuracy when evaluating and deploying LLMs, as relying on accuracy alone provides an incomplete account of model behavior.",
+   "keyPoints": [
+    "LLMs can return different answers to the same question under non-greedy decoding despite fixed prompts and configurations.",
+    "Benchmark accuracy stays nearly flat for $0 eq T eq 1$, while inconsistent answers rise by an average of 48 percentage points.",
+    "Instability concentrates on lower-accuracy prompts and can be predicted from pre-generation features without ground-truth correctness annotations.",
+    "A selective self-consistency policy based on instability predictions achieved competitive accuracy while reducing wall-clock time by 27% on average."
+   ]
+  },
+  "km": {
+   "title": "ភាពត្រឹមត្រូវមានលំនឹង ប៉ុន្តែចម្លើយមិនមែនជាលំនឹងទេ៖ ការកំណត់លក្ខណៈ និងការប្រើប្រាស់អស្ថេរភាពចម្លើយ LLM",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីអស្ថេរភាពនៃចម្លើយរបស់ LLM ដោយធ្វើការគំរូតាមការបង្កើតដដែលៗនៅលើម៉ូដែលចំនួនប្រាំូន ស្ដង់ដារវាយតម្លៃចំនួនប្រាំ និងតម្លៃសីតុណ្ហភាព និង top-$p$ ជាច្រើន។ ការវិភាគបានបង្ហាញថា ខណៈដែលភាពត្រឹមត្រូវនៃស្ដង់ដារវាយតម្លៃនៅតែមានលំនឹងល្អ ចំនួននៃសំណួរដែលមានចម្លើយមិនស៊ីសង្វាក់គ្នាកើនឡើងជាមធ្យម 48 ពិន្ទុភាគរយ។ ពួកគេក៏បានបង្ហាញផងដែរថា អស្ថេរភាពអាចត្រូវបានទស្សន៍ទាយពីលក្ខណៈពិសេសមុនពេលបង្កើត ដែលជួយកាត់បន្ថយពេលវេលាជញ្ជាំងនាឡិកាជាមធ្យម 27%។",
+   "impact": "ការរកឃើញទាំងនេះបង្ហាញថា ភាពត្រឹមត្រូវតែមួយគត់មិនគ្រប់គ្រាន់ទេក្នុងការពិពណ៌នាអំពីឥរិយាបថរបស់ម៉ូដែល ដែលមានន័យថាអ្នកអភិវឌ្ឍន៍គួរតែពិចារណាលើអស្ថេរភាពចម្លើយជាផ្នែកដាច់ដោយឡែកមួយក្នុងអំឡុងពេលដាក់ពង្រាយ។",
+   "keyPoints": [
+    "LLM អាចត្រឡប់ចម្លើយខុសៗគ្នាទៅនឹងសំណួរដដែលក្រោមការឌិកូដមិនមែនជាលោភៈ។",
+    "ភាពត្រឹមត្រូវនៃស្ដង់ដារនៅតែមានលំនឹង ខណៈដែលសំណួរមិនស៊ីសង្វាក់គ្នាកើនឡើងជាមធ្យម 48 ពិន្ទុភាគរយ។",
+    "អស្ថេរភាពអាចត្រូវបានទស្សន៍ទាយពីលក្ខណៈពិសេសមុនពេលបង្កើតដោយមិនចាំបាច់មានការសម្គាល់ភាពត្រឹមត្រូវឡើយ។",
+    "គោលនយោបាយភាពស៊ីសង្វាក់គ្នាដោយខ្លួនឯងដែលបានជ្រើសរើសបានកាត់បន្ថយពេលវេលាជាមធ្យម 27%។"
+   ]
+  },
+  "zh-CN": {
+   "title": "准确率稳定而回答不稳定：大语言模型回答（不）稳定性的表征与利用",
+   "summary": "研究人员通过在六个模型、五个基准测试以及一系列温度和 top-$p$ 值上进行重复采样，研究了大语言模型的回答不稳定性。分析表明，在常用的温度范围 $0 eq T eq 1$ 内，基准准确率几乎保持不变，而不一致回答的比例平均上升了 48 个百分点。研究还发现，仅凭生成前的特征就可以预测未来的不稳定性，从而实现选择性自洽策略，将实际运行时间平均缩短了 27%。",
+   "impact": "这些发现表明，仅凭准确率无法全面反映模型行为，开发人员和安全团队在基准测试和部署模型时应当将回答不稳定性作为一个独立的方面来考虑。",
+   "keyPoints": [
+    "在非贪婪解码下，即使用提示词和配置保持固定，LLM 也会对同一个问题返回不同的答案。",
+    "当温度在 0 到 1 之间时，基准准确率保持平稳，而不一致的回答比例平均上升了 48 个百分点。",
+    "不稳定性集中在准确率较低的提示词上，并且可以仅从生成前的特征进行预测。",
+    "基于不稳定性预测的选择性自洽策略在保持竞争力的准确率的同时，将实际时间平均减少了 27%。"
+   ]
+  },
+  "ko": {
+   "title": "정확도는 안정적이지만 답변은 그렇지 않다: LLM 답변 (불)안정성의 특성 규명 및 활용",
+   "summary": "연구진은 6개의 모델, 5개의 벤치마크, 다양한 온도 및 top-$p$ 값에 걸쳐 반복 생성을 샘플링하여 LLM 답변의 불안정성을 연구했습니다. 분석 결과, 0과 1 사이의 일반적인 온도 범위에서 벤치마크 정확도는 거의 일정하게 유지되는 반면 일관되지 않은 답변의 비율은 평균 48퍼센트포인트 증가하는 것으로 나타났습니다. 또한 사전 생성 특징만으로 미래의 불안정성을 예측할 수 있으며, 이를 통해 평균 벽시계 시간을 27% 단축하는 선택적 자기 일관성 정책을 달성할 수 있음을 입증했습니다.",
+   "impact": "이번 연구 결과는 정확도 단독으로는 모델 동작을 온전히 설명할 수 없음을 보여주며, 답변 불안정성을 벤치마킹과 배포 모두에서 별도의 요소로 고려해야 함을 시사합니다.",
+   "keyPoints": [
+    "LLM은 프롬프트와 디코딩 구성이 고정되어 있더라도 비탐욕적 디코딩 하에서 동일한 질문에 다른 답변을 반환할 수 있습니다.",
+    "온도가 0과 1 사이일 때 벤치마크 정확도는 유지되는 반면 일관성 없는 답변은 평균 48퍼센트포인트 증가합니다.",
+    "불안정성은 정확도가 낮은 프롬프트에 집중되며 정답 주석 없이도 사전 생성 특징으로 예측할 수 있습니다.",
+    "불안정성 예측을 활용한 선택적 자기 일관성 정책은 평균 벽시계 시간을 27% 줄이면서 경쟁력 있는 정확도를 달성했습니다."
+   ]
+  }
+ }
+}

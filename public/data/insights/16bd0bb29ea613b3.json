@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "16bd0bb29ea613b3",
+ "contentHash": "080c3adeb4d92c49",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:35:14.077Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "A harness for evaluating coding agents that build surrogate models",
+   "summary": "Researchers introduced an evaluation harness to formalize and test coding agents like Codex and Claude Code that build machine learning surrogate models for expensive simulators. Defined mathematically using category theory, the harness freezes tasks, time limits, session isolation, and test set grading while varying available tooling. Tested across ten surrogate problems at three tooling levels over multiple runs, the agents successfully delivered passing surrogate models in most of the sessions. The results suggest coding agents are capable of handling model-building tasks in scientific machine learning.",
+   "impact": "This evaluation harness could provide security teams and developers with a reliable, standardized method to test the capabilities and isolation of autonomous coding agents. It may help ensure that agents are fairly benchmarked without compromising evaluation integrity through data leakage or self-grading.",
+   "keyPoints": [
+    "A formal evaluation harness was created for agentic surrogate modeling using category-theoretic formalism called Harn.",
+    "The harness freezes specific parameters like tasks, time limits, session isolation, and hidden test set grading, allowing only tooling to change.",
+    "Testing covered ten surrogate problems across three tooling levels, with agents passing in 283 of 300 sessions."
+   ]
+  },
+  "km": {
+   "title": "ប្រព័ន្ធសម្រាប់វាយតម្លៃភ្នាក់ងារសរសេរកូដដែលបង្កើតគំរូមើលការខុសត្រូវជំនួស",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំប្រព័ន្ធវាយតម្លៃមួយ ដើម្បីធ្វើឱ្យជាផ្លូវការ និងសាកល្បងភ្នាក់ងារសរសេរកូដដូចជា Codex និង Claude Code ដែលបង្កើតគំរូមើលការខុសត្រូវជំនួសដោយម៉ាស៊ីនរៀនសម្រាប់ស៊ីម្យូឡាទ័រដែលមានតម្លៃថ្លៃ។ ប្រព័ន្ធនេះត្រូវបានកំណត់ជាគណិតវិទ្យាដោយប្រើប្រាស់ទម្រង់ទ្រឹស្តីកាតេហ្សូរី ដែលធានាថាភ្នាក់ងារមិនអាចអានអ្នកឱ្យពិន្ទុ ឬប្រើប្រាស់ទិន្នន័យផ្ទាល់ខ្លួនឡើយ។ ការពិសោធន៍ត្រូវបានធ្វើឡើងលើបញ្ហាចំនួនដប់ ដោយប្រើកម្រិតឧបករណ៍ផ្សេងៗគ្នា ហើយភ្នាក់ងារបានបង្កើតគំរូជោគជ័យក្នុងពេលភាគច្រើន។ លទ្ធផលនេះបង្ហាញថាភ្នាក់ងារសរសេរកូដអាចត្រៀមខ្លួនរួចជាស្រេចដើម្បីចូលរួមចំណែកក្នុងកិច្ចការរៀនម៉ាស៊ីនបែបវិទ្យាសាស្ត្រ។",
+   "impact": "ប្រព័ន្ធវាយតម្លៃនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខនូវវិធីសាស្ត្រស្តង់ដារមួយ ដើម្បីសាកល្បងសមត្ថភាព និងភាពឯកោរបស់ភ្នាក់ងារសរសេរកូដដោយស្វ័យប្រវត្តិ។ វាអាចជួយធានាថាការវាយតម្លៃត្រូវបានធ្វើឡើងដោយយុត្តិធម៌ និងមានភាពជឿជាក់ខ្ពស់។",
+   "keyPoints": [
+    "ប្រព័ន្ធវាយតម្លៃមួយត្រូវបានបង្កើតឡើងសម្រាប់គំរូមើលការខុសត្រូវជំនួសដោយប្រើទម្រង់ Harn ។",
+    "ប្រព័ន្ធនេះរក្សាទុកនូវភារកិច្ច ដែនកំណត់ពេលវេលា ការបែងចែកវគ្គ និងការឱ្យពិន្ទុលើឈុតសាកល្បងដែលលាក់ទុកដដែល។",
+    "ភ្នាក់ងារបានបង្កើតគំរូជោគជ័យនៅក្នុងវគ្គសាកល្បងចំនួន ២៨៣ ក្នុងចំណោម ៣០០ វគ្គ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于评估构建代理模型的编码代理的评测框架",
+   "summary": "研究人员引入了一种评估框架，用于形式化和测试构建机器学习代理模型的编码代理（如Codex和Claude Code）。该框架使用范畴论形式主义进行数学定义，固定了任务、时间限制、会话隔离和测试集评分，同时仅改变赋予代理的工具。在涵盖十个代理问题和三个工具级别的测试中，编码代理在绝大多数会话中成功提供了合格的代理模型。结果表明，编码代理已准备好接管科学机器学习中模型构建的部分工作。",
+   "impact": "该评估框架可以为开发人员和安全团队提供一种标准化且可靠的方法，来测试自主编码代理的能力和隔离性。它可能有助于确保代理在基准测试中的公平性，并防止因数据泄露或自我评分而影响评估完整性。",
+   "keyPoints": [
+    "开发了一个名为Harn的分类理论形式主义代理代理建模评估框架。",
+    "该框架冻结了任务、时间限制、会话隔离和隐藏测试集评分，仅允许更改工具。",
+    "在十个问题和三个工具级别上进行了测试，代理在300个会话中的283个会话里成功交付了代理模型。"
+   ]
+  },
+  "ko": {
+   "title": "대리 모델을 구축하는 코딩 에이전트를 평가하기 위한 하네스",
+   "summary": "연구원들은 비용이 많이 드는 시뮬레이터를 위한 머신러닝 대리 모델을 구축하는 Codex 및 Claude Code와 같은 코딩 에이전트를 공식화하고 테스트하기 위한 평가 하네스를 도입했습니다. 범주론적 형식주의를 사용하여 수학적으로 정의된 이 하네스는 작업, 시간 제한, 세션 격리 및 테스트 세트 채점을 고정하고 도구만 변경합니다. 열 가지 대리 문제와 세 가지 도구 수준에서 여러 번 실행한 결과, 에이전트는 대부분의 세션에서 성공적인 대리 모델을 전달했습니다. 이 결과는 코딩 에이전트가 과학적 머신러닝 전문가의 모델 구축 역할을 인계할 준비가 되었음을 시사합니다.",
+   "impact": "이 평가 하네스는 개발자와 보안 팀에게 자율 코딩 에이전트의 기능과 격리를 테스트할 수 있는 표준화되고 신뢰할 수 있는 방법을 제공할 수 있습니다. 데이터 유출이나 자체 채점으로 인한 평가 무결성 저하 없이 공정한 벤치마킹을 보장하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "Harn이라는 범주론적 형식주의를 사용하여 대리 모델링 에이전트를 위한 평가 하네스가 생성되었습니다.",
+    "이 하네스는 작업, 시간 제한, 세션 격리, 보이지 않는 테스트 세트 채점을 고정하고 도구만 변경합니다.",
+    "10개의 대리 문제와 3개의 도구 수준에서 테스트를 수행한 결과, 300개의 세션 중 283개에서 에이전트가 성공적인 대리 모델을 제공했습니다."
+   ]
+  }
+ }
+}

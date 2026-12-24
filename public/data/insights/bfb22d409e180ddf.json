@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bfb22d409e180ddf",
+ "contentHash": "d3719c6c1430ddb9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:37:16.377Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+   "summary": "Researchers propose Efficient Linguistic Protocols for Agent Communication (ELPAC), a lightweight framework designed to address communication efficiency in large language model agents. ELPAC accounts for sender output length, receiver processing effort, and architecture-specific decoding efficiency. Using curriculum-based reflective optimization, the framework learns human-readable communication protocols across multiple tasks without modifying model parameters.",
+   "impact": "This framework could significantly reduce token usage and computational overhead for developers deploying multi-agent systems, while maintaining task performance and allowing human auditability. Technology users may also benefit from improved generation efficiency in models like DiffusionGemma and speculative decoding systems.",
+   "keyPoints": [
+    "ELPAC optimizes sender output length, receiver processing effort, and decoding efficiency.",
+    "The framework reduces output token usage by 64% on average across five communication-intensive tasks and five model configurations.",
+    "ELPAC increases tokens generated per denoising step by 74% for DiffusionGemma.",
+    "The mean number of tokens accepted per verification round increases by 8 to 22 percent for speculative decoding models."
+   ]
+  },
+  "km": {
+   "title": "ការសិក្សាពិធីការភាសាដែលមានប្រសិទ្ធភាពសម្រាប់ការទំនាក់ទំនងរបស់ភ្នាក់ងារ",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើងនូវក្របខណ្ឌស្រាលមួយហៅថា ELPAC ដើម្បីដោះស្រាយបញ្ហាប្រសិទ្ធភាពនៃការទំនាក់ទំនងរវាងភ្នាក់ងារម៉ូដែលភាសាធំៗ។ ក្របខណ្ឌនេះគិតគូរពីប្រទ្បោះទិន្នផលរបស់អ្នកផ្ញើ កិច្ចខិតខំប្រឹងប្រែងដំណើរការរបស់អ្នកទទួល និងប្រសិទ្ធភាពឌិកូដជាក់លាក់តាមស្ថាបត្យកម្ម។ ELPAC រៀនពិធីការទំនាក់ទំនងដែលមនុស្សអាចអានបានដោយមិនចាំបាច់អាប់ដេតប៉ារ៉ាម៉ែត្ររបស់ម៉ូដែលឡើយ។",
+   "impact": "ក្របខណ្ឌនេះអាចជួយកាត់បន្ថយការប្រើប្រាស់ថូខឹន និងកម្រិតបន្ទុកកុំព្យូទ័រសម្រាប់អ្នកអភិវឌ្ឍន៍ដែលប្រើប្រាស់ប្រព័ន្ធភ្នាក់ងារច្រើន។ វាក៏អាចជួយបង្កើនប្រសិទ្ធភាពនៃការបង្កើតទិន្នន័យសម្រាប់ម៉ូដែលមួយចំនួនផងដែរ។",
+   "keyPoints": [
+    "ELPAC គិតគូរពីវិមាត្របីនៃការទំនាក់ទំនងប្រកបដោយប្រសិទ្ធភាព។",
+    "វាបានកាត់បន្ថយការប្រើប្រាស់ថូខឹនទិន្នផលជាមធ្យម 64% ។",
+    "វាបង្កើនចំនួនថូខឹនដែលបានបង្កើតក្នុងមួយជំហានសម្រាប់ DiffusionGemma 74% ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "学习用于智能体通信的高效语言协议",
+   "summary": "研究人员提出了高效智能体通信语言协议（ELPAC），这是一个轻量级框架，旨在解决大语言模型智能体之间的通信效率问题。ELPAC综合考量了发送方输出长度、接收方处理工作量以及特定架构的解码效率。通过基于课程的反射式优化，该框架在不更新模型参数的情况下，跨多个任务学习人类可读的通信协议。",
+   "impact": "该框架可以帮助开发人员在部署多智能体系统时显著减少令牌使用量和计算开销，同时保持任务性能并确保通信过程可由人类审查。技术用户也可能受益于DiffusionGemma和投机解码模型中提升的生成效率。",
+   "keyPoints": [
+    "ELPAC权衡了发送方输出长度、接收方处理努力和架构特定的解码效率。",
+    "在五个通信密集型任务和五种模型配置下，ELPAC平均将输出令牌使用量减少了64%。",
+    "ELPAC将DiffusionGemma每去噪步生成的令牌数量提高了74%。",
+    "对于投机解码模型，每个验证轮次平均接受的令牌数量增加了8%到22%。"
+   ]
+  },
+  "ko": {
+   "title": "에이전트 통신을 위한 효율적인 언어 프로토콜 학습",
+   "summary": "연구원들은 대형 언어 모델 에이전트 간의 통신 효율성을 다루기 위한 경량 프레임워크인 ELPAC을 제안했습니다. ELPAC은 발신자 출력 길이, 수신자 처리 노력, 아키텍처별 디코딩 효율성이라는 세 가지 통신 효율성 차원을 고려합니다. 커리큘럼 기반 반성적 최적화를 통해 ELPAC은 모델 파라미터를 업데이트하지 않고도 여러 작업에서 사람이 읽을 수 있는 통신 로토콜을 학습합니다.",
+   "impact": "이 프레임워크는 멀티 에이전트 시스템을 배포하는 개발자가 작업 성능을 유지하면서 토큰 사용량과 계산 오버헤드를 크게 줄이는 데 도움을 줄 수 있습니다. 또한 기술 사용자는 DiffusionGemma 및 추론 디코딩 모델에서 향상된 생성 효율성의 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "ELPAC은 발신자 출력 길이, 수신자 처리 노력, 디코딩 효율성을 고려합니다.",
+    "ELPAC은 5가지 통신 집약적 작업과 5가지 모델 구성에서 출력 토큰 사용량을 평균 64% 줄입니다.",
+    "DiffusionGemma의 디노이징 단계당 생성되는 토큰 수를 74% 증가시킵니다.",
+    "추론 디코딩 모델의 경우 검증 라운드당 허용되는 평균 토큰 수가 8~22% 증가합니다."
+   ]
+  }
+ }
+}

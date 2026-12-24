@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4e16ca738b4de04b",
+ "contentHash": "94b7dc0ae2d7c5dc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T23:38:23.633Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+   "summary": "Researchers studied amortized scene completion to determine whether any 3D point is a surface using only k posed RGB frames, including points not seen by any frame. They developed a model that distils depth from a frozen LiDAR autoencoder, turns patches into uncertain 3D points, and uses cross-view patch attention. Tested on ARKitScenes rooms, this training pipeline lifted architectures like VGGT, CUT3R, and Point3R to 0.56 F1 on unseen surfaces.",
+   "impact": "This approach could improve how 3D foundation models and AR systems reconstruct hidden or unseen parts of environments from limited visual data.",
+   "keyPoints": [
+    "The method uses k posed RGB frames to predict both visible and unseen 3D surfaces.",
+    "A main model distils depth from a frozen LiDAR autoencoder to handle distance uncertainty.",
+    "The training pipeline improved multiple baseline architectures from 0.17-0.23 up to 0.56 F1 on unseen surfaces in ARKitScenes rooms."
+   ]
+  },
+  "km": {
+   "title": "ការមើលឃើញពីក្រោយស៊ុម៖ ការបំពេញឈុតឆាកដោយស្វ័យប្រវត្តិពីទិដ្ឋភាពកំណត់ទីតាំងតិចតួចដោយប្រើការយកចិត្តទុកដាក់ផ្អែកលើជម្រៅនិងធរណីមាត្រ",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីការបំពេញឈុតឆាក ដើម្បីកំណត់ថាតើចំណុច 3D ណាមួយជាផ្ទៃ ដោយប្រើប្រាស់ស៊ុម RGB កំណត់ទីតាំងចំនួន k ដោយរាប់បញ្ចូលទាំងចំណុចដែលគ្មានស៊ុមណាមួយមើលឃើញផងដែរ។ ពួកគេបានអភិវឌ្ឍម៉ូដែលមួយដែលទាញយកជម្រៅពី LiDAR autoencoder ដែលត្រូវបានπάកកក និងប្រើប្រាស់ការយកចិត្តទុកដាក់រវាងទិដ្ឋភាពផ្សេងៗគ្នា។ ការធ្វើតេស្តនៅលើបន្ទប់ ARKitScenes បានបង្ហាញថា បំពង់បង្ហូរការបណ្តុះបណ្តាលនេះបានកែលម្អស្ថាបត្យកម្មដូចជា VGGT, CUT3R និង Point3R ឱ្យឡើងដល់ 0.56 F1 នៅលើផ្ទៃដែលមិនទាន់បានឃើញ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយកែលម្អរបៀបដែលម៉ូដែលមូលដ្ឋាន 3D និងប្រព័ន្ធ AR ស្ថាបនាឡើងវិញនូវផ្នែកដែលលាក់ ឬមិនទាន់បានឃើញនៃបរិស្ថានពីទិន្នន័យមើលឃើញដែលមានកម្រិត។",
+   "keyPoints": [
+    "វិធីសាស្ត្រនេះប្រើប្រាស់ស៊ុម RGB កំណត់ទីតាំងចំនួន k ដើម្បីទស្សន៍ទាយផ្ទៃ 3D ដែលមើលឃើញ និងមិនទាន់បានឃើញ។",
+    "ម៉ូដែលគោលធំទាញយកជម្រៅពី LiDAR autoencoder ដើម្បីគ្រប់គ្រងភាពមិនច្បាស់លាស់នៃចម្ងាយ។",
+    "បំពង់បង្ហូរការបណ្តុះបណ្តាលបានកែលម្អស្ថាបត្យកម្មមូលដ្ឋានពី 0.17-0.23 ឡើងដល់ 0.56 F1 នៅលើផ្ទៃដែលមិនទាន់បានឃើញក្នុងបន្ទប់ ARKitScenes។"
+   ]
+  },
+  "zh-CN": {
+   "title": "透过画面看本质：基于深度蒸馏和几何先验注意力的稀疏姿态视角摊销场景补全",
+   "summary": "研究人员研究了摊销场景补全技术，仅使用k个带有相机姿态的RGB帧来判断任何3D点是否为表面，包括任何帧都未曾看到的点。他们开发了一个模型，从冻结的LiDAR自编码器中蒸馏深度，将每个图像块转化为不确定的3D点，并在不同视角的图像块之间应用交叉注意力。在保留的ARKitScenes房间上测试时，该训练流程将VGGT、CUT3R和Point3R等架构在未见表面上的F1分数从0.17-0.23提升至0.56。",
+   "impact": "该方法可能会改善3D基础模型和AR系统从有限的视觉数据中重建环境中隐藏或未见部分的能力。",
+   "keyPoints": [
+    "该方法使用k个带有姿态的RGB帧来预测可见和未见的3D表面。",
+    "核心模型从冻结的LiDAR自编码器中蒸馏深度以处理距离不确定性。",
+    "在ARKitScenes房间上，该训练流程将多种基准架构在未见表面上的表现提升到了0.56 F1。"
+   ]
+  },
+  "ko": {
+   "title": "프레임 너머 보기: 깊이 증류 및 기하학 사전 주의를 이용한 희소 포즈 뷰 기반 분할 장면 완성",
+   "summary": "연구원들은 포즈가 지정된 k개의 RGB 프레임만 사용하여 어떤 3D 포인트가 표면인지 판별하는 분할 장면 완성을 연구했으며, 어떤 프레임도 보지 못한 포인트까지 포함했습니다. 이들은 동결된 LiDAR 오토인코더에서 깊이를 증류하고 각 패치를 불확실한 3D 포인트로 변환하며 뷰 간 패치 주의를 사용하는 모델을 개발했습니다. ARKitScenes 방에서 테스트한 결과, 이 학습 파이프라인은 VGGT, CUT3R 및 Point3R 등의 아키텍처를 보이지 않는 표면에서 0.17-0.23에서 0.56 F1까지 향상시켰습니다.",
+   "impact": "이 접근 방식은 3D 파운데이션 모델과 AR 시스템이 제한된 시각 데이터로부터 환경의 숨겨진 부분이나 보이지 않는 부분을 재구성하는 방식을 개선할 수 있습니다.",
+   "keyPoints": [
+    "이 방법은 포즈가 지정된 k개의 RGB 프레임을 사용하여 보이는 표면과 보이지 않는 3D 표면을 모두 예측합니다.",
+    "핵심 모델은 거리 불확실성을 처리하기 위해 동결된 LiDAR 오토인코더에서 깊이를 증류합니다.",
+    "학습 파이프라인은 ARKitScenes 방의 보이지 않는 표면에서 여러 기준 아키텍처의 성능을 0.56 F1까지 끌어올렸습니다."
+   ]
+  }
+ }
+}
