@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ad94cb38fa10d42e",
+ "contentHash": "becb0d9432ce4253",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T18:59:34.937Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "summary": "Researchers introduced MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on a single consumer GPU and successfully tracks 129,514 BONES-SEED clips in simulation without failures. The framework addresses common bottlenecks using a world model, including a world-model-guided curriculum and a reliable-region barrier based on robot collision geometry. Across ten runs on an RTX 5090, MimicNow achieved zero simulated failures and transferred zero-shot to a physical Unitree G1.",
+   "impact": "This approach could significantly reduce the time and computational resources required to train humanoid motion-tracking frameworks. Developers and researchers may benefit from faster training iterations and successful zero-shot transfer to physical hardware like the Unitree G1.",
+   "keyPoints": [
+    "Trains in 15 minutes on one consumer GPU.",
+    "Tracks all 129,514 BONES-SEED clips in simulation with zero failures.",
+    "Achieves 78.4x fewer GPU-hours than SuperMimic.",
+    "Transfers zero-shot to a physical Unitree G1."
+   ]
+  },
+  "km": {
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ MimicNow ដែលជាក្របខ័ណ្ឌតាមដານចលនា人形 ដែលហ្វឹកហាត់ក្នុងរយៈពេល ១៥នាទី លើ GPU សម្រាប់អ្នកប្រើប្រាស់ទូទៅមួយ និងអាចតាមដានឃ្លីប BONES-SEED ចំនួន ១២៩.៥១៤ ក្នុងកម្មវិធីត្រាប់តាមដោយគ្មានកំហុស។ ក្របខ័ណ្ឌនេះដោះស្រាយបញ្ហាកកស្ទះទូទៅដោយប្រើប្រាស់គំរូពិភពលោក រួមទាំងកម្មវិធីសិក្សាដែលណែនាំដោយគំរូពិភពលោក និងរបាំងតំបន់ដែលអាចទុកចិត្តបាន។ តាមរយៈការរត់ដប់ដងនៅលើ RTX 5090 នោះ MimicNow សម្រេចបានកំហុសសូន្យក្នុងកម្មវិធីត្រាប់តាម និងផ្ទេរដោយផ្ទាល់ទៅកាន់ Unitree G1 ជាក់ស្តែង។",
+   "impact": "វិធីសាស្ត្រនេះអាចកាត់បន្ថយពេលវេលា និងធនធានកុំព្យូទ័រយ៉ាងច្រើនដែលត្រូវការសម្រាប់ការហ្វឹកហាត់ក្របខ័ណ្ឌតាមដານចលនា人形។ អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវអាចទទួលបានអត្ថប្រយោជន៍ពីការធ្វើឡើងវិញនៃការហ្វឹកហាត់លឿនជាងមុន និងការផ្ទេរដោយគ្មានការរៀបចំទុកជាមុនទៅកាន់ផ្នែករឹងជាក់ស្តែង។",
+   "keyPoints": [
+    "ហ្វឹកហាត់ក្នុងរយៈពេល ១៥នាទី លើ GPU សម្រាប់អ្នកប្រើប្រាស់ទូទៅមួយ។",
+    "តាមដានឃ្លីប BONES-SEED ចំនួន ១២៩.៥១៤ ក្នុងកម្មវិធីត្រាប់តាមដោយគ្មានកំហុស។",
+    "សម្រេចបានម៉ោង GPU តិចជាង SuperMimic ចំនួន ៧៨,៤ដង។",
+    "ផ្ទេរដោយផ្ទាល់ទៅកាន់ Unitree G1 ជាក់ស្តែង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "summary": "研究人员推出了 MimicNow，这是一个人形机器人运动跟踪框架，可在单块消费级 GPU 上训练 15 分钟，并在模拟中成功跟踪所有 129,514 个 BONES-SEED 片段且零失败。该框架利用世界模型解决了常见瓶颈，包括世界模型引导的课程以及基于机器人碰撞几何形状的可靠区域屏障。在 RTX 5090 上经过十次运行，MimicNow 实现了模拟零失败，并零样本迁移到了物理 Unitree G1 上。",
+   "impact": "这种方法可以显著减少训练人形机器人运动跟踪框架所需的时间和计算资源。开发人员和研究人员可能会受益于更快的训练迭代以及向 Unitree G1 等物理硬件的零样本成功迁移。",
+   "keyPoints": [
+    "在单个消费级 GPU 上训练 15 分钟。",
+    "在模拟中跟踪所有 129,514 个 BONES-SEED 片段且零失败。",
+    "比 SuperMimic 减少了 78.4 倍的 GPU 小时数。",
+    "零样本迁移到物理 Unitree G1 上。"
+   ]
+  },
+  "ko": {
+   "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+   "summary": "연구진은 단일 소비자용 GPU에서 15분 만에 학습하고 시뮬레이션에서 129,514개의 BONES-SEED 클립을 실패 없이 추적하는 휴머노이드 모션 추적 프레임워크인 MimicNow를 발표했습니다. 이 프레임워크는 월드 모델을 사용하여 일반적인 병목 현상을 해결하며, 월드 모델 유도 커리큘럼과 로봇 충돌 형상 기반의 신뢰 영역 장벽을 포함합니다. RTX 5090에서의 10회 실행을 통해 MimicNow는 시뮬레이션 실패 0회를 달성하고 물리적 Unitree G1으로 제로샷 전송을 수행했습니다.",
+   "impact": "이 접근 방식은 휴머노이드 모션 추적 프레임워크를 학습하는 데 필요한 시간과 컴퓨팅 리소스를 크게 줄일 수 있습니다. 개발자와 연구원은 더 빠른 학습 반복과 Unitree G1과 같은 물리적 하드웨어로의 제로샷 전송에서 이점을 얻을 수 있습니다.",
+   "keyPoints": [
+    "단일 소비자용 GPU에서 15분 만에 학습.",
+    "시뮬레이션에서 129,514개의 모든 BONES-SEED 클립을 실패 없이 추적.",
+    "SuperMimic보다 78.4배 적은 GPU 시간 소모.",
+    "물리적 Unitree G1으로 제로샷 전송 성공."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6dc306f9e1e3b0a1",
+ "contentHash": "cdc720a42c7d5248",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T18:56:42.732Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Z.ai Releases Weights for Loop Transformer 'GLM-5.4', Joined by NVIDIA",
+   "summary": "Z.ai has released the model weights for its flagship model 'GLM-5.4', which is based on a Loop Transformer that repeatedly executes the same neural network layer to enhance reasoning capabilities. The weights were published on Hugging Face in FP8 and BF16 formats, exactly one month after the model's initial announcement. Meanwhile, NVIDIA has also introduced a small model capable of adjusting its recurrent computation count, signaling a growing trend of increasing internal computation depth alongside parameter scaling.",
+   "impact": "This development could indicate a shift toward increasing internal computation depth rather than just expanding parameters, which may influence how developers and teams approach model efficiency and reasoning capabilities.",
+   "keyPoints": [
+    "Z.ai released the model weights for GLM-5.4 on Hugging Face.",
+    "GLM-5.4 uses a Loop Transformer to repeatedly run neural network layers for better reasoning.",
+    "The model was made available in FP8 and BF16 formats one month after its initial announcement.",
+    "NVIDIA has also introduced a small model with adjustable recurrent computation counts."
+   ]
+  },
+  "km": {
+   "title": "Z.ai បញ្ចេញទម្ងន់ម៉ូឌែល Loop Transformer 'GLM-5.4' ដោយមានការចូលរួមពី NVIDIA",
+   "summary": "ក្រុមហ៊ុន Z.ai បានបញ្ចេញទម្ងន់ម៉ូឌែលស្ដង់ដារ 'GLM-5.4' ដែលផ្អែកលើ Loop Transformer ដោយដំណើរការស្រទាប់សរសៃប្រសាទដដែលៗដើម្បីបង្កើនសមត្ថភាពសន្និដ្ឋាន។ ការបញ្ចេញទម្ងន់នេះត្រូវបានធ្វើឡើងនៅលើ Hugging Face ក្នុងទម្រង់ FP8 និង BF16 បន្ទាប់ពីការប្រកាសម៉ូឌែលដំបូងកាលពីមួយខែមុន។ ទន្ទឹមនឹងនេះ NVIDIA ក៏បានបង្ហាញខ្លួនម៉ូឌែលខ្នាតតូចដែលអាចកែតម្រូវចំនួននៃការគណនាដដែលៗផងដែរ។",
+   "impact": "ការណ៍នេះអាចបង្ហាញពីការផ្លាស់ប្តូរឆ្ពោះទៅរកការបង្កើនជម្រៅនៃការគណនាខាងក្នុង ដែលអាចប៉ះពាល់ដល់របៀបដែលអ្នកអភិវឌ្ឍន៍ពិចារណាលើប្រសិទ្ធភាពម៉ូឌែល។",
+   "keyPoints": [
+    "Z.ai បានបញ្ចេញទម្ងន់ម៉ូឌែល GLM-5.4 នៅលើ Hugging Face។",
+    "GLM-5.4 ប្រើប្រាស់ Loop Transformer ដើម្បីដំណើរការស្រទាប់សរសៃប្រសាទដដែលៗ។",
+    "ម៉ូឌែលនេះមានក្នុងទម្រង់ FP8 និង BF16។",
+    "NVIDIA ក៏បានបង្ហាញម៉ូឌែលខ្នាតតូចដែលអាចកែតម្រូវចំនួននៃការគណនាផងដែរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Z.ai开源循环Transformer模型‘GLM-5.4’权重，NVIDIA也加入其中",
+   "summary": "Z.ai已通过Hugging Face开源了其旗舰模型‘GLM-5.4’的权重，该模型基于通过重复执行相同神经网络层来提高推理能力的循环Transformer。此次公开距离该模型首次发布刚好过去一个月，提供FP8和BF16两种格式。与此同时，NVIDIA也推出了一款可调节重复计算次数的小型模型，显示出行业正展开增加内部计算深度的开发竞争。",
+   "impact": "这一趋势可能会影响开发人员和技术团队对模型内部计算深度与参数规模扩展的评估，或为提高模型推理能力提供新的方向。",
+   "keyPoints": [
+    "Z.ai通过Hugging Face公开了GLM-5.4的权重。",
+    "GLM-5.4采用循环Transformer架构来提升推理能力。",
+    "模型权重提供FP8和BF16两种格式。",
+    "NVIDIA推出了可调节重复运算次数的小型模型。"
+   ]
+  },
+  "ko": {
+   "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
+   "summary": "Z.ai가 동일한 신경망 레이어를 반복 실행해 추론 능력을 높이는 루프 트랜스포머 기반의 플래그십 모델 GLM-5.4 가중치를 허깅페이스를 통해 공개했다. 이는 모델을 처음 발표한 지 한 달 만이며 FP8과 BF16 두 가지 형식으로 제공된다. 엔비디아도 반복 연산 횟수를 조절할 수 있는 소형 모델을 선보이는 등 내부 연산 깊이를 늘리는 모델 개발 경쟁이 본격화하고 있다.",
+   "impact": "이번 가중치 공개와 관련 기술 등장은 개발자와 보안 팀이 모델의 내부 연산 구조와 효율성을 평가하는 방식에 영향을 줄 수 있으며, 관련 모델 개발 경쟁을 심화시킬 수 있다.",
+   "keyPoints": [
+    "Z.ai가 허깅페이스를 통해 GLM-5.4의 가중치를 공개했다.",
+    "GLM-5.4는 신경망 레이어를 반복 실행하는 루프 트랜스포머 기반 모델이다.",
+    "공개된 모델은 FP8과 BF16 두 가지 형식이다.",
+    "엔비디아도 반복 연산 횟수를 조절할 수 있는 소형 모델을 선보였다."
+   ]
+  }
+ }
+}

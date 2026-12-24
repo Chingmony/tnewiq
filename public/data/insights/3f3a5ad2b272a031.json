@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3f3a5ad2b272a031",
+ "contentHash": "3c9e3f170328db05",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T19:00:31.151Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+   "summary": "Researchers have developed a method for purely tactile, goal-conditioned in-hand object reorientation using a multi-fingered robotic hand without vision. The robotic system uses only joint position and torque measurements, starting with no information about the initial object pose. The agent combines a learned particle-filter state estimator with a reinforcement learning policy, achieving high success rates in simulation and transferring zero-shot to a torque-controlled humanoid hand.",
+   "impact": "This research could provide new approaches for robotic manipulation in environments where vision is unavailable or limited. Security teams and technology users may note advancements in robust, touch-based control systems for physical hardware.",
+   "keyPoints": [
+    "Manipulates objects to a goal pose using only joint position and torque measurements without vision.",
+    "Requires the agent to identify unknown initial object poses through manipulation without dropping the object.",
+    "Combines a learned particle-filter state estimator with a reinforcement learning policy trained jointly in simulation.",
+    "Reaches a 92% success rate in simulation and transfers zero-shot to a torque-controlled humanoid hand with success rates between 76% and 95%."
+   ]
+  },
+  "km": {
+   "title": "ជំនឿក្នុងដៃ៖ ការតំរង់ទិសវត្ថុឡើងវិញដោយប្រើការប៉ះសុទ្ធសាធពីទីតាំងដើមដែលមិនស្គាល់",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីការតំរង់ទិសវត្ថុក្នុងដៃដែលជំរុញដោយគោលដៅនិងពឹងផ្អែកលើការប៉ះសុទ្ធសាធ ដោយប្រើដៃរ៉ូបូតដែលមានម្រាមដៃច្រើនដោយគ្មានការប្រើប្រាស់កាមេរ៉ា ឬទិដ្ឋភាពមើលឃើញ។ ប្រព័ន្ធនេះប្រើប្រាស់តែការវាស់វែងទីតាំងសន្លាក់និងកម្លាំងបង្វិល ដោយមិនមានព័ត៌មានអំពីទីតាំងវត្ថុដំបូងឡើយ។ ភ្នាក់ងារនេះរួមបញ្ចូលគ្នានូវកម្មវិធីប៉ាន់ស្មានស្ថានភាពតម្រងភាគល្អិតជាមួយគោលនយោបាយសិក្សាពង្រឹង ដែលសម្រេចបាននូវអត្រាជោគជ័យខ្ពស់ក្នុងការក្លែងធ្វើ និងផ្ទេរដោយផ្ទាល់ទៅកាន់ដៃមនុស្សយន្ត។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់នូវវិធីសាស្ត្រថ្មីៗសម្រាប់ការគ្រប់គ្រងរ៉ូបូតនៅក្នុងបរិយាកាសដែលការមើលឃើញមិនមាន ឬមានកម្រិត។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចកត់សម្គាល់ពីវឌ្ឍនភាពនៃប្រព័ន្ធគ្រប់គ្រងរឹងមាំដែលផ្អែកលើការប៉ះសម្រាប់ផ្នែករឹង។",
+   "keyPoints": [
+    "គ្រប់គ្រងវត្ថុទៅកាន់ទីតាំងគោលដៅដោយប្រើតែការវាស់វែងទីតាំងសន្លាក់និងកម្លាំងបង្វិលដោយគ្មានការមើលឃើញ។",
+    "តម្រូវឱ្យភ្នាក់ងារកំណត់អត្តសញ្ញាណទីតាំងវត្ថុដំបូងតាមរយៈការ χειρισដោយមិនទម្លាក់វត្ថុ។",
+    "រួមបញ្ចូលគ្នានូវកម្មវិធីប៉ាន់ស្មានស្ថានភាពតម្រងភាគល្អិតដែលបានរៀនជាមួយគោលនយោបាយសិក្សាពង្រឹង។",
+    "សម្រេចបានអត្រាជោគជ័យ ៩២% ក្នុងការក្លែងធ្វើ និងផ្ទេរទៅកាន់ដៃមនុស្សយន្តដែលមានអត្រាជោគជ័យពី ៧៦% ដល់ ៩៥%。"
+   ]
+  },
+  "zh-CN": {
+   "title": "掌中信念：基于未知初始位姿的纯触觉物体重定向",
+   "summary": "研究人员开发了一种纯触觉、条件目标的灵巧手物体内部重定向方法，使用多指机器人手且完全不依赖视觉。该系统仅使用关节位置和扭矩测量，在对初始物体位姿一无所知的情况下进行操作。智能体将学习到的粒子滤波器状态估计器与强化学习策略相结合，在模拟中取得了很高的成功率，并零样本迁移到了力矩控制的人形手上。",
+   "impact": "这项研究可能为在视觉受限或不可用的环境中进行机器人操作提供新的方法。技术用户可能会关注到基于触觉的物理硬件强大控制系统的进展。",
+   "keyPoints": [
+    "仅使用关节位置和扭矩测量来将物体重新定向到目标位姿，无需视觉。",
+    "要求智能体在不掉落物体的情况下，通过操作识别未知的初始物体位姿。",
+    "结合了学习到的粒子滤波器状态估计器与强化学习策略，并在模拟中共同训练。",
+    "在模拟中达到了92%的成功率，并以零样本方式迁移至力矩控制的人形手，成功率在76%到95%之间。"
+   ]
+  },
+  "ko": {
+   "title": "손 안의 믿음: 알려지지 않은 초기 자세에서의 순수 촉각 기반 물체 재방향화",
+   "summary": "연구진은 시각 정보 없이 관절 위치와 토크 측정값만을 사용하여 다지환 로봇 손으로 물체를 목표 자세로 조작하는 순수 촉각 기반 물체 재방향화 방법을 연구했다. 이 시스템은 초기 물체 자세에 대한 정보 없이 시작하며, 조작을 통해 자세를 파악해야 한다. 에이전트는 학습된 입자 필터 상태 추정기와 강화 학습 정책을 결합하여 시뮬레이션에서 높은 성공률을 달성하고 토크 제어 휴머노이드 손으로 제로샷 전송을 수행했다.",
+   "impact": "이번 연구는 시각을 사용할 수 없거나 제한된 환경에서 로봇 조작을 위한 새로운 접근 방식을 제공할 수 있다. 기술 사용자는 물리적 하드웨어를 위한 강력한 터치 기반 제어 시스템의 발전을 주목할 수 있다.",
+   "keyPoints": [
+    "시각 없이 관절 위치와 토크 측정값만 사용하여 물체를 목표 자세로 재방향화함.",
+    "에이전트가 물체를 떨어뜨리지 않고 조작을 통해 알 수 없는 초기 물체 자세를 식별해야 함.",
+    "학습된 입자 필터 상태 추정기와 강화 학습 정책을 결합하여 시뮬레이션에서 공동으로 학습함.",
+    "시뮬레이션에서 92%의 성공률에 도달하고 76%에서 95%의 성공률로 토크 제어 휴머노이드 손에 제로샷 전송됨."
+   ]
+  }
+ }
+}

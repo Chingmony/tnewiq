@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "de596fa1db4f9b58",
+ "contentHash": "73b5eb467d624b8b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T18:58:54.010Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Announcing Rust 1.101.0",
+   "summary": "The Rust team has announced the release of Rust 1.101.0, introducing several new features and configuration options. Key updates include configurable default compilation profiles in Cargo, per-function optimization controls, Cargo trim-paths for privacy and reproducibility, and a default switch to the git CLI for git dependencies. Users can update their environments using rustup update stable.",
+   "impact": "Developers could benefit from better control over code size, speed, and debugging through per-function optimization attributes and configurable compilation profiles. Security and privacy teams may find the new trim-paths feature useful for removing leaking absolute paths from build outputs, which also supports reproducible builds.",
+   "keyPoints": [
+    "Added build.profile and install.profile settings in Cargo for configurable default compilation profiles.",
+    "Stabilized per-function optimization controls with #[optimize(size)], #[optimize(speed)], and #[optimize(none)].",
+    "Introduced Cargo trim-paths to sanitize absolute paths in build outputs for improved privacy and reproducibility.",
+    "Cargo now uses the git CLI by default for fetching git dependencies when it is installed."
+   ]
+  },
+  "km": {
+   "title": "ប្រកាសចេញផ្សាយ Rust 1.101.0",
+   "summary": "ក្រុមការងារ Rust បានប្រកាសចេញផ្សាយកំណែថ្មី Rust 1.101.0 ដែលបាននាំមកនូវមុខងារ និងជម្រើសកំណត់រចនាសម្ព័ន្ធថ្មីៗជាច្រើន។ ការអាប់ដេតសំខាន់ៗរួមមាន កម្រងគំរូកុំព្យូទ័រលំនាំដើមដែលสามารถកំណត់រចនាសម្ព័ន្ធបានក្នុង Cargo ការគ្រប់គ្រងការបង្កើនប្រសិទ្ធភាពតាមមុខងារនីមួយៗ Cargo trim-paths សម្រាប់ឯកជនភាព និងការបង្កើតឡើងវិញ និងការផ្លាស់ប្តូរលំនាំដើមទៅប្រើប្រាស់ git CLI សម្រាប់ភាពអាស្រ័យរបស់ git ។ អ្នកប្រើប្រាស់អាចអាប់ដេតបរិស្ថានរបស់ពួកគេដោយប្រើប្រាស់ rustup update stable ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍អាចទទួលបានផលប្រយោជន៍ពីការគ្រប់គ្រងកាន់តែប្រសើរលើទំហំកូដ ល្បឿន និងការបំបាត់កំហុស តាមរយៈគុណលក្ខណៈបង្កើនប្រសិទ្ធភាពតាមមុខងារនីមួយៗ និងកម្រងគំរូកុំព្យូទ័រដែលអាចកំណត់រចនាសម្ព័ន្ធបាន។ ក្រុមសុវត្ថិភាព និងឯកជនភាពអាចយល់ឃើញថា មុខងារ trim-paths ថ្មីនេះមានប្រយោជន៍សម្រាប់ការលុបបំបាត់ផ្លូវλυងដាច់ខាតដែលលេចធ្លាយចេញពីលទ្ធផលនៃការបង្កើត ដែលគាំទ្រផងដែរដល់ការបង្កើតឡើងវិញ។",
+   "keyPoints": [
+    "បានបន្ថែមការកំណត់ build.profile និង install.profile នៅក្នុង Cargo សម្រាប់កម្រងគំរូកុំព្យូទ័រលំនាំដើមដែលអាចកំណត់រចនាសម្ព័ន្ធបាន។",
+    "បានស្ថិតិការគ្រប់គ្រងការបង្កើនប្រសិទ្ធភាពតាមមុខងារនីមួយៗជាមួយ #[optimize(size)], #[optimize(speed)] និង #[optimize(none)] ។",
+    "បានណែនាំ Cargo trim-paths ដើម្បីសម្អាតផ្លូវដាច់ខាតនៅក្នុងលទ្ធផលនៃការបង្កើត ដើម្បីភាពឯកជន និងការបង្កើតឡើងវិញកាន់តែប្រសើរ។",
+    "Cargo ឥឡូវនេះប្រើប្រាស់ git CLI ជាលំនាំដើមសម្រាប់ទាញយកភាពអាស្រ័យ git នៅពេលដែលវាត្រូវបានដំឡើង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "宣布发布 Rust 1.101.0",
+   "summary": "Rust 团队宣布发布新版本 Rust 1.101.0，带来了多项新功能和配置选项。主要更新包括 Cargo 中的可配置默认编译配置、按函数控制优化策略、用于隐私和可复现构建的 Cargo trim-paths，以及默认使用 git CLI 来获取 git 依赖项。用户可以使用 rustup update stable 更新其环境。",
+   "impact": "开发者可以通过按函数的优化属性和可配置的编译配置，更好地控制代码体积、运行速度和调试。安全和隐私团队可能会发现新的 trim-paths 功能有助于消除构建输出中泄露的绝对路径，这也有助于实现可复现构建。",
+   "keyPoints": [
+    "在 Cargo 中添加了 build.profile 和 install.profile 设置，用于实现可配置的默认编译配置。",
+    "稳定了按函数的优化控制，支持 #[optimize(size)]、#[optimize(speed)] 和 #[optimize(none)] 属性。",
+    "引入了 Cargo trim-paths，用于清理构建输出中的绝对路径，以提升隐私性和可复现性。",
+    "Cargo 现在在安装了 git CLI 的情况下，默认使用它来获取 git 依赖项。"
+   ]
+  },
+  "ko": {
+   "title": "Rust 1.101.0 출시 발표",
+   "summary": "Rust 팀은 여러 새로운 기능과 구성 옵션을 도입한 Rust의 새 버전 1.101.0의 출시를 발표했습니다. 주요 업데이트에는 Cargo의 설정 가능한 기본 컴파일 프로필, 함수별 최적화 제어, 프라이버시 및 재현 가능한 빌드를 위한 Cargo trim-paths, 그리고 git 종속성을 가져오기 위해 git CLI를 기본으로 사용하도록 변경된 사항이 포함됩니다. 사용자는 rustup update stable을 사용하여 환경을 업데이트할 수 있습니다.",
+   "impact": "개발자는 함수별 최적화 속성과 설정 가능한 컴파일 프로필을 통해 코드 크기, 속도, 디버깅을 더 잘 제어할 수 있는 이점을 얻을 수 있습니다. 보안 및 프라이버시 팀은 새로운 trim-paths 기능이 빌드 출력에서 유출되는 절대 경로를 제거하는 데 유용하며, 이는 재현 가능한 빌드도 지원한다는 점을 알게 될 수 있습니다.",
+   "keyPoints": [
+    "설정 가능한 기본 캄파일 프로필을 위해 Cargo에 build.profile 및 install.profile 설정이 추가되었습니다.",
+    "#[optimize(size)], #[optimize(speed)], #[optimize(none)]을 통한 함수별 최적화 제어가 안정화되었습니다.",
+    "프라이버시와 재현성을 향상시키기 위해 빌드 출력의 절대 경로를 정리하는 Cargo trim-paths가 도입되었습니다.",
+    "Cargo는 이제 설치되어 있는 경우 git 종속성을 가져올 때 git CLI를 기본으로 사용합니다."
+   ]
+  }
+ }
+}

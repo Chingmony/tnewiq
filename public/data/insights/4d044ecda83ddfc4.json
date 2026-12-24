@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4d044ecda83ddfc4",
+ "contentHash": "0e3968ea610624d5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T18:59:45.842Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "summary": "Researchers introduced WebsiteBench, a benchmark consisting of 70 full-stack websites designed to test whether AI agents can rebuild websites through browser exploration without source code access. In each task, an agent is given 16 hours to build an offline replica matching the appearance and behavior of a reference website. Evaluations across eight frontier models using 46,916 hidden tests showed overall pass rates ranging from 7.3% to 26.1%.",
+   "impact": "This research highlights current limitations in AI agents regarding browser-based exploration and code generation for complex workflows. Developers and security teams may need to address issues such as underexploration and failure to implement stateful behaviors when deploying AI agents for web development tasks.",
+   "keyPoints": [
+    "WebsiteBench includes 70 full-stack websites and evaluates AI agents using 46,916 hidden tests.",
+    "Agents have 16 hours to explore a reference website via browser and build a replica without source code access.",
+    "Claude Opus 5.5 achieved the highest overall test pass rate at 26.1%.",
+    "Providing Grok 4.6 with human exploration traces increased its mean per-site score from 2.8% to 9.8%."
+   ]
+  },
+  "km": {
+   "title": "WebsiteBench៖ តើភ្នាក់ងារ AI អាចបង្កើតគេហទំព័រឡើងវិញតាមរយៈការរុករកកម្មវិធីរុករកបណ្តាញដែរឬទេ?",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ WebsiteBench ដែលជាស្តង់ដារវាយតម្លៃមានគេហទំព័រពេញលេញចំនួន 70 ដើម្បីសាកល្បងថាតើភ្នាក់ងារ AI អាចសាងសង់គេហទំព័រឡើងវិញតាមរយៈការរុករកកម្មវិធីរុករកដោយមិនចាំបាច់ចូលមើលកូដប្រភព។ ក្នុងកិច្ចការនីមួយៗ ភ្នាក់ងារមានពេល 16 ម៉ោងដើម្បីស្វែងរកគេហទំព័រយោង និងបង្កើតកំណែត្រាប់តាមក្រៅបណ្តាញ។ ការវាយតម្លៃលើម៉ូដែលកម្រិតខ្ពស់ចំនួនប្រាំបីបានបង្ហាញពីអត្រាឆ្លងកាត់តេស្តសរុបចាប់ពី 7.3% ដល់ 26.1%។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញពីដែនកំណត់បច្ចុប្បន្ននៃភ្នាក់ងារ AI ក្នុងការរុករកផ្អែកលើកម្មវិធីរុករកនិងការបង្កើតកូដសម្រាប់លំហូរការងារស្មុគស្មាញ។ ក្រុមអភិវឌ្ឍន៍អាចនឹងត្រូវដោះស្រាយបញ្ហាដូចជាការរុករកមិនបានគ្រប់គ្រាន់នៅពេលដាក់ពង្រាយភ្នាក់ងារ AI ។",
+   "keyPoints": [
+    "WebsiteBench រួមបញ្ចូលគេហទំព័រពេញលេញចំនួន 70 និងប្រើប្រាស់ការធ្វើតេស្តលាក់ចំនួន 46,916 ។",
+    "ភ្នាក់ងារមានពេល 16 ម៉ោងដើម្បីរុករកគេហទំព័រយោងដោយគ្មានកូដប្រភព។",
+    "Claude Opus 5.5 ទទួលបានអត្រាឆ្លងកាត់តេស្តខ្ពស់បំផុត 26.1%។",
+    "ការផ្តល់នូវដានរុករករបស់មនុស្សដល់ Grok 4.6 បានបង្កើនពិន្ទុជាមធ្យមពី 2.8% ដល់ 9.8%។"
+   ]
+  },
+  "zh-CN": {
+   "title": "WebsiteBench：AI智能体能否通过浏览器探索重建网站？",
+   "summary": "研究人员推出了WebsiteBench，这是一个包含70个全栈网站的基准测试，旨在测试AI智能体是否能在无法访问源代码的情况下通过浏览器探索来重建网站。在每个任务中，智能体有16个小时的时间来探索参考网站并构建离线副本。对八个前沿模型的评估显示，总体测试通过率在7.3%到26.1%之间。",
+   "impact": "这项研究突显了当前AI智能体在基于浏览器的探索和复杂工作流代码生成方面的局限性。开发人员和安全团队在部署AI智能体执行网页开发任务时，可能需要解决诸如探索不足和无法实现状态行为等问题。",
+   "keyPoints": [
+    "WebsiteBench包含70个全栈网站，并使用46,916个隐藏测试来评估AI智能体。",
+    "智能体有16小时通过浏览器探索参考网站并在无源代码访问权限下构建副本。",
+    "Claude Opus 5.5取得了26.1%的最高总体测试通过率。",
+    "为Grok 4.6提供人类探索轨迹使其平均每站得分从2.8%提高到9.8%。"
+   ]
+  },
+  "ko": {
+   "title": "WebsiteBench: AI 에이전트가 브라우저 탐색을 통해 웹사이트를 다시 구축할 수 있는가?",
+   "summary": "연구원들은 소스 코드 접근 권한 없이 브라우저 탐색을 통해 AI 에이전트가 웹사이트를 재구축할 수 있는지 테스트하기 위해 70개의 풀스택 웹사이트로 구성된 벤치마크인 WebsiteBench를 소개했습니다. 각 작업에서 에이전트는 참조 웹사이트를 탐색하고 오프라인 복제본을 구축하기 위해 16시간의 시간이 주어집니다. 8개의 프론티어 모델을 대상으로 한 평가에서 전체 테스트 통과율은 7.3%에서 26.1% 사이로 나타났습니다.",
+   "impact": "이번 연구는 브라우저 기반 탐색 및 복잡한 워크플로우를 위한 코드 생성 분야에서 현재 AI 에이전트의 한계를 보여줍니다. 개발자와 보안 팀은 웹 개발 작업에 AI 에이전트를 배포할 때 탐색 부족 및 상태 유지 동작 구현 실패와 같은 문제를 해결해야 할 수 있습니다.",
+   "keyPoints": [
+    "WebsiteBench는 70개의 풀스택 웹사이트를 포함하며 46,916개의 숨겨진 테스트로 평가를 진행합니다.",
+    "에이전트는 소스 코드 접근 없이 브라우저를 통해 참조 웹사이트를 탐색하고 복제본을 구축할 16시간이 주어집니다.",
+    "Claude Opus 5.5는 26.1%의 가장 높은 전체 테스트 통과율을 기록했습니다.",
+    "Grok 4.6에 인간 탐색 추적 데이터를 제공하자 사이트당 평균 점수가 2.8%에서 9.8%로 상승했습니다."
+   ]
+  }
+ }
+}

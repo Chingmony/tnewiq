@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bf640562e3145200",
+ "contentHash": "6878571fb5a3cb85",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-24T19:00:19.602Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+   "summary": "Researchers investigated timestamp leakage in flow-based intrusion detection datasets, revealing that dropping the timestamp column does not fully remove capture time. They defined five channels through which time reaches flow features and audited six public releases, finding that an NTLFlowLyzer flow meter fault causes inter-arrival-time statistics to hold absolute Unix time for single-packet flow directions. This leak distorts machine learning detection results in both directions depending on when held-out attacks were captured.",
+   "impact": "This leakage can significantly distort evaluation metrics for intrusion detection models, artificially inflating or deflating performance based on capture schedules. Developers and security teams may need to fix underlying extraction faults or use leak-free baselines to ensure models generalize correctly to unseen attacks.",
+   "keyPoints": [
+    "Removing identifier and timestamp columns does not eliminate capture time from datasets.",
+    "An NTLFlowLyzer flow meter fault causes absolute Unix time to appear in inter-arrival-time statistics for flows with a single packet in a direction.",
+    "The leak affects 38 to 75 percent of flows across four audited releases from one provider.",
+    "Detection results using leaky features are distorted in both directions, making post-hoc corrections impossible."
+   ]
+  },
+  "km": {
+   "title": "ការលេចធ្លាយពេលវេលា (Timestamp) នៅក្នុងសំណុំទិន្នន័យរកឃើញការគំរាមកំហែងផ្អែកលើចរន្ត៖ មូលហេតុឫសគល់ ភាពញឹកញាប់ និងផលប៉ះពាល់",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលការលេចធ្លាយពេលវេលានៅក្នុងសំណុំទិន្នន័យរកឃើញការគំរាមកំហែងផ្អែកលើចរន្ត ដោយបានរកឃើញថាការលុបជួរឈរពេលវេលាចោលមិនអាចលុបបំបាត់ពេលវេលាចាប់យកទាំងស្រុងនោះទេ។ ពួកគេបានកំណត់ឆានែលចំនួនប្រាំដែលពេលវេលាអាចចូលទៅដល់លក្ខណៈពិសេសរបស់ចរន្ត និងបានត្រួតពិនិត្យការបញ្ចេញផ្សាយជាសាធារណៈចំនួនប្រាំូន។ កំហុសឆ្គងពីឧបករណ៍វាស់ចរន្ត NTLFlowLyzer បណ្តាលឱ្យស្ថិតិពេលវេលារវាងកញ្ចប់ទិន្នន័យរក្សាទុកពេលវេលា Unix ដាច់ខាត ដែលធ្វើឱ្យប៉ះពាល់ដល់ចរន្តពី ៣៨ ទៅ ៧៥ ភាគរយ។",
+   "impact": "ការលេចធ្លាយនេះអាចធ្វើឱ្យខូចទ្រង់ទ្រាយលទ្ធផលវាយតម្លៃសម្រាប់ម៉ូដែលរកឃើញការគំរាមកំហែង ដោយបង្កើន ឬបន្ថយសមត្ថភាពដោយសិប្បនិម្មិត។ ក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខប្រហែលជាត្រូវជួសជុលកំហុសឆ្គងទាញយកទិន្នន័យ ដើម្បីធានាថាម៉ូដែលធ្វើការទូទៅបានត្រឹមត្រូវ។",
+   "keyPoints": [
+    "ការដកហូតជួរឈរអត្តសញ្ញាណ និងពេលវេលាមិនលុបបំបាត់ពេលវេលាចាប់យកពីសំណុំទិន្នន័យឡើយ។",
+    "កំហុសឆ្គងឧបករណ៍វាស់ចរន្ត NTLFlowLyzer បង្កឱ្យមានម៉ោង Unix ដាច់ខាតនៅក្នុងស្ថិតិពេលវេលារវាងកញ្ចប់ទិន្នន័យ។",
+    "ការលេចធ្លាយនេះប៉ះពាល់ដល់ ៣៨ ដល់ ៧៥ ភាគរយនៃចរន្តទិន្នន័យ។",
+    "លទ្ធផលរកឃើញដែលប្រើប្រាស់លក្ខណៈពិសេសមានការលេចធ្លាយត្រូវបានខូចទ្រង់ទ្រាយទាំងសងខាង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "基于流的入侵检测数据集中的时间戳泄露：根本原因、普遍性与影响",
+   "summary": "研究人员调查了基于流的入侵检测数据集中的时间戳泄露问题，发现删除时间戳列并不能完全消除捕获时间。他们定义了时间进入流特征的五个渠道，并审核了六个公开版本，发现 NTLFlowLyzer 流测量器的故障导致单包流方向的到达间隔时间统计数据包含绝对 Unix 时间。这种泄露会根据留存攻击的捕获时间，双向扭曲机器学习检测结果。",
+   "impact": "这种泄露可能会严重扭曲入侵检测模型的评估指标，根据捕获计划人为地提高或降低性能。开发人员和安全团队可能需要修复潜在的提取故障或使用无泄露的基准，以确保模型能够正确泛化到未见过的攻击。",
+   "keyPoints": [
+    "删除标识符和时间戳列并不能从数据集中消除捕获时间。",
+    "NTLFlowLyzer 流测量器故障导致单个数据包流方向的到达间隔时间统计中出现绝对 Unix 时间。",
+    "该泄露影响了某提供商四个受审核版本中 38% 到 75% 的流。",
+    "使用含泄露特征的检测结果会在双向发生扭曲，因此无法在事后进行修正。"
+   ]
+  },
+  "ko": {
+   "title": "플로우 기반 침입 탐지 데이터셋의 타임스탬프 유출: 근본 원인, 유행 및 영향",
+   "summary": "연구원들은 플로우 기반 침입 탐지 데이터셋의 타임스탬프 유출을 조사한 결과 타임스탬프 열을 제거해도 캡처 시간이 완전히 제거되지 않는다는 사실을 밝혔습니다. 시간 이 플로우 특성에 도달하는 5가지 채널을 정의하고 6개의 공개 버전을 감사한 결과, NTLFlowLyzer 플로우 미터 결함으로 인해 단일 패킷 플로우 방향의 도착 간격 시간 통계에 절대 Unix 시간이 포함된다는 것을 발견했습니다. 이 유출은 보류된 공격이 캡처된 시점에 따라 머신러닝 탐지 결과를 양방향으로 왜곡합니다.",
+   "impact": "이러한 유출은 캡처 일정에 따라 성능을 인위적으로 높이거나 낮추어 침입 탐지 모델의 평가 지표를 크게 왜곡할 수 있습니다. 개발자와 보안 팀은 모델이 보이지 않는 공격에 대해 올바르게 일반화되도록 근본적인 추출 결함을 수정하거나 유출이 없는 기준선을 사용해야 할 수 있습니다.",
+   "keyPoints": [
+    "식별자 및 타임스탬프 열을 제거해도 데이터셋에서 캡처 시간이 제거되지 않습니다.",
+    "NTLFlowLyzer 플로우 미터 결함으로 인해 단방향 패킷이 있는 플로우의 도착 간격 시간 통계에 절대 Unix 시간이 나타납니다.",
+    "이 유출은 한 제공업체의 감사된 4개 버전 전반에서 플로우의 38%~75%에 영향을 미칩니다.",
+    "유출된 특성을 사용하는 탐지 결과는 양방향으로 왜곡되어 사후 수정이 불가능합니다."
+   ]
+  }
+ }
+}
