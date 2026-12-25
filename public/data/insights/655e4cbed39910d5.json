@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "655e4cbed39910d5",
+ "contentHash": "feb7b35f6aaca2a1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T06:14:39.994Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Jync v2.8.1 Scheduled Operations Reports, Alert Recovery Logs, and Cross-Database DDL Compatibility Fixes",
+   "summary": "Jync v2.8.1 has been released with new scheduled operations reports and alert recovery logs. The update also improves notification templates and AI operations queries, while addressing issues related to cross-database column default value DDL conversions, SQL body semantics, and real-time synchronization, CDC, and ETL boundaries.",
+   "impact": "This release could help development and operations teams manage alerts and automated reporting more effectively. The bug fixes may improve reliability in cross-database environments and data synchronization tasks.",
+   "keyPoints": [
+    "Added support for multiple scheduled daily, weekly, and monthly operations reports under configuration management.",
+    "Included alert recovery logs and enhanced notification templates and AI operations queries.",
+    "Fixed cross-database column default value DDL conversions and SQL body semantics.",
+    "Addressed edge cases in real-time synchronization, CDC, and ETL."
+   ]
+  },
+  "km": {
+   "title": "Jync v2.8.1 · របាយការណ៍ថែទាំកំណត់ពេល កំណត់ហេតុស្តារការជូនដំណឹង និងការជួសជុលភាពឆបគ្នា DDL ឆ្លងមូលដ្ឋានទិន្នន័យ",
+   "summary": "Jync v2.8.1 ត្រូវបានបញ្ចេញដោយបានបន្ថែមរបាយការណ៍ថែទាំកំណត់ពេលជាច្រើន និងកំណត់ហេតុស្តារការជូនដំណឹង។ កំណែនេះក៏បានកែលម្អគំរូនំាដំណឹង និងការសាកសួរការថែទាំដោយ AI ព្រមទាំងបានជួសជុលបញ្ហា DDL សម្រាប់ការបម្លែងតម្លៃលំនាំដើមនៃ σាមឆ្លងមូលដ្ឋានទិន្នន័យ និងដែនកំណត់ស៊ីឃ្យូអែលផងដែរ។",
+   "impact": "ការអាប់ដេតនេះអាចជួយឱ្យក្រុមអភិវឌ្ឍន៍ និងប្រតិបត្តិការគ្រប់គ្រងការជូនដំណឹង និងរបាយការណ៍ស្វ័យប្រវត្តិបានល្អប្រសើរ។ ការជួសជុលកំហុសអាចបង្កើនភាពទុកចិត្តក្នុងបរិស្ថានមូលដ្ឋានទិន្នន័យឆ្លងគ្នា និងកិច្ចការធ្វើសមកាលកម្មទិន្នន័យ។",
+   "keyPoints": [
+    "បានបន្ថែមការគាំទ្រសម្រាប់របាយការណ៍ថែទាំប្រចាំថ្ងៃ ប្រចាំសប្តាហ៍ និងប្រចាំខែជាច្រើនក្រោមការគ្រប់គ្រងការកំណត់។",
+    "បានដាក់បញ្ចូលកំណត់ហេតុស្តារការជូនដំណឹង និងបានកែលម្អគំរូនំាដំណឹង និងការសាកសួរការថែទាំដោយ AI។",
+    "បានជួសជុលការបម្លែងតម្លៃលំនាំដើមនៃ σាមឆ្លងមូលដ្ឋានទិន្នន័យ និងន័យនាក្នុងកូដ SQL។",
+    "បានដោះស្រាយបញ្ហាព្រំដែនក្នុងការធ្វើសមកាលកម្មពេលវេលាពិតប្រាកដ CDC និង ETL។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复",
+   "summary": "Jync v2.8.1 发布，版本新增了多条定时运维报告与告警恢复日志，完善了通知模板与 AI 运维查询。同时，该版本集中修复了跨库列默认值 DDL 转换、SQL 正文语义及实时同步、CDC、ETL 边界问题。",
+   "impact": "此次更新可能有助于开发和运维团队更有效地管理告警与自动化报告。相关修复可能会提高跨数据库环境以及数据同步任务中的稳定性和兼容性。",
+   "keyPoints": [
+    "配置管理新增支持多条日报、周报和月报等定时运维报告。",
+    "新增告警恢复日志，并完善了通知模板与 AI 运维查询功能。",
+    "集中修复了跨库列默认值 DDL 转换以及 SQL 正文语义问题。",
+    "解决了实时同步、CDC 和 ETL 的边界问题。"
+   ]
+  },
+  "ko": {
+   "title": "Jync v2.8.1 · 정기 운영 보고서, 경고 복구 로그 및 크로스 데이터베이스 DDL 호환성 수정",
+   "summary": "Jync v2.8.1이 출시되어 여러 개의 정기 운영 보고서와 경고 복구 로그가 추가되었으며 알림 템플릿과 AI 운영 쿼리가 개선되었습니다. 또한 크로스 데이터베이스 열 기본값 DDL 변환, SQL 본문 의미 및 실시간 동기화, CDC, ETL 경계 문제가 집중적으로 수정되었습니다.",
+   "impact": "이번 업데이트는 개발 및 운영 팀이 경고와 자동화된 보고서를 더 효과적으로 관리하는 데 도움을 줄 수 있습니다. 버그 수정은 크로스 데이터베이스 환경 및 데이터 동기화 작업의 신뢰성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "구성 관리 하에 여러 개의 일간, 주간, 월간 정기 운영 보고서 지원이 추가되었습니다.",
+    "경고 복구 로그가 포함되었으며 알림 템플릿과 AI 운영 쿼리가 개선되었습니다.",
+    "크로스 데이터베이스 열 기본값 DDL 변환 및 SQL 본문 의미 오류가 수정되었습니다.",
+    "실시간 동기화, CDC 및 ETL의 경계 문제가 해결되었습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0b000f85d4ea6552",
+ "contentHash": "352150ca456aadf9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T06:15:04.755Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "summary": "Researchers introduced RSIBench, a benchmark designed to test whether AI agents can improve their own open-source Pi harnesses while model weights remain fixed. In this recursive self-improvement loop, agents revise their harnesses based on task trajectories to solve tasks and propose subsequent revisions. The evaluation covers seven models across 100 tasks in Terminal, Environment Learning, Software Engineering, and Science, with final harnesses tested on held-out tasks.",
+   "impact": "This research could help developers and security teams understand the generalization capabilities of recursive self-improvement in AI agents. The findings may show that performance gains on training tasks do not always transfer to unseen tasks, highlighting the importance of rigorous held-out evaluations.",
+   "keyPoints": [
+    "RSIBench tests if agents can improve their own harnesses and generalize gains to unseen tasks.",
+    "Claude Opus 5 achieved an RSI lift of +8.33 percentage points across all held-out tasks.",
+    "GPT-5.5 showed a small overall gain of +0.55 pp, losing 8.33 pp on held-out tasks despite improving on Science training tasks.",
+    "The benchmark evaluates seven models across 100 tasks spanning four domains."
+   ]
+  },
+  "km": {
+   "title": "RSIBench៖ តើភ្នាក់ងារ AI អាចកែលម្អខ្សាច់សង្វាក់ (Harnesses) ផ្ទាល់ខ្លួនបានដែរឬទេ?",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ RSIBench ដែលជាគោលស្ដង់ដារសម្រាប់សាកល្បងថាតើភ្នាក់ងារ AI អាចកែលម្អខ្សាច់សង្វាក់ Pi ប្រភពបើកចំហរបស់ខ្លួនខណៈពេលដែលទម្ងន់គំរូនៅតែគ្មានការប្រែប្រួល។ នៅក្នុងរង្វិលជុំនៃការកែលម្អដោយខ្លួនឯងនេះ ភ្នាក់ងារកែសម្រួលខ្សាច់សង្វាក់របស់ពួកគេដោយផ្អែកលើគន្លងភារកិច្ចដើម្បីដោះស្រាយបញ្ហា។ ការវាយតម្លៃនេះគ្របដណ្តប់លើគំរូចំនួនប្រាំពីរនៅលើភារកិច្ចចំនួន 100 ឆ្លងកាត់ផ្នែក Terminal, ការសិក្សាបរិស្ថាន, វិស្វកម្មសូហ្វវែរ និងវិទ្យាសាស្ត្រ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខឱ្យយល់កាន់តែច្បាស់អំពីសមត្ថភាពទូទៅនៃការកែលម្អដោយខ្លួនឯងនៅក្នុងភ្នាក់ងារ AI ។ ការរកឃើញទាំងនេះអាចបង្ហាញថាការកើនឡើងនៃការអនុវត្តលើការបណ្តុះបណ្តាលមិនតែងតែផ្ទេរទៅកាន់ភារកិច្ចដែលមិនធ្លាប់ឃើញនោះទេ។",
+   "keyPoints": [
+    "RSIBench សាកល្បងថាតើភ្នាក់ងារអាចកែលម្អខ្សាច់សង្វាក់ផ្ទាល់ខ្លួននិងទូទៅភាពនៃការទទួលបានទៅកាន់ភារកិច្ចថ្មីដែរឬទេ។",
+    "Claude Opus 5 សម្រេចបានការកើនឡើង RSI ចំនួន +8.33 ភាគរយនៅលើភារកិច្ចដែលបានរក្សាទុក។",
+    "GPT-5.5 បានបង្ហាញការកើនឡើងសរុបតិចតួចចំនួន +0.55 ភាគរយ ប៉ុន្តែបានធ្លាក់ចុះ 8.33 ភាគរយលើភារកិច្ចដែលបានរក្សាទុក។",
+    "គោលស្ដង់ដារនេះវាយតម្លៃគំរូប្រាំពីរលើភារកិច្ចចំនួន 100 ក្នុងវិស័យចំនួនបួន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "RSIBench：AI智能体能否改进自己的运行框架？",
+   "summary": "研究人员推出了RSIBench，这是一个用于测试AI智能体是否能在模型权重保持固定的情况下改进其开源Pi运行框架的基准。在这个递归自我改进的循环中，智能体利用任务轨迹来修改其运行框架，以解决任务并提出下一次修改。该评估涵盖了终端、环境学习、软件工程和科学领域的100个任务中的七个模型。",
+   "impact": "这项研究可以帮助开发人员和安全团队了解AI智能体中递归自我改进的泛化能力。研究结果表明，训练任务上的性能提升并不总是能转移到未见过的任务上，这凸显了严格进行保留任务评估的重要性。",
+   "keyPoints": [
+    "RSIBench测试智能体是否能改进自己的运行框架并将收益泛化到未见过的任务中。",
+    "Claude Opus 5在所有保留任务上实现了+8.33个百分点的RSI提升。",
+    "GPT-5.5的总增幅较小（+0.55个百分点），尽管在科学训练任务上有所改进，但在保留任务上却下降了8.33个百分点。",
+    "该基准对跨越四个领域的100个任务中的七个模型进行了评估。"
+   ]
+  },
+  "ko": {
+   "title": "RSIBench: AI 에이전트가 자체 하네스를 개선할 수 있는가?",
+   "summary": "연구원들은 모델 가중치가 고정된 상태에서 AI 에이전트가 오픈 소스 Pi 하네스를 자체적으로 개선할 수 있는지 테스트하기 위해 설계된 벤치마크인 RSIBench를 도입했습니다. 이 재귀적 자기 개선 루프에서 에이전트는 작업 궤적을 사용하여 하네스를 수정하고 작업을 해결하며 다음 수정을 제안합니다. 이번 평가는 터미널, 환경 학습, 소프트웨어 공학, 과학 분야의 100개 작업에서 7개 모델을 대상으로 진행되었습니다.",
+   "impact": "이번 연구는 개발자와 보안 팀이 AI 에이전트의 재귀적 자기 개선 일반화 능력을 이해하는 데 도움을 줄 수 있습니다. 연구 결과는 훈련 작업에서의 성능 향상이 보류된 작업으로 항상 전이되지는 않음을 보여주며, 엄격한 보류 작업 평가의 중요성을 강조합니다.",
+   "keyPoints": [
+    "RSIBench는 에이전트가 자신의 하네스를 개선하고 이점을 보류된 작업으로 일반화할 수 있는지 테스트합니다.",
+    "Claude Opus 5는 모든 보류된 작업에서 +8.33 퍼센트 포인트의 RSI 향상을 달성했습니다.",
+    "GPT-5.5는 전체적으로 +0.55 pp의 작은 상승을 보였으며 과학 훈련 작업에서는 향상되었으나 보류된 작업에서는 8.33 pp 하락했습니다.",
+    "이 벤치마크는 4개 도메인에 걸쳐 100개의 작업에서 7개의 모델을 평가합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f09f1e16553f4979",
+ "contentHash": "cfdac0870a27994e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T06:12:28.852Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Master Data Platform 1.9.0 Released, Focusing on Single Sign-On and Open Platform",
+   "summary": "MDP Master Data Platform version 1.9.0 has been released with updates covering the period from November 23, 2026 to December 24, 2026. The update includes 20 backend commits, 22 frontend commits, and 2 mobile commits. Key updates involve adding a unified event mechanism and a switchable message queue under mdp-base.",
+   "impact": "Developers and teams using MDP could benefit from the new unified event mechanism and switchable message queue, which decouple business code from direct Spring utility calls. This may improve system architecture flexibility and event management.",
+   "keyPoints": [
+    "MDP Master Data Platform V1.9.0 update cycle ran from 2026-11-23 to 2026-12-24.",
+    "The release includes 20 backend commits, 22 frontend commits, and 2 mobile commits.",
+    "A new unified event mechanism and switchable message queue were added under mdp-base."
+   ]
+  },
+  "km": {
+   "title": "MDP 1.9.0 ត្រូវបានចេញផ្សាយ ដោយផ្តោតលើការដោះស្រាយការចុះឈ្មោះចូលតែមួយ និងវេទិកាបើកចំហ",
+   "summary": "វេទិកាទិន្នន័យមេ MDP កំណែ V1.9.0 ត្រូវបានចេញផ្សាយជាមួយនឹងការអាប់ដេតក្នុងអំឡុងពេលថ្ងៃទី ២៣ ខែវិច្ឆិកា ឆ្នាំ ២០២៦ ដល់ថ្ងៃទី ២៤ ខែធ្នូ ឆ្នាំ ២០២៦។ ការអាប់ដេតនេះរួមបញ្ចូលទាំងការបញ្ជូនបន្ត backend ចំនួន ២០ ការបញ្ជូន frontend ចំនួន ២២ និងការបញ្ជូន mobile ចំនួន ២។ ការអាប់ដេតសំខាន់ៗរួមមានការបន្ថែមយន្តការព្រឹត្តិការណ៍ ഏകified និងជួរសារដែលអាចប្តូរបានក្រោម mdp-base។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមការងារដែលប្រើប្រាស់ MDP អាចទទួលបានអត្ថប្រយោជន៍ពីយន្តការព្រឹត្តិការណ៍ ഏകified និងជួរសារថ្មី ដែលបំបែកកូដអាជីវកម្មចេញពីការហៅឧបករណ៍ Spring ដោយផ្ទាល់។ នេះអាចជួយបង្កើនភាពបត់បែននៃស្ថាបត្យកម្មប្រព័ន្ធ។",
+   "keyPoints": [
+    "វដ្តនៃការអាប់ដេតរបស់ MDP V1.9.0 គឺចាប់ពីថ្ងៃទី ២៣-១១-២០២៦ ដល់ថ្ងៃទី ២៤-១២-២០២៦។",
+    "ការចេញផ្សាយនេះមានការបញ្ជូន backend ២០ ការបញ្ជូន frontend ២២ និងការបញ្ជូន mobile ២។",
+    "បានបន្ថែមយន្តការព្រឹត្តិការណ៍ ഏകified ថ្មី និងជួរសារដែលអាចប្តូរបានក្រោម mdp-base។"
+   ]
+  },
+  "zh-CN": {
+   "title": "主数据平台1.9.0发布，专注解决单点登录和开放平台",
+   "summary": "MDP主数据平台发布了V1.9.0升级版本，更新周期为2026年11月23日至2026年12月24日。本次更新包含后端20次提交、前端22次提交以及移动端2次提交。主要更新内容包括在mdp-base下新增统一事件机制与可切换的消息队列。",
+   "impact": "使用MDP的开发团队可以通过新增的统一事件机制和可切换消息队列解耦业务代码，使业务逻辑不再直接调用Spring工具类发布事件。这可能会提升系统的架构灵活性和模块化管理能力。",
+   "keyPoints": [
+    "MDP主数据平台V1.9.0更新周期为2026-11-23至2026-12-24。",
+    "版本包含后端20次提交、前端22次提交和移动端2次提交。",
+    "在mdp-base下新增了md-event模块组以实现统一事件机制与可切换消息队列。"
+   ]
+  },
+  "ko": {
+   "title": "마스터 데이터 플랫폼 1.9.0 출시, 싱글 사인온 및 오픈 플랫폼 해결에 집중",
+   "summary": "MDP 마스터 데이터 플랫폼 V1.9.0 버전이 2026년 11월 23일부터 2026년 12월 24일까지의 업데이트 주기로 출시되었습니다. 이번 업데이트에는 백엔드 커밋 20회, 프론트엔드 커밋 22회, 모바일 커밋 2회가 포함되었습니다. 주요 업데이트 내용으로는 mdp-base 하위에 통합 이벤트 메커니즘과 전환 가능한 메시지 큐가 추가되었습니다.",
+   "impact": "MDP를 사용하는 개발자와 팀은 새로운 통합 이벤트 메커니즘과 전환 가능한 메시지 큐를 통해 비즈니스 코드를 Spring 유틸리티 호출로부터 분리할 수 있습니다. 이는 시스템 아키텍처의 유연성과 이벤트 관리 효율성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "MDP 마스터 데이터 플랫폼 V1.9.0 업데이트 주기는 2026-11-23부터 2026-12-24까지입니다.",
+    "백엔드 20회, 프론트엔드 22회, 모바일 2회의 커밋이 포함되었습니다.",
+    "mdp-base 하위에 md-event 모듈 그룹이 추가되어 통합 이벤트 메커니즘을 제공합니다."
+   ]
+  }
+ }
+}

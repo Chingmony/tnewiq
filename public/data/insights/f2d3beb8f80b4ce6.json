@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f2d3beb8f80b4ce6",
+ "contentHash": "bd2937aeab85a8a5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T06:15:39.919Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+   "summary": "Researchers have proposed Multi-Objective GEPA (MO-GEPA), which extends GEPA's optimization with Pareto-aware candidate selection and a diversity-aware archive to handle competing objectives like maximizing accuracy and minimizing cost. Unlike template-based methods, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across multiple tasks and models show that MO-GEPA variants outperform alternatives like MO-CAPO and NSGA-II-PO in noisy R2 and hypervolume metrics.",
+   "impact": "This method could help developers and technology users achieve better accuracy-cost trade-offs when optimizing prompts for large language models. The diversity-aware archive may allow teams to retain efficient, compact prompt sets without sacrificing training-set hypervolume.",
+   "keyPoints": [
+    "MO-GEPA extends GEPA with Pareto-aware candidate selection and a diversity-aware archive.",
+    "Mutations are generated through reflection on execution feedback rather than template-based crossover.",
+    "MO-GEPA variants outperformed MO-CAPO and NSGA-II-PO in five of six model-dataset settings.",
+    "The diversity-aware archive retains 36% fewer prompts while preserving 99.2% of its training-set hypervolume."
+   ]
+  },
+  "km": {
+   "title": "MO-GEPA៖ ការស្វែងរកពហុគោលដៅយល់ដឹងពី Pareto ក្នុងការវិវត្តអត្ថបទสะท้อน",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើងនូវ Multi-Objective GEPA (MO-GEPA) ដែលពង្រីកការបង្កើនប្រសិទ្ធភាពរបស់ GEPA ជាមួយនឹងការជ្រើសរើសបេក្ខជនយល់ដឹងពី Pareto និងប័ណ្ណសារយល់ដឹងពីភាពចម្រុះ ដើម្បីគ្រប់គ្រងគោលដៅប្រកួតប្រជែង។ មិនដូចវិធីសាស្ត្រផ្អែកលើគំរូទេ MO-GEPA បង្កើតការបំប្លែងតាមរយៈការឆ្លុះបញ្ចាំងលើមតិកែលម្អនៃការប្រតិបត្តិ។ ការវាយតម្លៃបង្ហាញថា variants របស់ MO-GEPA ដំណើរការល្អជាងជម្រើសផ្សេងទៀតក្នុងការវាស់វែង noisy R2 និង hypervolume។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាទទួលបានតុល្យភាពរវាងភាពត្រឹមត្រូវ និងតម្លៃកាន់តែប្រសើរ នៅពេលបង្កើនប្រសិទ្ធភាពប្រអប់បញ្ចូលសម្រាប់ម៉ូដែលភាសាខ្នាតធំ។",
+   "keyPoints": [
+    "MO-GEPA ពង្រីក GEPA ជាមួយការជ្រើសរើសបេក្ខជនយល់ដឹងពី Pareto និងប័ណ្ណសារយល់ដឹងពីភាពចម្រុះ។",
+    "ការបំប្លែងត្រូវបានបង្កើតឡើងតាមរយៈការឆ្លុះបញ្ចាំងលើមតិកែលម្អនៃការប្រតិបត្តិ។",
+    "variants របស់ MO-GEPA ដំណើរការល្អជាង MO-CAPO និង NSGA-II-PO ក្នុងការកំណត់ការកំណត់ម៉ូដែល-ชุดទិន្នន័យប្រាំក្នុងចំណោមប្រាំមួយ។",
+    "ប័ណ្ណសារយល់ដឹងពីភាពចម្រុះរក្សាទុក prompt តិចជាង 36% ខណៈពេលដែលរក្សាទុក hypervolume 99.2%។"
+   ]
+  },
+  "zh-CN": {
+   "title": "MO-GEPA：反射文本演化中的Pareto感知多目标搜索",
+   "summary": "研究人员提出了多目标GEPA（MO-GEPA），它通过Pareto感知的候选选择和多样性感知归档扩展了GEPA的优化，以应对最大化准确率和最小化成本等互相冲突的目标。与基于模板的方法不同，MO-GEPA通过对执行反馈的反思来生成变异。对多个任务和模型的评估表明，MO-GEPA变体在噪声R2和超体积指标上优于MO-CAPO和NSGA-II-PO。",
+   "impact": "该方法可能帮助开发人员和技术用户在为大型语言模型优化提示词时获得更好的准确率与成本权衡。多样性感知的归档可能使团队能够在不牺牲训练集超体积的情况下保留精简实用的提示词集。",
+   "keyPoints": [
+    "MO-GEPA通过Pareto感知候选选择和多样性感知归档扩展了GEPA。",
+    "通过对执行反馈的反思来生成变异，而不是基于模板的交叉。",
+    "在六个模型-数据集设置中的五个中，MO-GEPA变体优于MO-CAPO和NSGA-II-PO。",
+    "多样性感知归档少保留了36%的提示词，同时平均保留了99.2%的训练集超体积。"
+   ]
+  },
+  "ko": {
+   "title": "MO-GEPA: 성찰적 텍스트 진화에서의 파레토 인식 다목적 검색",
+   "summary": "연구진은 작업 정확도 극대화와 추론 비용 최소화 같은 상충되는 목표를 다루기 위해 파레토 인식 후보 선택 및 다양성 인식 아카이브로 GEPA의 최적화를 확장한 Multi-Objective GEPA(MO-GEPA)를 제안했습니다. 템플릿 기반 방식과 달리 MO-GEPA는 실행 피드백에 대한 성찰을 통해 변이를 생성합니다. 여러 작업과 모델에 대한 평가는 MO-GEPA 변형이 노이즈 R2 및 초체적 지표에서 MO-CAPO와 NSGA-II-PO보다 우수함을 보여줍니다.",
+   "impact": "이 방법은 개발자와 기술 사용자가 대규모 언어 모델용 프롬프트를 최적화할 때 더 나은 정확도와 비용 균형을 달성하는 데 도움을 줄 수 있습니다. 다양성 인식 아카이브는 팀이 훈련 세트 초체적을 희생하지 않고도 효율적이고 간결한 프롬프트 세트를 유지할 수 있도록 할 수 있습니다.",
+   "keyPoints": [
+    "MO-GEPA는 파레토 인식 후보 선택 및 다양성 인식 아카이브로 GEPA를 확장합니다.",
+    "템플릿 기반 교차 대신 실행 피드백에 대한 성찰을 통해 변이가 생성됩니다.",
+    "MO-GEPA 변형은 6개의 모델-데이터셋 설정 중 5개에서 MO-CAPO 및 NSGA-II-PO보다 우수한 성능을 보였습니다.",
+    "다양성 인식 아카이브는 훈련 세트 초체적의 99.2%를 유지하면서 36% 더 적은 프롬프트를 보존합니다."
+   ]
+  }
+ }
+}

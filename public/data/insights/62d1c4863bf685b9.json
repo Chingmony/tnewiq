@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "62d1c4863bf685b9",
+ "contentHash": "bd3050db24a58f76",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T06:16:03.316Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Learning to Trade Efficiently with Financial World Models",
+   "summary": "Researchers investigated whether learning to predict the world can outperform directly learning to act in financial markets under a fixed compute budget. They derived an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning. They also introduced LeJEPA-WM, a financial world model that autoregressively predicts frozen market representations before training a lightweight policy head to maximize portfolio Sharpe ratio. Ten years of backtesting showed that this approach achieves higher out-of-sample Sharpe ratios than direct supervision and return-prediction baselines using a fraction of their training compute.",
+   "impact": "This research could provide developers and quantitative teams with a more compute-efficient approach for training trading policies in environments with low signal-to-noise ratios. By separating predictive learning from policy learning, systems may achieve better out-of-sample performance while using fewer compute resources.",
+   "keyPoints": [
+    "Investigated optimal compute allocation between task-agnostic predictive learning and task-specific policy learning in financial markets.",
+    "Introduced LeJEPA-WM, a financial world model predicting pretrained, frozen market representations.",
+    "Trained a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs.",
+    "Achieved higher out-of-sample Sharpe ratios than direct supervision and return-prediction baselines across ten years of backtesting."
+   ]
+  },
+  "km": {
+   "title": "ការរៀនធ្វើពាណិជ្ជកម្មប្រកបដោយប្រសិទ្ធភាពជាមួយគំរូពិភពលោកហិរញ្ញវត្ថុ",
+   "summary": "អ្នកស្រាវជ្រាវបានស៊ើបអង្កេតថាតើការរៀនព្យាករណ៍ពិភពលោកអាចយកឈ្នះលើការរៀនធ្វើសកម្មភាពដោយផ្ទាល់នៅក្នុងទីផ្សារហិរញ្ញវត្ថុក្រោមថវិកាគណនាថេរដែរឬទេ។ ពួកគេបានបង្កើតគំរូ LeJEPA-WM ដែលជាគំរូពិភពលោកហិរញ្ញវត្ថុព្យាករណ៍ការតំណាងទីផ្សារដែលត្រូវបានបង្កកជាមុន។ ការធ្វើតេស្តត្រឡប់ក្រោយរយៈពេលដប់ឆ្នាំបានបង្ហាញថាវិធីសាស្ត្រនេះទទួលបានសមាមាត្រ Sharpe ក្រៅគំរូខ្ពស់ជាងការត្រួតពិនិត្យផ្ទាល់ដោយប្រើប្រាស់ការគណនាតិចតួច។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវវិធីសាស្ត្រដែលមានប្រសិទ្ធភាពក្នុងការគណនាសម្រាប់ការបណ្តុះបណ្តាលគោលនយោបាយជួញដូរនៅក្នុងបរិយាកាសដែលមានសញ្ញាទាប។ ប្រព័ន្ធអាចទទួលបានដំណើរការល្អប្រសើរខណៈពេលដែលប្រើប្រាស់ធនធានគណនាតិចជាងមុន។",
+   "keyPoints": [
+    "បានស៊ើបអង្កេតការបែងចែកការគណនាអតិបរមារវាងការរៀនព្យាករណ៍និងការរៀនគោលនយោបាយជាក់លាក់។",
+    "បានណែនាំ LeJEPA-WM ដែលជាគំរូពិភពលោកហិរញ្ញវត្ថុ។",
+    "បានបណ្តុះបណ្តាលផ្នែកគោលនយោបាយទម្ងន់ស្រាលដើម្បីបង្កើនសមាមាត្រ Sharpe នៃផលប័ត្រ។",
+    "ទទួលបានសមាមាត្រ Sharpe ក្រៅគំរូខ្ពស់ជាងមុនក្នុងការធ្វើតេស្តត្រឡប់ក្រោយរយៈពេលដប់ឆ្នាំ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "利用金融世界模型高效学习交易",
+   "summary": "研究人员在固定计算预算下，探讨了学习预测世界是否能胜任直接在金融市场中进行行动的学习。他们推导出了任务无关预测学习与任务特定策略学习之间的最优计算分配，并引入了LeJEPA-WM金融世界模型，该模型能自回归预测预训练的冻结市场表示。经过十年带有稳健交易成本模型的回测，该方法在最大的评估计算预算下，以极小部分的训练计算量实现了比直接监督和收益预测基线更高的样本外夏普比率。",
+   "impact": "这项研究可以为开发人员和量化团队提供一种在信噪比较低的环境中训练交易策略的更具计算效率的方法。通过将预测学习与策略学习分离，系统可能在消耗更少计算资源的同时获得更好的样本外性能。",
+   "keyPoints": [
+    "研究了金融市场中预测学习与策略学习之间的最优计算分配。",
+    "推出了LeJEPA-WM金融世界模型，用于自回归预测预训练的冻结市场表示。",
+    "训练了一个轻量级策略头部以最大化扣除交易成本后的投资组合夏普比率。",
+    "在十年回测中，以较低的训练计算量超越了直接监督和回报预测基线。"
+   ]
+  },
+  "ko": {
+   "title": "금융 세계 모델을 활용한 효율적인 거래 학습",
+   "summary": "연구진은 고정된 연산 예산 하에서 세계 예측을 학습하는 것이 금융 시장에서 직접 행동을 학습하는 것보다 우수한 성과를 낼 수 있는지 조사했습니다. 작업 무관 예측 학습과 작업 특화 정책 학습 간의 최적 연산 할당을 유도하였으며, 사전 학습된 동결 시장 표현을 자기회귀 방식으로 예측하는 금융 세계 모델인 LeJEPA-WM을 도입했습니다. 강력한 거래 비용 모델을 사용한 10년 간의 백테스팅 결과, 이 접근법은 최대 평가 연산 예산에서 적은 양의 학습 연산만으로도 직접 지도 학습 및 수익 예측 기준선보다 더 높은 표본 외 샤프 비율을 달성했습니다.",
+   "impact": "이번 연구는 개발자와 보안 및 금융 팀에게 신호 대 잡음비가 낮은 환경에서 거래 정책을 학습하기 위한 더 연산 효율적인 접근법을 제공할 수 있습니다. 예측 학습과 정책 학습을 분리함으로써 적은 연산 자원을 사용하면서도 더 나은 표본 외 성능을 달성할 수 있습니다.",
+   "keyPoints": [
+    "금융 시장에서 작업 무관 예측 학습과 작업 특화 정책 학습 간의 최적 연산 할당 유도",
+    "사전 학습된 동결 시장 표현을 예측하는 금융 세계 모델 LeJEPA-WM 도입",
+    "거래 비용을 제외한 포트폴리오 샤프 비율을 극대화하기 위한 경량 정책 헤드 학습",
+    "10년 간의 백테스팅을 통해 더 적은 학습 연산으로 직접 지도 및 수익 예측 기준선보다 높은 표본 외 샤프 비율 달성"
+   ]
+  }
+ }
+}

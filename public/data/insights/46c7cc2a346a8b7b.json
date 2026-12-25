@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "46c7cc2a346a8b7b",
+ "contentHash": "39b0a5f033953aaa",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T06:15:16.319Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "summary": "Researchers introduce looped weight-space programming, where large language models write a single step of an algorithm into the weights of a block that a looped transformer repeats as needed. This approach successfully solves Maze-Hard and eight additional benchmarks with high accuracy, whereas standard gradient descent fails completely. The method demonstrates strong generalization to much larger problem sizes and low token costs.",
+   "impact": "This approach could offer developers and researchers new ways to construct interpretable solutions for algorithmic tasks without relying on traditional training methods. Security teams and technology users might find that utilizing LLM-written transformers provides reliable performance on complex reasoning benchmarks at a lower cost.",
+   "keyPoints": [
+    "LLMs write a single algorithm step into a block's weights for a looped transformer.",
+    "The written transformer solved 100% of Maze-Hard test mazes while gradient descent solved 0%.",
+    "The method generalizes to maze sizes up to 100,000 x 100,000.",
+    "Code and weights are publicly available on GitHub."
+   ]
+  },
+  "km": {
+   "title": "ការសរសេរកម្មវិធីទំហំទម្ងន់ខ្សែកោង៖ តម្រែតម្រង់ដែលសរសេរដោយ LLM សម្រាប់ការហេតុផលក្បួនដោះស្រាយវែង",
+   "summary": "អ្នកស្រាវជ្រាវได้ណែនាំអំពីការសរសេរកម្មវិធីទំហំទម្ងន់ខ្សែកោង ដែលគំរូភាសាខ្នាតធំសរសេរជំហានតែមួយនៃក្បួនដោះស្រាយទៅក្នុងទម្ងន់នៃប្លុកមួយ។ តម្រែតម្រង់ខ្សែកោងធ្វើម្តងទៀតនូវប្លុកនេះតាមតម្រូវការ ហើយវិធីសាស្ត្រនេះដោះស្រាយ Maze-Hard បាន ១០០ភាគរយ។ វិធីសាស្ត្រនេះបង្ហាញពីការទូទៅយ៉ាងខ្លាំងទៅលើទំហំបញ្ហាធំជាងមុន និងចំណាយថវិកាទាប។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយថ្មីៗដើម្បីបង្កើតដំណោះស្រាយដែលងាយយល់សម្រាប់កិច្ចការក្បួនដោះស្រាយដោយមិនពឹងផ្អែកលើការបណ្តុះបណ្តាលបែបប្រពៃណី។ ក្រុមសុវត្ថិភាពអាចរកឃើញថាការប្រើប្រាស់តម្រែតម្រង់ដែលសរសេរដោយ LLM ផ្តល់នូវដំណើរការដែលអាចទុកចិត្តបាន។",
+   "keyPoints": [
+    "LLM សរសេរជំហានក្បួនដោះស្រាយតែមួយទៅក្នុងទម្ងន់ប្លុកសម្រាប់តម្រែតម្រង់ខ្សែកោង។",
+    "តម្រែតម្រង់ដែលបានសរសេរបានដោះស្រាយ Maze-Hard បាន ១០០ភាគរយ ខណៈពេលដែលការធ្លាក់ចុះជម្រាលបានសូន្យភាគរយ។",
+    "វិធីសាស្ត្រនេះទូទៅដល់ទំហំវង្កតរហូតដល់ ១០០.០០០ x ១០០.០០០។",
+    "កូដនិងទម្ងន់មាននៅលើ GitHub ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "循环权重空间编程：用于长算法推理的LLM编写的Transformer",
+   "summary": "研究人员引入了循环权重空间编程，让大语言模型将算法的单一步骤写入块的权重中，由循环Transformer根据需要重复该块。该方法在Maze-Hard及其他八个基准测试中达到了百分之百的准确率，而标准梯度下降法则完全失效。该方法展现了对更大问题规模的强大泛化能力以及较低的Token成本。",
+   "impact": "这种方法可以为开发人员提供构建可解释算法解决方案的新途径，而无需依赖传统的训练方法。技术用户和安全团队可能会发现，利用LLM编写的Transformer能够以较低的成本在复杂的推理基准上提供可靠的性能。",
+   "keyPoints": [
+    "大语言模型将单步算法写入循环Transformer块的权重中。",
+    "编写的Transformer解决了Maze-Hard测试迷宫的百分之百，而梯度下降法为零。",
+    "该方法可泛化至高达100,000 x 100,000的迷宫尺寸。",
+    "代码和权重已在GitHub上公开。"
+   ]
+  },
+  "ko": {
+   "title": "루프형 가중치 공간 프로그래밍: 긴 알고리즘 추론을 위한 LLM 작성 트랜스포머",
+   "summary": "연구원들은 대규모 언어 모델이 알고리즘의 단일 단계를 블록의 가중치에 작성하고 루프형 트랜스포머가 필요에 따라 해당 블록을 반복하는 루프형 가중치 공간 프로그래밍을 소개합니다. 이 접근 방식은 Maze-Hard 및 여덟 가지 추가 벤치마크를 성공적으로 해결한 반면, 표준 경사 하강법은 완전히 실패했습니다. 이 방법은 훨씬 더 큰 문제 크기로의 강력한 일반화와 낮은 토큰 비용을 보여줍니다.",
+   "impact": "이 접근 방식은 개발자에게 기존 학습 방법에 의존하지 않고 알고리즘 작업을 위한 해석 가능한 솔루션을 구축하는 새로운 방법을 제공할 수 있습니다. 기술 사용자 및 보안 팀은 LLM이 작성한 트랜스포머를 활용하여 복잡한 추론 벤치마크에서 더 낮은 비용으로 안정적인 성능을 얻을 수 있음을 알게 될 수 있습니다.",
+   "keyPoints": [
+    "LLM이 루프형 트랜스포머를 위한 블록 가중치에 단일 알고리즘 단계를 작성합니다.",
+    "작성된 트랜스포머는 Maze-Hard 테스트 미로를 100% 해결한 반면 경사 하강법은 0%를 기록했습니다.",
+    "이 방법은 최대 100,000 x 100,000 크기의 미로까지 일반화됩니다.",
+    "코드와 가중치는 GitHub에서 공개적으로 사용할 수 있습니다."
+   ]
+  }
+ }
+}
