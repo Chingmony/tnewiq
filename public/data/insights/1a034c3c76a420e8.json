@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1a034c3c76a420e8",
+ "contentHash": "b84bd934d323c12c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T13:59:56.675Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "summary": "Cybersecurity researchers have identified a new generation of the BLINDINGCAN backdoor used by the North Korea-linked Lazarus Group. The malware targeted a machine in Japan in November 2026. While it retains previous command sets and response formats, the code has been completely rewritten and incorporates X25519 key agreement, ChaCha20 encryption, and LZMA.",
+   "impact": "Security teams may need to review their defenses against this newly rewritten backdoor variant. Organizations could face increased risks if attackers deploy such tools to target browser-stored credentials.",
+   "keyPoints": [
+    "The Lazarus Group deployed a new generation of BLINDINGCAN.",
+    "A machine in Japan was targeted in November 2026.",
+    "The backdoor code was rewritten from scratch.",
+    "It now utilizes X25519 key agreement, ChaCha20 encryption, and LZMA."
+   ]
+  },
+  "km": {
+   "title": "กลุ่ม Lazarus ដាក់ពന്യើក BLINDINGCAN ដែលបានសរសេរកូដឡើងវិញ ជាមួយឧបករណ៍ដោះលេខសម្ងាត់ Chrome និង Edge",
+   "summary": "អ្នកស្រាវជ្រាវសន្តិសុខស៊ីនធឺណិតបានកំណត់អត្តសញ្ញាណប៊ិចដូរប្រភេទថ្មីនៃ BLINDINGCAN ដែលត្រូវបានប្រើប្រាស់ដោយក្រុម Lazarus ពីប្រទេសកូរ៉េខាងជើង។ មេអ៊ែរនេះបានកំណត់គោលដៅលើម៉ាស៊ីនមួយក្នុងប្រទេសជប៉ុនក្នុងខែវិច្ឆិកា ឆ្នាំ ២០២៦។ ទោះបីជាវាជារក្សានូវសំណុំបញ្ជា និងទម្រង់ឆ្លើយតបពីមុនក៏ដោយ ប៉ុន្តែកូដរបស់វាត្រូវបានសរសេរឡើងវិញទាំងស្រុង។",
+   "impact": "ក្រុមសន្តិសុខអាចចាំបាច់ត្រូវពិនិត្យឡើងវិញនូវការការពារប្រឆាំងនឹងប្រភេទប៊ិចដូរដែលបានសរសេរកូដឡើងវិញនេះ។ អង្គការនានាអាចប្រឈមមុខនឹងហានិភ័យកើនឡើងប្រសិនបើអ្នកវាយប្រហារដាក់ពង្រាយឧបករណ៍បែបនេះដើម្បីកំណត់គោលដៅលើព័ត៌មានសម្ងាត់ដែលបានរក្សាទុកក្នុងកម្មវិធីរុករក។",
+   "keyPoints": [
+    "ក្រុម Lazarus បានដាក់ពង្រាយ BLINDINGCAN ប្រភេទថ្មី។",
+    "ម៉ាស៊ីនមួយក្នុងប្រទេសជប៉ុនត្រូវបានកំណត់គោលដៅក្នុងខែវិច្ឆិកា ឆ្នាំ ២០២៦។",
+    "កូដរបស់ប៊ិចដូរត្រូវបានសរសេរឡើងវិញពីដំបូង។",
+    "វាប្រើប្រាស់កិច្ចព្រមព្រៀងគន្លឹះ X25519 ការអ៊ីនគ្រីប ChaCha20 និង LZMA។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Lazarus 部署了重写的 BLINDINGCAN 并附带解密 Chrome 和 Edge 密码的工具",
+   "summary": "网络安全研究人员发现了一种名为 BLINDINGCAN 的后门程序的新版本，该程序由与朝鲜有关联的 Lazarus Group 使用，并于 2026 年 11 月针对日本的一台机器。虽然它保留了早期构建的命令集和响应格式，但其代码是从头重写的，现在使用 X25519 密钥协商、ChaCha20 加密和 LZMA。",
+   "impact": "安全团队可能需要重新审查其针对这种重新编写的后门变体的防御措施。如果攻击者部署此类工具来针对浏览器存储的凭据，组织可能会面临更高的风险。",
+   "keyPoints": [
+    "Lazarus Group 部署了新一代的 BLINDINGCAN。",
+    "2026 年 11 月日本的一台机器遭到定向攻击。",
+    "后门代码是从头开始重写的。",
+    "该木马现已采用 X25519 密钥协商、ChaCha20 加密和 LZMA。"
+   ]
+  },
+  "ko": {
+   "title": "Lazarus, Chrome 및 Edge 비밀번호 해독 도구가 포함된 재작성된 BLINDINGCAN 배포",
+   "summary": "사이버 보안 연구원들은 북한과 연계된 Lazarus Group이 사용하고 2026년 11월 일본의 한 장비를 겨냥한 BLINDINGCAN 백도어의 새로운 세대를 확인했습니다. 이전 빌드의 명령 세트와 응답 형식을 유지하면서도 코드가 처음부터 다시 작성되었으며 이제 X25519 키 합의, ChaCha20 암호화 및 LZMA를 사용합니다.",
+   "impact": "보안 팀은 새로 작성된 이 백도어 변종에 대한 방어책을 검토해야 할 수 있습니다. 공격자가 브라우저에 저장된 자격 증명을 타겟팅하기 위해 이러한 도구를 배포할 경우 조직은 위험에 직면할 수 있습니다.",
+   "keyPoints": [
+    "Lazarus Group이 새로운 세대의 BLINDINGCAN을 배포했습니다.",
+    "2026년 11월 일본의 한 장비가 타겟이 되었습니다.",
+    "백도어 코드가 처음부터 다시 작성되었습니다.",
+    "이제 X25519 키 합의, ChaCha20 암호화 및 LZMA를 활용합니다."
+   ]
+  }
+ }
+}

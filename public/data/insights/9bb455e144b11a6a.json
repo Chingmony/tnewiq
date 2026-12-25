@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9bb455e144b11a6a",
+ "contentHash": "1ffe09c14d089edc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T13:59:35.701Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Open-Source Python Library Badgers Uses Causal Graphs to Simulate Data Quality Issues",
+   "summary": "Julien Siebert from the Fraunhofer Institute for Experimental Software Engineering in Germany has added causal graph support to the open-source Python library Badgers. This allows testers to accurately simulate data quality issues, distinguishing between real environmental changes and faulty sensor readings. Previously, changing a single column in a data table could yield unrealistic simulation results.",
+   "impact": "This update could help developers and testers simulate data quality issues more realistically by accounting for how variables influence one another. It may improve testing accuracy for systems relying on sensors and interconnected data.",
+   "keyPoints": [
+    "Badgers is an open-source Python library.",
+    "Causal graph support was added by Julien Siebert from the Fraunhofer Institute for Experimental Software Engineering.",
+    "The update helps differentiate between real-world changes and sensor measurement errors during testing."
+   ]
+  },
+  "km": {
+   "title": "បណ្ណាល័យ Python ប្រភពបើកចំហ Badgers ប្រើប្រាស់ក្រាហ្វមូលហេតុដើម្បីក្លែងបន្លំបញ្ហាគុណភាពទិន្នន័យ",
+   "summary": "លោក Julien Siebert មកពីស្ថាប័ន Fraunhofer Institute for Experimental Software Engineering ក្នុងប្រទេសអាល្លឺម៉ង់ បានបន្ថែមការគាំទ្រក្រាហ្វមូលហេតុទៅកាន់បណ្ណាល័យ Python ប្រភពបើកចំហ Badgers។ ការណ៍នេះអនុញ្ញាតឱ្យអ្នកធ្វើតេស្តអាចក្លែងបន្លំបញ្ហាគុណភាពទិន្នន័យបានត្រឹមត្រូវជាងមុន។ វាជួយបែងចែករវាងការប្រែប្រួលពិតប្រាកដ និងការអានឧបករណ៍ចាប់សញ្ញាខុស។",
+   "impact": "ការអាប់ដេតនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកធ្វើតេស្តក្លែងបន្លំបញ្ហាគុណភាពទិន្នន័យដោយគិតគូរពីរបៀបដែលអប្សរមានឥទ្ធិពលលើគ្នាទៅវិញទៅមក។ វាអាចកែលម្អភាពត្រឹមត្រូវនៃការធ្វើតេស្តសម្រាប់ប្រព័ន្ធដែលពឹងផ្អែកលើឧបករណ៍ចាប់សញ្ញា។",
+   "keyPoints": [
+    "Badgers គឺជាបណ្ណាល័យ Python ប្រភពបើកចំហ។",
+    "ការគាំទ្រក្រាហ្វមូលហេតុត្រូវបានបន្ថែមដោយ Julien Siebert។",
+    "វាជួយដោះស្រាយបញ្ហាក្នុងការក្លែងបន្លំទិន្នន័យតារាង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+   "summary": "来自德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 Badgers 增加了因果图支持。这让测试人员能够更好地模拟数据质量问题，区分真实的环境温度变化和传感器读数偏高。过去仅在数据表中改动单列数据往往无法准确模拟出真实的故障情况。",
+   "impact": "该更新能够帮助开发者和测试人员更真实地模拟数据质量问题，理解不同变量之间的因果联系。它可能会提高依赖传感器和互联数据系统的测试准确性。",
+   "keyPoints": [
+    "Badgers 是一个开源 Python 库。",
+    "因果图支持由 Julien Siebert 添加。",
+    "该功能可以帮助测试人员更准确地模拟不同的故障场景。"
+   ]
+  },
+  "ko": {
+   "title": "오픈소스 Python 라이브러리 Badgers, 인과 그래프를 사용하여 데이터 품질 문제 시뮬레이션",
+   "summary": "독일 프라운호퍼 실험적 소프트웨어 공학 연구소의 Julien Siebert가 오픈소스 Python 라이브러리 Badgers에 인과 그래프 지원을 추가했습니다. 이를 통해 테스트 담당자는 실제 장비 온도 상승과 센서 판독 오류를 구분하여 데이터 품질 문제를 보다 정확하게 시뮬레이션할 수 있습니다. 기존에는 데이터 표에서 단일 열만 수정할 경우 실제 장애와 다른 결과를 낳을 수 있었습니다.",
+   "impact": "이번 업데이트는 개발자와 테스트 팀이 변수 간의 상호 영향을 고려하여 데이터 품질 문제를 더 현실적으로 시뮬레이션하는 데 도움을 줄 수 있습니다. 센서 및 상호 연결된 데이터를 사용하는 시스템의 테스트 정확도를 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "Badgers는 오픈소스 Python 라이브러리입니다.",
+    "프라운호퍼 실험적 소프트웨어 공학 연구소의 Julien Siebert가 인과 그래프 지원을 추가했습니다.",
+    "실제 환경 변화와 센서 측정 오류를 구분하여 시뮬레이션할 수 있습니다."
+   ]
+  }
+ }
+}

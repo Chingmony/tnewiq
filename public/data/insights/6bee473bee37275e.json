@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6bee473bee37275e",
+ "contentHash": "e021ff11155bf518",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:08:06.675Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "summary": "Researchers have introduced Ramulus, a multi-agent system designed for sustained research that maintains lines of investigation across multiple sessions using a tree of claims. Unlike single agents whose judgment degrades over long sessions, Ramulus enables continuous work from one agent and campaign to the next. The system successfully resolved an open problem about planar Delaunay triangulations that had stood for nearly four decades by proving the exact worst-case stretch factor. Additionally, Ramulus can initiate new research lines by posing questions from a descriptive paragraph and assessing their impact, novelty, and feasibility.",
+   "impact": "This multi-agent approach could help overcome the session limitations of current language model agents, enabling longer and more complex automated investigations. Researchers and developers working on scientific reasoning systems may find this technique useful for tackling long-term technical problems.",
+   "keyPoints": [
+    "Ramulus uses a tree of claims maintained by an ordinary program to sustain research across sessions and campaigns.",
+    "The system determined the exact worst-case stretch factor of planar Delaunay triangulations, closing a problem open for nearly four decades.",
+    "Ramulus proved the value through two different methods, with numerical steps verified using interval arithmetic.",
+    "The system can also start new lines of research by posing questions and assessing impact, novelty, and feasibility."
+   ]
+  },
+  "km": {
+   "title": "រ៉ាម៉ូលុស (Ramulus)៖ ប្រព័ន្ធភ្នាក់ងារច្រើនសម្រាប់ការស្រាវជ្រាវអូសបន្លាយ ចាប់ពីគំនិតដំបូងរហូតដល់ការបញ្ចប់",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញប្រព័ន្ធ រ៉ាម៉ូលុស (Ramulus) ដែលជាប្រព័ន្ធភ្នាក់ងារច្រើនត្រូវបានរចនាឡើងសម្រាប់ការស្រាវជ្រាវអូសបន្លាយដោយរក្សាទុកខ្សែនៃការស៊ើបអង្កេតឆ្លងកាត់វគ្គផ្សេងៗ។ ប្រព័ន្ធនេះជួយឱ្យការងារបន្តពីភ្នាក់ងារមួយទៅភ្នាក់ងារមួយទៀតតាមរយៈដើមឈើនៃការអះអាងដែលគ្រប់គ្រងដោយកម្មវិធីធម្មតា។ រ៉ាម៉ូលុស (Ramulus) បានដោះស្រាយបញ្ហាអចិន្ត្រៃយ៍មួយស្តីពីត្រីកោណមាត្រ Delaunay លើប្លង់ ដែលបានបើកចំហរអស់រយៈពេលជិតបួនទសវត្សរ៍។",
+   "impact": "វិធីសាស្ត្រភ្នាក់ងារច្រើននេះអាចជួយជម្នះដែនកំណត់នៃវគ្គរបស់ភ្នាក់ងារគំរូភាសាបច្ចុប្បន្ន ដែលអាចឱ្យមានការស៊ើបអង្កេតដោយស្វ័យប្រវត្តិវែងជាងមុន និងស្មុគស្មាញជាងមុន។ អ្នកស្រាវជ្រាវ និងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើប្រព័ន្ធហេតុផលវិទ្យាសាស្ត្រអាចយល់ថាបច្ចេកទេសនេះមានប្រយោជន៍សម្រាប់ការដោះស្រាយបញ្ហាបច្ចេកទេសរយៈពេលវែង។",
+   "keyPoints": [
+    "រ៉ាម៉ូលុស (Ramulus) ប្រើប្រាស់ដើមឈើនៃការអះអាងដែលរក្សាដោយកម្មវិធីធម្មតាដើម្បីរក្សាការស្រាវជ្រាវឆ្លងកាត់វគ្គ និងយុទ្ធនាការ។",
+    "ប្រព័ន្ធនេះបានកំណត់កត្តាពង្រីករួមបញ្ចូលគ្នានៃត្រីកោណមាត្រ Delaunay ដោយបិទបញ្ហាដែលបើកចំហរជិតបួនទសវត្សរ៍។",
+    "រ៉ាម៉ូលុស (Ramulus) បានបង្ហាញតម្លៃនេះតាមវិធីសាស្ត្រពីរផ្សេងគ្នា ដែលជំហានលេខត្រូវបានផ្ទៀងផ្ទាត់ដោយប្រើនព្វន្តចន្លោះ។",
+    "ប្រព័ន្ធនេះក៏អាចចាប់ផ្តើមខ្សែស្រាវជ្រាវថ្មីដោយការសួរសំណួរ និងវាយតម្លៃពីផលប៉ះពាល់ ភាពថ្មី និងលទ្ធភាពធ្វើបានផងដែរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Ramulus：一个用于持续研究的多智能体系统，从最初构思到最终闭环",
+   "summary": "研究人员推出了 Ramulus，这是一个为持续研究而设计的多智能体系统，它使用普通程序维护的声明树跨多个会话维持研究方向。与单次会话后判断力会退化的单个智能体不同，Ramulus 能够让工作在一个又一个智能体以及一次又一次行动之间持续进行。该系统成功确定了平面 Delaunay 三角剖分的最坏情况拉伸因子，解决了近四十年未决的问题。此外，Ramulus 还能通过描述性段落提出研究问题，并在进行初步尝试后评估每个问题的影响、新颖性和可行性。",
+   "impact": "这种多智能体方法可能有助于克服当前语言模型智能体的会话限制，从而实现更长、更复杂的自动化调查。从事科学推理系统的研究人员和开发人员可能会发现该技术对解决长期技术问题非常有用。",
+   "keyPoints": [
+    "Ramulus 使用由普通程序维护的声明树来跨会话和行动持续推进研究。",
+    "该系统确定了平面 Delaunay 三角剖分的确切最坏情况拉伸因子，解决了一个近四十年未决的问题。",
+    "Ramulus 通过两种不同的方法证明了该数值，并通过区间算术验证了其数值步骤。",
+    "该系统还可以通过提出问题并评估影响、新颖性和可行性来开启新的研究方向。"
+   ]
+  },
+  "ko": {
+   "title": "람ു루스(Ramulus): 첫 아이디어부터 종결까지 지속적인 연구를 위한 다중 에이전트 시스템",
+   "summary": "연구진은 일반 프로그램이 유지 관리하는 주장 트리를 사용하여 여러 세션에 걸쳐 연구 라인을 유지하는 지속적인 연구용 다중 에이전트 시스템인 람ു루스(Ramulus)를 선보였다. 긴 세션 동안 판단력이 저하되는 단일 에이전트와 달리, 람ു루스는 한 에이전트에서 다음 에이전트로, 한 캠페인에서 다음 캠페인으로 작업이 이어지도록 한다. 람ു루스는 거의 4십년 동안 미해결 상태였던 평면 Delaunay 삼각형 분할의 최악의 경우 스트레치 인자를 정확히 결정하여 문제를 해결했다. 또한 람ു루스는 설명 단락 하나에서 연구 질문을 제기하고 첫 시도 후 각 질문의 영향력, 참신성, 실현 가능성을 평가하여 새로운 연구 라인을 시작할 수 있다.",
+   "impact": "이러한 다중 에이전트 접근 방식은 현재 언어 모델 에이전트의 세션 제한을 극복하고 더 길고 복잡한 자동화 조사를 가능하게 할 수 있다. 과학적 추론 시스템을 연구하는 개발자와 연구자들은 이 기술이 장기적인 기술적 문제를 해결하는 데 유용하다는 것을 알게 될 수 있다.",
+   "keyPoints": [
+    "람ു루스(Ramulus)는 일반 프로그램이 관리하는 주장 트리를 사용하여 세션과 캠페인 전반에 걸쳐 연구를 지속합니다.",
+    "이 시스템은 평면 Delaunay 삼각형 분할의 정확한 최악의 경우 스트레치 인자를 결정하여 약 4십년 동안 미해결된 문제를 종결했습니다.",
+    "람ു루스(Ramulus)는 구간 연산을 사용하여 수치 단계를 검증한 두 가지 다른 방식으로 값을 증명했습니다.",
+    "이 시스템은 또한 질문을 제기하고 영향력, 참신성, 실현 가능성을 평가하여 새로운 연구 라인을 시작할 수 있습니다."
+   ]
+  }
+ }
+}

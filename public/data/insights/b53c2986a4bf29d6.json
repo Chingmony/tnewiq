@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b53c2986a4bf29d6",
+ "contentHash": "a48eed9cafe59f67",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:00:32.000Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "summary": "Security researcher Abhinav Agarwal discovered three ways to bypass client certificate authentication in the wolfSSL TLS library. One issue occurred when an nginx server rejected a client certificate, changing trusted certificate authorities for the next request. All three bypasses have been patched by wolfSSL without assigned CVEs.",
+   "impact": "Developers and security teams using wolfSSL and affected configurations may need to update their TLS libraries to ensure client certificate authentication functions correctly. These bypasses could allow unauthorized requests if authentication logic is improperly handled.",
+   "keyPoints": [
+    "Abhinav Agarwal found three client certificate authentication bypasses in wolfSSL.",
+    "One bypass involved an nginx server changing trusted certificate authorities after a failed request.",
+    "All three vulnerabilities have been patched.",
+    "No CVEs were assigned to track these issues."
+   ]
+  },
+  "km": {
+   "title": "អ្នកស្រាវជ្រាវរកឃើញការឆ្លងកាត់វិញ្ញាបនបត្រអតិថិជន wolfSSL ចំនួន ៣ ដែលត្រូវបានជួសជុលរួចដោយគ្មាន CVE",
+   "summary": "អ្នកស្រាវជ្រាវសន្តិសុខ Abhinav Agarwal បានរកឃើញវិធីចំនួនបីដើម្បីឆ្លងកាត់ការផ្ទៀងផ្ទាត់វិញ្ញាបនបត្រអតិថិជននៅក្នុងបណ្ណាល័យ TLS របស់ wolfSSL។ បញ្ហាមួយបានកើតឡើងនៅពេលដែលម៉ាស៊ីនបម្រើ nginx បានបដិសេធវិញ្ញាបនបត្ររបស់អតិថិជន ដែលធ្វើឱ្យផ្លាស់ប្តូរអាជ្ញាធរវិញ្ញាបនបត្រដែលម៉ាស៊ីនបម្រើទុកចិត្តសម្រាប់សំណើបន្ទាប់។ បញ្ហាខ្វះខាតទាំងបីនេះត្រូវបានជួសជុលដោយ wolfSSL ដោយគ្មានការកំណត់លេខ CVE ទេ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខដែលប្រើប្រាស់ wolfSSL អាចនឹងត្រូវធ្វើបច្ចុប្បន្នភាពបណ្ណាល័យ TLS របស់ពួកគេដើម្បីធានាថាការផ្ទៀងផ្ទាត់វិញ្ញាបនបត្រអតិថិជនដំណើរការបានត្រឹមត្រូវ។ វានឹងជួយការពារការស្នើសុំដែលគ្មានការអនុញ្ញាតប្រសិនបើការផ្ទៀងផ្ទាត់មានបញ្ហា។",
+   "keyPoints": [
+    "Abhinav Agarwal បានរកឃើញការឆ្លងកាត់ការផ្ទៀងផ្ទាត់វិញ្ញាបនបត្រអតិថិជនចំនួន ៣ ក្នុង wolfSSL។",
+    "បញ្ហាមួយពាក់ព័ន្ធនឹងម៉ាស៊ីនបម្រើ nginx ដែលផ្លាស់ប្តូរអាជ្ញាធរវិញ្ញាបនបត្រដែលទុកចិត្តបន្ទាប់ពីសំណើបរាជ័យ។",
+    "ភាពងាយរងគ្រោះទាំងបីត្រូវបានជួសជុលរួចរាល់។",
+    "គ្មាន CVE ត្រូវបានកំណត់ដើម្បីតាមដានបញ្ហាទាំងនេះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "研究人员发现 3 个 wolfSSL 客户端证书绕过漏洞，均已修补且无 CVE 跟踪",
+   "summary": "安全研究人员 Abhinav Agarwal 发现了在 wolfSSL TLS 库中绕过客户端证书身份验证的三种方法。其中一个问题是，当 nginx 服务器拒绝客户端证书时，失败的第一次尝试改变了服务器信任的证书颁发机构，从而接受了同一客户端的下一个请求。这三个绕过漏洞均已由 wolfSSL 修补，且未分配 CVE。",
+   "impact": "使用 wolfSSL 的开发人员和安全团队可能需要更新其 TLS 库，以确保客户端证书身份验证能够正常运行。这些漏洞可能会在身份验证逻辑处理不当时导致未经授权的请求。",
+   "keyPoints": [
+    "Abhinav Agarwal 在 wolfSSL 中发现了三个客户端证书身份验证绕过漏洞。",
+    "其中一个绕过涉及 nginx 服务器在失败的请求后更改受信任的证书颁发机构。",
+    "这三个漏洞均已被修复。",
+    "没有分配 CVE 来跟踪这些问题。"
+   ]
+  },
+  "ko": {
+   "title": "연구원, CVE 추적 없이 모두 패치된 3개의 wolfSSL 클라이언트 인증서 우회 취약점 발견",
+   "summary": "보안 연구원 아비나브 아가왈(Abhinav Agarwal)은 TLS 라이브러리인 wolfSSL에서 클라이언트 인증서 인증을 우회하는 세 가지 방법을 발견했습니다. 한 문제는 nginx 서버가 클라이언트의 인증서를 거부했을 때 실패한 첫 번째 시도가 서버가 신뢰하는 인증 기관을 변경하여 동일한 클라이언트의 다음 요청을 수락하면서 발생했습니다. 세 가지 우회 문제 모두 CVE 할당 없이 wolfSSL에 의해 패치되었습니다.",
+   "impact": "wolfSSL을 사용하는 개발자와 보안 팀은 클라이언트 인증서 인증이 올바르게 작동하도록 TLS 라이브러리를 업데이트해야 할 수 있습니다. 이러한 우회 취약점은 인증 로직이 잘못 처리될 경우 승인되지 않은 요청을 허용할 수 있습니다.",
+   "keyPoints": [
+    "아비나브 아가왈은 wolfSSL에서 세 가지 클라이언트 인증서 인증 우회 취약점을 발견했습니다.",
+    "한 우회 문제는 실패한 요청 후 신뢰하는 인증 기관을 변경하는 nginx 서버와 관련이 있습니다.",
+    "세 가지 취약점 모두 패치되었습니다.",
+    "이러한 문제를 추적하기 위한 CVE는 할당되지 않았습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4bb83deed9165c19",
+ "contentHash": "ed91d63283ad3929",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T13:59:04.765Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "summary": "Simon Willison shared his full process for building and shipping a new Datasette plugin on the final day of Datasette Advent. He utilized the datasette-plugin cookiecutter template, GitHub Actions, and assistance from Claude Code to create datasette-sparklines. The resulting plugin converts JSON numbers into inline charts and is available on PyPI and Datasette Lite.",
+   "impact": "Developers building extensions could find this workflow helpful for streamlining their own plugin creation and release processes. Utilizing tools like cookiecutter templates and GitHub Actions may improve efficiency when publishing tools to PyPI.",
+   "keyPoints": [
+    "Process uses the datasette-plugin cookiecutter template and GitHub Actions.",
+    "Claude Code was used to help build the datasette-sparklines plugin.",
+    "The new plugin turns JSON arrays of numbers into inline charts.",
+    "The plugin is available on PyPI and can be tested in Datasette Lite."
+   ]
+  },
+  "km": {
+   "title": "របៀបដែលខ្ញុំបង្កើត និងចេញផ្សាយកូដបន្លែម Datasette (Datasette Advent ថ្ងៃទី ២៥)",
+   "summary": "Simon Willison បានចែករំលែកដំណើរការពេញលេញរបស់គាត់សម្រាប់ការបង្កើត និងដាក់បញ្ជូនកូដបន្លែម Datasette ថ្មីមួយ។ គាត់បានប្រើប្រាស់គំរូ datasette-plugin cookiecutter, GitHub Actions និងជំនួយពី Claude Code ដើម្បីបង្កើត datasette-sparklines។ កូដបន្លែមនេះបំប្លែងអារេ JSON ទៅជាតារាងបញ្ចាំងតូចៗ ហើយមាននៅលើ PyPI និង Datasette Lite។",
+   "impact": "អ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ដំណើរការនេះដើម្បីជួយសម្រួលដល់ការបង្កើត និងការចេញផ្សាយកូដបន្លែមរបស់ពួកគេ។ ការប្រើប្រាស់ឧបករណ៍ដូចជាគំរូ cookiecutter និង GitHub Actions អាចជួយបង្កើនប្រសិទ្ធភាព.",
+   "keyPoints": [
+    "ដំណើរការនេះប្រើប្រាស់គំរូ datasette-plugin cookiecutter និង GitHub Actions។",
+    "Claude Code ត្រូវបានប្រើដើម្បីជួយបង្កើតកូដបន្លែម datasette-sparklines។",
+    "កូដបន្លែមថ្មីបំប្លែងអារេ JSON ទៅជាតារាងបញ្ចាំងតូចៗ។",
+    "កូដបន្លែមនេះមាននៅលើ PyPI និង Datasette Lite។"
+   ]
+  },
+  "zh-CN": {
+   "title": "如何构建和发布 Datasette 插件（Datasette Advent 第 25 天）",
+   "summary": "Simon Willison 分享了他构建和发布新 Datasette 插件的完整流程。他使用 datasette-plugin cookiecutter 模板、GitHub Actions 以及来自 Claude Code 的帮助来构建 datasette-sparklines。该插件可将数字 JSON 数组转换为小型内联图表，现已在 PyPI 上线并在 Datasette Lite 中可用。",
+   "impact": "开发人员可以参考此工作流来简化他们自己的插件创建和发布流程。使用 cookiecutter 模板和 GitHub Actions 等工具可能会提高效率。",
+   "keyPoints": [
+    "整个过程使用了 datasette-plugin cookiecutter 模板和 GitHub Actions。",
+    "借助 Claude Code 构建了 datasette-sparklines 插件。",
+    "该插件可将数字的 JSON 数组转换为内联小图表。",
+    "该插件已发布至 PyPI 并可在 Datasette Lite 中试用。"
+   ]
+  },
+  "ko": {
+   "title": "Datasette 플러그인을 빌드하고 배포하는 방법 (Datasette Advent 25일차)",
+   "summary": "Simon Willison은 새로운 Datasette 플러그인을 빌드하고 출시하는 전체 과정을 공유했습니다. 그는 datasette-plugin cookiecutter 템플릿, GitHub Actions, 그리고 Claude Code의 도움을 받아 datasette-sparklines를 만들었습니다. 이 플러그인은 숫자 JSON 배열을 인라인 차트로 변환하며, PyPI와 Datasette Lite에서 사용할 수 있습니다.",
+   "impact": "개발자들은 이 워크플로우를 참고하여 자신만의 플러그인 생성 및 배포 과정을 간소화할 수 있습니다. 템플릿과 자동화 도구를 사용하면 유틸리티를 더욱 효율적으로 게시할 수 있습니다.",
+   "keyPoints": [
+    "datasette-plugin cookiecutter 템플릿과 GitHub Actions를 사용하여 빌드함.",
+    "Claude Code의 도움을 받아 datasette-sparklines 플러그인을 제작함.",
+    "숫자의 JSON 배열을 작은 인라인 차트로 변환해 주는 기능을 제공함.",
+    "PyPI에 등록되어 있으며 Datasette Lite에서 테스트 가능함."
+   ]
+  }
+ }
+}

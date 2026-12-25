@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4a5df7a8652c5122",
+ "contentHash": "15e978664a7f7028",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:07:03.459Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+   "summary": "Researchers introduced WorldShop, a training-free framework designed for in-rollout world editing in autoregressive world models. The framework allows users to make persistent modifications to previously generated content during ongoing exploration without disrupting interactive generation. WorldShop treats the model's context memory as the editing interface, projecting overlapping memory observations into a unified panorama, applying requested edits, and synchronizing changes across stored latent history. The updated memory then guides subsequent generations using the model's existing autoregressive retrieval mechanism.",
+   "impact": "This framework could improve how users modify interactive environments by enabling persistent edits without requiring additional training or architectural changes. Developers and researchers working with interactive world models may achieve higher edit success rates for object replacement, insertion, removal, and restyling.",
+   "keyPoints": [
+    "WorldShop is a training-free framework for in-rollout world editing in interactive world models.",
+    "It treats the model's context memory as the editing interface to apply and persist modifications.",
+    "The system supports object replacement, insertion, removal, and restyling guided by text or reference images.",
+    "Experiments showed 97.0% local and 99.0% global edit success rates."
+   ]
+  },
+  "km": {
+   "title": "WorldShop៖ ការកែសម្រួលឈុតឆាកដោយគ្មានការបណ្តុះបណ្តាលសម្រាប់ម៉ូដែលពិភពលោកអន្តរកម្ម",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ WorldShop ដែលជាក្របខ័ណ្ឌមិនទាមទារការបណ្តុះបណ្តាលសម្រាប់ការកែសម្រួលពិភពលោកក្នុងអំឡុងពេលដំណើរការ នៅក្នុងម៉ូដែលពិភពលោកស្វ័យតថេរ។ ក្របខ័ណ្ឌនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ធ្វើការកែប្រែជាប់លាប់ទៅលើមាតិកាដែលបានបង្កើតរួចហើយក្នុងអំឡុងពេលរុករកដោយមិនរំខានដល់ការបង្កើតអន្តរកម្ម។ WorldShop ប្រព្រឹត្តចំពោះអង្គចងចាំបរិបទរបស់ម៉ូដែលជាចំណុចប្រទាក់កែសម្រួល ដោយព្យាករការសង្កេតអង្គចងចាំដែលត្រួតស៊ីគ្នាទៅជា ፓណូរ៉ាម៉ា តែមួយ អនុវត្តការកែសម្រួលដែលបានស្នើសុំ និងធ្វើសមកាលកម្មការផ្លាស់ប្តូរនៅទូទាំងប្រវត្តិឡាតង់ដែលបានរក្សាទុក។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចកែលម្អរបៀបដែលអ្នកប្រើប្រាស់កែប្រែបរិយាកាសអន្តរកម្ម ដោយអាចឱ្យមានការកែសម្រួលជាប់លាប់ដោយមិនចាំបាច់មានការបណ្តុះបណ្តាលបន្ថែម ឬការកែប្រែស្ថាបត្យកម្ម។ អ្នកអភិវឌ្ឍន៍អាចទទួលបានអត្រាជោគជ័យខ្ពស់ជាងមុនសម្រាប់ការជំនួស ការបញ្ចូល ការដកចេញ និងការកែរចនាវត្ថុឡើងវិញ។",
+   "keyPoints": [
+    "WorldShop គឺជាក្របខ័ណ្ឌមិនទាមទារការបណ្តុះបណ្តាលសម្រាប់ការកែសម្រួលពិភពលោកអន្តរកម្ម។",
+    "វាប្រើប្រាស់អង្គចងចាំបរិបទរបស់ម៉ូដែលជាចំណុចប្រទាក់កែសម្រួលដើម្បីអនុវត្តនិងរក្សាមុខងារកែប្រែ។",
+    "ប្រព័ន្ធគាំទ្រដល់ការជំនួស ការបញ្ចូល ការដកចេញ និងការកែរចនាវត្ថុឡើងវិញដែលណែនាំដោយអត្ថបទឬរូបភាពយោង។",
+    "ការពិសោធន៍បានបង្ហាញពីអត្រាជោគជ័យក្នុងការកែសម្រួលក្នុងស្រុក ៩៧.០% និងសកល ៩៩.០%។"
+   ]
+  },
+  "zh-CN": {
+   "title": "WorldShop：交互式世界模型的免训练场景编辑",
+   "summary": "研究人员推出了 WorldShop，这是一个用于自回归世界模型的免训练框架，可进行运行中的世界编辑。该框架允许用户在持续探索过程中对已生成的内容进行持久修改，而不会中断交互式生成。WorldShop 将模型的上下文记忆视为编辑界面，将重叠的记忆观测投影到统一的全景图中，应用请求的编辑，并在存储的潜空间历史中同步更改。更新后的记忆随后通过模型现有的自回归检索机制引导后续生成。",
+   "impact": "该框架可以通过实现持久编辑而无需额外训练或架构修改，从而改善用户修改交互式环境的方式。开发人员和研究人员在使用交互式世界模型时，可能会在对象替换、插入、删除和重新样式化方面获得更高的编辑成功率。",
+   "keyPoints": [
+    "WorldShop 是一个用于交互式世界模型的免训练世界编辑框架。",
+    "它将模型的上下文记忆视为编辑界面以应用和保持修改。",
+    "该系统支持由文本或参考图像引导的对象替换、插入、删除和重新样式化。",
+    "实验表明，局部编辑成功率达到 97.0%，全局编辑成功率达到 99.0%。"
+   ]
+  },
+  "ko": {
+   "title": "WorldShop: 인터랙ティブ 월드 모델을 위한 훈련이 필요 없는 장면 편집",
+   "summary": "연구진은 자기회귀 월드 모델에서 런타임 월드 편집을 가능하게 하는 훈련 없는 프레임워크인 WorldShop을 소개했습니다. 이 프레임워크를 사용하면 사용자는 상호 작용 생성에 지장을 주지 않으면서 진행 중인 탐색 중에 이미 생성된 콘텐츠를 지속적으로 수정할 수 있습니다. WorldShop은 모델의 컨텍스트 메모리를 편집 인터페이스로 취급하여 겹치는 메모리 관측값을 통합 파노라마로 투영하고, 요청된 편집을 적용하며, 저장된 잠재 히스토리 전반에 걸쳐 변경 사항을 동기화합니다. 업데이트된 메모리는 모델의 기존 자기회귀 검색 메커니즘을 통해 후속 생성을 안내합니다.",
+   "impact": "이 프레임워크는 추가 훈련이나 아키텍처 수정 없이도 지속적인 편집을 가능하게 하여 사용자가 인터랙ティブ 환경을 수정하는 방식을 개선할 수 있습니다. 개발자와 연구원은 개체 교체, 삽입, 제거 및 스타일 변경에 대해 더 높은 편집 성공률을 달성할 수 있습니다.",
+   "keyPoints": [
+    "WorldShop은 인터랙ティブ 월드 모델을 위한 훈련이 필요 없는 월드 편집 프레임워크입니다.",
+    "모델의 컨텍스트 메모리를 편집 인터페이스로 사용하여 수정 사항을 적용하고 유지합니다.",
+    "텍스트나 참조 이미지의 안내를 받아 개체 교체, 삽입, 제거, 스타일 변경을 지원합니다.",
+    "실험 결과 로컬 편집 성공률 97.0%, 글로벌 편집 성공률 99.0%를 달성했습니다."
+   ]
+  }
+ }
+}

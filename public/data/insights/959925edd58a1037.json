@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "959925edd58a1037",
+ "contentHash": "9a6492f26cae758a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:04:23.329Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "summary": "Security firm Calif reported an iOS certificate flaw that allowed nearby attackers to pose as an iPhone owner via AirDrop and push a file opening without a tap. This occurred even on devices configured to receive files only from contacts. Apple addressed the vulnerability, tracked as CVE-2026-114015, in iOS 27.3.1, though the accompanying advisory only described a risk of traffic interception.",
+   "impact": "This vulnerability could allow nearby attackers to bypass user interaction constraints for AirDrop on vulnerable devices. Security teams and users may want to ensure that devices are updated to iOS 27.3.1 to mitigate the issue.",
+   "keyPoints": [
+    "Calif discovered a certificate flaw in iOS affecting AirDrop.",
+    "Attackers could pose as device owners to push files opening without a tap.",
+    "Apple fixed CVE-2026-114015 in iOS 27.3.1."
+   ]
+  },
+  "km": {
+   "title": "ពិការភាពវិញ្ញាបនបត្រ iOS អាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារនៅក្បែរនោះបង្ខំឱ្យ iPhone បើកឯកសារ PDF តាម AirDrop ដោយមិនចាំបាច់ចុច",
+   "summary": "ក្រុមហ៊ុនសន្តិសុខ Calif បានរាយការណ៍អំពីពិការភាពវិញ្ញាបនបត្រនៅក្នុង iOS ដែលអនុញ្ញាតឱ្យអ្នកវាយប្រហារនៅក្បែរនោះក្លែងខ្លួនជាម្ចាស់ iPhone តាមរយៈ AirDrop និងជំរុញឯកសារឱ្យបើកដោយមិនបាច់ចុច។ បញ្ហានេះកើតឡើងសូម្បីតែនៅលើទូរសព្ទដែលបានកំណត់ឱ្យទទួលពីទំនាក់ទំនងក៏ដោយ។ Apple បានដោះស្រាយបញ្ហានេះ ដែលមានលេខសម្គាល់ CVE-2026-114015 នៅក្នុង iOS 27.3.1។",
+   "impact": "ភាពងាយរងគ្រោះនេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារនៅក្បែរនោះឆ្លងកាត់ការដាក់កម្រិតអន្តរកម្មរបស់អ្នកប្រើប្រាស់នៅលើឧបករណ៍ដែលរងផលប៉ះពាល់។ ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់អាចពិចារណាធ្វើបច្ចុប្បន្នភាពឧបករណ៍ទៅ iOS 27.3.1។",
+   "keyPoints": [
+    "Calif បានរកឃើញពិការភាពវិញ្ញាបនបត្រនៅក្នុង iOS ដែលពាក់ព័ន្ធនឹង AirDrop។",
+    "អ្នកវាយប្រហារអាចក្លែងខ្លួនជាម្ចាស់ឧបករណ៍ដើម្បីជំរុញឯកសារឱ្យបើកដោយមិនចាំបាច់ចុច។",
+    "Apple បានកែតម្រូវ CVE-2026-114015 នៅក្នុង iOS 27.3.1។"
+   ]
+  },
+  "zh-CN": {
+   "title": "iOS证书漏洞可能使附近攻击者强行让iPhone在无需点击的情况下打开AirDrop PDF",
+   "summary": "安全公司Calif昨天报告称，iOS中存在一个证书漏洞，允许附近的攻击者通过AirDrop伪装成iPhone机主并推送一个无需点击即可打开的文件。即使是在设置为仅从联系人接收的手机上，这种情况也会发生。苹果在iOS 27.3.1中修复了该漏洞（追踪编号为CVE-2026-114015），随附的公告仅描述了流量拦截的风险。",
+   "impact": "该漏洞可能会让附近的攻击者绕过受影响设备上AirDrop的用户交互限制。安全团队和用户可能需要确保设备已更新至iOS 27.3.1以降低风险。",
+   "keyPoints": [
+    "Calif在iOS中发现了一个影响AirDrop的证书漏洞。",
+    "攻击者可以伪装成设备所有者来推送无需点击即可打开的文件。",
+    "苹果在iOS 27.3.1中修复了CVE-2026-114015。"
+   ]
+  },
+  "ko": {
+   "title": "iOS 인증서 결함으로 인해 인근 공격자가 탭 없이도 아이폰이 AirDrop PDF를 열도록 강제할 수 있음",
+   "summary": "보안 기업 Calif는 인근 공격자가 AirDrop을 통해 아이폰 소유자로 가장하여 탭 없이도 열리는 파일을 전송할 수 있는 iOS 인증서 결함을 보고했습니다. 이는 연락처에서만 받도록 설정된 폰에서도 발생했습니다. 애플은 iOS 27.3.1에서 CVE-2026-114015로 추적되는 이 취약점을 수정했습니다.",
+   "impact": "이 취약점으로 인해 인근 공격자가 취약한 기기의 AirDrop 사용자 상호 작용 제한을 우회할 수 있습니다. 보안 팀과 사용자는 문제를 완화하기 위해 기기를 iOS 27.3.1로 업데이트하는 것이 좋습니다.",
+   "keyPoints": [
+    "Calif가 AirDrop에 영향을 미치는 iOS 인증서 결함을 발견함.",
+    "공격자가 기기 소유자로 가장하여 탭 없이 열리는 파일을 푸시할 수 있음.",
+    "애플이 iOS 27.3.1에서 CVE-2026-114015를 수정함."
+   ]
+  }
+ }
+}

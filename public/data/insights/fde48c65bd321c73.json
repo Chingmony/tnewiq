@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "fde48c65bd321c73",
+ "contentHash": "d5c6a2600d9c7476",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:07:25.523Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Strongly Language-Centric Causal World Models",
+   "summary": "Researchers introduce a strongly language-centric world model design that uses a language model to generate dense states every few frames while a flow-matching video generator acts as a renderer. The model pushes language centricity across two dimensions, granularity and integration, by having the language model and video generator share attention over interleaved history and train jointly. Evaluations show that this design greatly improves rollout stability and memory, which are two central challenges of world models.",
+   "impact": "This approach could help developers and researchers improve the rollout stability and memory of world models by leveraging text for cause and effect. It may also offer a way to narrow the information gap between text and video in generative AI systems.",
+   "keyPoints": [
+    "Language centricity is defined along language granularity and language integration.",
+    "A language model generates dense states every few frames, while a flow-matching video generator acts as a renderer.",
+    "The language model and video generator share attention over interleaved history and are trained jointly.",
+    "The design greatly improves rollout stability and memory in world models."
+   ]
+  },
+  "km": {
+   "title": "គំរូពិភពលោកផ្អែកលើភាសាយ៉ាងខ្លាំង",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំការរចនាគំរូពិភពលោកដែលផ្តោតលើភាសាយ៉ាងខ្លាំង ដែលប្រើប្រាស់គំរូភាសាដើម្បីបង្កើតស្ថានភាពក្រាស់រៀងរាល់ពីរបីស៊ុម ខណៈពេលដែលឧបករណ៍បង្កើតវីដេអូផ្គូផ្គងលំហូរដើរតួជាឧបករណ៍បង្ហាញ។ គំរូនេះជំរុញភាពចំកណ្តាលនៃភាសាតាមវិមាត្រពីរគឺ កម្រិតគ្រាប់ធញ្ញជាតិ និងការរួមបញ្ចូល ដោយឱ្យគំរូភាសា និងឧបករណ៍បង្កើតវីដេអូចែករំលែកការយកចិត្តទុកដាក់លើប្រវត្តិដែលបាន interleave និងហ្វឹកហាត់រួមគ្នា។ ការវាយតម្លៃបង្ហាញថាការរចនានេះធ្វើឱ្យប្រសើរឡើងយ៉ាងខ្លាំងនូវស្ថេរភាពរមូរ និងអង្គចងចាំ ដែលជាបញ្ហាប្រឈមពីរយ៉ាងកណ្តាលនៃគំរូពិភពលោក។",
+   "impact": "វិធីសាស្រ្តនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវកែលម្អស្ថេរភាពរមូរ និងអង្គចងចាំនៃគំរូពិភពលោកដោយប្រើប្រាស់អត្ថបទសម្រាប់មូលហេតុ និងផលប៉ះពាល់។ វាក៏អាចផ្តល់នូវមធ្យោបាយមួយដើម្បីកាត់បន្ថយគម្លាតព័ត៌មានរវាងអត្ថបទ និងវីដេអូផងដែរ។",
+   "keyPoints": [
+    "ភាពចំកណ្តាលនៃភាសាត្រូវបានកំណត់តាមកម្រិតគ្រាប់ធញ្ញជាតិភាសា និងការរួមបញ្ចូលភាសា។",
+    "គំរូភាសាបង្កើតស្ថានភាពក្រាស់រៀងរាល់ពីរបីស៊ុម ខណៈដែលឧបករណ៍បង្កើតវីដេអូដើរតួជាឧបករណ៍បង្ហាញ។",
+    "គំរូភាសា និងឧបករណ៍បង្កើតវីដេអូចែករំលែកការយកចិត្តទុកដាក់ និងត្រូវបានបណ្តុះបណ្តាលរួមគ្នា។",
+    "ការរចនានេះធ្វើឱ្យប្រសើរឡើងយ៉ាងខ្លាំងនូវស្ថេរភាពរមូរ និងអង្គចងចាំ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "强烈以语言为中心的可因果世界模型",
+   "summary": "研究人员引入了一种强烈以语言为中心的世界模型设计，该设计使用语言模型每隔几帧生成稠密状态，而流匹配视频 generator 则充当渲染器。该模型通过在语言粒度和语言集成两个维度上推动语言中心性，使语言模型和视频generator在交错的历史上共享注意力并进行联合训练。评估发现，这种设计大大改善了世界模型的两个核心挑战：展开稳定性和记忆力。",
+   "impact": "这种方法可以帮助开发人员和研究人员利用文本来处理因果关系，从而提高世界模型的展开稳定性和记忆力。它也可能为缩小生成式人工智能系统中文本和视频之间的信息差距提供一种途径。",
+   "keyPoints": [
+    "语言中心性定义为语言粒度和语言集成两个维度。",
+    "语言模型每隔几帧生成稠密状态，流匹配视频generator充当渲染器。",
+    "语言模型和视频generator在交错的历史上共享注意力并进行联合训练。",
+    "该设计大大改善了 rollout 稳定性和记忆力。"
+   ]
+  },
+  "ko": {
+   "title": "강하게 언어 중심적인 인과적 세계 모델",
+   "summary": "연구원들은 몇 프레임마다 언어 모델이 밀집 상태를 생성하고 흐름 일치 비디오 생성기가 렌더러 역할을 하는 강하게 언어 중심적인 세계 모델 설정을 도입했습니다. 이 모델은 언어 세밀도와 언어 통합의 두 가지 차원에서 언어 중심성을 높이며, 언어 모델과 비디오 생성기가 교차된 기록에 대한 어텐션을 공유하고 공동으로 훈련됩니다. 평가는 이 설정이 세계 모델의 두 가지 핵심 과제인 롤아웃 안정성과 메모리를 크게 향상시킨다는 것을 보여줍니다.",
+   "impact": "이 접근 방식은 개발자와 연구자들이 텍스트를 활용하여 원인과 결과를 다룸으로써 세계 모델의 롤아웃 안정성과 메모리를 개선하는 데 도움을 줄 수 있습니다. 또한 생성형 AI 시스템에서 텍스트와 비디오 간의 정보 격차를 줄이는 방법을 제공할 수도 있습니다.",
+   "keyPoints": [
+    "언어 중심성은 언어 세밀도와 언어 통합의 두 가지 차원으로 정의됩니다.",
+    "언어 모델이 몇 프레임마다 밀집 상태를 생성하고 비디오 생성기는 렌더러 역할을 합니다.",
+    "언어 모델과 비디오 생성기는 교차된 기록에 대해 어텐션을 공유하고 공동 훈련됩니다.",
+    "이 디자인은 롤아웃 stability와 memory를 크게 향상시킵니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "67437041ba2463b0",
+ "contentHash": "165d20967ba7f0ad",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:07:54.346Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+   "summary": "Researchers introduced RUA-R1, a generalist robot-use agent trained from Qwen3.8-27B using online reinforcement learning across multiple simulators, physics engines, and robot embodiments. To achieve this, the authors developed RUA-Harness for cross-embodiment exploration, RUA-Infra for asynchronous rollouts, and DAGPO for optimization with a progressive frontier curriculum. RUA-R1 achieved an 80.0% average success rate across several benchmarks and successfully transferred zero-shot to physical robot platforms.",
+   "impact": "This approach could improve how robot-use agents generalize to unseen tasks and physical environments by leveraging simulator diversity during reinforcement learning. Developers and researchers working on embodied AI may find that combining cross-simulator training with frontier sampling sustains performance gains where fixed-domain training plateaus.",
+   "keyPoints": [
+    "RUA-R1 is trained from Qwen3.8-27B via online reinforcement learning alone across 13,890 scenarios.",
+    "Training spans seven simulators, five physics engines, and ten robot embodiments.",
+    "RUA-R1 reaches an 80.0% average success rate across benchmarks like LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0.",
+    "The model transfers zero-shot to four single- and dual-arm physical robot platforms."
+   ]
+  },
+  "km": {
+   "title": "RUA-R1៖ ការពង្រីកការរៀនពង្រឹងកម្លាំងលើកម្មវិធីត្រាប់តាមផ្សេងៗគ្នាសម្រាប់ភ្នាក់ងារប្រើប្រាស់មនុស្សយន្ត",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ RUA-R1 ដែលជាភ្នាក់ងារប្រើប្រាស់មនុស្សយន្តទូទៅដែលត្រូវបានបណ្តុះបណ្តាលពី Qwen3.8-27B ដោយប្រើការរៀនពង្រឹងកម្លាំងអនឡាញឆ្លងកាត់កម្មវិធីត្រាប់តាម ម៉ាស៊ីនរូបវិទ្យា និងរូបរាងមនុស្សយន្តជាច្រើន។ ដើម្បីទ្រទ្រង់ការរៀននេះ ពួកគេបានបង្កើត RUA-Harness, RUA-Infra និង DAGPO ដើម្បីគ្រប់គ្រងការរុករក ការដំណើរការ និងការបង្កើនប្រសិទ្ធភាព។ RUA-R1 ទទួលបានអត្រាជោគជ័យជាមធ្យម 80.0% នៅលើគោលដៅសាកល្បងជាច្រើន និងអាចផ្ទេរទៅកាន់វេទិកាមនុស្សយន្តជាក់ស្តែងបានដោយជោគជ័យ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយកែលម្អរបៀបដែលភ្នាក់ងារមនុស្សយន្តសម្របខ្លួនទៅនឹងបរិយាកាស និងភារកិច្ចថ្មីៗដោយប្រើប្រាស់ភាពចម្រុះនៃកម្មវិធីត្រាប់តាម។ អ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើបញ្ញាសិប្បនិម្មិតមានតួខ្លួនអាចមើលឃើញពីការរីកចម្រើនក្នុងការបណ្តុះបណ្តាលឆ្លងកាត់ដែនកំណត់.",
+   "keyPoints": [
+    "RUA-R1 ត្រូវបានបណ្តុះបណ្តាលពី Qwen3.8-27B តាមរយៈការរៀនពង្រឹងកម្លាំងអនឡាញលើសេណារីយ៉ូចំនួន 13,890 ។",
+    "ការបណ្តុះបណ្តាលគ្របដណ្តប់លើកម្មវិធីត្រាប់តាមចំនួនប្រាំពីរ ម៉ាស៊ីនរូបវិទ្យាចំនួនប្រាំ និងរូបរាងមនុស្សយន្តចំនួនដប់។",
+    "RUA-R1 សម្រេចបានអត្រាជោគជ័យជាមធ្យម 80.0% នៅលើ LIBERO, LIBERO-PRO, RoboLab-120 និង RoboTwin 2.0 ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "RUA-R1：在异构模拟器中扩展机器人智能体的强化学习",
+   "summary": "研究人员推出了 RUA-R1，这是一种通用的机器人智能体，通过在线强化学习在多个模拟器、物理引擎和机器人实体上由 Qwen3.8-27B 训练而成。为了支持这种规模的学习，开发团队构建了 RUA-Harness 用于跨实体探索、RUA-Infra 用于异步回滚，以及 DAGPO 用于优化。RUA-R1 在多个基准测试中平均成功率达到了 80.0%，并成功零样本迁移到物理机器人平台。",
+   "impact": "这种方法可以通过利用模拟器的多样性来改善机器人智能体对未知任务和物理环境的泛化能力。从事具身智能开发的工程师和研究人员可能会发现，结合跨模拟器训练与前沿采样能够在固定域训练遇到瓶颈时持续提升性能。",
+   "keyPoints": [
+    "RUA-R1 仅通过在线强化学习在跨越七个模拟器、五个物理引擎和十个机器人实体的 13,890 个场景中训练得出。",
+    "在 LIBERO、LIBERO-PRO、RoboLab-120 和 RoboTwin 2.0 上达到了 80.0% 的平均成功率。",
+    "该模型可以零样本迁移到四种单臂和双臂物理机器人平台。"
+   ]
+  },
+  "ko": {
+   "title": "RUA-R1: 이기종 시뮬레이터 전반에서 로봇 에이전트를 위한 강화학습 확장",
+   "summary": "연구원들은 Qwen3.8-27B를 기반으로 온라인 강화학습을 통해 여러 시뮬레이터, 물리 엔진, 로봇 형태에 걸쳐 훈련된 범용 로봇 에이전트 RUA-R1을 발표했습니다. 이 규모의 학습을 지원하기 위해 크로스 엠바디먼트 탐색을 위한 RUA-Harness, 비동기 롤아웃을 위한 RUA-Infra, 그리고 최적화를 위한 DAGPO가 도입되었습니다. RUA-R1은 여러 벤치마크에서 평균 80.0%의 성공률을 달성했으며 제로샷으로 물리적 로봇 플랫폼에 전이되었습니다.",
+   "impact": "이 접근 방식은 강화학습 과정에서 시뮬레이터 다양성을 활용하여 로봇 에이전트가 새로운 작업과 물리적 환경에 일반화하는 능력을 향상시킬 수 있습니다. 체화된 인공지능을 연구하는 개발자들은 시뮬레이터 간 훈련과 전 frontier 샘플링의 결합이 성능 한계를 극복하는 데 도움이 된다는 것을 확인할 수 있습니다.",
+   "keyPoints": [
+    "RUA-R1은 7개의 시뮬레이터, 5개의 물리 엔진, 10개의 로봇 형태에 걸친 13,890개의 시나리오에서 온라인 강화학습만으로 훈련되었습니다.",
+    "LIBERO, LIBERO-PRO, RoboLab-120, RoboTwin 2.0 전반에서 80.0%의 평균 성공률을 기록했습니다.",
+    "이 모델은 4개의 단팔 및 양팔 물리적 로봇 플랫폼에 제로샷으로 전이됩니다."
+   ]
+  }
+ }
+}

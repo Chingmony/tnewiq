@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f77fbd81b1c68395",
+ "contentHash": "ff7143f4d0587635",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:01:06.451Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Attackers target issue error details to customize \"fix solutions\" and trick developers into executing malicious commands",
+   "summary": "BleepingComputer reported a new type of attack where attackers reply to active GitHub bug reports with tailored fix solutions. They instruct developers to paste and run a PowerShell command that actually pulls and executes a malicious payload from an attacker-controlled domain. Researchers tracked 36 accounts posting 50 such comments across 45 repositories, involving OpenAI's Codex and other projects.",
+   "impact": "Developers and security teams could face supply chain risks when interacting with third-party issue responses on GitHub. Users may want to exercise caution before executing suggested commands or scripts from unfamiliar contributors.",
+   "keyPoints": [
+    "Attackers target GitHub bug reports with customized fix solutions.",
+    "Developers are tricked into running a malicious PowerShell command.",
+    "Researchers found 36 accounts posting 50 comments across 45 repositories.",
+    "The activity involves projects like OpenAI's Codex."
+   ]
+  },
+  "km": {
+   "title": "អ្នកប្រកបការវាយប្រហារកំណត់គោលដៅលើព័ត៌មានលម្អិតនៃបញ្ហាខុសឆ្គង ដើម្បីបង្កើតដំណោះស្រាយជួសជុលតាមតម្រូវការ និងបោកបញ្ឆោតអ្នកអភិវឌ្ឍន៍ឱ្យដំណើរការបញ្ជាព្យាបាទ",
+   "summary": "BleepingComputer បានរាយការណ៍អំពីទម្រង់នៃការវាយប្រហារថ្មីមួយ ដែលពួក attackers ឆ្លើយតបទៅនឹងរបាយការណ៍ bug ដែលសកម្មនៅលើ GitHub ជាមួយនឹងដំណោះស្រាយជួសជុលដែលមើលទៅដូចជាត្រូវ។ ពួកគេតម្រូវឱ្យអ្នកអភិវឌ្ឍន៍បិទភ្ជាប់និងដំណើរការបញ្ជា PowerShell មួយជួរ ដែលតាមពិតទាញយក និងដំណើរការ payload ព្យាបាទពីដូមែនដែលគ្រប់គ្រងដោយ attacker។ អ្នកស្រាវជ្រាវបានតាមដានគណនីចំនួន 36 ដែលបានបង្ហោះមតិចំនួន 50 នៅក្នុង repository ចំនួន 45 ដែលពាក់ព័ន្ធនឹង OpenAI's Codex និងផ្សេងទៀត។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខអាចនឹងប្រឈមមុខនឹងហានិភ័យខ្សែសង្វាក់ផ្គត់ផ្គង់នៅពេលប្រាស្រ័យទាក់ទងជាមួយការឆ្លើយតបបញ្ហាពីភាគីទីបីនៅលើ GitHub។ អ្នកប្រើប្រាស់អាចនឹងត្រូវមានការប្រុងប្រយ័ត្នមុនពេលដំណើរការបញ្ជាឬ script ដែលបានណែនាំពីអ្នកចូលរួមដែលមិនស្គាល់។",
+   "keyPoints": [
+    "អ្នកប្រកបការវាយប្រហារកំណត់គោលដៅលើរបាយការណ៍ bug របស់ GitHub ជាមួយនឹងដំណោះស្រាយជួសជុលតាមតម្រូវការ។",
+    "អ្នកអភិវឌ្ឍន៍ត្រូវបោកបញ្ឆោតឱ្យដំណើរការបញ្ជា PowerShell ដែលមានលក្ខណៈព្យាបាទ។",
+    "អ្នកស្រាវជ្រាវបានរកឃើញគណនីចំនួន 36 ដែលបានបង្ហោះមតិចំនួន 50 នៅក្នុង repository ចំនួន 45។",
+    "សកម្មភាពនេះពាក់ព័ន្ធនឹងគម្រោងនានាដូចជា OpenAI's Codex ជាដើម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+   "summary": "BleepingComputer 报道了一种新型攻击手段，攻击者集中回复 GitHub 上活跃的 bug 报告，提供看似对症的修复方案，并要求开发者粘贴并运行一行 PowerShell 命令。该命令实际上会从攻击者控制的域名拉取并执行恶意载荷。研究人员统计到 36 个账号在 45 个仓库里发布了 50 条此类评论，涉及 OpenAI 的 Codex 等项目。",
+   "impact": "开发者和安全团队在处理 GitHub 上的第三方 issue 回复时，可能会面临供应链安全风险。技术用户在执行不熟悉贡献者建议的命令或脚本时应当谨慎，以防遭受恶意攻击。",
+   "keyPoints": [
+    "攻击者针对 GitHub 上的 bug 报告回复定制的修复方案。",
+    "诱导开发者粘贴并运行恶意的 PowerShell 命令。",
+    "研究人员发现 36 个账号在 45 个仓库中发布了 50 条相关评论。",
+    "事件涉及 OpenAI 的 Codex 等项目。"
+   ]
+  },
+  "ko": {
+   "title": "공격자가 이슈 오류 세부 정보를 타겟팅하여 맞춤형 '수정 솔루션'을 만들고 개발자가 악성 명령을 실행하도록 유도",
+   "summary": "BleepingComputer는 공격자가 GitHub의 활성 버그 신고에 대응하여 맞춤형 수정 솔루션을 제공하고, 개발자에게 PowerShell 명령을 복사하여 실행하도록 유도하는 새로운 공격 수법을 보도했습니다. 이는 실제로 공격자가 제어하는 도메인에서 악성 페이로드를 가져와 실행하는 방식입니다. 연구원들은 36개의 계정이 45개의 저장소에서 50개의 이러한 댓글을 게시한 것을 확인했으며, OpenAI의 Codex 등이 관련되어 있습니다.",
+   "impact": "개발자와 보안 팀은 GitHub에서 타사의 이슈 응답과 상호 작용할 때 공급망 위험에 직면할 수 있습니다. 사용자는 잘 알려지지 않은 기여자가 제안한 명령이나 스크립트를 실행하기 전에 주의를 기울여야 할 수 있습니다.",
+   "keyPoints": [
+    "공격자가 맞춤형 수정 솔루션으로 GitHub 버그 신고를 타겟팅합니다.",
+    "개발자가 악성 PowerShell 명령을 실행하도록 유도합니다.",
+    "연구원들은 45개의 저장소에서 50개의 댓글을 게시한 36개의 계정을 발견했습니다.",
+    "해당 활동에는 OpenAI의 Codex와 같은 프로젝트가 포함됩니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b9ca2ca4fb5a1a14",
+ "contentHash": "40fbf48c7f408af4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:05:34.368Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "summary": "Cybersecurity researchers revealed details about a backdoor inserted into Debian's anacron package. The modification allows the execution of a preselected payload with root privileges. Google security researcher Charlie Schaezlein reported that the issue affects versions 2.3-46 through 2.3-53, originating in December 2025.",
+   "impact": "This security issue may allow unauthorized execution of payloads with root privileges on affected Linux systems. Security teams and system administrators could need to review and update anacron packages to mitigate potential risks.",
+   "keyPoints": [
+    "A backdoor was found in Debian's anacron package.",
+    "It is capable of running a payload with root privileges.",
+    "Affected versions range from 2.3-46 to 2.3-53.",
+    "The modification originally occurred in December 2025."
+   ]
+  },
+  "km": {
+   "title": "Google រកឃើញទ្វារក្រោយ Linux លាក់ក្នុងកញ្ចប់ Anacron ដែលចែកចាយជាមួយ Ubuntu និង Debian",
+   "summary": "អ្នកស្រាវជ្រាវផ្នែកសន្តិសុខាយប៊ែរបានបង្ហាញលម្អិតអំពីទ្វារក្រោយដែលត្រូវបានបញ្ចូលទៅក្នុង anacron របស់ Debian ដែលមានសមត្ថភាពដំណើរការបន្ទុកការងារតូចមួយដែលមានសិទ្ធិ root ។ ការកែប្រែនេះបានកើតឡើងដំបូងក្នុងខែធ្នូ ឆ្នាំ ២០២៥ ដែលប៉ះពាល់ដល់កំណែ ២.៣-៤៦ ដល់ ២.៣-៥៣ តាមការរាយការណ៍របស់អ្នកស្រាវជ្រាវសន្តិសុខ Google គឺ Charlie Schaezlein ។ Anacron គឺជាកម្មវិធីកំណត់ពេលវេលាកិច្ចការលើ Linux ។",
+   "impact": "បញ្ហាសន្តិសុខនេះអាចអនុញ្ញាតឱ្យមានការដំណើរការបន្ទុកការងារដោយគ្មានការអនុញ្ញាតដោយប្រើសិទ្ធិ root នៅលើប្រព័ន្ធ Linux ដែលងាយរងគ្រោះ។ ក្រុមសន្តិសុខ និងអ្នកគ្រប់គ្រងប្រព័ន្ធអាចចាំបាច់ត្រូវពិនិត្យ និងធ្វើបច្ចុប្បនែកញ្ចប់ anacron ដើម្បីកាត់បន្ថយហានិភ័យដែលអាចកើតមាន។",
+   "keyPoints": [
+    "រកឃើញទ្វារក្រោយនៅក្នុងកញ្ចប់ anacron របស់ Debian ។",
+    "មានសមត្ថភាពដំណើរការបន្ទុកការងារជាមួយសិទ្ធិ root ។",
+    "កំណែដែលរងគ្រោះគឺចាប់ពី ២.៣-៤៦ ដល់ ២.៣-៥៣ ។",
+    "ការកែប្រែនេះបានកើតឡើងដំបូងក្នុងខែធ្នូ ឆ្នាំ ២០២៥ ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "谷歌发现隐藏在随Ubuntu和Debian发布的Anacron软件包中的Linux后门",
+   "summary": "网络安全研究人员披露了植入Debian的anacron中的后门详情，该后门能够以root权限运行一个预先选定的有效负载。谷歌安全研究员查理·谢兹莱恩在oss-security邮件列表上报告称，该修改最初发生于2025年12月，影响版本2.3-46至2.3-53。Anacron是一个Linux基于时间的作业程序。",
+   "impact": "此安全问题可能会在受影响的Linux系统上允许以root权限未经授权执行有效负载。安全团队和系统管理员可能需要审查并更新anacron软件包以减轻潜在风险。",
+   "keyPoints": [
+    "在Debian的anacron软件包中发现了一个后门。",
+    "该后门能够以root权限运行有效负载。",
+    "受影响的版本范围为2.3-46至2.3-53。",
+    "该修改最初发生于2025年12月。"
+   ]
+  },
+  "ko": {
+   "title": "구글, 우분투와 데비안에 배포된 Anacron 패키지에 숨겨진 Linux 백도어 발견",
+   "summary": "사이버 보안 연구원들이 root 권한으로 사전 선택된 페이로드를 실행할 수 있는 데비안 anacron에 삽입된 백도어 세부 정보를 공개했습니다. 구글 보안 연구원 찰리 샤에츨린은 oss-security 메일링 리스트를 통해 이 수정이 2025년 12월에 처음 발생했으며 버전 2.3-46부터 2.3-53까지 영향을 미친다고 보고했습니다. Anacron은 Linux 기반의 시간 예약 작업 프로그램입니다.",
+   "impact": "이 보안 문제로 인해 영향을 받는 Linux 시스템에서 root 권한으로 페이로드가 무단 실행될 수 있습니다. 보안 팀과 시스템 관리자는 잠재적인 위험을 완화하기 위해 anacron 패키지를 검토하고 업데이트해야 할 수 있습니다.",
+   "keyPoints": [
+    "데비안 anacron 패키지에서 백도어가 발견되었습니다.",
+    "root 권한으로 페이로드를 실행할 수 있습니다.",
+    "영향을 받는 버전은 2.3-46부터 2.3-53까지입니다.",
+    "해당 수정은 2025년 12월에 처음 발생했습니다."
+   ]
+  }
+ }
+}

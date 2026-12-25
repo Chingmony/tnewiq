@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "069067158b6c6cff",
+ "contentHash": "87f0ed4aae45b6cc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:07:14.131Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "summary": "A controlled comparison between vision-language-action models and world action models was conducted using comparable pretrained backbones, Qwen3-VL-8B and Wan2.2-TI2V-5B, paired with identical action experts and trained on the same data. The resulting world action model, W-WAM, outperformed the vision-language-action policy, Q-VLA, on most benchmark, perturbation, and real-world tasks. The performance advantage for W-WAM is attributed to video supervision during training.",
+   "impact": "This comparison could help developers and researchers understand the architectural and training differences between vision-language-action models and world action models. The findings may guide future improvements in robotic policy design and video-supervised learning approaches.",
+   "keyPoints": [
+    "W-WAM won 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa with 20 ties.",
+    "Under perturbations, W-WAM won 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro.",
+    "In real-world tests, W-WAM completed 78% of standard trials versus 72% for Q-VLA.",
+    "Video supervision was found to be the source of W-WAM's advantage, raising success across multiple settings."
+   ]
+  },
+  "km": {
+   "title": "WAM យកឈ្នះ VLA លើកិច្ចការភាគច្រើនក្នុងការប្រៀបធៀបដែលបានត្រួតពិនិត្យ",
+   "summary": "ការប្រៀបធៀបដែលបានត្រួតពិនិត្យរវាងម៉ូដែល vision-language-action និង world action models ត្រូវបានធ្វើឡើងដោយប្រើប្រាស់ប្រភពផ្ទុកដែលបានទុករួចជាស្រេចស្រដៀងគ្នាគឺ Qwen3-VL-8B និង Wan2.2-TI2V-5B ភ្ជាប់ជាមួយអ្នកជំនាញសកម្មភាពដូចគ្នា។ ម៉ូដែល W-WAM បានដំណើរការល្អជាង Q-VLA លើកិច្ចការស្ទើរតែទាំងអស់នៅលើគោលដៅសាកល្បង ការរំខាន និងសភាពការណ៍ជាក់ស្តែង។ ភាពវិសេសវិសាលនេះត្រូវបានសន្និដ្ឋានថាគឺមកពីការត្រួតពិនិត្យវីដេអូ។",
+   "impact": "ការរកឃើញទាំងនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវយល់ពីភាពខុសគ្នានៃស្ថាបត្យកម្មរវាងម៉ូដែលទាំងពីរ ដែលអាចណែនាំដល់ការរចនានយោបាយមនុស្សយន្តនាពេលអនាគត។",
+   "keyPoints": [
+    "W-WAM ឈ្នះកិច្ចការចំនួន 62 ក្នុងចំណោម 114 នៅលើ LIBERO, RoboTwin និង RoboCasa ដោយមានស្មើ 20។",
+    "ក្រោមការរំខាន W-WAM ឈ្នះ 29 ក្នុងចំណោម 40 កិច្ចការនៅលើ LIBERO-Plus និង 32 ក្នុងចំណោម 40 នៅលើ LIBERO-Pro។",
+    "ក្នុងការពិសោធន៍ជាក់ស្តែង W-WAM បញ្ចប់បាន 78% ធៀបនឹង 72% សម្រាប់ Q-VLA។",
+    "ការត្រួតពិនិត្យវីដេអូគឺជាប្រភពនៃភាពខ្លាំងរបស់ W-WAM។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在一项对照比较中 WAM 在多数任务上击败 VLA",
+   "summary": "研究人员对视觉-语言-动作模型和世界动作模型进行了对照比较，使用规模相当的预训练骨干网络 Qwen3-VL-8B 和 Wan2.2-TI2V-5B，并配有相同的动作专家并在相同数据上进行训练。结果表明世界动作模型 W-WAM 在多数基准、扰动和现实世界任务中击败了 Q-VLA。W-WAM 的性能优势归因于训练过程中的视频监督。",
+   "impact": "这项比较可以帮助开发者和研究人员理解视觉-语言-动作模型与世界动作模型之间的架构与训练差异，并可能指导未来机器人策略的设计。",
+   "keyPoints": [
+    "W-WAM 在 LIBERO、RoboTwin 和 RoboCasa 的 114 个任务中赢了 62 个，有 20 个平局。",
+    "在扰动测试下，W-WAM 在 LIBERO-Plus 的 40 个任务中赢了 29 个，在 LIBERO-Pro 中赢了 32 个。",
+    "在现实世界测试中，W-WAM 完成了 78% 的标准试验，而 Q-VLA 为 72%。",
+    "视频监督被发现是 W-WAM 取得优势的来源。"
+   ]
+  },
+  "ko": {
+   "title": "통제된 비교에서 WAM이 대부분의 작업에서 VLA를 능가",
+   "summary": "비전-언어-행동 모델과 월드 액션 모델 간의 통제된 비교가 유사한 규모의 사전 학습된 백본인 Qwen3-VL-8B와 Wan2.2-TI2V-5B를 사용하여 동일한 데이터로 수행되었습니다. 그 결과 탄생한 W-WAM은 대부분의 벤치마크, 교란 및 실제 작업에서 Q-VLA를 능가했습니다. W-WAM의 성능 우위는 비디오 감독 학습에서 비롯된 것으로 나타났습니다.",
+   "impact": "이번 비교는 개발자와 연구원들이 비전-언어-행동 모델과 월드 액션 모델 간의 아키텍처 및 학습 차이를 이해하는 데 도움을 줄 수 있으며, 향후 로봇 정책 설계 방향에 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "W-WAM은 LIBERO, RoboTwin, RoboCasa에서 114개 중 62개의 작업을 승리했으며 20개의 무승부를 기록했습니다.",
+    "교란 조건 하에서 W-WAM은 LIBERO-Plus의 40개 중 29개 작업과 LIBERO-Pro의 40개 중 32개 작업을 승리했습니다.",
+    "실제 테스트에서 W-WAM은 표준 시도의 78%를 완료하여 Q-VLA의 72%와 비교되었습니다.",
+    "비디오 감독이 W-WAM 우위의 원인인 것으로 확인되었습니다."
+   ]
+  }
+ }
+}

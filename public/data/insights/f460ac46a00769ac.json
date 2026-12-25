@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f460ac46a00769ac",
+ "contentHash": "1c23dc256cad273a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:08:34.367Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Classical Obfuscation of Quantum Channels",
+   "summary": "Researchers have constructed a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, relying on post-quantum one-way functions. The obfuscated program uses a public string and hidden classical functions queried in superposition to evaluate the circuit's channel with exponentially small error without needing quantum memory between uses. Instead of outputting a quantum state holding authenticated magic states, the evaluator prepares a circuit-independent state by querying classical functions and teleports every gate through Bell pairs.",
+   "impact": "This research could impact the development of quantum circuit security and obfuscation techniques by providing a method to represent quantum channels through classical programs. Security teams and developers may need to consider how classical obfuscation models interact with quantum circuits and post-quantum cryptography assumptions.",
+   "keyPoints": [
+    "Constructed a reusable, non-interactive classical obfuscator for polynomial-size quantum circuits in the classical oracle model.",
+    "Evaluation applies the circuit channel with exponentially small error and requires no quantum memory between uses.",
+    "The approach teleports every gate through Bell pairs using a circuit-independent state prepared by querying classical functions.",
+    "Proves simulation-based security relative to an ideal functionality answering forward, inverse, and complex-conjugate queries."
+   ]
+  },
+  "km": {
+   "title": "ការបំភាន់បែបបុរាណនៃចានែលឃ្វាន់ទូម",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្កើតឧបករណ៍បំភាន់បែបបុរាណដែលអាចប្រើឡើងវិញបាន និងមិនមានអន្តរកម្មសម្រាប់សៀគ្វីឃ្វាន់ទូមទំហំពហុធាទាំងអស់នៅក្នុងម៉ូដែលអូរ៉ាកលបុរាណ ដោយសន្មតថាមាន פੰ្គុខ្សោយផ្លូវតែមួយក្រោយសម័យឃ្វាន់ទូម។ កម្មវិធីដែលបានបំភាន់មានខ្សែអក្សរជាសាធារណៈ និងមុខងារបុរាណដែលលាក់កំបាំងដែលត្រូវបានសាកសួរនៅក្នុងស៊ុបពែរប៉ូហ្ស៊ីស្យុង។ ការវាយតម្លៃអនុវត្តចានែលរបស់សៀគ្វីដោយមានកំហុសតូចខ្លាំង និងមិនត្រូវការអង្គចងចាំឃ្វាន់ទូមរវាងការប្រើប្រាស់នោះទេ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជះឥទ្ធិពលដល់ការអភិវឌ្ឍសុវត្ថិភាពសៀគ្វីឃ្វាន់ទូម និងបច្ចេកទេសបំភាន់ដោយផ្តល់វិធីសាស្ត្រមួយដើម្បីតំណាងឱ្យចានែលឃ្វាន់ទូមតាមរយៈកម្មវិធីបុរាណ។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចនឹងត្រូវពិចារណាពីរបៀបដែលម៉ូដែលបំភាន់បែបបុរាណមានអន្តរកម្មជាមួយសៀគ្វីឃ្វាន់ទូម។",
+   "keyPoints": [
+    "បានបង្កើតឧបករណ៍បំភាន់បុរាណដែលប្រើឡើងវិញបានសម្រាប់សៀគ្វីឃ្វាន់ទូមទំហំពហុធា។",
+    "ការវាយតម្លៃអនុវត្តចានែលសៀគ្វីដោយមានកំហុសតូចខ្លាំងដោយមិនចាំបាច់មានអង្គចងចាំឃ្វាន់ទូម។",
+    "បង្ហាញពីសុវត្ថិភាពផ្អែកលើការក្លែងធ្វើធៀបនឹងមុខងារដ៏ល្អឥតខ្ចោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "量子通道的经典混淆",
+   "summary": "研究人员在经典预言机模型中，基于后量子单向函数的假设，为所有多项式大小的量子电路构建了一个可重用的、非交互式的经典混淆器。混淆程序由一个公共字符串和在叠加态中查询的隐藏经典函数组成。评估以极小的误差应用电路通道，甚至在纠缠输入上也是如此，并且在两次使用之间不需要量子内存。评估员通过查询经典函数来准备与电路无关的状态，并通过贝尔对传送每个门。",
+   "impact": "这项研究可能会通过提供通过经典程序表示量子通道的方法，对量子电路安全和混淆技术的发展产生影响。安全团队和开发人员可能需要考虑经典混淆模型如何与量子电路及后量子密码学假设相互作用。",
+   "keyPoints": [
+    "在经典预言机模型中为多项式大小的量子电路构建了可重用且非交互式的经典混淆器。",
+    "评估应用电路通道时的误差呈指数级小，且使用之间无需量子内存。",
+    "通过查询经典函数准备电路无关状态并通过贝尔对传送所有门。",
+    "证明了相对于理想功能的基于模拟的安全性。"
+   ]
+  },
+  "ko": {
+   "title": "양자 채널의 고전적 난독화",
+   "summary": "연구원들은 포스트 양자 일방향 함수를 가정하여, 고전적 오라클 모델에서 모든 다항식 크기의 양자 회로를 위한 재사용 가능하고 상호작용이 없는 고전적 난독화기를 구축했습니다. 난독화된 프로그램은 공개 문자열과 중첩 상태에서 질의되는 숨겨진 고전 함수들로 구성됩니다. 평가는 사용 간에 양자 메모리가 필요 없이 엉킨 입력에서도 지수적으로 작은 오차로 회로의 채널을 적용합니다.",
+   "impact": "이 연구는 고전 프로그램을 통해 양자 채널을 표현하는 방법을 제공함으로써 양자 회로 보안 및 난독화 기술의 발전에 영향을 미칠 수 있습니다. 보안 팀과 개발자는 고전적 난독화 모델이 양자 회로 및 포스트 양자 암호화 가정과 상호 작용하는 방식을 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "고전적 오라클 모델에서 다항식 크기의 양자 회로를 위한 재사용 가능한 비상호작용 고전 난독화기를 구축함.",
+    "평가는 사용 간 양자 메모리 없이 지수적으로 작은 오차로 회로 채널을 적용함.",
+    "고전 함수를 질의하여 회로 독립적 상태를 준비하고 벨 쌍을 통해 모든 게이트를 텔레포트함.",
+    "순방향, 역방향, 복소수 켤레 질의에 응답하는 이상적 기능에 대한 시뮬레이션 기반 보안을 증명함."
+   ]
+  }
+ }
+}

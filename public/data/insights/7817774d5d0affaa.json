@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7817774d5d0affaa",
+ "contentHash": "96030fce508eca5b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T14:05:11.343Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "summary": "An Eclipse Adoptium bot account briefly redirected the marketplace download link for a Linux build of Eclipse Temurin 17 to an external web host. Researchers discovered that the altered listing carried fresh signatures verified against the project's marketplace signing key, which had leaked hours earlier alongside other CI data.",
+   "impact": "This security incident could matter to developers and technology users relying on Eclipse Temurin 17, as compromised signing keys may allow unauthorized modifications to official builds. Teams may need to review their trust assumptions and verify the integrity of recent downloads.",
+   "keyPoints": [
+    "A bot account pointed the marketplace download link for Eclipse Temurin 17 to an outside web host.",
+    "The redirection lasted for just over four minutes.",
+    "The altered listing carried fresh signatures verified against the project's marketplace signing key.",
+    "The signing key leaked hours earlier along with other CI data."
+   ]
+  },
+  "km": {
+   "title": "သော့ដែលបានបែកធ្លាយរបស់ Adoptium ត្រូវបានប្រើប្រាស់ដើម្បីចុះហត្ថលេខាលើបញ្ជីទីផ្សារ Temurin 17 ជាមួយនឹង URL ទាញយកដែលបានផ្លាស់ប្ដូរ",
+   "summary": "គណនីបូតរបស់ Eclipse Adoptium បានបញ្ជូនបន្តតំណទាញយកទីផ្សារសម្រាប់កសាង Linux របស់ Eclipse Temurin 17 ទៅកាន់ម៉ាស៊ីនបម្រើបណ្តាញខាងក្រៅរយៈពេលជាងបួននាទីកាលពីម្សិលមិញ។ អ្នកស្រាវជ្រាវបានរកឃើញថា បញ្ជីដែលបានផ្លាស់ប្ដូរមានហត្ថលេខាថ្មីដែលផ្ទៀងផ្ទាត់ជាមួយនឹងសោចុះហត្ថលេខាទីផ្សាររបស់គម្រោងនេះ បន្ទាប់ពីសោនោះត្រូវបានបែកធ្លាយប៉ុន្មានម៉ោងមុន។",
+   "impact": "ឧបទ្ទវហេតុសុវត្ថិភាពនេះអាចមានសារៈសំខាន់សម្រាប់អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលពឹងផ្អែកលើ Eclipse Temurin 17 ព្រោះសោចុះហត្ថលេខាដែលបាត់បង់សុវត្ថិភាពអាចអនុញ្ញាតឱ្យមានការកែប្រែដោយគ្មានការអនុញ្ញាត។ ក្រុមការងារប្រហែលជាត្រូវពិនិត្យមើលភាពជឿជាក់ និងផ្ទៀងផ្ទាត់សុចរិតភាពនៃការទាញយកថ្មីៗ។",
+   "keyPoints": [
+    "គណនីបូតបានចង្អុលបង្ហាញតំណទាញយកទីផ្សារសម្រាប់ Eclipse Temurin 17 ទៅកាន់ម៉ាស៊ីនបម្រើបណ្តាញខាងក្រៅ។",
+    "ការបញ្ជូនបន្តមានរយៈពេលជាងបួននាទីបន្តិច។",
+    "បញ្ជីដែលបានផ្លាស់ប្ដូរមានហត្ថលេខាថ្មីដែលផ្ទៀងផ្ទាត់ទល់នឹងសោចុះហត្ថលេខាទីផ្សារ។",
+    "សោចុះហត្ថលេខាបានធ្លាយចេញប៉ុន្មានម៉ោងមុនជាមួយនឹងទិន្នន័យ CI ផ្សេងទៀត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "泄露的 Adoptium 密钥被用于签署带有修改后下载链接的 Temurin 17 市场列表",
+   "summary": "Eclipse Adoptium 的一个机器人账户昨天将 Eclipse Temurin 17 的 Linux 构建版本的市场下载链接指向外部网络主机，持续时间略超四分钟。研究人员发现，被修改的列表带有能够通过该项目市场签名密钥验证的新签名，而该密钥和其他 CI 数据在几小时前刚刚发生泄露。",
+   "impact": "这一安全事件可能对依赖 Eclipse Temurin 17 的开发人员和技术用户产生影响，因为受损的签名密钥可能会允许对官方构建版本进行未经授权的修改。相关团队可能需要重新审查其信任假设并验证近期下载内容的完整性。",
+   "keyPoints": [
+    "一个机器人账户将 Eclipse Temurin 17 的市场下载链接指向了外部网络主机。",
+    "重定向持续时间略超四分钟。",
+    "被修改的列表带有通过该项目市场签名密钥验证的新签名。",
+    "签名密钥与其他 CI 数据一起在几小时前发生泄露。"
+   ]
+  },
+  "ko": {
+   "title": "유출된 Adoptium 키가 변경된 다운로드 URL이 포함된 Temurin 17 마켓플레이스 목록 서명에 사용됨",
+   "summary": "Eclipse Adoptium 소속의 봇 계정이 어제 프로젝트의 널리 사용되는 무료 자바 개발 키트인 Eclipse Temurin 17의 Linux 빌드 마켓플레이스 다운로드 링크를 외부 웹 호스트로 4분 조금 넘게 지정했습니다. 연구원들은 변경된 목록에 몇 시간 전 다른 CI 데이터와 함께 유출된 프로젝트의 마켓플레이스 서명 키로 검증되는 새로운 서명이 포함되어 있음을 발견했습니다.",
+   "impact": "이번 보안 사고는 Eclipse Temurin 17에 의존하는 개발자와 기술 사용자에게 중요할 수 있으며, 손상된 서명 키로 인해 공식 빌드가 무단으로 수정될 수 있기 때문입니다. 팀은 신뢰 가정을 검토하고 최근 다운로드의 무결성을 확인해야 할 수 있습니다.",
+   "keyPoints": [
+    "봇 계정이 Eclipse Temurin 17의 마켓플레이스 다운로드 링크를 외부 웹 호스트로 지정했습니다.",
+    "리디렉션은 4분 조금 넘게 지속되었습니다.",
+    "변경된 목록에는 프로젝트의 마켓플레이스 서명 키로 검증되는 새로운 서명이 포함되어 있습니다.",
+    "서명 키는 다른 CI 데이터와 함께 몇 시간 전에 유출되었습니다."
+   ]
+  }
+ }
+}
