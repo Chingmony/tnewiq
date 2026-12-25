@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8e3d8b4cc881b677",
+ "contentHash": "e9f300afa591c804",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:05:17.625Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration",
+   "summary": "Researchers propose DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing in edge-cloud systems. The framework uses a dynamic subspace selection algorithm to distill knowledge from local small language models into lightweight proxies. Clients then upload proxy weights and input indices to the cloud for training large language models.",
+   "impact": "This framework could help developers and security teams balance utility, privacy, and communication overhead in edge-cloud systems. It may also significantly reduce total communication costs while improving model performance compared to existing baselines.",
+   "keyPoints": [
+    "Introduces DUPLEX, a differentially private framework for edge-to-cloud knowledge sharing.",
+    "Employs a dynamic subspace selection algorithm based on second-order analysis.",
+    "Clients upload proxy weights and selected input indices to train cloud LLMs.",
+    "DUPLEX-Half improves mean cloud ROUGE-L by 5.03 points over FedSVD while reducing communication by 92.6%."
+   ]
+  },
+  "km": {
+   "title": "ការចែករំលែកចំណេះដឹងផ្អែកលើអត្ថប្រយោជន៍សម្រាប់កិច្ចសហការរវាង Edge និង Cloud ប្រកបដោយប្រសិទ្ធភាព និងសុវត្ថិភាពឯកជនភាព",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើងនូវ DUPLEX ដែលជាក្របខ័ណ្ឌឯកជនភាពខុសគ្នាសម្រាប់ការចែករំលែកចំណេះដឹងពី edge ទៅ cloud នៅក្នុងប្រព័ន្ធ edge-cloud ។ ក្របខ័ណ្ឌនេះប្រើប្រាស់ក្បួនដោះស្រាយជ្រើសរើសផ្នែករងថាមវន្តដើម្បីចម្រាញ់ចំណេះដឹងពីម៉ូដែលភាសាខ្នាតតូចក្នុងស្រុកទៅជាប្រូកស៊ីទម្ងន់ស្រាល។ បន្ទាប់មក អតិថិជនបង្ហោះទម្ងន់ប្រូកស៊ី និងលិបិក្រមបញ្ចូលទៅកាន់ cloud សម្រាប់ការបណ្តុះបណ្តាលម៉ូដែលភាសាខ្នាតធំ។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការសម្រេចបាននូវតុល្យភាពរវាងអត្ថប្រយោជន៍ ឯកជនភាព និងការចំណាយលើការទំនាក់ទំនងនៅក្នុងប្រព័ន្ធ edge-cloud ។ វាក៏អាចកាត់បន្ថយការចំណាយលើការទំនាក់ទំនងសរុបយ៉ាងច្រើនផងដែរ ខណៈពេលដែលធ្វើឱ្យប្រសើរឡើងនូវដំណើរការម៉ូដែលបើប្រៀបធៀបទៅនឹងមូលដ្ឋានគ្រឹះដែលមានស្រាប់។",
+   "keyPoints": [
+    "ណែនាំ DUPLEX ដែលជាក្របខ័ណ្ឌឯកជនភាពខុសគ្នាសម្រាប់ការចែករំលែកចំណេះដឹងពី edge ទៅ cloud ។",
+    "ប្រើប្រាស់ក្បួនដោះស្រាយជ្រើសរើសផ្នែករងថាមវន្តផ្អែកលើការវិភាគលំដាប់ទីពីរ។",
+    "អតិថិជនបង្ហោះទម្ងន់ប្រូកស៊ី និងលិបិក្រមបញ្ចូលដែលបានជ្រើសរើសដើម្បីបណ្តុះបណ្តាល LLM របស់ cloud ។",
+    "DUPLEX-Half ធ្វើឱ្យប្រសើរឡើងនូវមធ្យមភាគ ROUGE-L របស់ cloud ចំនួន 5.03 ពិន្ទុលើសពី FedSVD ខណៈពេលដែលកាត់បន្ថយការទំនាក់ទំនងចំនួន 92.6% ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于高效且保护隐私的边缘云协作的实用性引导知识共享",
+   "summary": "研究人员提出了 DUPLEX，这是一个用于边缘云系统中边缘到云知识共享的差分隐私框架。该框架使用动态子空间选择算法将本地小型语言模型的知识提炼到轻量级代理中。客户端随后将代理权重和输入索引上传到云端以训练大型语言模型。",
+   "impact": "该框架可以帮助开发人员和安全团队在边缘云系统中平衡效用、隐私和通信开销。与现有基线相比，它还可能显着降低总通信成本并提高模型性能。",
+   "keyPoints": [
+    "推出了 DUPLEX，这是一个用于边缘到云知识共享的差分隐私框架。",
+    "采用基于二阶分析的动态子空间选择算法。",
+    "客户端上传代理权重和所选输入索引以训练云端 LLM。",
+    "DUPLEX-Half 将平均云 ROUGE-L 比 FedSVD 提高了 5.03 个百分点，同时将总通信量减少了 92.6%。"
+   ]
+  },
+  "ko": {
+   "title": "효율적이고 프라이버시가 보호되는 엣지-클라우드 협업을 위한 유용성 유도 지식 공유",
+   "summary": "연구원들은 엣지-클라우드 시스템에서 엣지에서 클라우드로의 지식 공유를 위한 차분 프라이버시 프레임워크인 DUPLEX를 제안했습니다. 이 프레임워크는 동적 부분공간 선택 알고리즘을 사용하여 로컬 소형 언어 모델의 지식을 경량 프록시로 증류합니다. 그 후 클라이언트는 프록시 가중치와 입력 인덱스를 클라우드에 업로드하여 대규모 언어 모델을 학습시킵니다.",
+   "impact": "이 프레임워크는 개발자와 보안 팀이 엣지-클라우드 시스템에서 유용성, 프라이버시, 통신 비용의 균형을 맞추는 데 도움을 줄 수 있습니다. 또한 기존 기준 모델에 비해 전체 통신 비용을 크게 줄이고 모델 성능을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "엣지에서 클라우드로의 지식 공유를 위한 차분 프라이버시 프레임워크인 DUPLEX 도입.",
+    "2차 분석을 기반으로 하는 동적 부분공간 선택 알고리즘 채택.",
+    "클라이언트는 프록시 가중치와 선택된 입력 인덱스를 업로드하여 클라우드 LLM을 학습.",
+    "DUPLEX-Half는 가장 강력한 기준 모델인 FedSVD보다 평균 클라우드 ROUGE-L을 5.03점 향상시키면서 통신을 92.6% 절감."
+   ]
+  }
+ }
+}

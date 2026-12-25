@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "50296406c24cf7b2",
+ "contentHash": "38096b40650237f8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:00:59.478Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+   "summary": "Researchers introduced CDLM-Solver, a training-free sampler designed for continuous diffusion language models to improve text generation efficiency. By extrapolating changes in model predictions and concentrating network evaluations on specific noise levels, CDLM-Solver strengthens feedback between positions. This approach enables pretrained models to generate 1024-token passages in 16 steps on LangFlow-OpenWebText while reducing generative perplexity.",
+   "impact": "This development could significantly accelerate parallel text generation for developers working with continuous diffusion language models, achieving faster speeds without requiring retraining. Technology users and security teams evaluating output quality may benefit from improved text coherence and reduced generation steps.",
+   "keyPoints": [
+    "CDLM-Solver is a training-free sampler for continuous diffusion language models.",
+    "It generates 1024-token passages in 16 NFEs, running 45 times faster than 1024-step native sampling.",
+    "The sampler halves generative perplexity and transfers to FLM and two in-house CDLMs."
+   ]
+  },
+  "km": {
+   "title": "CDLM-Solver៖ ម៉ូเดលភាសា diffusion បន្តបន្ទាប់អាចបង្កើតថូខឹនមួយរយក្នុង ១៦ ជំហាន",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ CDLM-Solver ដែលជាឧបករណ៍គំរូគ្មានការបណ្តុះបណ្តាលសម្រាប់ម៉ូដេលភាសា diffusion បន្តបន្ទាប់ ដើម្បីបង្កើនប្រសិទ្ធភាពនៃការបង្កើតអត្ថបទ។ តាមរយៈការព្យាករណ៍ការផ្លាស់ប្តូរ និងការផ្តោតលើកម្រិតសំឡេងរំខានជាក់លាក់ CDLM-Solver ពង្រឹងមតិកែលម្អរវាងទីតាំងផ្សេងៗ។ វិធីសាស្រ្តនេះអនុញ្ញាតឱ្យម៉ូដែលដែលបានបណ្តុះបណ្តាលរួចបង្កើតអត្ថបទដែលមាន ១០២៤ ថូខឹនក្នុង ១៦ ជំហាននៅលើ LangFlow-OpenWebText។",
+   "impact": "វឌ្ឍនភាពនេះអាចជួយពន្លឿនការបង្កើតអត្ថបទស្របគ្នាសម្រាប់អ្នកអភិវឌ្ឍន៍ដែលធ្វើការជាមួយម៉ូដែលភាសា diffusion ដោយមិនតម្រូវឱ្យមានការបណ្តុះបណ្តាលឡើងវិញ។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថបទដែលមានភាពស៊ីសង្វាក់គ្នាជាងមុន។",
+   "keyPoints": [
+    "CDLM-Solver គឺជាឧបករណ៍គំរូគ្មានការបណ្តុះបណ្តាលសម្រាប់ម៉ូដេលភាសា diffusion បន្តបន្ទាប់។",
+    "វាបង្កើតអត្ថបទ ១០២៤ ថូខឹនក្នុង ១៦ ជំហាន ដែលលឿនជាង ៤៥ ដងធៀបនឹងការគំរូដើម។",
+    "វាអាចផ្ទេរទៅឱ្យ FLM និងម៉ូដែល CDLM ផ្ទៃក្នុងពីរផ្សេងទៀត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CDLM-Solver：连续扩散语言模型在16步内生成一千个Token",
+   "summary": "研究人员推出了 CDLM-Solver，这是一种无需训练的采样器，旨在提高连续扩散语言模型生成文本的效率。通过外推模型预测的变化并将网络评估集中在特定噪声水平上，CDLM-Solver 增强了各个位置之间的反馈。该方法使预训练模型能够在 LangFlow-OpenWebText 上以 16 个步骤生成 1024 个 token 的段落，同时降低了生成困惑度。",
+   "impact": "这一进展可能会显著加速使用连续扩散语言模型的开发人员的并行文本生成，在无需重新训练的情况下实现更高速度。评估输出质量的技术用户可能会受益于更高的文本连贯性和更少的生成步骤。",
+   "keyPoints": [
+    "CDLM-Solver 是针对连续扩散语言模型的无需训练的采样器。",
+    "它在 16 个 NFE 中生成 1024 个 token 的段落，运行速度比 1024 步原生采样快 45 倍。",
+    "该采样器将生成困惑度减半，并可迁移到 FLM 和两个内部 CDLM。"
+   ]
+  },
+  "ko": {
+   "title": "CDLM-Solver: 연속 확산 언어 모델이 16단계 만에 천 개의 토큰을 생성할 수 있다",
+   "summary": "연구원들은 텍스트 생성 효율성을 높이기 위해 연속 확산 언어 모델을 위한 훈련이 필요 없는 샘플러인 CDLM-Solver를 소개했다. 모델 예측의 변화를 외삽하고 특정 노이즈 수준에 네트워크 평가를 집중함으로써 CDLM-Solver는 위치 간 피드백을 강화한다. 이 접근 방식은 사전 훈련된 모델이 LangFlow-OpenWebText에서 16단계 만에 1024토큰 분량을 생성할 수 있도록 한다.",
+   "impact": "이 개발은 재훈련 없이도 연속 확산 언어 모델을 사용하는 개발자들의 병렬 텍스트 생성을 크게 가속화할 수 있다. 출력 품질을 평가하는 기술 사용자들은 향상된 텍스트 일관성과 줄어든 생성 단계의 이점을 얻을 수 있다.",
+   "keyPoints": [
+    "CDLM-Solver는 연속 확산 언어 모델을 위한 훈련이 필요 없는 샘플러이다.",
+    "16번의 NFE로 1024토큰 텍스트를 생성하며 기본 샘플링보다 45배 빠르다.",
+    "생성 퍼플렉시티를 절반 이상 줄이며 FLM 및 내부 CDLM 두 개로 전송할 수 있다."
+   ]
+  }
+ }
+}

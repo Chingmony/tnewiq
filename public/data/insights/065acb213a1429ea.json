@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "065acb213a1429ea",
+ "contentHash": "84f20ce87aacfdcc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:00:37.527Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "summary": "Researchers introduced RSI-Galaxy, a recursive self-improvement framework designed to improve long-horizon LLM agents through three coupled stages named Evolve, Scale, and Internalize. The Evolve stage optimizes specific modules per task using a bounded generation and evolution loop, while the Scale stage integrates thousands of services and tasks. Finally, the Internalize stage performs train-time harness distillation via supervised fine-tuning to convert passing traces into a single general agent.",
+   "impact": "This framework could help developers and security teams build more reliable and efficient LLM agents for complex environments. By cutting median turns and SFT length while improving benchmark scores, it may offer better approaches for handling challenging, multi-step agent tasks.",
+   "keyPoints": [
+    "RSI-Galaxy unifies Evolve, Scale, and Internalize stages for general LLM agents.",
+    "The Evolve stage optimizes five selectively activated modules using a bounded loop.",
+    "The Scale stage aggregates over 1,000 open-source Model Context Protocol services into a verifiable task galaxy.",
+    "Internalization distills diverse passing traces into one general agent through supervised fine-tuning."
+   ]
+  },
+  "km": {
+   "title": "RSI-Galaxy៖ ក្របខ័ណ្ឌវិវត្ត កែទំហំ និង internalization សម្រាប់ភ្នាក់ងារទូទៅ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ RSI-Galaxy ដែលជាក្របខ័ណ្ឌអភិវឌ្ឍន៍ខ្លួនឯង ដើម្បីពង្រឹងភ្នាក់ងារ LLM រយៈពេលវែងតាមរយៈដំណាក់កាលបីដែលភ្ជាប់គ្នាគឺ Evolve, Scale និង Internalize។ ដំណាក់កាល Evolve កែលម្អម៉ូឌុលជាក់លាក់សម្រាប់ភារកិច្ចនីមួយៗ ខណៈដែលដំណាក់កាល Scale រួមបញ្ចូលសេវាកម្ម និងភារកិច្ចរាប់ពាន់។ ចុងក្រោយ ដំណាក់កាល Internalize អនុវត្តការចម្រាញ់បណ្តុំការងារតាមរយៈការបណ្តុះបណ្តាលត្រួតពិនិត្យ។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចជួយអ្នកអភិវឌ្ឍន៍បង្កើតភ្នាក់ងារ LLM ដែលមានភាពទុកចិត្ត និងប្រសិទ្ធភាពខ្ពស់ជាងមុនសម្រាប់បរិយាកាសស្មុគស្មាញ។ វាក៏អាចកាត់បន្ថយពេលវេលាដំណើរការ និងបង្កើនពិន្ទុលើការវាយតម្លៃផ្សេងៗផងដែរ។",
+   "keyPoints": [
+    "RSI-Galaxy បង្រួបបង្រួមដំណាក់កាល Evolve, Scale និង Internalize សម្រាប់ភ្នាក់ងារ LLM ។",
+    "ដំណាក់កាល Evolve កែលម្អម៉ូឌុលដែលបានជ្រើសរើសតាមរយៈរង្វិលជុំកំណត់។",
+    "ដំណាក់កាល Scale ប្រមូលផ្ដុំសេវាកម្មប្រភពបើកចំហរាប់ពាន់ចូលទៅក្នុងកាឡាក់ស៊ីភារកិច្ច។",
+    "Internalize ចម្រាញ់ដានជោគជ័យទៅជាភ្នាក់ងារទូទៅមួយតាមរយៈការកែសម្រួលក្រោមការត្រួតពិនិត្យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "RSI-Galaxy：通用智能体的进化、规模化与内部化框架",
+   "summary": "研究人员推出了RSI-Galaxy，这是一个递归自我改进框架，通过进化、规模化和内部化三个耦合阶段来提升长期运行的LLM智能体。进化阶段通过有界的循环为每个任务优化特定的模块，规模化阶段聚合了数千个服务和任务。最后，内部化阶段通过监督微调进行训练时的ハーネス（harness）蒸馏，将通过的轨迹转化为通用智能体。",
+   "impact": "该框架可以帮助开发人员和安全团队在复杂环境中构建更可靠、更高效的LLM智能体。通过减少中位轮数和SFT长度同时提高基准测试分数，它可能会为处理具有挑战性的多步骤智能体任务提供更好的方法。",
+   "keyPoints": [
+    "RSI-Galaxy为通用LLM智能体统一了进化、规模化和内部化三个阶段。",
+    "进化阶段使用有界循环优化五个选择性激活的模块。",
+    "规模化阶段将1,000多个开源模型上下文协议服务聚合到可验证的任务星系中。",
+    "内部化通过监督微调将多样的高效率通过轨迹转化为一个通用智能体。"
+   ]
+  },
+  "ko": {
+   "title": "RSI-Galaxy: 일반 에이전트를 위한 진화, 확장 및 내화(Internalize) 하네스",
+   "summary": "연구진은 진화, 확장, 내화의 세 가지 결합된 단계를 통해 장기 LLM 에이전트를 개선하도록 설계된 순환적 자기 개선 프레임워크인 RSI-Galaxy를 발표했습니다. 진화 단계는 제한된 생성 및 분석 루프를 사용하여 태스크별 모듈을 최적화하며, 확장 단계는 수천 개의 서비스와 태스크를 통합합니다. 마지막으로 내화 단계는 감독 미세 조정을 통해 통과 궤적을 단일 일반 에이전트로 변환합니다.",
+   "impact": "이 프레임워크는 개발자와 보안 팀이 복잡한 환경을 위해 보다 안정적이고 효율적인 LLM 에이전트를 구축하는 데 도움을 줄 수 있습니다. 중앙값 턴 수를 줄이고 벤치마크 점수를 향상시킴으로써 까다로운 다단계 에이전트 작업을 처리하는 더 나은 접근 방식을 제공할 수 있습니다.",
+   "keyPoints": [
+    "RSI-Galaxy는 일반 LLM 에이전트를 위한 진화, 확장, 내화 단계를 통합합니다.",
+    "진화 단계는 제한된 루프를 사용하여 선택적으로 활성화되는 5개의 모듈을 최적화합니다.",
+    "확장 단계는 1,000개 이상의 오픈 소스 모델 컨텍스트 프로토콜 서비스를 검증 가능한 태스크 갤럭시에 집계합니다.",
+    "내화는 감독 미세 조정을 통해 다양한 고효율 통과 궤적을 하나의 일반 에이전트로 증류합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "da54c7f33c5fbc0a",
+ "contentHash": "6582ed9176376dca",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T19:57:38.758Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking",
+   "summary": "Researchers introduce NIPoK-SE, a privacy-preserving framework designed to eliminate stored passwords and bearer artifacts in open banking by using Schnorr non-interactive proofs of knowledge over edwards25519. The bank stores only a public key, meaning credential database leaks do not allow impersonation. The framework integrates into the OAuth 2.0 flow using pushed authorization requests, proof keys for code exchange, signed responses, and certificate-bound tokens.",
+   "impact": "Security teams and developers working on open banking APIs could use this framework to improve user authentication security while mitigating the risks of credential database leaks. The formal verification and low verification latency may offer a reliable, performant alternative to traditional password systems.",
+   "keyPoints": [
+    "NIPoK-SE uses Schnorr non-interactive proofs of knowledge over edwards25519 to remove traditional passwords and bearer artifacts.",
+    "Banks store only public keys, preventing impersonation from credential database leaks.",
+    "The framework integrates into the OAuth 2.0 flow with security features like pushed authorization requests and certificate-bound tokens.",
+    "Verification takes 67.2 microseconds with a 96-byte payload."
+   ]
+  },
+  "km": {
+   "title": "ក្របខ័ណ្ឌការពារភាពឯកជនដោយប្រើប្រាស់ភស្តុតាងចំណេះដឹងមិនអន្តរកម្មសម្រាប់ការផ្ទៀងផ្ទាត់សុវត្ថិភាពចុងដល់ចុងក្នុងធនាគារបើកចំហ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ NIPoK-SE ដែលជាក្របខ័ណ្ឌការពារភាពឯកជនត្រូវបានបង្កើតឡើងដើម្បីលុបបំបាត់ពាក្យសម្ងាត់ដែលបានរក្សាទុកក្នុងធនាគារបើកចំហដោយប្រើប្រាស់ភស្តុតាងចំណេះដឹងមិនអន្តរកម្ម Schnorr លើ edwards25519។ ធនាគាររក្សាទុកតែសោសាធារណៈប៉ុណ្ណោះ ដែលមានន័យថាការលេចធ្លាយមូលដ្ឋានទិន្នន័យសម្ងាត់មិនអនុញ្ញាតឱ្យមានការក្លែងបន្លំឡើយ។ ក្របខ័ណ្ឌនេះរួមបញ្ចូលគ្នាទៅក្នុងលំហូរ OAuth 2.0 ដោយប្រើសំណើអនុញ្ញាតដែលបានជំរុញ សោភស្តុតាងសម្រាប់ការប្តូរលេខកូដ ការឆ្លើយតបដែលបានចុះហត្ថលេខា និងថូខឹនដែលចងភ្ជាប់នឹងវិញ្ញាបនបត្រ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើ API ធនាគារបើកចំហអាចប្រើប្រាស់ក្របខ័ណ្ឌនេះដើម្បីបង្កើនសុវត្ថិភាពនៃការផ្ទៀងផ្ទាត់អ្នកប្រើប្រាស់ ខណៈពេលដែលកាត់បន្ថយហានិភ័យនៃការលេចធ្លាយមូលដ្ឋានទិន្នន័យសម្ងាត់។ ការផ្ទៀងផ្ទាត់ផ្លូវការ និងភាពយឺតយ៉ាវនៃការផ្ទៀងផ្ទាត់ទាបអាចផ្តល់នូវជម្រើសដែលអាចទុកចិត្តបាន និងមានប្រសិទ្ធភាពជាងប្រព័ន្ធពាក្យសម្ងាត់បែបប្រពៃណី។",
+   "keyPoints": [
+    "NIPoK-SE ប្រើប្រាស់ភស្តុតាងចំណេះដឹងមិនអន្តរកម្ម Schnorr លើ edwards25519 ដើម្បីដកចេញពាក្យសម្ងាត់បែបប្រពៃណី។",
+    "ធនាគាររក្សាទុកតែសោសាធារណៈប៉ុណ្ណោះ ការពារការក្លែងបន្លំពីការលេចធ្លាយមូលដ្ឋានទិន្នន័យសម្ងាត់។",
+    "ក្របខ័ណ្ឌនេះរួមបញ្ចូលទៅក្នុងលំហូរ OAuth 2.0 ជាមួយនឹងមុខងារសុវត្ថិភាពដូចជាសំណើអនុញ្ញាតដែលបានជំរុញ និងថូខឹនចងភ្ជាប់វិញ្ញាបនបត្រ។",
+    "ការផ្ទៀងផ្ទាត់ចំណាយពេល 67.2 មីក្រូវិនាទី ជាមួយនឹងទំហំផ្ទុក 96 បៃ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在开放银行中使用非交互式知识证明实现端到端安全认证的隐私保护框架",
+   "summary": "研究人员推出了NIPoK-SE，这是一个旨在消除开放银行中存储密码和持有者凭证的隐私保护框架，它使用edwards25519上的Schnorr非交互式知识证明。银行仅存储公钥，这意味着凭证数据库泄漏不会导致冒充能力。该框架通过推迟授权请求、代码交换证明密钥、签名响应和证书绑定令牌集成到OAuth 2.0流程中。",
+   "impact": "致力于开放银行API的安全团队和开发人员可以使用该框架来提高用户身份验证的安全性，同时减轻凭证数据库泄漏的风险。其形式化验证和低验证延迟可能为传统密码系统提供可靠且高效的替代方案。",
+   "keyPoints": [
+    "NIPoK-SE使用edwards25519上的Schnorr非交互式知识证明来移除传统密码。",
+    "银行仅存储公钥，可防止凭证数据库泄漏带来的冒充风险。",
+    "该框架通过推送授权请求和证书绑定令牌等安全功能集成到OAuth 2.0流程中。",
+    "验证耗时67.2微秒，有效载荷为96字节。"
+   ]
+  },
+  "ko": {
+   "title": "오픈 뱅킹에서 엔드투엔드 보안 인증을 위한 비대화형 지식 증명 기반 프라이버시 보호 프레임워크",
+   "summary": "연구원들은 edwards25519 기반 Schnorr 비대화형 지식 증명을 사용하여 오픈 뱅킹에서 저장된 비밀번호와 소지자 자격 증명을 제거하도록 설계된 프라이버시 보호 프레임워크인 NIPoK-SE를 소개합니다. 은행은 공개 키만 저장하므로 자격 증명 데이터베이스가 유출되어도 사칭이 불가능합니다. 이 프레임워크는 푸시된 권한 부여 요청, 코드 교환용 증명 키, 서명된 응답 및 인증서 바인딩 토큰을 사용하여 OAuth 2.0 흐름에 통합됩니다.",
+   "impact": "오픈 뱅킹 API를 다루는 보안 팀과 개발자는 이 프레임워크를 사용하여 사용자 인증 보안을 개선하고 자격 증명 데이터베이스 유출 위험을 완화할 수 있습니다. 형식 검증과 낮은 검증 지연 시간은 기존 비밀번호 시스템에 대한 안정적이고 성능이 뛰어난 대안을 제공할 수 있습니다.",
+   "keyPoints": [
+    "NIPoK-SE는 edwards25519에서 Schnorr 비대화형 지식 증명을 사용하여 기존 비밀번호를 제거합니다.",
+    "은행은 공개 키만 저장하여 자격 증명 데이터베이스 유출로 인한 사칭을 방지합니다.",
+    "이 프레임워크는 푸시된 권한 부여 요청 및 인증서 바인딩 토큰과 같은 보안 기능과 함께 OAuth 2.0 흐름에 통합됩니다.",
+    "검증은 96바이트 페이로드에서 67.2마이크로초가 소요됩니다."
+   ]
+  }
+ }
+}

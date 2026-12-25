@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "25b2be92de306988",
+ "contentHash": "611058d7a22d7425",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:04:33.014Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era",
+   "summary": "A new research paper explores headless, ontology-driven data mediation to limit the scale of data extraction by AI agents. Traditional identity management and Zero Trust models control access permissions but fail to limit the volume of data an authorized identity can pull if compromised. The proposed thin control plane enforces strict per-principal limits on answers and records based on assigned workspace purposes before any data moves. A synthetic pilot evaluation measures mediation latency, authorization errors, task utility, and exposure during simulated attacks.",
+   "impact": "Security teams and developers working with AI agents may find that this approach helps reduce the risks associated with compromised enterprise credentials. Bounding data extraction could provide an additional layer of security alongside post-quantum cryptographic protections, though further production testing and evaluation of inference risks are necessary.",
+   "keyPoints": [
+    "AI agents with direct enterprise data access present security vulnerabilities when an identity is compromised, as seen in previous campaigns.",
+    "The proposed architecture uses a headless, ontology-driven control plane to restrict data access to specific workspace purposes.",
+    "A per-principal budget limits the number of answers and records released before any data transfer occurs.",
+    "A synthetic pilot prototype measured metrics such as exposure under credential theft attacks, latency, and authorization errors."
+   ]
+  },
+  "km": {
+   "title": "ការបង្រួមវិសាលភាពនៃការបញ្ចេញទិន្នន័យ៖ ការសម្រុះសម្រួលទិន្នន័យគ្មានក្បាលសម្រាប់ការចូលប្រើប្រាស់ដោយភ្នាក់ងារក្នុងសម័យកាលក្រោយកង់ទិច",
+   "summary": "ឯកសារស្រាវជ្រាវថ្មីមួយបានពិភាក្សាអំពីការសម្រុះសម្រួលទិន្នន័យគ្មានក្បាល ដែលជំរុញដោយអនតូឡូស៊ី ដើម្បីកំណត់ទំហំនៃការទាញយកទិន្នន័យដោយភ្នាក់ងារ AI ។ ការគ្រប់គ្រងអត្តសញ្ញាណ និងគំរូ Zero Trust បែបប្រពៃណីគ្រប់គ្រងសិទ្ធិចូលប្រើ ប៉ុន្តែមិនបានកំណត់បរិមាណទិន្នន័យដែលអត្តសញ្ញាណមានសិទ្ធិអាចទាញយកបាននោះទេ។ បណ្តាញត្រួតពិនិត្យស្តើងដែលបានស្នើឡើងអនុវត្តការកំណត់យ៉ាងតឹងរ៉ឹងលើចម្លើយ និងកំណត់ត្រាសម្រាប់បុគ្គលម្នាក់ៗ ដោយផ្អែកលើគោលបំណងកន្លែងការងារដែលបានកំណត់ មុនពេលទិន្នន័យណាមួយត្រូវបានផ្លាស់ទី។ ការវាក្យស័ព្ទពិសោធន៍សំយោគមួយវាស់វែងភាពយឺតយ៉ាវនៃការសម្រុះសម្រួល កំហុសក្នុងការអនុញ្ញាត និងសុពលភាពនៃការងារក្នុងអំឡុងពេលនៃការវាយប្រហារក្លែងបន្លំ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការជាមួយភ្នាក់ងារ AI អាចនឹងយល់ថាវិធីសាស្ត្រនេះជួយកាត់បន្ថយហានិភ័យដែលទាក់ទងនឹងព័ត៌មានសម្ងាត់របស់សហគ្រាសដែលត្រូវបានសម្របសម្រួល។ ការកំណត់ការទាញយកទិន្នន័យអាចផ្តល់នូវស្រទាប់សន្តិសុខបន្ថែមទន្ទឹមនឹងការការពារគ្រីបតូកង់ទិចក្រោយ ប៉ុន្តែការធ្វើតេស្តផលិតកម្មបន្ថែម និងការវាយសងតម្លៃហានិភ័យនៃការសន្និដ្ឋានគឺត្រូវបានទាមទារ។",
+   "keyPoints": [
+    "ភ្នាក់ងារ AI ដែលមានសិទ្ធិចូលប្រើទិន្នន័យសហគ្រាសដោយផ្ទាល់បង្ហាញពីភាពងាយរងគ្រោះផ្នែកសន្តិសុខ នៅពេលដែលអត្តសញ្ញាណមួយត្រូវបានសម្របសម្រួល។",
+    "ស្ថាបត្យកម្មដែលបានស្នើឡើងប្រើប្រាស់បណ្តាញត្រួតពិនិត្យគ្មានក្បាល ដែលជំរុញដោយអនតូឡូស៊ី ដើម្បីកម្រិតការចូលប្រើទិន្នន័យចំពោះគោលបំណងកន្លែងការងារជាក់លាក់។",
+    "ថវិកាសម្រាប់បុគ្គលម្នាក់ៗកំណត់ចំនួនចម្លើយ និងកំណត់ត្រាដែលបានចេញផ្សាយមុនពេលការផ្ទេរទិន្នន័យណាមួយកើតឡើង។",
+    "គំរូដើមពិសោធន៍សំយោគបានវាស់វែងរង្វាស់ដូចជាការបញ្ចេញពន្លឺក្រោមការវាយប្រហារលួចព័ត៌មានសម្ងាត់ ភាពយឺតយ៉ាវ និងកំហុសក្នុងការអនុញ្ញាត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "收窄暴露范围：后量子时代中用于智能体访问的无头数据调解",
+   "summary": "一份新的研究论文探讨了一种无头的、基于本体的数据调解方法，以限制AI智能体提取数据的规模。传统的身份管理和Zero Trust模型控制着访问权限，但无法限制受损的授权身份可以提取多少数据。所提出的精简控制平面在任何数据移动之前，根据分配的工作空间目的对每个主体施加严格的答案和记录预算。合成试点评估测量了调解延迟、授权错误、任务效用以及在模拟凭据窃取攻击下的暴露情况。",
+   "impact": "与AI智能体合作的安全团队和开发人员可能会发现，这种方法有助于降低与受损企业凭据相关的风险。限制数据提取可以在后量子密码保护之外提供额外的安全保障，不过仍需进行更多的生产测试和对推理风险的评估。",
+   "keyPoints": [
+    "正如之前事件所显示的，赋予AI智能体对企业数据的直接访问权限在身份受损时会带来安全漏洞。",
+    "所提出的架构利用无头的、基于本体的控制平面将数据访问限制在特定的工作空间目的上。",
+    "每个主体的预算在任何数据传输发生之前限制了发布的答案和记录数量。",
+    "合成试点原型测量了凭据窃取攻击下的暴露、延迟和授权错误等指标。"
+   ]
+  },
+  "ko": {
+   "title": "노출 범위 축소: 포스트 양자 시대의 에이전트 접근을 위한 헤드리스 데이터 중재",
+   "summary": "새로운 연구 논문은 AI 에이전트의 데이터 추출 규모를 제한하기 위한 헤드리스, 온톨로지 기반 데이터 중재 방식을 다룹니다. 기존의 신원 관리 및 Zero Trust 모델은 접근 권한을 결정하지만 허가된 신원이 추출할 수 있는 데이터의 양은 제한하지 않습니다. 제안된 경량 제어 평면은 데이터가 이동하기 전에 할당된 업무 공간 목적에 따라 각 주체별 답변 및 레코드 예산을 엄격하게 적용합니다. 합성 파일럿 평가에서는 중재 지연 시간, 권한 부여 오류, 작업 유효성 및 모의 자격 증명 도용 공격 중의 노출을 측정했습니다.",
+   "impact": "AI 에이전트와 함께 일하는 보안 팀과 개발자는 이 접근 방식이 손상된 기업 자격 증명과 관련된 위험을 줄이는 데 도움이 된다는 것을 알 수 있습니다. 데이터 추출 제한은 포스트 양자 암호화 보호와 함께 추가적인 보안 계층을 제공할 수 있으나, 추가적인 프로덕션 테스트와 추론 위험에 대한 평가는 여전히 필요합니다.",
+   "keyPoints": [
+    "이전 사례에서 나타난 바와 같이 AI 에이전트에 기업 데이터에 대한 직접적인 접근 권한을 부여하면 신원이 손상되었을 때 취약점이 발생합니다.",
+    "제안된 아키텍처는 헤드리스 온톨로지 기반 제어 평면을 사용하여 데이터 접근을 특정 업무 공간 목적에 국한합니다.",
+    "주체별 예산은 데이터가 전송되기 전에 공개되는 답변과 레코드의 수를 제한합니다.",
+    "합성 파일럿 프로토타입은 자격 증명 도용 공격 하에서의 노출, 지연 시간, 권한 오류 등의 지표를 측정했습니다."
+   ]
+  }
+ }
+}

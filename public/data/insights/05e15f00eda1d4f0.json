@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "05e15f00eda1d4f0",
+ "contentHash": "07469391da7465cc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:02:15.332Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+   "summary": "Researchers studied sound authorization for AI agents planning offline under stale policy state using timebounded, authority-enforced predicate commitments known as policy leases, rather than cached verdicts. Budgeted lease selection aims to maximize weighted certifiable ALLOW and DENY decisions while maintaining a flexibility floor. Evaluations across synthetic configurations and scripted simulations demonstrate that budgeted leases can certify decisions with zero false authorizations under enforced commitments.",
+   "impact": "This research provides insights into conditional authorization gates that could help security teams and developers manage authority and policy enforcement for offline agents. However, the study explicitly notes it does not evaluate end-to-end agent safety, LLMs, production agents, real tool execution, or physical devices.",
+   "keyPoints": [
+    "Policy leases use timebounded, authority-enforced predicate commitments instead of cached verdicts.",
+    "Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor.",
+    "Scripted-tool-proposal simulations showed zero false authorizations under enforced commitments.",
+    "The study characterizes a conditional authorization gate and does not evaluate LLMs or production agents."
+   ]
+  },
+  "km": {
+   "title": "តើភ្នាក់ងារដែលផ្តាច់ចេញអាចដើរតួពេលណា? កិច្ចសន្យាគោលការណ៍ដែលមានថវិកា និងការបដិសេធដោយសុវត្ថិភាពក្រោមស្ថានភាពហួសសម័យ",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីការអនុញ្ញាតដ៏ត្រឹមត្រូវសម្រាប់ភ្នាក់ងារ AI ដែលរៀបចំផែនការពេលគ្មានអ៊ីនធឺណិតក្រោមស្ថានភាពគោលការណ៍ហួសសម័យដោយប្រើការប្តេជ្ញាចិត្តទស្សន៍ទាយដែលบังคับដោយសិទ្ធិអំណាចកំណត់ដោយពេលវេលាដែលហៅថា កិច្ចសន្យាគោលការណ៍ ជាជាងការវិនិច្ឆ័យដែលបានឃ្លាំងទុក។ ការជ្រើសរើសកិច្ចសន្យាដែលមានថវិកាមានគោលដៅបង្កើនការសម្រេចចិត្ត ALLOW និង DENY ដែលមានទម្ងន់ដែលអាចបញ្ជាក់បានអតិបរមាខណៈពេលដែលរក្សាបាននូវកម្រិតបត់បែន។ ការវាយតម្លៃតាមរយៈការកំណត់រចនាសម្ព័ន្ធសំយោគនិងការក្លែងបន្លំបង្ហាញថាកិច្ចសន្យាដែលមានថវិកាអាចបញ្ជាក់ការសម្រេចចិត្តដោយគ្មានការអនុញ្ញាតខុសក្រោមការប្តេជ្ញាចិត្តដែលបានบังคับ។",
+   "impact": "ការស្រាវជ្រាវនេះផ្តល់នូវការយល់ដឹងអំពីទ្វារអនុញ្ញាតតាមលក្ខខណ្ឌដែលអាចជួយក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍គ្រប់គ្រងសិទ្ធិអំណាច និងការអនុវត្តគោលការណ៍សម្រាប់ភ្នាក់ងារដែលផ្តាច់ចេញ។ ទោះជាយ៉ាងណាក៏ដោយ ការសិក្សានេះបានបញ្ជាក់យ៉ាងច្បាស់ថាវាមិនបានវាយតម្លៃសុវត្ថិភាពភ្នាក់ងារពីដើមដល់ចប់ LLMs ភ្នាក់ងារផលិតកម្ម ការប្រតិបត្តិឧបករណ៍ពិត ឬឧបករណ៍រូបវ័ន្តនោះទេ។",
+   "keyPoints": [
+    "កិច្ចសន្យាគោលការណ៍ប្រើប្រាស់ការប្តេជ្ញាចិត្តទស្សន៍ទាយដែលบังคับដោយសិទ្ធិអំណាចកំណត់ដោយពេលវេលាជំនួសឱ្យការវិនិច្ឆ័យដែលបានឃ្លាំងទុក។",
+    "ការជ្រើសរើសកិច្ចសន្យាដែលមានថវិកាបង្កើនការសម្រេចចិត្ត ALLOW និង DENY ដែលមានទម្ងន់ក្រោមរាបស្មើភាពបត់បែន។",
+    "ការក្លែងបន្លំសំណើឧបករណ៍ដែលបានសរសេរជាស្គ្រីបបានបង្ហាញការអនុញ្ញាតខុសសូន្យក្រោមការប្តេជ្ញាចិត្តដែលបានบังคับ។",
+    "ការសិក្សានេះកំណត់លក្ខណៈទ្វារអនុញ្ញាតតាមលក្ខខណ្ឌហើយមិនវាយតម្លៃ LLMs ឬភ្នាក់ងារផលិតកម្មទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "离线智能体何时可以行动？陈旧状态下的预算化策略租约与安全弃权",
+   "summary": "研究人员研究了在策略状态陈旧的情况下，AI智能体在离线规划时如何使用带时间限制且强制执行权限的谓词承诺（即策略 leases）来进行可靠授权，而不是依赖缓存的判定结果。预算化租约选择旨在最大化加权的、可认证的 ALLOW 和 DENY 决策，同时保持灵活性底线。在综合配置和脚本化工具提案模拟中的评估表明，预算化租约能够在强制执行承诺的情况下实现零错误授权。",
+   "impact": "这项研究为条件授权网关提供了见解，可能有助于安全团队和开发人员管理离线智能体的权限和策略执行。不过，该研究明确指出它并未评估端到端的智能体安全性、大语言模型（LLM）、生产环境智能体、真实工具执行或物理设备。",
+   "keyPoints": [
+    "策略租约使用带时间限制且强制执行权限的谓词承诺，而非缓存判定结果。",
+    "预算化租约选择在灵活性底线之上最大化加权的、可认证的 ALLOW 和 DENY 决策。",
+    "脚本化工具提案模拟在强制承诺下显示零错误授权。",
+    "该研究描述了一个条件授权网关，并未评估LLM或生产智能体。"
+   ]
+  },
+  "ko": {
+   "title": "연결이 끊어진 에이전트는 언제 행동할 수 있는가? 노후화된 상태에서의 예산 정책 리스 및 안전한 기권",
+   "summary": "연구원들은 캐시된 판정 대신 시간 제한이 있고 권한이 강제되는 술어 약정(정책 리스)을 사용하여 노후화된 정책 상태 하에서 오프라인으로 계획을 세우는 AI 에이전트를 위한 건전한 권한 부여를 연구했습니다. 예산이 책정된 리스 선택은 유연성 하한선을 유지하면서 가중치가 부여된 인증 가능한 ALLOW 및 DENY 결정을 극대화하는 것을 목표로 합니다. 합성 구성 및 스크립트 기반 도구 제안 시뮬레이션에 대한 평가는 예산이 책정된 리스가 강제된 약정 하에서 오인증 제로로 결정을 인증할 수 있음을 보여줍니다.",
+   "impact": "이번 연구는 보안 팀과 개발자가 오프라인 에이전트의 권한 및 정책 집행을 관리하는 데 도움이 될 수 있는 조건부 권한 부여 게이트에 대한 통찰력을 제공합니다. 그러나 이 연구는 종단간 에이전트 안전성, LLM, 프로덕션 에이전트, 실제 도구 실행 또는 물리적 장치를 평가하지 않는다고 명시적으로 언급하고 있습니다.",
+   "keyPoints": [
+    "정책 리스는 캐시된 판정 대신 시간 제한이 있고 권한이 강제되는 술어 약정을 사용합니다.",
+    "예산이 책정된 리스 선택은 유연성 하한선 내에서 가중치가 부여된 인증 가능한 ALLOW 및 DENY 결정을 최대화합니다.",
+    "스크립트 기반 도구 제안 시뮬레이션은 강제된 약정 하에서 오인증 제로를 보여주었습니다.",
+    "이 연구는 조건부 권한 부여 게이트를 특성화하며 LLM이나 프로덕션 에이전트를 평가하지 않습니다."
+   ]
+  }
+ }
+}

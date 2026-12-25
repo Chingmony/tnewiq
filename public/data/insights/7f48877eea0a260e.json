@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7f48877eea0a260e",
+ "contentHash": "f45b523edf44bfc8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:01:49.689Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+   "summary": "Researchers study Patch-Conditioned Regression Recovery, where autonomous coding agents must repair introduced regressions without undoing target fixes already achieved. They introduce Repair-the-Repair, a benchmark of 67 behaviorally verified partial-success states spanning 43 SWE-bench issues derived from coding-agent outputs. Complete recovery proves difficult across tested model families and recovery conditions, with Recovery@1 ranging from only 11.9% to 23.9%. Results indicate that post-action recoverability depends on both the software issue and the specific intermediate state created by the agent.",
+   "impact": "This research could highlight the need for improved agent resilience and evaluation methods regarding intermediate execution states. Security teams and developers may benefit from understanding how coding agents handle partial successes and regressions.",
+   "keyPoints": [
+    "Introduces Patch-Conditioned Regression Recovery for autonomous coding agents.",
+    "Presents Repair-the-Repair, a benchmark containing 67 verified partial-success states across 43 SWE-bench issues.",
+    "Recovery@1 ranges from 11.9% to 23.9% across three tested model families.",
+    "Recovery outcomes depend on the intermediate state created by the agent."
+   ]
+  },
+  "km": {
+   "title": "ការសង្ដ្ដោងការថយក្រោយដែលមានលក្ខខណ្ឌបំណះពីភាពជោគជ័យដោយផ្នែកនៅក្នុងភ្នាក់ងារកូដ",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពី Patch-Conditioned Regression Recovery ដែលជាកន្លែងដែលភ្នាក់ងារកូដស្វ័យប្រវត្តិត្រូវជួសជុលការថយក្រោយដែលបានណែនាំដោយមិនបោះបង់ការជួសជុលគោលដៅដែលបានសម្រេច។ ពួកគេបានណែនាំ Repair-the-Repair ដែលជាស្តង់ដារនៃស្ថានភាពជោគជ័យដោយផ្នែកចំនួន 67 ដែលបានផ្ទៀងផ្ទាត់អាកប្បកិរិយាលើបញ្ហា SWE-bench ចំនួន 43។ ការងើបឡើងវិញពេញលេញនៅតែពិបាកទូទាំងក្រុមគំរូដែលបានសាកល្បង ដោយ Recovery@1 មានចាប់ពី 11.9% ដល់ 23.9% ប៉ុណ្ណោះ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចបង្ហាញពីតម្រូវការសម្រាប់ការបង្កើនភាពធន់របស់ភ្នាក់ងារ និងវិធីសាស្ត្រវាយតម្លៃទាក់ទងនឹងស្ថានភាពប្រតិបត្តិអន្តរការី។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចទទួលបានផលប្រយោជន៍ពីការយល់ដឹងពីរបៀបដែលភ្នាក់ងារកូដจัดการភាពជោគជ័យដោយផ្នែក។",
+   "keyPoints": [
+    "ណែនាំ Patch-Conditioned Regression Recovery សម្រាប់ភ្នាក់ងារកូដស្វ័យប្រវត្តិ។",
+    "បង្ហាញ Repair-the-Repair ដែលជាស្តង់ដារដែលមានស្ថានភាពជោគជ័យដោយផ្នែកចំនួន 67។",
+    "Recovery@1 មានចាប់ពី 11.9% ដល់ 23.9%។",
+    "លទ្ធផលនៃការងើបឡើងវិញអាស្រ័យលើស្ថានភាពអន្តរការីដែលបង្កើតឡើងដោយភ្នាក់ងារ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "编码代理中部分成功状态下的补丁条件回归恢复",
+   "summary": "研究人员研究了补丁条件回归恢复，其中自主编码代理必须修复引入的回归，同时不撤销已实现的既定目标修复。他们推出了 Repair-the-Repair，这是一个包含 67 个经行为验证的部分成功状态的基准测试，跨越 43 个 SWE-bench 问题。在所测试的模型系列和恢复条件下，完全恢复仍然很困难，Recovery@1 仅在 11.9% 到 23.9% 之间。结果表明，操作后的可恢复性不仅取决于软件问题，还取决于代理创建的中间状态。",
+   "impact": "这项研究可能突显出在编码代理评估中提高代理弹性和研究中间执行状态的需求。开发人员和安全团队可以借此更好地理解编码代理如何处理部分成功和回归问题。",
+   "keyPoints": [
+    "引入了针对自主编码代理的补丁条件回归恢复方法。",
+    "推出了包含 67 个验证过部成功状态的 Repair-the-Repair 基准测试。",
+    "在三个模型系列中，Recovery@1 的成功率仅为 11.9% 到 23.9%。",
+    "恢复结果取决于代理所创建的中间状态。"
+   ]
+  },
+  "ko": {
+   "title": "코딩 에이전트의 부분적 성공으로부터의 패치 조건부 회귀 복구",
+   "summary": "연구원들은 자율 코딩 에이전트가 이미 달성한 목표 수정 사항을 취소하지 않고 도입된 회귀를 수정해야 하는 패치 조건부 회귀 복구를 연구합니다. 그들은 43개의 SWE-bench 이슈에 걸쳐 67개의 행동 검증된 부분 성공 상태로 구성된 벤치마크인 Repair-the-Repair를 소개합니다. 테스트된 모델 제품군과 복구 조건 전반에서 완전한 복구는 여전히 어렵고, Recovery@1은 11.9%에서 23.9%에 불과합니다.",
+   "impact": "이 연구는 코딩 에이전트 평가에서 중간 실행 상태와 관련된 에이전트 탄력성 향상의 필요성을 강조할 수 있습니다. 보안 팀과 개발자는 코딩 에이전트가 부분적인 성공과 회귀를 처리하는 방식을 이해하는 데 도움을 받을 수 있습니다.",
+   "keyPoints": [
+    "자율 코딩 에이전트를 위한 패치 조건부 회귀 복구를 소개합니다.",
+    "43개의 SWE-bench 이슈에 걸쳐 67개의 검증된 부분 성공 상태를 포함하는 벤치마크를 제시합니다.",
+    "Recovery@1은 11.9%에서 23.9% 사이의 범위를 보입니다.",
+    "복구 결과는 에이전트가 생성한 중간 상태에 따라 달라집니다."
+   ]
+  }
+ }
+}

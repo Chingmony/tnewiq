@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c5295b88b1cd1642",
+ "contentHash": "56234b95b6b3ee1a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:05:27.633Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "summary": "Researchers introduce SocietyFold, an adaptive multi-scale social simulation framework that uses a unified social world model trained via Cross-Scale Social Reasoning (CSSR). The system aggregates individual actions into group and population counts to balance individual interactions with scaled prediction. Evaluated using TRACE-TREE, a dataset linking 10,000 cascades to 22.1 million accounts, the 4B model demonstrates improved prediction error and efficiency compared to general-purpose LLMs and baselines.",
+   "impact": "This approach could offer developers and researchers a more efficient way to conduct social simulations by drastically reducing token consumption while maintaining or improving prediction accuracy.",
+   "keyPoints": [
+    "SocietyFold preserves individual interactions while adapting prediction scale.",
+    "Cross-Scale Social Reasoning aggregates individual actions into group and population counts.",
+    "SocietyFold-4B reduces mean absolute error in next-generation share counts by 29.4% relative to zero-shot LLMs.",
+    "Adaptive inference reduces mean absolute error in final cascade size by 61% and token consumption by 93.4%."
+   ]
+  },
+  "km": {
+   "title": "SocietyFold៖ ការក្លែងធ្វើសម្របខ្លួនពហុកម្រិតជាមួយនឹងគំរូពិភពសង្គម",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ SocietyFold ដែលជាប្រព័ន្ធក្លែងធ្វើសង្គមពហុកម្រិតសម្របខ្លួន ដោយប្រើប្រាស់គំរូពិភពសង្គមរួមបញ្ចូលគ្នាដែលបានបណ្តុះបណ្តាលតាមរយៈ Cross-Scale Social Reasoning (CSSR)។ ប្រព័ន្ធនេះប្រមូលផ្តុំសកម្មភាពបុគ្គលទៅក្នុងចំនួនក្រុម និងចំនួនប្រជាជន ដើម្បីធ្វើឱ្យមានតុល្យភាពរវាងអន្តរកម្មបុគ្គល និងការទស្សន៍ទាយតាមខ្នាត។ គំរូនេះសម្រេចបាននូវកំហុសឆ្គងក្នុងការទស្សន៍ទាយទាបជាង និងមានប្រសិទ្ធភាពជាងបើធៀបនឹង LLMs ទូទៅ។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវនូវវិធីសាស្ត្រដែលមានប្រសិទ្ធភាពជាងមុនក្នុងការធ្វើការក្លែងធ្វើសង្គម ដោយកាត់បន្ថយការប្រើប្រាស់តូខេនយ៉ាងច្រើនខណៈពេលដែលរក្សាបាននូវភាពត្រឹមត្រូវ។",
+   "keyPoints": [
+    "SocietyFold រក្សាអន្តរកម្មបុគ្គលខណៈពេលដែលសម្របតាមខ្នាតនៃការទស្សន៍ទាយ។",
+    "CSSR ប្រមូលផ្តុំសកម្មភាពបុគ្គលទៅក្នុងចំនួនក្រុម និងចំនួនប្រជាជន។",
+    "SocietyFold-4B កាត់បន្ថយមធ្យមភាគកំហុសដាច់ខាតលើការចែករំលែកជំនាន់ក្រោយចំនួន 29.4%។",
+    "ការសន្និដ្ឋានបែបបត់បែនកាត់បន្ថយការប្រើប្រាស់តូខេនចំនួន 93.4%។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SocietyFold：基于社会世界模型的自适应多尺度模拟",
+   "summary": "研究人员介绍了 SocietyFold，这是一个自适应多尺度社会模拟框架，它使用通过跨尺度社会推理（CSSR）训练的统一社会世界模型。该系统将个体行为聚合为群体和人口统计数据，以平衡个体交互与规模化预测。通过包含 10,000 个信息级联和 2,210 万个账户的数据集进行评估，该模型在预测误差和效率方面均优于通用大语言模型。",
+   "impact": "这种方法可能为开发人员和研究人员提供一种更有效的方式来进行社会模拟，在保持或提高预测准确性的同时大幅减少 Token 消耗。",
+   "keyPoints": [
+    "SocietyFold 在保持个体交互的同时适应预测规模。",
+    "跨尺度社会推理将个体行为聚合为群体和人口统计数据。",
+    "SocietyFold-4B 将下一代分享计数的平均绝对误差降低了 29.4%。",
+    "自适应推理将最终级联大小的平均绝对误差降低了 61%，并将 Token 消耗降低了 93.4%。"
+   ]
+  },
+  "ko": {
+   "title": "SocietyFold: 사회 세계 모델을 활용한 적응형 다중 스케일 시뮬레이션",
+   "summary": "연구진은 교차 스케일 사회적 추론(CSSR)을 통해 학습된 통합 사회 세계 모델을 사용하는 적응형 다중 스케일 사회 시뮬레이션 프레임워크인 SocietyFold를 소개합니다. 이 시스템은 개별 상호작용과 규모별 예측의 균형을 맞추기 위해 개인의 행동을 그룹 및 인구 수로 집계합니다. 일반 목적의 대형 언어 모델 및 기준 모델과 비교하여 향상된 예측 정확도와 효율성을 보여줍니다.",
+   "impact": "이 접근 방식은 개발자와 연구원에게 예측 정확도를 유지하거나 향상시키면서 토큰 소비를 대폭 줄여 사회 시뮬레이션을 수행할 수 있는 효율적인 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "SocietyFold는 예측 스케일을 적응시키면서 개별 상호작용을 보존합니다.",
+    "교차 스케일 사회적 추론은 개인의 행동을 그룹 및 인구 수로 집계합니다.",
+    "SocietyFold-4B는 차세대 공유 수의 평균 절대 오차를 29.4% 줄였습니다.",
+    "적응형 추론은 최종 캐스케이드 크기의 평균 절대 오차를 61%, 토큰 소비를 93.4% 줄입니다."
+   ]
+  }
+ }
+}

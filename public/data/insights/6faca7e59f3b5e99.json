@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6faca7e59f3b5e99",
+ "contentHash": "be3a4e8364945405",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T19:59:01.018Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Improved Analysis of Stein Variational Gradient Descent",
+   "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that uses deterministic interacting updates. Previous convergence analyses for both mean-field and finite-particle settings relied on restrictive assumptions that excluded common target distributions like Gaussian mixtures. This new work develops an improved convergence analysis that works under weaker assumptions to cover a broader class of practically relevant target distributions. The results establish better convergence guarantees and provide a sharper theoretical understanding of SVGD.",
+   "impact": "This improved theoretical analysis could help researchers and practitioners better understand SVGD performance across a wider range of target distributions. Developers and technology users relying on variational inference methods may benefit from tighter guarantees that bridge the gap between theory and practice.",
+   "keyPoints": [
+    "SVGD uses deterministic interacting updates to transport particles toward a target distribution.",
+    "Prior convergence analyses for mean-field and finite-particle SVGD relied on restrictive assumptions.",
+    "The new analysis operates under weaker assumptions to cover broader target distributions like Gaussian mixtures.",
+    "The results provide improved convergence guarantees and a sharper theoretical understanding of SVGD."
+   ]
+  },
+  "km": {
+   "title": "ការវិភាគដែលបានកែលម្អនៃ Stein Variational Gradient Descent",
+   "summary": "Stein Variational Gradient Descent (SVGD) គឺជាវិធីសាស្ត្រសន្និដ្ឋានបែប variational ដែលផ្អែកលើភាគល្អិត។ ការវិភាគការបញ្ចូលគ្នាពីមុនៗទាំងក្នុងកម្រិត mean-field និង finite-particle ពឹងផ្អែកលើការសន្មត់តឹងរ៉ឹងដែលមិនរាប់បញ្ចូលការចែកចាយគោូលដៅទូទៅ។ ការងារថ្មីនេះអភិវឌ្ឍការវិភាគការបញ្ចូលគ្នាដែលបានកែលម្អក្រោមការសន្មត់ខ្សោយជាងមុន។ លទ្ធផលទាំងនេះផ្តល់នូវការធានាការបញ្ចូលគ្នាប្រសើរជាងមុន និងការយល់ដឹងទ្រឹស្តីកាន់តែច្បាស់អំពី SVGD។",
+   "impact": "ការវិភាគទ្រឹស្តីដែលបានកែលម្អនេះអាចជួយអ្នកស្រាវជ្រាវនិងអ្នកអនុវត្តយល់កាន់តែច្បាស់អំពីដំណើរការរបស់ SVGD ។ អ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថប្រយោជន៍ពីការធានាកាន់តែប្រសើរដែលកាត់បន្ថយគម្លាតរវាងទ្រឹស្តីនិងការអនុវត្តជាក់ស្តែង។",
+   "keyPoints": [
+    "SVGD ប្រើប្រាស់ការអាប់ដេតអន្តរកម្ម deterministic ដើម្បីដឹកជញ្ជូនភាគល្អិតឆ្ពោះទៅរកការចែកចាយគោលដៅ។",
+    "ការវិភាគពីមុនបានពឹងផ្អែកលើការសន្មត់តឹងរ៉ឹងដែលកំណត់ការអនុវត្តរបស់វា។",
+    "ការវិភាគថ្មីនេះដំណើរការក្រោមការសន្មត់ខ្សោយជាងមុនដើម្បីគ្របដណ្តប់ថ្នាក់ទូលំទូលាយនៃការចែកចាយគោលដៅ។",
+    "លទ្ធផលបង្កើតបានការធានាការបញ្ចូលគ្នាដែលប្រសើរជាងមុនសម្រាប់ SVGD។"
+   ]
+  },
+  "zh-CN": {
+   "title": "斯坦因变分梯度下降的改进分析",
+   "summary": "斯坦因变分梯度下降（SVGD）是一种基于粒子变分推断的方法，通过确定性交互更新将粒子集输送到目标分布。现有的平均场和有限粒子收敛性分析通常依赖于限制性假设，排除了高斯混合等常见目标分布。这项新工作开发了一种改进的收敛性分析，在较弱的假设下解决了这些限制。研究结果确立了比以往工作更广泛的目标分布涵盖范围，并提供了改进的收敛保证。",
+   "impact": "这项改进的理论分析可以帮助研究人员和技术人员更好地理解 SVGD 在各种目标分布下的性能。依赖变分推断方法的开发者和技术用户可能会受益于更强的收敛保证，从而缩小理论与实际应用之间的差距。",
+   "keyPoints": [
+    "SVGD 是一种利用确定性交互更新将粒子移向目标分布的粒子变分推断方法。",
+    "先前的平均场和有限粒子 SVGD 分析依赖于限制性假设，排除了高斯等目标分布。",
+    "新分析在较弱的假设下建立收敛性，从而覆盖了更广泛的实际相关目标分布。",
+    "该研究提供了比以往结果更好的收敛保证和更清晰的理论理解。"
+   ]
+  },
+  "ko": {
+   "title": "Stein Variational Gradient Descent의 개선된 분석",
+   "summary": "Stein Variational Gradient Descent(SVGD)는 결정론적 상호작용 업데이트를 통해 입자들을 목표 분포로 이동시키는 입자 기반 변분 추론 방법입니다. 기존의 평균 필드 및 유한 입자 설정에서의 수렴 분석은 제한적인 가정에 의존하여 가우스 혼합과 같은 일반적인 목표 분포를 제외하곤 했습니다. 본 연구는 이러한 한계를 해결하고 더 약한 가정 하에 작동하는 개선된 수렴 분석을 개발합니다. 결과적으로 더 광범위한 실제 목표 분포를 포괄하며 기존 결과보다 향상된 수렴 보장을 제공합니다.",
+   "impact": "이러한 개선된 이론적 분석은 연구자와 실무자가 다양한 목표 분포에서 SVGD의 성능을 더 잘 이해하는 데 도움이 될 수 있습니다. 변분 추론 방법을 사용하는 개발자와 기술 사용자들은 이론과 실제 적용 사이의 간격을 좁히는 더 나은 보장의 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "SVGD는 결정론적 상호작용 업데이트를 사용하여 입자를 목표 분포로 이동시키는 입자 기반 변분 추론 방법입니다.",
+    "기존의 수렴 분석은 가우스 목표 분포조차 제외하는 제한적인 가정에 의존했습니다.",
+    "새로운 분석은 이전 연구보다 더 약한 가정 하에 수렴을 성립시킵니다.",
+    "본 결과는 SVGD에 대해 더 일반적이고 날카로운 이론적 이해를 제공합니다."
+   ]
+  }
+ }
+}

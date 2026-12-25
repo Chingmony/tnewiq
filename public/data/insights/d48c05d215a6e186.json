@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d48c05d215a6e186",
+ "contentHash": "944bdb16c04c2af5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T19:58:32.059Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "summary": "Researchers developed a last-place memory rule with a prepaid loss account for LLM coding agents to address the risk of unsuitable memory records causing task failures. In this approach, the LLM first attempts tasks without memory and only uses stored records for a final attempt if previous tries fail. The rule was evaluated using Qwen3.5-4B and Qwen2.5-1.5B models on faulty MBPP+ and HumanEvalFix functions. Results showed that last attempts could gain solutions within a preset loss limit without needing to learn which records to trust.",
+   "impact": "This approach could help developers and security teams manage the reliability of AI coding agents by bounding worst-case harm and costs. It may provide a way to utilize past records safely within a preset budget, though further real-world evaluation would be needed.",
+   "keyPoints": [
+    "A last-place memory rule uses stored records only after all initial attempts fail.",
+    "Evaluated offline on Qwen3.5-4B and Qwen2.5-1.5B models using MBPP+ and HumanEvalFix functions.",
+    "The method keeps the net loss of last attempts within a preset budget in every run.",
+    "Solutions that pass tests are never replaced."
+   ]
+  },
+  "km": {
+   "title": "អង្គចងចាំនៅកន្លែងចុងក្រោយ៖ កំណត់ត្រាដែលបានរក្សាទុកសម្រាប់ភ្នាក់ងារសរសេរកូដជាមួយនឹងការខាតបង់សុទ្ធដែលមានដែនកំណត់",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្កើតច្បាប់អង្គចងចាំនៅកន្លែងចុងក្រោយជាមួយនឹងគណនីខាតបង់ដែលបានបង់ប្រាក់ជាមុនសម្រាប់ភ្នាក់ងារសរសេរកូដ LLM ដើម្បីដោះស្រាយហានិភ័យនៃកំណត់ត្រាអង្គចងចាំដែលមិនសមស្រប។ វិធីសាស្ត្រនេះអនុញ្ញាតឱ្យ LLM ព្យាយាមដោះស្រាយកិច្ចការដោយគ្មានអង្គចងចាំជាមុនសិន ហើយប្រើប្រាស់កំណត់ត្រាដែលបានរក្សាទុកសម្រាប់ការប៉ុនប៉ងចុងក្រោយលុះត្រាតែការប៉ុនប៉ងមុនៗបរាជ័យ។ ច្បាប់នេះត្រូវបានវាយតម្លៃដោយប្រើម៉ូដែល Qwen3.5-4B និង Qwen2.5-1.5B លើមុខងារ MBPP+ និង HumanEvalFix ដែលមានកំហុស។ លទ្ធផលបង្ហាញថាការប៉ុនប៉ងចុងក្រោយអាចទទួលបានដំណោះស្រាយក្នុងដែនកំណត់នៃការខាតបង់ដែលបានកំណត់ទុកជាមុន។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការគ្រប់គ្រងភាពទុកចិត្តបាននៃភ្នាក់ងារសរសេរកូដ AI ដោយកំណត់ការខាតបង់និងការចំណាយអតិបរមា។ វាអាចផ្តល់នូវវិធីសាស្ត្រមួយដើម្បីប្រើប្រាស់កំណត់ត្រាអតីតកាលដោយសុវត្ថិភាព within ថវិកាដែលបានកំណត់ទុកជាមុន។",
+   "keyPoints": [
+    "ច្បាប់អង្គចងចាំនៅកន្លែងចុងក្រោយប្រើប្រាស់កំណត់ត្រាដែលបានរក្សាទុកលុះត្រាតែរាល់ការប៉ុនប៉ងដំបូងបរាជ័យ។",
+    "ត្រូវបានវាយតម្លៃក្រៅបណ្តាញលើម៉ូដែល Qwen3.5-4B និង Qwen2.5-1.5B ដោយប្រើមុខងារ MBPP+ និង HumanEvalFix។",
+    "វិធីសាស្ត្រនេះរក្សាការខាតបង់សុទ្ធនៃការប៉ុនប៉ងចុងក្រោយក្នុងថវិកាដែលបានកំណត់ទុកជាមុនក្នុងរាល់ការរត់។",
+    "ដំណោះស្រាយដែលឆ្លងកាត់ការធ្វើតេស្តមិនត្រូវបានជំនួសឡើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "最后的记忆：具有有界净损失的编码智能体存储记录",
+   "summary": "研究人员为大语言模型编码智能体开发了一种具有预付费损失账户的末位记忆规则，以解决不合适记忆记录导致任务失败的风险。在这种方法中，LLM首先在没有记忆的情况下工作，只有在所有尝试都失败后，才将一条记录放入干净的上下文中进行最后尝试。该规则在Qwen3.5-4B和Qwen2.5-1.5B输出的274个有缺陷的MBPP+和108个HumanEvalFix函数上进行了离线评估。结果表明，末位记忆规则可以在预设的损失限制内增加解决方案。",
+   "impact": "这种方法可以帮助开发人员和安全团队通过限制最坏情况下的危害和成本来管理AI编码智能体的可靠性。它可能提供一种在预设预算内安全利用历史记录的方法，尽管这仍取决于具体的应用场景。",
+   "keyPoints": [
+    "末位记忆规则仅在所有初始尝试都失败后才使用存储的记录。",
+    "在Qwen3.5-4B和Qwen2.5-1.5B模型上使用MBPP+和HumanEvalFix函数进行了离线评估。",
+    "该方法确保每次运行中最后尝试的净损失保持在预算之内。",
+    "通过测试的解决方案绝不会被替换。"
+   ]
+  },
+  "ko": {
+   "title": "마지막 장소의 기억: 제한된 순손실을 가진 코딩 에이전트를 위한 저장된 기록",
+   "summary": "연구원들은 부적절한 메모리 기록으로 인해 작업이 실패하는 위험을 해결하기 위해 LLM 코딩 에이전트를 위한 선결제 손실 계정이 포함된 최종 장소 메모리 규칙을 개발했습니다. 이 접근 방식에서 LLM은 먼저 메모리 없이 작업을 수행하고, 이전 시도가 모두 실패한 경우에만 마지막 시도를 위해 깨끗한 컨텍스트에 하나의 기록을 배치합니다. 이 규칙은 Qwen3.5-4B 및 Qwen2.5-1.5B의 출력을 사용하여 2개의 결함이 있는 MBPP+ 및 HumanEvalFix 함수에서 오프라인으로 평가되었습니다. 결과적으로 마지막 시도는 기록을 신뢰해야 할지를 미리 학습하지 않고도 설정된 손실 한도 내에서 솔루션을 얻을 수 있었습니다.",
+   "impact": "이 접근 방식은 최악의 피해와 비용을 제한함으로써 개발자와 보안 팀이 AI 코딩 에이전트의 신뢰성을 관리하는 데 도움을 줄 수 있습니다. 미리 설정된 예산 내에서 과거 기록을 안전하게 활용하는 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "최종 장소 메모리 규칙은 모든 초기 시도가 실패한 후에만 저장된 기록을 사용합니다.",
+    "MBPP+ 및 HumanEvalFix 함수를 사용하여 Qwen3.5-4B 및 Qwen2.5-1.5B 모델에서 오프라인으로 평가되었습니다.",
+    "이 방법은 모든 실행에서 마지막 시도의 순손실을 예산 내로 유지합니다.",
+    "테스트를 통과한 솔루션은 절대 교체되지 않습니다."
+   ]
+  }
+ }
+}

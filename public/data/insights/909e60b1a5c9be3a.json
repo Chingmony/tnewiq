@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "909e60b1a5c9be3a",
+ "contentHash": "e0bfe90faaa92519",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:01:13.810Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+   "summary": "NumericBridge is an open-source framework designed to diagnose and mitigate numerical discrepancies when moving large language models between GPU and NPU stacks. Using a natural-language request, an agent can autonomously adapt environments, run experiments, find causes, verify fixes, and draft upstream pull requests. The framework also supports an open community where developers share cases, tests, and fixes.",
+   "impact": "This framework could help AI infrastructure engineers and developers save time by automating the diagnosis and repair of numerical discrepancies across different hardware stacks. It may also assist users with limited NPU experience in resolving output differences compared to GPU baselines.",
+   "keyPoints": [
+    "NumericBridge is an open-source framework for inference, supervised fine-tuning, and reinforcement learning.",
+    "An agent can autonomously adapt environments, run experiments, implement fixes, and draft pull requests from a natural-language request.",
+    "By December 2026, the community documented 1,109 cases, 677 issues, and 279 validated repairs.",
+    "Contributors submitted 45 pull and merge requests to 21 upstream projects, with three merged."
+   ]
+  },
+  "km": {
+   "title": "NumericBridge៖ ការកាត់បន្ថយភាពខុសគ្នានៃតួលេខនៅក្នុងប្រព័ន្ធ GPU និង NPU ដែលមានស្រាប់ក្នុងទ្រង់ទ្រាយធំ",
+   "summary": "NumericBridge គឺជាប្រព័ន្ធកូដបើកចំហដែលត្រូវបានបង្កើតឡើងដើម្បីវិភាគ និងកាត់បន្ថយភាពខុសគ្នានៃតួលេខ នៅពេលបម្លាស់ទីម៉ូដែលភាសាខ្នាតធករវាងប្រព័ន្ធ GPU និង NPU។ តាមរយៈសំណើជាភាសាធម្មជាតិ ភ្នាក់ងារអាចកែសម្រួលបរិយាកាសដោយស្វ័យប្រវត្តិ ដំណើរការពិសោធន៍ រកមូលហេតុ និងផ្ដល់សំណើកែលម្អ។ ប្រព័ន្ធនេះក៏គាំទ្រដល់សហគមន៍បើកចំហមួយផងដែរ ដែលអ្នកអភិវឌ្ឍន៍អាចចែករំលែកករណីសិក្សា និងដំណោះស្រាយផ្សេងៗ។",
+   "impact": "framework នេះអាចជួយដល់វិស្វករហេដ្ឋារចនាសម្ព័ន្ធ AI និងអ្នកអភិវឌ្ឍន៍ក្នុងការសន្សំពេលវេលាដោយស្វ័យប្រវត្តិនូវការវិភាគ និងជួសជុលភាពខុសគ្នានៃតួលេខ។ វាក៏អាចជួយអ្នកប្រើប្រាស់ដែលមានបទពិសោធន៍ NPU តិចតួចក្នុងការដោះស្រាយភាពខុសគ្នានៃលទ្ធផលផងដែរ។",
+   "keyPoints": [
+    "NumericBridge គឺជាប្រព័ន្ធកូដបើកចំហសម្រាប់ផ្នែក inference, fine-tuning និង reinforcement learning។",
+    "ភ្នាក់ងារអាចកែសម្រួលបរិយាកាស និងបង្កើតសំណើកែលម្អដោយស្វ័យប្រវត្តិពីសំណើភាសាធម្មជាតិ។",
+    "ត្រឹមខែធ្នូ ឆ្នាំ២០២៦ សហគមន៍បានកត់ត្រាករណីចំនួន ១.១០៩ បញ្ហា ៦៧៧ និងការជួសជុលចំនួន ២៧៩។",
+    "អ្នករួមចំណែកបានដាក់ស្នើសំណើចំនួន ៤៥ ទៅកាន់គម្រោងដើមចំនួន ២១ ដោយ៣ ត្រូវបានបញ្ចូលគ្នាហើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "NumericBridge：大规模缓解现有 GPU 和 NPU 堆栈中的数值差异",
+   "summary": "NumericBridge 是一个开源框架，旨在诊断和缓解在现有 GPU 和 NPU 堆栈之间迁移大语言模型时产生的数值差异。给定单个自然语言请求，智能体可以自主调整环境、运行实验、识别原因、实施并验证修复方案，以及起草上游拉取请求。该框架还建立了一个开放社区，开发者可以在其中扩展共享案例、测试和修复方案。",
+   "impact": "该框架可以帮助 AI 基础设施工程师和开发人员通过自动化诊断和修复跨硬件堆栈的数值差异来节省时间。它还可能协助 NPU 经验有限的用户解决与 GPU 基准产生差异的结果。",
+   "keyPoints": [
+    "NumericBridge 是一个用于推理、监督微调和强化学习的开源框架。",
+    "智能体可以根据自然语言请求自主调整环境、运行实验、修复问题并起草拉取请求。",
+    "截至 2026 年 12 月，NumericBridge 社区已记录 1109 个案例、677 个问题和 279 项验证修复。",
+    "贡献者已向 21 个上游项目提交了 45 个拉取和合并请求，其中 3 个已被合并。"
+   ]
+  },
+  "ko": {
+   "title": "NumericBridge: 기존 GPU 및 NPU 스택에서 수치적 불일치 대규모 완화",
+   "summary": "NumericBridge는 기존 GPU와 NPU 스택 간에 대형 언어 모델을 이동할 때 발생하는 수치적 불일치를 진단하고 완화하기 위해 만들어진 오픈소스 프레임워크입니다. 단일 자연어 요청이 주어지면 에이전트가 환경을 자율적으로 조정하고, 실험을 실행하며, 원인을 파악하고, 수정 사항을 검증하여 업스트림 풀 리퀘스트를 초안으로 작성할 수 있습니다. 또한 개발자들이 사례와 테스트, 수정 사항을 공유하는 오픈 커뮤니티를 지원합니다.",
+   "impact": "이 프레임워크는 AI 인프라 엔지니어와 개발자가 다양한 하드웨어 스택 간의 수치적 불일치를 진단하고 수정하는 과정을 자동화하여 시간을 절약하는 데 도움을 줄 수 있습니다. 또한 NPU 경험이 부족한 사용자가 GPU 기준 결과와 다를 때 무엇을 변경해야 할지 파악하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "NumericBridge는 추론, 지도 미세 조정, 강화 학습을 위한 오픈소스 프레임워크입니다.",
+    "에이전트는 자연어 요청을 기반으로 환경을 자율적으로 조정하고 실험을 실행하며 수정 사항을 구현할 수 있습니다.",
+    "2026년 12월까지 NumericBridge 커뮤니티는 1,109개의 사례, 677개의 문제, 279개의 검증된 수정을 기록했습니다.",
+    "기여자들은 21개의 업스트림 프로젝트에 45개의 풀 및 병합 요청을 제출했으며, 그중 3개가 이미 병합되었습니다."
+   ]
+  }
+ }
+}

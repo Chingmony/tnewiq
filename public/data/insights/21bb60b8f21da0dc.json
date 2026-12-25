@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "21bb60b8f21da0dc",
+ "contentHash": "1d23d929f8cd06c5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:04:18.555Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "HyLin: Modality-Aware Hybrid Attention for Efficient Long-Context Vision-Language Models",
+   "summary": "As large vision-language models scale to ultra-long sequences, the quadratic complexity of softmax attention becomes a severe bottleneck for both multimodal understanding and video generation. Existing inter-layer hybrids retain expensive full-attention layers and uniform approaches.",
+   "impact": "This research could help developers and technology users by addressing the quadratic complexity bottleneck in softmax attention, potentially improving efficiency for long-context vision-language models and video generation.",
+   "keyPoints": [
+    "Large vision-language models scale to ultra-long sequences.",
+    "Softmax attention has a quadratic complexity that creates a severe bottleneck.",
+    "The bottleneck affects both multimodal understanding and video generation.",
+    "Existing inter-layer hybrids retain expensive full-attention layers and uniform approaches."
+   ]
+  },
+  "km": {
+   "title": "HyLin៖ ការយកចិត្តទុកដាក់កូនកាត់ដែលដឹងពីម៉ូដសម្រាប់គំរូភាសាចក្ខុវិស័យបរិបទវែងដែលមានប្រសិទ្ធភាព",
+   "summary": "ខណៈពេលដែលគំរូភាសាចក្ខុវិស័យធំៗមាត្រដ្ឋានទៅជាលំដាប់ប្រវែងវែងខ្លាំង ភាពស្មុគស្មាញ التربيعី នៃការយកចិត្តទុកដាក់ softmax ក្លាយជាឧបសគ្គដ៏ធ្ងន់ធ្ងរសម្រាប់ទាំងការយល់ដឹងពហុម៉ូដ និងការបង្កើតវីដេអូ។ កូនកាត់រវាងស្រទាប់ដែលមានស្រាប់រក្សាស្រទាប់យកចិត្តទុកដាក់ពេញលេញដែលមានតម្លៃថ្លៃ និងឯកសណ្ឋាន។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដោយដោះស្រាយបញ្ហាឧបសគ្គភាពស្មុគស្មាញ التربيعី ក្នុងការយកចិត្តទុកដាក់ softmax ដែលអាចកែលម្អប្រសិទ្ធភាពសម្រាប់គំរូភាសាចក្ខុវិស័យបរិបទវែង និងការបង្កើតវីដេអូ។",
+   "keyPoints": [
+    "គំរូភាសាចក្ខុវិស័យធំៗមាត្រដ្ឋានទៅជាលំដាប់ប្រវែងវែងខ្លាំង។",
+    "ការយកចិត្តទុកដាក់ softmax មានភាពស្មុគស្មាញ التربيعី ដែលបង្កើតជាឧបសគ្គធ្ងន់ធ្ងរ។",
+    "ឧបសគ្គនេះប៉ះពាល់ដល់ទាំងការយល់ដឹងពហុម៉ូដ និងការបង្កើតវីដេអូ។",
+    "កូនកាត់រវាងស្រទាប់ដែលមានស្រាប់រក្សាស្រទាប់យកចិត្តទុកដាក់ពេញលេញដែលមានតម្លៃថ្លៃ និងវិធីសាស្រ្តឯកសណ្ឋាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "HyLin：用于高效长上下文视觉语言模型的模态感知混合注意力机制",
+   "summary": "随着大型视觉语言模型扩展到超长序列，softmax注意力的二次方复杂度成为多模态理解和视频生成的主要瓶颈。现有的层间混合方法保留了昂貴的全注意力层以及统一的处理方式。",
+   "impact": "这项研究可以通过解决softmax注意力的二次方复杂度瓶颈，帮助开发人员和技术用户提高长上下文视觉语言模型和视频生成的效率。",
+   "keyPoints": [
+    "大型视觉语言模型扩展到超长序列。",
+    "softmax注意力的二次方复杂度造成了严重的瓶颈。",
+    "该瓶颈同时影响多模态理解和视频生成。",
+    "现有的层间混合方法保留了昂贵的全注意力层和统一方法。"
+   ]
+  },
+  "ko": {
+   "title": "HyLin: 효율적인 롱컨텍스트 비전-언어 모델을 위한 모달리티 인식 하이브리드 어텐션",
+   "summary": "대형 비전-언어 모델이 초장기 시퀀스로 확장됨에 따라 softmax 어텐션의 이차 복잡도는 다중 모달 이해와 비디오 생성 모두에서 심각한 병목 현상이 됩니다. 기존의 계층 간 하이브리드는 비용이 많이 드는 전체 어텐션 계층과 균일한 접근 방식을 유지합니다.",
+   "impact": "이 연구는 softmax 어텐션의 이차 복잡도 병목 현상을 해결하여 개발자와 기술 사용자가 롱컨텍스트 비전-언어 모델과 비디오 생성의 효율성을 향상시키는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "대형 비전-언어 모델이 초장기 시퀀스로 확장됩니다.",
+    "softmax 어텐션은 심각한 병목 현상을 유발하는 이차 복잡도를 가집니다.",
+    "이 병목 현상은 다중 모달 이해와 비디오 생성 모두에 영향을 미칩니다.",
+    "기존의 계층 간 하이브리드는 비용이 많이 드는 전체 어텐션 계층과 균일한 접근 방식을 유지합니다."
+   ]
+  }
+ }
+}

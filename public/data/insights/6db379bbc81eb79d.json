@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6db379bbc81eb79d",
+ "contentHash": "8b08faf4e2cabb70",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T19:56:46.881Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "summary": "Adminer has released version 6.3.4 to address a critical vulnerability allowing unauthenticated visitors to execute code on web servers. The flaw exists in the database management tool's PostgreSQL connection code and affects the login page. According to the maintainer, the official Docker image still contains the vulnerable version.",
+   "impact": "This critical flaw could allow attackers to run code on affected web servers without an account. Organizations using the official Docker image may remain at risk until updates are applied.",
+   "keyPoints": [
+    "Adminer released version 6.3.4 to fix a critical pre-auth RCE vulnerability.",
+    "The flaw is rated 9.8 out of 10 by the maintainer.",
+    "The issue involves the PostgreSQL connection code on the login page.",
+    "The official Docker image still ships with the vulnerable version."
+   ]
+  },
+  "km": {
+   "title": "Adminer បានជួសជុលបញ្ហាប្រឈម RCE ដ៏ធ្ងន់ធ្ងរ ប៉ុន្តែរូបភាព Docker ផ្លូវការនៅតែមានកំណែដែលមានចន្លោះប្រហោង",
+   "summary": "Adminer បានចេញផ្សាយកំណែ 6.3.4 ដើម្បីដោះស្រាយបញ្ហាប្រឈមដ៏ធ្ងន់ធ្ងរដែលអនុញ្ញាតឱ្យអ្នកទស្សនាគ្មានគណនីអាចប្រតិបត្តិ ኮដនៅលើម៉ាស៊ីនបម្រើបណ្តាញ។ កំហុសនេះកើតមាននៅក្នុងកូដតភ្ជាប់ PostgreSQL របស់ឧបករណ៍គ្រប់គ្រងមូលដ្ឋានទិន្នន័យតាមរយៈទំព័រចូល។ អ្នកថែទាំបានឱ្យដឹងថារូបភាព Docker ផ្លូវការនៅតែរងផលប៉ះពាល់។",
+   "impact": "កំហុសដ៏ធ្ងន់ធ្ងរនេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារដំណើរការកូដនៅលើម៉ាស៊ីនបម្រើបណ្តាញដែលរងផលប៉ះពាល់ដោយគ្មានគណនី។ ការប្រើប្រាស់រូបភាព Docker ផ្លូវការអាចបន្តប្រឈមនឹងហានិភ័យរហូតទាល់តែมีการអាប់ដេត។",
+   "keyPoints": [
+    "Adminer បានចេញផ្សាយកំណែ 6.3.4 ដើម្បីជួសជុលចន្លោះប្រហោង RCE ដ៏ធ្ងន់ធ្ងរ។",
+    "កំហុសនេះត្រូវបានវាយតម្លៃ 9.8 ក្នុងចំណោម 10 ដោយអ្នកថែទាំ។",
+    "បញ្ហានេះពាក់ព័ន្ធនឹងកូដតភ្ជាប់ PostgreSQL នៅលើទំព័រចូល។",
+    "រូបភាព Docker ផ្លូវការនៅតែមានកំណែដែលមានចន្លោះប្រហោងដដែល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Adminer 修复了严重的预授权远程代码执行漏洞，但官方 Docker 镜像仍包含受影响版本",
+   "summary": "Adminer 发布了 6.3.4 版本，以修复一个允许未授权访问者通过登录页面在网络服务器上运行代码的严重漏洞。该漏洞存在于该数据库管理工具的 PostgreSQL 连接代码中。维护者在安全公告中将该漏洞评分为 9.8 分（满分 10 分），并表示官方 Docker 镜像目前仍受到影响。",
+   "impact": "这个严重的漏洞可能会让攻击者在没有账号的情况下在受影响的网络服务器上运行代码。使用官方 Docker 镜像的组织可能会持续面临风险，直到完成更新。",
+   "keyPoints": [
+    "Adminer 发布了 6.3.4 版本以修复严重的预授权 RCE 漏洞。",
+    "维护者将该漏洞评分为 9.8 分（满分 10 分）。",
+    "该问题涉及登录页面上的 PostgreSQL 连接代码。",
+    "官方 Docker 镜像在发布时仍包含受影响的版本。"
+   ]
+  },
+  "ko": {
+   "title": "Adminer, 치명적인 사전 인증 RCE 취약점 수정했으나 공식 Docker 이미지는 여전히 취약한 버전 포함",
+   "summary": "Adminer는 계정이 없는 방문자가 로그인 페이지를 통해 웹 서버에서 코드를 실행할 수 있게 하는 치명적인 결함을 해결하기 위해 버전 6.3.4를 출시했습니다. 이 결함은 데이터베이스 관리 도구의 PostgreSQL 연결 코드에서 발생합니다. 유지 관리자는 보안 권고에서 이 결함에 10점 만점에 9.8점을 부여했으며 공식 Docker 이미지가 영향을 받는다고 밝혔습니다.",
+   "impact": "이 치명적인 결함으로 인해 공격자가 계정 없이도 영향을 받는 웹 서버에서 코드를 실행할 수 있습니다. 공식 Docker 이미지를 사용하는 조직은 업데이트가 적용될 때까지 위험에 노출될 수 있습니다.",
+   "keyPoints": [
+    "Adminer가 치명적인 사전 인증 RCE 취약점을 수정하기 위해 버전 6.3.4를 출시했습니다.",
+    "유지 관리자는 이 결함에 10점 만점에 9.8점을 부여했습니다.",
+    "이 문제는 로그인 페이지의 PostgreSQL 연결 코드와 관련이 있습니다.",
+    "공식 Docker 이미지는 여전히 취약한 버전을 포함하고 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ff16618680ed7b98",
+ "contentHash": "7eef06abd998ce4e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:03:08.233Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+   "summary": "Scientific inverse problems often require repeated evaluations of high-dimensional PDE forward models, motivating neural surrogates as efficient alternatives to accurate numerical solvers. However, even when a surrogate closely approximates a numerical solver in $L^2$, using it presents unique challenges.",
+   "impact": "This research could impact developers and researchers working on scientific machine learning by addressing the limitations of using neural surrogates for PDE-constrained inversion. Teams might find better ways to ensure surrogates perform reliably beyond simple $L^2$ approximations.",
+   "keyPoints": [
+    "Scientific inverse problems often require repeated evaluations of high-dimensional PDE forward models.",
+    "Neural surrogates are used as efficient alternatives to accurate numerical solvers.",
+    "Surrogates may closely approximate numerical solvers in $L^2$ but still pose challenges when used."
+   ]
+  },
+  "km": {
+   "title": "អន្តរករប្រព័ន្ធប្រសាទដែលបានជូនដំណឹងដោយ Fisher សម្រាប់ការបញ្ច្រាសដែលដាក់កម្រិតដោយ PDE",
+   "summary": "បញ្ហាបញ្ច្រាសបែបវិទ្យាសាស្ត្រมักទាមទារការវាយតម្លៃម្តងហើយម្តងទៀតនៃម៉ូដែលបញ្ជូនបន្ត PDE វិមាត្រខ្ពស់ ដែលជំរុញឱ្យមានប្រ្មូកប្រព័ន្ធប្រសាទជាជម្រើសដែលមានប្រសិទ្ធភាពចំពោះកម្មវិធីដោះស្រាយលេខត្រឹមត្រូវ។ ទោះជាយ៉ាងណាក៏ដោយ សូម្បីតែនៅពេលដែលប្រ្មូកសម្របសម្រួលយ៉ាងជិតស្និទ្ធជាមួយកម្មវិធីដោះស្រាយលេខក្នុង $L^2$ ការប្រើប្រាស់វាបង្ហាញពីបញ្ហាប្រឈមពិសេស។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជះឥទ្ធិពលដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការលើការរៀនម៉ាស៊ីនបែបវិទ្យាសាស្ត្រ ដោយដោះស្រាយការកំណត់នៃការប្រើប្រាស់ប្រ្មូកប្រព័ន្ធប្រសាទសម្រាប់ការបញ្ច្រាសដែលដាក់កម្រិតដោយ PDE។ ក្រុមការងារអាចរកឃើញវិធីប្រសើរជាងមុនដើម្បីធានាថាប្រ្មូកដំណើរការដោយគួរឱ្យទុកចិត្តលើសពីការសម្របសម្រួល $L^2$ សាមញ្ញ។",
+   "keyPoints": [
+    "បញ្ហាបញ្ច្រាសបែបវិទ្យាសាស្ត្រជារឿយៗទាមទារការវាយតម្លៃម្តងហើយម្តងទៀតនៃម៉ូដែលបញ្ជូនបន្ត PDE វិមាត្រខ្ពស់។",
+    "ប្រ្មូកប្រព័ន្ធប្រសាទត្រូវបានប្រើជាជម្រើសដែលមានប្រសិទ្ធភាពចំពោះកម្មវិធីដោះស្រាយលេខត្រឹមត្រូវ។",
+    "ប្រ្មូកអាចសម្របសម្រួលយ៉ាងជិតស្និទ្ធជាមួយកម្មវិធីដោះស្រាយលេខក្នុង $L^2$ ប៉ុន្តែនៅតែបង្កបញ្ហាប្រឈមនៅពេលប្រើប្រាស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于PDE约束反演的Fisher信息神经网络算子",
+   "summary": "科学逆问题通常需要对高维PDE正向模型进行重复评估，这促使神经替代模型成为准确数值求解器的有效替代方案。然而，即使替代模型在 $L^2$ 范数下与数值求解器高度近似，使用它仍然会带来独特的挑战。",
+   "impact": "这项研究可能会影响从事科学机器学习的开发者和研究人员，通过解决使用神经替代模型进行PDE约束反演的局限性。团队可能会找到更好的方法，确保替代模型在简单的 $L^2$ 近似之外能够可靠运行。",
+   "keyPoints": [
+    "科学逆问题通常需要重复评估高维PDE正向模型。",
+    "神经替代模型被用作准确数值求解器的有效替代方案。",
+    "替代模型在 $L^2$ 中可能紧密逼近数值求解器，但在使用时仍面临挑战。"
+   ]
+  },
+  "ko": {
+   "title": "PDE 제약 역문제를 위한 Fisher 기반 신경망 연산자",
+   "summary": "과학적 역문제는 종종 고차원 PDE 순방향 모델의 반복적인 평가를 필요로 하며, 이는 정확한 수치 해법에 대한 효율적인 대안으로 신경망 대리 모델을 동기부여합니다. 그러나 대리 모델이 $L^2$에서 수치 해법을 밀접하게 근사하더라도, 이를 사용하는 것은 고유한 과제를 제기합니다.",
+   "impact": "이 연구는 PDE 제약 역문제를 위해 신경망 대리 모델을 사용할 때의 한계를 해결함으로써 과학적 머신러닝을 다루는 개발자와 연구원에게 영향을 미칠 수 있습니다. 팀은 단순한 $L^2$ 근사를 넘어 대리 모델이 안정적으로 작동하도록 보장하는 더 나은 방법을 찾을 수 있습니다.",
+   "keyPoints": [
+    "과학적 역문제는 종종 고차원 PDE 순방향 모델의 반복적인 평가를 요구합니다.",
+    "신경망 대리 모델은 정확한 수치 해법의 효율적인 대안으로 사용됩니다.",
+    "대리 모델은 $L^2$에서 수치 해법을 밀접하게 근사할 수 있지만 사용할 때 여전히 과제를 제기합니다."
+   ]
+  }
+ }
+}

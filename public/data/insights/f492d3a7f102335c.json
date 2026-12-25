@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f492d3a7f102335c",
+ "contentHash": "a2a5e79d033bcf43",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:03:36.243Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+   "summary": "Researchers introduce Generative Uncertainty-Augmented Robust Offline RL (GURO-RL) to address distribution shift challenges in offline reinforcement learning. The method uses flow models to construct a generative uncertainty set that captures diverse yet plausible non-rectangular dynamics shifts. Experiments across multiple applications show that GURO-RL improves policy robustness under diverse distribution shifts.",
+   "impact": "This approach could help developers and researchers improve policy robustness in offline reinforcement learning by avoiding overly pessimistic policies and overcoming computational challenges associated with standard distribution discrepancy measures.",
+   "keyPoints": [
+    "GURO-RL addresses environment distribution shift by optimizing policies against an uncertainty set.",
+    "A generative uncertainty set is constructed using flow models to generate diverse and plausible trajectories.",
+    "The method maintains consistency with offline data via a tractable flow-matching constraint.",
+    "Experiments across multiple applications demonstrate improved policy robustness."
+   ]
+  },
+  "km": {
+   "title": "ការទាញយកប្រយោជន៍ពីគំរូភាពមិនប្រាកដប្រជាជំនាន់សម្រាប់ការពង្រឹងការសិក្សាក្រោមបណ្តាញដែលមានភាពរឹងមាំក្នុងការចែកចាយ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំវិធីសាស្ត្រ Generative Uncertainty-Augmented Robust Offline RL (GURO-RL) ដើម្បីដោះស្រាយបញ្ហាប្រឈមនៃការប្តូរការចែកចាយក្នុងការរៀនពង្រឹងក្រោមបណ្តាញ។ វិធីសាស្ត្រនេះប្រើប្រាស់គំរូដំណើរការដើម្បីបង្កើតសំណុំភាពមិនប្រាកដប្រជា ដែលចាប់យកការប្តូរឌីណាមិកចម្រុះ ប៉ុន្តែអាចជឿជាក់បាន។ ការពិសោធន៍ឆ្លងកាត់កម្មវិធីជាច្រើនបង្ហាញថា GURO-RL ធ្វើឱ្យប្រសើរឡើងនូវភាពរឹងមាំនៃគោលនយោបាយក្រោមការប្តូរការចែកចាយចម្រុះ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវក្នុងការបង្កើនភាពរឹងមាំនៃគោលនយោបាយក្នុងការរៀនពង្រឹងក្រោមបណ្តាញ ដោយជៀសវាងគោលនយោបាយអាក្រក់ពេក និងយកឈ្នះលើបញ្ហាប្រឈមនៃការគណនា។",
+   "keyPoints": [
+    "GURO-RL ដោះស្រាយការប្តូរការចែកចាយបរិស្ថានតាមរយៈការបង្កើនប្រសិទ្ធភាពគោលនយោបាយប្រឆាំងនឹងសំណុំភាពមិនប្រាកដប្រជា។",
+    "សំណុំភាពមិនប្រាកដប្រជាត្រូវបានបង្កើតឡើងដោយប្រើគំរូដំណើរការដើម្បីបង្កើតគន្លងចម្រុះ និងអាចជឿជាក់បាន។",
+    "វិធីសាស្ត្រនេះរក្សាភាពស៊ីសង្វាក់គ្នាជាមួយនឹងទិន្នន័យក្រោមបណ្តាញតាមរយៈការ约束ដែលគ្រប់គ្រងបាន។",
+    "ការពិសោធន៍បង្ហាញពីភាពប្រសើរឡើងនៃភាពរឹងមាំនៃគោលនយោបាយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "利用生成不确定性建模实现分布鲁棒的离线强化学习",
+   "summary": "研究人员介绍了生成不确定性增强的鲁棒离线强化学习（GURO-RL），以应对离线强化学习中部署环境分布偏移的挑战。该方法使用流模型构建生成不确定性集，以捕获多样且合理的非矩形动态偏移。多项应用的实验表明，GURO-RL提高了策略在各种分布偏移下的鲁棒性。",
+   "impact": "该方法可能帮助开发人员和研究人员改进离线强化学习中的策略鲁棒性，避免产生过度悲观的策略，并克服与标准分布差异度量相关的计算挑战。",
+   "keyPoints": [
+    "GURO-RL通过针对环境动态不确定性集优化策略来解决分布偏移问题。",
+    "使用流模型构建生成不确定性集，能够生成多样且合理的轨迹。",
+    "通过易处理的流匹配约束保持与离线数据的一致性。",
+    "多项应用的实验证明其提高了策略鲁棒性。"
+   ]
+  },
+  "ko": {
+   "title": "분포 강건한 오프라인 강화학습을 위한 생성적 불확실성 모델링 활용",
+   "summary": "연구원들은 오프라인 강화학습에서 배포 환경의 분포 이동 문제를 해결하기 위해 Generative Uncertainty-Augmented Robust Offline RL (GURO-RL)을 소개합니다. 이 방법은 흐름 모델을 사용하여 다양하면서도 타당한 비직사각형 동역학 변화를 포착하는 생성적 불확실성 집합을 구축합니다. 여러 응용 분야에서의 실험은 GURO-RL이 다양한 분포 변화 하에서 정책 강건성을 향상시킨다는 것을 보여줍니다.",
+   "impact": "이 접근 방식은 개발자와 연구원들이 지나치게 비관적인 정책을 피하고 표준 분포 불일치 측정값과 관련된 계산상의 어려움을 극복하여 오프라인 강화학습에서 정책 강건성을 향상시키는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "GURO-RL은 환경 동역학 불확실성 집합에 대해 정책을 최적화하여 분포 이동 문제를 해결합니다.",
+    "흐름 모델을 사용하여 다양하고 타당한 궤적을 생성하는 불확실성 집합을 구축합니다.",
+    "다루기 쉬운 흐름 일치 제약을 통해 오프라인 데이터와의 일관성을 유지합니다.",
+    "여러 응용 분야의 실험을 통해 정책 강건성이 향상됨을 입증합니다."
+   ]
+  }
+ }
+}

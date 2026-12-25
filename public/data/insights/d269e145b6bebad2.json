@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d269e145b6bebad2",
+ "contentHash": "aae76793d5712ec2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:02:03.584Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+   "summary": "Researchers have introduced the Progressively Compensated Linear Indexer (PCLI), which exploits the ability of index heads to identify keys deserving full scoring even when they cannot select the final attention set. The PCLI variant PCLI$^ extdagger$ restores nonlinear responses on successively smaller pools by prioritizing heads whose residuals varied most in the preceding block. Testing on 24 held-out LongBench v2 contexts with GLM-5.3 showed that PCLI$^ extdagger$ lowered mean relative attention output error compared to direct reranking at the same scoring budget.",
+   "impact": "This approach could help developers and technology users optimize sparse attention mechanisms by lowering attention output error without increasing the estimated scoring budget.",
+   "keyPoints": [
+    "PCLI uses activation rates from completed query blocks in a linear scan.",
+    "PCLI$^ extdagger$ lowers mean relative attention output error from 0.162% to 0.035% on 24 LongBench v2 contexts with GLM-5.3.",
+    "Freezing the first head order results in an error of 0.036%."
+   ]
+  },
+  "km": {
+   "title": "សន្ទស្សន៍លីនេអ៊ែរដែលបានសងសំណងជាបន្តបន្ទាប់សម្រាប់ការយកចិត្តទុកដាក់ស្รោះ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំសន្ទស្សន៍លីនេអ៊ែរដែលបានសងសំណងជាបន្តបន្ទាប់ (PCLI) ដែលប្រើប្រាស់សមត្ថភាពរបស់ក្បាលសន្ទស្សន៍ដើម្បីកំណត់អត្តសញ្ញាណគន្លឹះដែលសមនឹងទទួលបានពិន្ទុពេញលេញ។ PCLI$^ extdagger$ ស្តារការឆ្លើយតបមិនមែនលីនេអ៊ែរឡើងវិញនៅលើអាងតូចជាងមុនដោយផ្តល់អាទិភាពដល់ក្បាលដែលសំណល់មានការប្រែប្រួលខ្លាំងបំផុត។ ការធ្វើតេស្តនៅលើបរិបទ LongBench v2 ចំនួន ២៤ ជាមួយ GLM-5.3 បានបង្ហាញថាវាបានកាត់បន្ថយជាមធ្យមនូវកំហុសទិន្នផលនៃការយកចិត្តទុកដាក់។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការបង្កើនប្រសិទ្ធភាពយន្តការយកចិត្តទុកដាក់ដោយកាត់បន្ថយអត្រាកំហុសដោយមិនចាំបាច់បង្កើនថវិកាពិន្ទុនោះទេ។",
+   "keyPoints": [
+    "PCLI ប្រើអត្រាសកម្មភាពពីប្លុកសំណួរដែលបានបញ្ចប់នៅក្នុងការស្កេនលីនេអ៊ែរ។",
+    "PCLI$^ extdagger$ បន្ថយជាមធ្យមកំហុសទិន្នផលពី 0.162% មកត្រឹម 0.035% ។",
+    "ការបង្កើនប្រសិទ្ធភាពក្បាលដំបូងផ្តល់នូវកំហុស 0.036% ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于稀疏注意力的渐进补偿线性索引器",
+   "summary": "研究人员引入了渐进补偿线性索引器（PCLI），利用索引头识别值得完整评分的键的能力，即使这些头无法可靠地选择最终的注意力集。变体 PCLI$^ extdagger$ 通过优先处理前一个块中残差变化最大的头，在逐渐变小的池上恢复非线性响应。在配有 GLM-5.3 的 24 个保留的 LongBench v2 上进行测试时，PCLI$^ extdagger$ 在相同的估算评分预算下，将平均相对注意力输出误差进行了降低。",
+   "impact": "该方法可能帮助开发人员和技术用户优化稀疏注意力机制，在不增加评分预算的情况下降低注意力输出误差。",
+   "keyPoints": [
+    "PCLI 在线性扫描中使用来自已完成查询块的激活率。",
+    "PCLI$^ extdagger$ 在 GLM-5.3 和 24 个 LongBench v2 上将平均相对注意力输出误差从 0.162% 降至 0.035%。",
+    "冻结第一个头顺序可产生 0.036% 的误差。"
+   ]
+  },
+  "ko": {
+   "title": "희소 어텐션을 위한 점진적 보상 선형 인덱서",
+   "summary": "연구원들은 최종 어텐션 세트를 안정적으로 선택할 수 없는 경우에도 전체 스코어링이 필요한 키를 식별할 수 있는 인덱스 헤드의 능력을 활용하는 점진적 보상 선형 인덱서(PCLI)를 도입했습니다. 변형인 PCLI$^ extdagger$는 이전 블록에서 잔차가 가장 크게 변한 헤드에 우선순위를 부여하여 점점 더 작은 풀에서 비선형 응답을 복원합니다. GLM-5.3을 사용한 24개의 보류된 LongBench v2 컨텍스트 테스트에서 PCLI$^ extdagger$는 동일한 추정 스코어링 예산에서 평균 상대 어텐션 출력 오차를 낮췄습니다.",
+   "impact": "이 접근 방식은 개발자와 기술 사용자가 예상 스코어링 예산을 늘리지 않고도 어텐션 출력 오차를 줄여 희소 어텐션 메커니즘을 최적화하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "PCLI는 완료된 쿼리 블록의 활성화 레이트를 선형 스캔에서 사용합니다.",
+    "PCLI$^ extdagger$는 GLM-5.3을 사용한 24개의 LongBench v2 컨텍스트에서 평균 상대 어텐션 출력 오차를 0.162%에서 0.035%로 낮추었습니다.",
+    "첫 번째 헤드 순서를 고정하면 0.036%의 오차가 발생합니다."
+   ]
+  }
+ }
+}

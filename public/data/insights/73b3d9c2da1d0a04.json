@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "73b3d9c2da1d0a04",
+ "contentHash": "a1f48b9ac0e47b16",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:04:56.148Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+   "summary": "Researchers have proposed a Semantically-guided Dynamic Metric Learning framework to address zero-shot urban traffic state inference for unseen nodes without detectors. The method builds an LLM-augmented Knowledge Graph to model traffic nodes as semantic entities and uses KG embedding techniques to generate semantic embeddings as node priors. It then applies a dynamic metric learning model conditioned on temporal contexts to capture time-varying traffic correlations in a latent metric space. Real-world dataset validation shows that SDML outperforms existing baselines while offering millisecond-level inference at low computational cost.",
+   "impact": "This approach could help developers and transportation management teams infer traffic states for detector-free urban nodes more efficiently. Its lightweight design and ability to avoid running LLMs at inference time may significantly reduce computational overhead.",
+   "keyPoints": [
+    "Proposes the Semantically-guided Dynamic Metric Learning framework for zero-shot urban traffic state inference.",
+    "Constructs an LLM-augmented Knowledge Graph to model traffic nodes as semantic entities.",
+    "Extends conventional metric learning by conditioning learned metrics on temporal contexts to capture time-varying correlations.",
+    "Achieves millisecond-level inference at low computational cost without requiring LLMs during inference."
+   ]
+  },
+  "km": {
+   "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+   "summary": "ការសិក្សានេះបានស្នើឡើងនូវក្របខណ្ឌ Semantically-guided Dynamic Metric Learning សម្រាប់ប៉ាន់ប្រមាណស្ថានភាពចរាចរណ៍ក្នុងទីក្រុងបែប zero-shot សម្រាប់ថ្នាំងដែលគ្មានឧបករណ៍ចាប់សញ្ញា។ វាបានបង្កើត Knowledge Graph ដែលត្រូវបានពង្រឹងដោយ LLM ដើម្បីគំរូថ្នាំងចរាចរណ៍ជាអង្គភាពន័យ និងប្រើប្រាស់បច្ចេកទេសបង្កប់ដើម្បីបង្កើតជាបឋម។ វិធីសាស្ត្រនេះអាចឱ្យមានការវាស់វែងភាពស្រដៀងគ្នាតាមបរិបទពេលវេលា និងទទួលបានលទ្ធផលប្រសើរជាងវិធីសាស្ត្រមុនៗ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមការងារគ្រប់គ្រងចរាចរណ៍ក្នុងការប៉ាន់ប្រមាណស្ថានភាពចរាចរណ៍ដោយកាត់បន្ថយការចំណាយលើការគណនា។ ការរចនាដ៏ស្រាលរបស់វាអាចអនុញ្ញាតឱ្យមានការសន្និដ្ឋានក្នុងកម្រិតមិល្លីវិនាទី។",
+   "keyPoints": [
+    "ស្នើក្របខណ្ឌ Semantically-guided Dynamic Metric Learning សម្រាប់ការសន្និដ្ឋានស្ថានភាពចរាចរណ៍។",
+    "សាងសង់ Knowledge Graph ដែលពង្រឹងដោយ LLM ដើម្បីគំរូថ្នាំងចរាចរណ៍។",
+    "អភិវឌ្ឍគំរូសិក្សាវាស់វែងដែនកំណត់ថាមវន្តដោយផ្អែកលើបរិបទពេលវេលា។",
+    "សម្រេចបានការសន្និដ្ឋានក្នុងកម្រិតមិល្លីវិនាទីដោយចំណាយថាមពលគណនាតិច។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+   "summary": "本研究提出了一种语义引导的动态度量学习框架，用于解决未部署检测器的未知节点的零样本城市交通状态推断问题。该方法构建了增强的大语言模型知识图谱，将交通节点建模为语义实体，并生成节点先验。它基于这些先验开发了一个动态度量学习模型，通过将学习到的度量条件化于时间上下文来捕捉时变相关性。真实数据集验证表明，该方法在计算复杂度、推理效率和模型可解释性方面均优于现有基线。",
+   "impact": "这种方法可以帮助开发人员和交通管理团队在没有完整传感器覆盖的情况下高效推断城市交通状态。其轻量级设计和低计算成本的推理能力可能会减少对运行期大语言模型的依赖。",
+   "keyPoints": [
+    "提出语义引导的动态度量学习框架用于零样本城市交通状态推断。",
+    "构建大语言模型增强的知识图谱以将交通节点建模为语义实体。",
+    "通过将度量条件化于时间上下文来捕捉节点间随时间变化的交通相关性。",
+    "实现毫秒级推理且计算成本低，无需在推理时使用大语言模型。"
+   ]
+  },
+  "ko": {
+   "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+   "summary": "본 연구는 검지기가 배치되지 않은 미지의 노드를 위한 제로샷 도시 교통 상태 추정을 위해 의미론적 유도 동적 메트릭 학습 프레임워크를 제안합니다. 이 방법은 대규모 언어 모델이 보완된 지식 그래프를 구축하여 교통 노드를 의미론적 개체로 모델링하고 노드 선행을 생성합니다. 시간적 맥락에 따라 학습된 메트릭을 조건화하여 노드 간의 시간 변화에 따른 교통 상관관계를 포착합니다. 실제 데이터셋 검증 결과, 이 프레임워크는 낮은 계산 비용으로 밀리초 수준의 추정을 달성하며 우수한 성능을 보였습니다.",
+   "impact": "이 접근 방식은 개발자와 교통 관리 팀이 센서가 없는 도시 노드의 교통 상태를 효율적으로 추정하는 데 도움을 줄 수 있습니다. 가벼운 설계와 추론 시 LLM이 필요 없는 구조 덕분에 계산 오버헤드를 줄일 수 있습니다.",
+   "keyPoints": [
+    "제로샷 도시 교통 상태 추정을 위한 Semantically-guided Dynamic Metric Learning 프레임워크 제안.",
+    "교통 노드를 의미론적 개체로 모델링하기 위해 LLM이 보완된 지식 그래프 구축.",
+    "시간적 괙맥에 따라 메트릭을 조건화하여 시간 변화에 따른 교통 상관관계 포착.",
+    "낮은 계산 비용으로 밀리초 수준의 추정 성능 달성."
+   ]
+  }
+ }
+}

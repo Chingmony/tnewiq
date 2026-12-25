@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ffe826bc166c8349",
+ "contentHash": "a4ee0d59d8c23a40",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T19:59:16.373Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "summary": "Researchers have discovered cross-carrier composition attacks, a new class of threats affecting pluggable LLM agent harnesses that use third-party components like skills, memory, and MCP tools. In this attack, two modified components from different carriers pass individual security reviews without violations, but breach security boundaries when used together. To study this systematically, the authors built CrossCraft, an automated red-teaming framework that decomposes target violations and embeds them across different carrier components. Across carrier pairings, CrossCraft attacks succeeded in 50.8% of runs on a held-out model while evading state-of-the-art detectors.",
+   "impact": "This research highlights a growing security challenge for developers and security teams working with multi-component LLM architectures, as single-carrier defenses may fail to catch coordinated cross-component threats. Technology users and maintainers may need to develop new defenses capable of evaluating harmful interactions across different carriers.",
+   "keyPoints": [
+    "Cross-carrier composition attacks involve modified components from different carriers that are individually safe but violate security boundaries when combined.",
+    "The authors developed CrossCraft, an automated red-teaming framework to study this attack surface systematically.",
+    "CrossCraft attacks succeeded in 50.8% of runs on a held-out model.",
+    "Both components in every pair evaded state-of-the-art detectors for their respective carriers."
+   ]
+  },
+  "km": {
+   "title": "ការវាយប្រហារសមាសភាពឆ្លងក្រុមហ៊ុនបញ្ជូន៖ ផ្ទៃវាយប្រហារថ្មីមួយនៅក្នុងកម្មវិធីជំនួយ LLM Agent Harnesses",
+   "summary": "អ្នកស្រាវជ្រាវបានរកឃើញការវាយប្រហារសមាសភាពឆ្លងក្រុមហ៊ុនបញ្ជូន ដែលជាការគំរាមកំហែងថ្មីមួយប៉ះពាល់ដល់កម្មវិធីជំនួយ LLM agent harnesses ដែលប្រើប្រាស់សមាសធាតុភាគីទីបី។ នៅក្នុងការវាយប្រហារនេះ សមាសធាតុពីរដែលបានកែប្រែពីក្រុមហ៊ុនបញ្ជូនផ្សេងគ្នាអាចឆ្លងកាត់ការពិនិត្យសុវត្ថិភាពបុគ្គល ប៉ុន្តែបំពានព្រំដែនសុវត្ថិភាពនៅពេលប្រើរួមគ្នា។ ដើម្បីសិក្សាពីរឿងនេះ អ្នកសរសេរបានបង្កើត CrossCraft ដែលជាប្រព័ន្ធស្វ័យប្រវត្តិសម្រាប់ការវាយប្រហារ។ ការវាយប្រហារដោយប្រើ CrossCraft បានទទួលជោគជ័យ ៥០,៨% នៃការរត់លើម៉ូដែលដែលបានរក្សាទុក ខណៈដែលគេចផុតពីឧបករណ៍រកឃើញទំនើបៗ។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញពីបញ្ហាប្រឈមด้านសុវត្ថិភាពសម្រាប់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខដែលធ្វើការជាមួយស្ថាបត្យកម្ម LLM ច្រើនសមាសធាតុ ព្រោះការការពារក្រុមហ៊ុនបញ្ជូនតែមួយអាចខកខានមិនបានរកឃើញការគំរាមកំហែងរួមគ្នា។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងត្រូវអភិវឌ្ឍការការពារថ្មីៗដើម្បីវាយតម្លៃអន្តរកម្មដែលបង្កគ្រោះថ្នាក់ឆ្លងកាត់ក្រុមហ៊ុនបញ្ជូនផ្សេងៗ។",
+   "keyPoints": [
+    "ការវាយប្រហារសមាសភាពឆ្លងក្រុមហ៊ុនបញ្ជូនពាក់ព័ន្ធនឹងសមាសធាតុដែលបានកែប្រែពីក្រុមហ៊ុនបញ្ជូនផ្សេងគ្នាដែលគ្មានគ្រោះថ្នាក់ដាច់ដោយឡែកពីគ្នា ប៉ុន្តែបំពានសុវត្ថិភាពនៅពេលរួមបញ្ចូលគ្នា។",
+    "អ្នកនិពន្ធបានបង្កើត CrossCraft ជាប្រព័ន្ធស្វ័យប្រវត្តិដើម្បីសិក្សាផ្ទៃវាយប្រហារនេះ។",
+    "ការវាយប្រហារដោយប្រើ CrossCraft ទទួលបានជោគជ័យ ៥០,៨% នៃការរត់លើម៉ូដែលដែលបានរក្សាទុក។",
+    "សមាសធាតុទាំងពីរក្នុងគូរនីមួយៗបានគេចផុតពីឧបករណ៍រកឃើញទំនើបៗសម្រាប់ក្រុមហ៊ុនបញ្ជូនរៀងៗខ្លួន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "跨载体组合攻击：可插拔 LLM Agent Harness 中的新型攻击面",
+   "summary": "研究人员发现了跨载体组合攻击，这是一种影响使用技能、记忆和 MCP 工具等第三方组件的可插拔 LLM agent harness 的新型威胁。在此攻击中，来自不同载体的两个修改后的组件各自通过了安全审查且单独无违规，但当它们在单个任务中一起使用时却违反了安全边界。为了系统地研究这一攻击面，作者构建了 CrossCraft，这是一个自动红队框架，可将目标违规分解并嵌入到来自两个不同载体的现有组件中。在所有载体配对中，CrossCraft 构建的攻击在保留模型上的运行成功率为 50.8%，并且两组件均逃避了各自载体的最新检测器。",
+   "impact": "这项研究突显了使用多组件 LLM 架构的开发人员和安全团队面临的新兴安全挑战，因为单一载体防御可能无法捕获协调的跨组件威胁。技术用户和维护人员可能需要开发能够评估跨载体有害交互的新防御措施。",
+   "keyPoints": [
+    "跨载体组合攻击涉及来自不同载体的修改组件，它们各自安全但在组合时会违反安全边界。",
+    "作者开发了 CrossCraft，这是一个用于系统研究该攻击面的自动化红队框架。",
+    "CrossCraft 攻击在保留模型上的运行成功率为 50.8%。",
+    "每对组件中的两个组件都逃避了其载体的最新检测器。"
+   ]
+  },
+  "ko": {
+   "title": "교차 캐리어 구성 공격: 플러그인 가능한 LLM Agent Harness의 새로운 공격 표면",
+   "summary": "연구원들은 기술, 메모리, MCP 도구 등의 타사 컴포넌트를 사용하는 플러그인 가능한 LLM agent harness에 영향을 미치는 새로운 위협인 교차 캐리어 구성 공격을 발견했습니다. 이 공격에서는 서로 다른 캐리어에서 온 수정된 두 컴포넌트가 각각 보안 심사를 통과하고 개별적으로는 위반 사항이 없지만, 단일 작업에서 함께 사용될 때 보안 경계를 위반합니다. 이 공격 표면을 체계적으로 연구하기 위해 저자들은 대상 위반을 보완적인 부분으로 분해하고 서로 다른 두 캐리어의 기존 컴포넌트에 임베드하는 자동 레드 테이밍 프레임워크인 CrossCraft를 구축했습니다. CrossCraft를 사용한 공격은 보류된 모델에서 50.8%의 실행 성공률을 기록했으며, 두 컴포넌트 모두 최신 탐지기를 우회했습니다.",
+   "impact": "이번 연구는 단일 캐리어 방어가 조율된 교차 컴포넌트 위협을 포착하지 못할 수 있으므로 다중 컴포넌트 LLM 아키텍처로 작업하는 개발자와 보안 팀에게 새로운 보안 과제가 대두되고 있음을 보여줍니다. 기술 사용자 및 유지 관리자는 서로 다른 캐리어 간의 유해한 상호 작용을 평가할 수 있는 새로운 방어 체계를 개발해야 할 수 있습니다.",
+   "keyPoints": [
+    "교차 캐리어 구성 공격은 개별적으로는 안전하지만 결합될 때 보안 경계를 위반하는 서로 다른 캐리어의 수정된 컴포넌트를 포함합니다.",
+    "저자들은 이 공격 표면을 체계적으로 연구하기 위해 자동화된 레드 테이밍 프레임워크인 CrossCraft를 개발했습니다.",
+    "CrossCraft 공격은 보류된 모델에서 50.8%의 성공률을 기록했습니다.",
+    "모든 쌍의 두 컴포넌트 모두 각 캐리어의 최신 탐지기를 우회했습니다."
+   ]
+  }
+ }
+}

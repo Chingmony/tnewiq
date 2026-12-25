@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "66cda053e822f876",
+ "contentHash": "675a3da83f26c134",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:03:22.769Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+   "summary": "MurdokuBench is a benchmark evaluating agents on 1,000 paired logic puzzles featuring both floor plans and written descriptions, plus 60 larger text puzzles. Tested agents could inspect and edit boards, run code, place people correctly, and identify culprits. Three models solved 98.1-98.7% of the puzzles via text interface, compared to 47.3-71.0% via a screenshot interface. Adding accurate written descriptions to screenshots significantly raised solve rates for medium and hard puzzles.",
+   "impact": "This research could help developers understand the limitations of multimodal agents when processing visual versus text interfaces. Security teams and technology users may note that accuracy varies heavily depending on whether models receive clean text descriptions or raw visual data.",
+   "keyPoints": [
+    "MurdokuBench tests agents with 1,000 paired puzzles and 60 larger text puzzles.",
+    "Agents achieved 98.1-98.7% solve rates in text interfaces and 47.3-71.0% in screenshot interfaces.",
+    "Adding accurate text descriptions to screenshots increased solve rates by 33 to 59 percentage points on medium and hard puzzles."
+   ]
+  },
+  "km": {
+   "title": "MurdokuBench៖ ការហេតុផលពហុទម្រង់អន្តរកម្មជាមួយដំណោះស្រាយដែលអាចផ្ទៀងផ្ទាត់បាន",
+   "summary": "MurdokuBench គឺជាឧបករណ៍វាយតម្លៃភ្នាក់ងារលើល្បែងផ្គុំរូបតក្កវិជ្ជាចំនួន ១០០០ ដែលមានទាំងប្លង់ផ្ទះ និងការពិពណ៌នាជាអត្ថបទ រួមជាមួយនឹងល្បែងផ្គុំរូបអត្ថបទធំៗចំនួន ៦០។ ភ្នាក់ងារដែលបានធ្វើតេស្តអាចពិនិត្យ និងកែសម្រួលក្ដារខៀន ដំណើរការកូដ ដាក់មនុស្សឱ្យបានត្រឹមត្រូវ និងកំណត់អត្តសញ្ញាណជនល្មើស។ ម៉ូដែលចំនួនបីបានដោះស្រាយល្បែងផ្គុំរូបដែលបានផ្គូផ្គងចំនួន ៩៨.១ ដល់ ៩៨.៧ភាគរយ តាមរយៈចំណុចប្រទាក់អត្ថបទ និង ៤៧.៣ ដល់ ៧១.០ភាគរយ តាមរយៈចំណុចប្រទាក់រូបថតអេក្រង់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍យល់ពីដែនកំណត់នៃភ្នាក់ងារពហុទម្រង់នៅពេលដំណើរការចំណុចប្រទាក់រូបភាពធៀបនឹងអត្ថបទ។ ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចកត់សម្គាល់ថា ភាពត្រឹមត្រូវមានការប្រែប្រួលខ្លាំងអាស្រ័យលើថាតើម៉ូដែលទទួលបានការពិពណ៌នាអត្ថបទស្អាត ឬទិន្នន័យរូបភាពឆៅ។",
+   "keyPoints": [
+    "MurdokuBenchសាកល្បងភ្នាក់ងារជាមួយនឹងល្បែងផ្គុំរូបដែលបានផ្គូផ្គងចំនួន ១០០០ និងល្បែងផ្គុំរូបអត្ថបទធំៗចំនួន ៦០។",
+    "ភ្នាក់ងារទទួលបានអត្រាដោះស្រាយ ៩៨.១ ដល់ ៩៨.៧ភាគរយ នៅក្នុងចំណុចប្រទាក់អត្ថបទ និង ៤៧.៣ ដល់ ៧១.០ភាគរយ នៅក្នុងចំណុចប្រទាក់រូបថតអេក្រង់។",
+    "ការបន្ថែមការពិពណ៌នាអត្ថបទត្រឹមត្រូវទៅក្នុងរូបថតអេក្រង់បានបង្កើនអត្រាដោះស្រាយពី ៣៣ ទៅ ៥៩ភាគរយនៅលើល្បែងផ្គុំរូបមធ្យម និងពិបាក។"
+   ]
+  },
+  "zh-CN": {
+   "title": "MurdokuBench：具备可验证解决方案的交互式多模态推理",
+   "summary": "MurdokuBench 是一个基准测试，包含 1,000 个配对逻辑谜题（结合了平面图和书面描述）以及 60 个更大的文本谜题，用于评估智能体的能力。测试中的智能体可以检查和编辑棋盘、运行代码、正确放置人员并识别肇事者。三个模型在文本界面中解决了 98.1% 至 98.7% 的配对谜题，而在截图界面中解决了 47.3% 至 71.0%。",
+   "impact": "这项研究可以帮助开发者了解多模态智能体在处理视觉界面与文本界面时的局限性。安全团队和技术用户可能会注意到，根据模型接收到的是清晰的文本描述还是原始视觉数据，准确率会有很大差异。",
+   "keyPoints": [
+    "MurdokuBench 测试了包含 1,000 个配对谜题和 60 个更大文本谜题的智能体。",
+    "智能体在文本界面中的解决率为 98.1-98.7%，在截图界面中为 47.3-71.0%。",
+    "在中等和困难谜题中，为第一张截图添加准确的文本描述使解决率提高了 33 到 59 个百分点。"
+   ]
+  },
+  "ko": {
+   "title": "MurdokuBench: 검증 가능한 솔루션을 갖춘 상호작용형 멀티모달 추론",
+   "summary": "MurdokuBench는 평면도와 서면 설명이 포함된 1,000개의 짝을 이룬 퍼즐과 60개의 더 큰 텍스트 퍼즐을 통해 에이전트를 평가하는 벤치마크입니다. 테스트된 에이전트는 보드를 검사 및 편집하고, 코드를 실행하며, 모든 사람을 올바르게 배치하고 범인을 식별할 수 있습니다. 세 가지 모델은 텍스트 인터페이스에서 짝을 이룬 퍼즐의 98.1-98.7%를 해결한 반면, 스크린샷 인터페이스에서는 47.3-71.0%를 해결했습니다.",
+   "impact": "이 연구는 개발자들이 시각적 인터페이스와 텍스트 인터페이스를 처리할 때 멀티모달 에이전트의 한계를 이해하는 데 도움을 줄 수 있습니다. 보안 팀과 기술 사용자는 모델이 깨끗한 텍스트 설명을 받는지 아니면 원시 시각 데이터를 받는지에 따라 정확도가 크게 달라진다는 점을 유의해야 합니다.",
+   "keyPoints": [
+    "MurdokuBench는 1,000개의 짝을 이룬 퍼즐과 60개의 더 큰 텍스트 퍼즐로 에이전트를 테스트합니다.",
+    "에이전트는 텍스트 인터페이스에서 98.1-98.7%, 스크린샷 인터페이스에서 47.3-71.0%의 해결률을 기록했습니다.",
+    "중급 및 고급 퍼즐에서 첫 번째 스크린샷에 정확한 설명을 추가하면 해결률이 33~59퍼센트 포인트 향상되었습니다."
+   ]
+  }
+ }
+}

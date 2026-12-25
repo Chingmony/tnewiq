@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "817e99de1704acc5",
+ "contentHash": "e1384a72b1f7a43a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:04:05.962Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "summary": "Coding agents can turn natural language descriptions into playable 3D games through dialogue. During this process, users frequently add new requirements, and revise or withdraw earlier ones. Testing only the latest request can miss broken features, while reusing every earlier test might penalize valid changes.",
+   "impact": "This evaluation approach could help developers and security teams better understand how coding agents handle evolving requirements and maintain stability across iterative updates.",
+   "keyPoints": [
+    "Coding agents convert natural language descriptions into playable 3D games.",
+    "Users add, revise, or withdraw requirements over multiple dialogue turns.",
+    "Testing only the latest request can miss broken features.",
+    "Reusing every earlier test can penalize a legitimate change."
+   ]
+  },
+  "km": {
+   "title": "3DGameAgentBench៖ ការវាយតម្លៃភ្នាក់ងារសរសេរកូដក្រោមតម្រូវការហ្គេមដែលផ្លាស់ប្តូរ",
+   "summary": "ភ្នាក់ងារសរសេរកូដអាចបំប្លែងការពិពណ៌នាភាសាធម្មជាតិទៅជាហ្គេម 3D ដែលអាចលេងបានតាមរយៈការសន្ទនា។ ក្នុងអំឡុងពេលដំណើរការនេះ អ្នកប្រើប្រាស់តែងតែបន្ថែមតម្រូវការថ្មី កែសម្រួល ឬដកតម្រូវការមុនៗចេញ។ ការធ្វើតេស្តតែសំណើចុងក្រោយគេអាចធ្វើឱ្យខកខានមុខងារខូចខាត ខណៈពេលដែលការប្រើប្រាស់រាល់ការធ្វើតេស្តមុនៗឡើងវិញអាចដាក់ពិន័យលើការផ្លាស់ប្តូរ។",
+   "impact": "វិធីសាស្ត្រវាយតម្លៃនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខយល់ដឹងកាន់តែច្បាស់អំពីរបៀបដែលភ្នាក់ងារសរសេរកូដจัดการតម្រូវការដែលកំពុងវិវត្តនិងរក្សាស្ថេរភាព។",
+   "keyPoints": [
+    "ភ្នាក់ងារសរសេរកូដបំប្លែងការពិពណ៌នាភាសាធម្មជាតិទៅជាហ្គេម 3D។",
+    "អ្នកប្រើប្រាស់បន្ថែម កែសម្រួល ឬដកតម្រូវការក្នុងអំឡុងពេលសន្ទនា។",
+    "ការធ្វើតេស្តតែសំណើចុងក្រោយអាចខកខានមុខងារដែលខូច។",
+    "ការប្រើប្រាស់ការធ្វើតេស្តមុនៗឡើងវិញអាចដាក់ពិន័យលើការផ្លាស់ប្តូរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "3DGameAgentBench：在不断变化的游戏需求下评估编码智能体",
+   "summary": "编码智能体现在可以通过多轮对话将自然语言描述转化为可玩的 3D 游戏。在此过程中，用户会不断添加新需求，并修改或撤回先前的需求。仅测试最新请求可能会漏掉损坏的功能，而重复使用所有先前的测试则可能会对更改造成不利影响。",
+   "impact": "这种评估方法可能有助于开发人员和安全团队更好地了解编码智能体如何处理不断演变的需求并在迭代更新中保持稳定性。",
+   "keyPoints": [
+    "编码智能体将自然语言描述转化为可玩的 3D 游戏。",
+    "用户在多轮对话中添加、修改或撤回需求。",
+    "仅测试最新请求可能会漏掉损坏的功能。",
+    "重复使用所有先前的测试可能会对更改造成惩罚。"
+   ]
+  },
+  "ko": {
+   "title": "3DGameAgentBench: 변경되는 게임 요구 사항에 따른 코딩 에이전트 평가",
+   "summary": "코딩 에이전트는 대화를 통해 자연어 설명을 플레이 가능한 3D 게임으로 변환할 수 있습니다. 사용자는 여러 차례의 대화를 거쳐 새로운 요구 사항을 추가하고 이전 요구 사항을 수정하거나 철회합니다. 최신 요청만 테스트하면 손상된 기능을 놓칠 수 있으며, 이전의 모든 테스트를 재사용하면 변경 사항에 불이익을 줄 수 있습니다.",
+   "impact": "이러한 평가 방식은 개발자와 보안 팀이 코딩 에이전트가 진화하는 요구 사항을 처리하고 반복 업데이트 전반에서 안정성을 유지하는 방식을 더 잘 이해하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "코딩 에이전트는 자연어 설명을 플레이 가능한 3D 게임으로 변환합니다.",
+    "사용자는 여러 차례의 대화를 통해 요구 사항을 추가, 수정 또는 철회합니다.",
+    "최신 요청만 테스트하면 손상된 기능을 놓칠 수 있습니다.",
+    "이전의 모든 테스트를 재사용하면 변경 사항에 불이익을 줄 수 있습니다."
+   ]
+  }
+ }
+}

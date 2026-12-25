@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c0b61c5a0a28716e",
+ "contentHash": "6b89d29f688446ac",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:04:45.159Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+   "summary": "This study investigates budget-constrained human oversight of LLM agents and how audits are distributed across instruction violations. Using multiple environments and monitors, the researchers found that ranking by monitor scores can neglect specific violation types, creating an audit starvation issue that aggregate metrics fail to reveal. A judge ablation showed that some blind spots stem from missing information, though repairing them can shift starvation to other monitors.",
+   "impact": "Security and development teams relying on automated monitors to audit LLM agents may experience blind spots that cause certain types of safety or instruction violations to go completely unchecked. Evaluating oversight methods using worst-type recall alongside overall recall could help ensure more balanced and reliable monitoring.",
+   "keyPoints": [
+    "Cheap monitors such as semantic entropy and an LLM judge have complementary blind spots.",
+    "Aggregate metrics fail to reveal when score-ranked auditing misses entire violation types.",
+    "A robust linear program over monitor strata can recover starved violation types across environments.",
+    "The study evaluated remedies as a multi-objective problem balancing overall recall and worst-type recall."
+   ]
+  },
+  "km": {
+   "title": "ការខ្វះខាតការសវនកម្ម៖ នៅពេលដែលការត្រួតពិនិត្យភ្នាក់ងារ LLM ដែលមានកម្រិតថវិកាមិនអើពើនឹងប្រភេទនៃការរំលោភបំពាន និងដំណោះស្រាយ",
+   "summary": "ការសិក្សានេះបានស៊ើបអង្កេតលើការត្រួតពិនិត្យរបស់មនុស្សដែលមានកម្រិតថវិកាលើភ្នាក់ងារ LLM និងរបៀបដែលការសវនកម្មត្រូវបានចែកចាយលើការរំលោភបំពានការណែនាំ។ ការស្រាវជ្រាវបានរកឃើញថាការចាត់ថ្នាក់ផ្អែកលើពិន្ទុត្រួតពិនិត្យអាចមើលរំលងប្រភេទនៃការរំលោភបំពានជាក់លាក់ ដែលធ្វើឱ្យការសវនកម្មមានការខ្វះខាត។ ការវិភាគបានបង្ហាញថាពិការភាពខ្លះកើតចេញពីការបាត់បង់ព័ត៌មាន ប៉ុន្តែការជួសជុលវាអាចប្តូរការខ្វះខាតទៅឱ្យឧបករណ៍ត្រួតពិនិត្យផ្សេងទៀត។",
+   "impact": "ក្រុមសន្តិសុខ និងអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើការត្រួតពិនិត្យស្វ័យប្រវត្តិដើម្បីសវនកម្មភ្នាក់ងារ LLM អាចជួបប្រទះនឹងចំណុចខ្វះខាតដែលបណ្តាលឱ្យការរំលោភបំពានសុវត្ថិភាពខ្លះមិនត្រូវបានត្រួតពិនិត្យ។ ការវាយតម្លៃវិធីសាស្ត្រត្រួតពិនិត្យដោយគិតគូរពីការសវនកម្មគ្រប់ប្រភេទអាចជួយធានាបាននូវការត្រួតពិនិត្យដែលមានតុល្យភាពជាងមុន។",
+   "keyPoints": [
+    "ឧបករណ៍ត្រួតពិនិត្យតម្លៃថោកមានចំណុចខ្វះខាតបំពេញឱ្យគ្នាទៅវិញទៅមក។",
+    "រង្វាស់សរុបមិនអាចបង្ហាញពេលដែលការសវនកម្មតាមពិន្ទុខកខានមិនបានរកឃើញប្រភេទនៃការរំលោភបំពានទាំងស្រុងនោះទេ។",
+    "កម្មវិធីលីនេអ៊ែរដ៏រឹងមាំអាចទាញយកប្រភេទនៃការរំលោភបំពានដែលខ្វះខាតមកវិញនៅតាមបរិយាកាសនីមួយៗ។",
+    "ការសិក្សានេះបានវាយតម្លៃដំណោះស្រាយជាបញ្ហាគោលដៅច្រើនដែលត្រូវតុល្យភាពនឹងគ្នា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "审计饥饿：预算受限的LLM智能体监督如何忽视违规类型及其解决方法",
+   "summary": "本研究调查了对基于大语言模型（LLM）的智能体进行预算受限的人工监督，以及人类审计如何在各种指令违规之间分配。研究人员发现，按监控器评分进行排名可能会忽略特定类型的违规行为，从而造成聚合指标无法显示的审计饥饿问题。消融实验表明，盲点部分源于信息缺失，但修复盲点可能会将饥饿转移到其他监控器上。",
+   "impact": "依赖自动化监控器来审计LLM agents的安全团队和开发人员可能会遇到盲点，导致某些类型的违规行为完全未被检查。在总体召回率之外评估最差类型的召回率，可能有助于确保更平衡、更可靠的监督机制。",
+   "keyPoints": [
+    "语义熵和LLM裁判等廉价监控器具有互补的盲点。",
+    "聚合指标无法揭示按分数排名的审计什么时候会漏掉整个违规类型。",
+    "基于监控器分层的强健线性规划可以在各个环境中恢复被饥饿的违规类型。",
+    "研究将补救措施评估为一个平衡总体召回率与最差类型召回率的多目标问题。"
+   ]
+  },
+  "ko": {
+   "title": "감사 고갈: LLM 에이전트에 대한 예산 제약적 감독이 위반 유형을 무시할 때와 해결책",
+   "summary": "본 연구는 LLM 기반 에이전트에 대한 예산 제약적 인간 감독이 지침 위반 전반에 걸쳐 감사를 분배하는 방식을 조사했다. 연구진은 모니터 점수별 순위 지정이 특정 위반 유형을 간과할 수 있으며, 이는 집계된 지표로는 드러나지 않는 감사 고갈 문제를 야기한다는 것을 발견했다. 어블레이션 실험 결과 일부 사각지대는 정보 누락에서 비롯되지만 이를 수정하면 다른 모니터로 고갈 현상이 이동할 수 있는 것으로 나타났다.",
+   "impact": "LLM 에이전트를 감사하기 위해 자동 모니터에 의존하는 보안 및 개발 팀은 특정 안전 또는 지침 위반이 완전히 검토되지 않는 사각지대를 마주할 수 있다. 전체 재현율과 함께 최악 유형 재현율을 평가하는 것은 보다 균형 잡히고 신뢰할 수 있는 모니터링을 보장하는 데 도움이 될 수 있다.",
+   "keyPoints": [
+    "의미론적 엔트로피 및 LLM 판사와 같은 저렴한 모니터들은 상보적인 사각지대를 가지고 있다.",
+    "집계된 지표는 점수 순위 기반 감사가 전체 위반 유형을 놓칠 때 이를 드러내지 못한다.",
+    "모니터 계층에 걸친 강건한 선형 계획법은 모든 환경에서 고갈된 위반 유형을 복구할 수 있다.",
+    "연구에서는 전체 재현율과 최악 유형 재현율 간의 트레이드오프를 다목적 문제로 평가했다."
+   ]
+  }
+ }
+}

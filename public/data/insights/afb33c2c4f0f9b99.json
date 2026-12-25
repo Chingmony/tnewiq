@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "afb33c2c4f0f9b99",
+ "contentHash": "71863261ab75f4b3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-25T20:05:06.804Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+   "summary": "Researchers explore how joint-embedding predictive architectures, such as LeJEPA and I-JEPA, can experience Jacobian volume inversion. While models like LeJEPA achieve strong rank, low covariance error, and accurate linear probes, their Jacobian-based density scores can rank inputs backwards. This issue causes out-of-distribution detection AUROC to drop significantly below chance in certain tests. The inversion stems from a conflict between matching a Gaussian distribution and maintaining view invariance.",
+   "impact": "Security and development teams relying on Jacobian log-volume for out-of-distribution detection could face unexpected failures. High rank and probe accuracy do not guarantee reliable density scoring, meaning developers may need to test ranking performance directly before deployment.",
+   "keyPoints": [
+    "Jacobian log-volumes can incorrectly score out-of-distribution images above in-distribution images.",
+    "Models like LeJEPA and I-JEPA maintain healthy rank, low covariance error, and accurate linear probes despite this flaw.",
+    "The volume inversion is caused by a conflict between Gaussian matching and view invariance.",
+    "Core bounds for the rescaled random-projection sketches were verified using Lean 4."
+   ]
+  },
+  "km": {
+   "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+   "summary": "អ្នកស្រាវជ្រាវបានស្វែងយល់ពីរបៀបដែលម៉ូឌែលព្យាករណ៍ការฝັງរួមគ្នា ដូចជា LeJEPA និង I-JEPA អាចជួបប្រទះការបញ្ច្រាសបរិមាណ Jacobian ។ ទោះបីជាម៉ូឌែលទាំងនេះសម្រេចបាននូវ rank ខ្ពស់ កំហុស covariance ទាប និង linear probes ត្រឹមត្រូវក៏ដោយ ពិន្ទុដង់ស៊ីតេផ្អែកលើ Jacobian របស់ពួកគេអាចតម្រៀបធាតុចូលបញ្ច្រាសវិញ ។ បញ្ហានេះបណ្តាលឱ្យ AUROC នៃការរកឃើញ out-of-distribution ကျចុះយ៉ាងខ្លាំង ។",
+   "impact": "ក្រុមសន្តិសុខ និងអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើ Jacobian log-volume សម្រាប់ការរកឃើញ out-of-distribution អាចនឹងជួបប្រទះបញ្ហាខុសប្រក្រតី ។ ភាពត្រឹមត្រូវនៃ rank ខ្ពស់មិនធានាការរកពិន្ទុដង់ស៊ីតេដែលគួរឱ្យទុកចិត្តនោះទេ ដែលមានន័យថាអ្នកអភិវឌ្ឍន៍គួរតែធ្វើតេស្តការតម្រៀបដោយផ្ទាល់ ។",
+   "keyPoints": [
+    "Jacobian log-volumes អាចដាក់ពិន្ទុរូបភាព out-of-distribution ខ្ពស់ជាងរូបភាព in-distribution ។",
+    "ម៉ូឌែលដូចជា LeJEPA និង I-JEPA រក្សា rank ល្អ និង linear probes ត្រឹមត្រូវ ទោះបីមានបញ្ហានេះក៏ដោយ ។",
+    "ការបញ្ច្រាសបរិមាណកើតចេញពីជម្លោះរវាងការផ្គូផ្គង Gaussian និង view invariance ។",
+    "ព្រំដែនស្នូលត្រូវបានផ្ទៀងផ្ទាត់ដោយប្រើ Lean 4 ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+   "summary": "研究人员探讨了联合嵌入预测架构（如LeJEPA和I-JEPA）如何经历雅可比行列式体积反转。尽管LeJEPA等模型表现出高秩、低协方差误差以及准确的线性探针，但其基于雅可比行列式的密度得分可能会将输入错误反向排序。在某些测试中，这导致分布外检测的AUROC显著低于随机水平。这种反转源于匹配高斯分布与保持视图不变性之间的冲突。",
+   "impact": "依赖雅可比对数体积进行分布外检测的安全和开发团队可能会遇到意外故障。高秩和探针准确性并不能保证密度评分的可靠性，这意味着开发人员在部署之前可能需要直接测试排序性能。",
+   "keyPoints": [
+    "雅可比对数体积可能会错误地将分布外图像排在分布内图像之前。",
+    "尽管存在此缺陷，LeJEPA和I-JEPA等模型仍能保持健康的秩、低协方差误差和准确的线性探针。",
+    "体积反转是由高斯匹配和视图不变性之间的冲突引起的。",
+    "核心边界已在 Lean 4 中得到验证。"
+   ]
+  },
+  "ko": {
+   "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
+   "summary": "연구원들은 LeJEPA 및 I-JEPA와 같은 조인트 임베딩 예측 아키텍처가 야코비안 부피 반전을 겪을 수 있는 방식을 조사했습니다. LeJEPA 모델은 높은 랭크, 낮은 공분산 오차, 정확한 선형 프로브를 달성함에도 불구하고 야코비안 기반 밀도 점수가 입력을 반대 방향으로 정렬할 수 있습니다. 이 문제로 인해 일부 테스트에서 OOD(out-of-distribution) 탐지 AUROC가 우연 수준보다 현저히 떨어지게 됩니다. 이러한 반전은 가우스 분포 맞추기와 뷰 불변성 유지 사이의 충돌에서 비롯됩니다.",
+   "impact": "OOD 탐지를 위해 야코비안 로그 부피에 의존하는 보안 및 개발 팀은 예상치 못한 오류에 직면할 수 있습니다. 높은 랭크와 프로브 정확도가 안정적인 밀도 채점을 보장하지 않으므로, 개발자는 배포 전에 순위 성능을 직접 테스트해야 할 수 있습니다.",
+   "keyPoints": [
+    "야코비안 로그 부피는 OOD 이미지를 인분포 이미지보다 잘못 높게 채점할 수 있습니다.",
+    "LeJEPA 및 I-JEPA와 같은 모델은 이 결함에도 불구하고 양호한 랭크, 낮은 공분산 오차, 정확한 선형 프로브를 유지합니다.",
+    "부피 반전은 가우스 일치와 뷰 불변성 간의 충돌로 인해 발생합니다.",
+    "핵심 경계는 Lean 4에서 확인되었습니다."
+   ]
+  }
+ }
+}
