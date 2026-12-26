@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8515e5660ec51ba6",
+ "contentHash": "d1972b9a429315e8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T13:31:41.495Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Temporal Rules and Model Explanations for Threat Hunting: A Comparative Study",
+   "summary": "Threat hunts begin with hypotheses that analysts can read, run, and refute. This study investigates whether rules learned from labeled network traffic can function as these types of hypotheses. Specifically, the research compares a temporal rule miner called PSI-Miner, a rule-list learner named RIPPER, and a shallow approach.",
+   "impact": "This research could help security teams understand how rules learned from network traffic can be used as actionable hypotheses for threat hunting. It may also provide developers with insights into comparing different rule mining and learning models.",
+   "keyPoints": [
+    "Threat hunts start from a readable, runnable, and refutable hypothesis.",
+    "The paper studies if rules learned from labeled network traffic can serve as hypotheses.",
+    "Researchers compare PSI-Miner, RIPPER, and a shallow approach."
+   ]
+  },
+  "km": {
+   "title": "ច្បាប់តាមពេលវេល និងការពន្យល់ម៉ូដែលសម្រាប់ការស្វែងរកការគំរាមកំហែង៖ ការសិក្សាប្រៀបធៀប",
+   "summary": "ការស្វែងរកការគំរាមកំហែងចាប់ផ្តើមពីសម្មតិកម្មដែលអ្នកវិភាគអាចអាន ដំណើរការ និងបដិសេធ។ នៅក្នុងឯកសារនេះ យើងសិក្សាថាតើច្បាប់ដែលបានរៀនពីចរាចរណ៍បណ្តាញដែលមានស្លាកអាចបម្រើជាសម្មតិកម្មបែបនេះដែរឬទេ។ យើងប្រៀបធៀបកម្មវិធីជីកច្បាប់តាមពេលវេលា PSI-Miner កម្មវិធីរៀនបញ្ជីច្បាប់ RIPPER និងវិធីសាស្ត្រកាក់កប។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយក្រុមសន្តិសុខយល់ពីរបៀបដែលច្បាប់ដែលបានរៀនពីចរាចរណ៍បណ្តាញអាចត្រូវបានប្រើជាសម្មតិកម្មសម្រាប់ការស្វែងរកការគំរាមកំហែង។ វាក៏អាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវការយល់ដឹងเกี่ยวกับการប្រៀបធៀបម៉ូដែលជីកច្បាប់និងការរៀនផ្សេងៗគ្នា។",
+   "keyPoints": [
+    "ការស្វែងរកការគំរាមកំហែងចាប់ផ្តើមពីសម្មតិកម្មដែលអានបាន ដំណើរការបាន និងបដិសេធបាន។",
+    "ឯកសារនេះសិក្សាថាតើច្បាប់ពីចរាចរណ៍បណ្តាញអាចធ្វើជាសម្មតិកម្មដែរឬទេ។",
+    "អ្នកស្រាវជ្រាវប្រៀបធៀប PSI-Miner, RIPPER និងវិធីសាស្ត្ររាក់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于威胁猎捕的时间规则与模型解释：一项比较研究",
+   "summary": "威胁猎捕始于分析人员可以阅读、运行和驳倒的假设。在本文中，我们研究了从标记的网络流量中学习到的规则是否可以作为此类假设。我们比较了时间规则挖掘器PSI-Miner、规则列表学习器RIPPER以及浅层方法。",
+   "impact": "这项研究可以帮助安全团队了解如何将从网络流量中学习到的规则用作威胁猎捕的可执行假设。它也可能为开发人员提供有关比较不同规则挖掘和学习模型的见解。",
+   "keyPoints": [
+    "威胁猎捕始于可读、可运行和可驳倒的假设。",
+    "本文研究了从标记网络流量中学习的规则能否充当假设。",
+    "研究人员比较了PSI-Miner、RIPPER和一个浅层方法。"
+   ]
+  },
+  "ko": {
+   "title": "위협 헌팅을 위한 시간 규칙 및 모델 설명: 비교 연구",
+   "summary": "위협 헌팅은 분석가가 읽고 실행하며 반박할 수 있는 가설에서 시작됩니다. 이 논문에서 우리는 레이블이 지정된 네트워크 트래픽에서 학습된 규칙이 이러한 가설 역할을 할 수 있는지 연구합니다. 연구진은 시간 규칙 마이너인 PSI-Miner, 규칙 목록 학습기인 RIPPER, 그리고 얕은 접근법을 비교합니다.",
+   "impact": "이 연구는 보안 팀이 네트워크 트래픽에서 학습된 규칙을 위협 헌팅을 위한 실행 가능한 가설로 사용하는 방법을 이해하는 데 도움이 될 수 있습니다. 또한 개발자에게 다양한 규칙 마이닝 및 학습 모델을 비교하는 데 대한 통찰력을 제공할 수도 있습니다.",
+   "keyPoints": [
+    "위협 헌팅은 읽고, 실행하고, 반박할 수 있는 가설에서 시작됩니다.",
+    "이 논문은 레이블된 네트워크 트래픽에서 학습된 규칙이 가설 역할을 할 수 있는지 연구합니다.",
+    "연구진은 PSI-Miner, RIPPER, 얕은 접근법을 비교합니다."
+   ]
+  }
+ }
+}

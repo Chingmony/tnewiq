@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7ed3920dbd85c7c2",
+ "contentHash": "ce56855a8d3b311e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T13:30:15.289Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns",
+   "summary": "Wallet applications often rely on RPC services to access blockchains instead of participating directly in the peer-to-peer network. This common access model creates privacy risks, as existing research demonstrates that traffic timing can be exploited to link monitored IP addresses to blockchain pseudonyms.",
+   "impact": "This research highlights privacy vulnerabilities in how wallets interact with blockchain networks via RPC services. Security teams and developers may need to consider these traffic timing risks when designing privacy-preserving applications.",
+   "keyPoints": [
+    "Wallets commonly use RPC services to access blockchains without joining the P2P network.",
+    "This access model introduces notable privacy risks.",
+    "Traffic timing can link monitored IP addresses to blockchain pseudonyms."
+   ]
+  },
+  "km": {
+   "title": "ការបកអាកាតអ្នកប្រើប្រាស់ Blockchain RPC តាមរយៈលំនាំឥរិយាបថប្រតិបត្តិការ",
+   "summary": "កម្មវិធីកាបូបលុយច្រើនតែពឹងផ្អែកលើសេវាកម្ម RPC ដើម្បីចូលប្រើ blockchains ដោយមិនចូលរួមដោយផ្ទាល់ក្នុងបណ្តាញ peer-to-peer។ គំរូនៃការចូលនេះបង្កើនហានិភ័យឯកជនភាព ដោយសារការងារដែលមានស្រាប់បានប្រើប្រាស់ពេលវេលាចរាចរណ៍ដើម្បីភ្ជាប់អាសយដ្ឋាន IP ដែលបានត្រួតពិនិត្យទៅនឹង pseudonym របស់ blockchain។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញពីភាពងាយរងគ្រោះផ្នែកឯកជនភាពនៅក្នុងរបៀបដែលកាបូបលុយប្រាស្រ័យទាក់ទងជាមួយបណ្តាញ blockchain តាមរយៈសេវាកម្ម RPC។ ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចនឹងត្រូវពិចារណាលើហានិភ័យពេលវេលាចរាចរណ៍ទាំងនេះនៅពេលរចនាកម្មវិធីដែលការពារឯកជនភាព។",
+   "keyPoints": [
+    "កម្មវិធីកាបូបលុយប្រើប្រាស់សេវាកម្ម RPC ជាទូទៅដើម្បីចូលប្រើ blockchains ដោយមិនចូលរួមបណ្តាញ P2P។",
+    "គំរូនៃការចូលនេះបង្ហាញពីហានិភ័យឯកជនភាពគួរឱ្យកត់សម្គាល់។",
+    "ពេលវេលាចរាចរណ៍អាចភ្ជាប់អាសយដ្ឋាន IP ដែលបានត្រួតពិនិត្យទៅនឹង pseudonyms របស់ blockchain។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过交易行为模式去匿名化区块链 RPC 用户",
+   "summary": "钱包应用程序通常依赖 RPC 服务来访问区块链，而不是直接参与点对点网络。这种访问模型引入了隐私风险，现有研究利用流量计时将受监控的 IP 地址与区块链化名联系起来。",
+   "impact": "这项研究突出了钱包通过 RPC 服务与区块链网络交互时的隐私漏洞。开发人员和安全团队在设计保护隐私的应用程序时，可能需要考虑这些流量计时风险。",
+   "keyPoints": [
+    "钱包通常使用 RPC 服务访问区块链而不加入 P2P 网络。",
+    "这种访问模型带来了隐私风险。",
+    "流量计时可以把受监控的 IP 地址与区块链化名联系起来。"
+   ]
+  },
+  "ko": {
+   "title": "트랜잭션 행위 패턴을 통한 블록체인 RPC 사용자 익명성 해제",
+   "summary": "지갑 애플리케이션은 피어투피어 네트워크에 직접 참여하는 대신 블록체인에 접근하기 위해 일반적으로 RPC 서비스에 의존합니다. 기존 연구에 따르면 트래픽 타이밍을 악용하여 모니터링되는 IP 주소를 블록체인 가명에 연결할 수 있으므로 이러한 접근 모델은 프라이버시 위험을 초래합니다.",
+   "impact": "이번 연구는 지갑이 RPC 서비스를 통해 블록체인 네트워크와 상호작용하는 방식의 프라이버시 취약점을 강조합니다. 개발자와 보안 팀은 프라이버시 보호 애플리케이션을 설계할 때 이러한 트래픽 타이밍 위험을 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "지갑은 P2P 네트워크에 참여하지 않고 블록체인에 접근하기 위해 RPC 서비스를 자주 사용합니다.",
+    "이러한 접근 모델은 프라이버시 위험을 야기합니다.",
+    "트래픽 타이밍을 통해 모니터링되는 IP 주소를 블록체인 가명에 연결할 수 있습니다."
+   ]
+  }
+ }
+}

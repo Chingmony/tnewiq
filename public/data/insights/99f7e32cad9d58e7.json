@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "99f7e32cad9d58e7",
+ "contentHash": "331973de8eb25226",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T13:25:48.879Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "summary": "Project Cale successfully isolated a reasoning core of around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining. The team removed 97 percent of its MoE neurons while finding that the model could still solve logic problems and use tools, despite losing factual knowledge. The developers aim to use this to bring powerful AI models that can run locally on laptops and smartphones.",
+   "impact": "This research could enable powerful AI models to run locally on resource-constrained devices like laptops and smartphones. Developers may find new ways to optimize large language models by isolating core reasoning capabilities.",
+   "keyPoints": [
+    "Project Cale isolated a reasoning core of about 3 billion parameters from a 35-billion-parameter Qwen model.",
+    "Ninety-seven percent of MoE neurons were removed without retraining.",
+    "The stripped model retained its ability to solve logic problems and use tools, though it lost factual knowledge."
+   ]
+  },
+  "km": {
+   "title": "អ្នកស្រាវជ្រាវបានដកកោសិកាប្រសាទ 97% ចេញពីម៉ូដែល Qwen របស់ Alibaba ហើយរកឃើញថាស្នូលនៃការ צוות (reasoning core) របស់វានៅតែមានសុវត្ថិភាព",
+   "summary": "គម្រោង Cale បានញែកចេញនូវស្នូលនៃការគិតដែលមានប៉ារ៉ាម៉ែត្រប្រហែល 3 ប៊ីលានពីម៉ូដែល Qwen 35 ប៊ីលានប៉ារ៉ាម៉ែត្ររបស់ Alibaba ដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញទេ។ ទោះបីជាក្រុមការងារបានដកកោសិកាប្រសាទ MoE ចំនួន 97 ភាគរយចេញក៏ដោយ ក៏ម៉ូដែលនេះនៅតែអាចដោះស្រាយបញ្កាតក្កវិជ្ជា និងប្រើប្រាស់ឧបករណ៍បានដដែល ទោះបីជាវាបានបាត់បង់ចំណេះដឹងជាក់ស្តែងក៏ដោយ។ អ្នកអភិវឌ្ឍន៍សង្ឃឹមថានឹងនាំយកម៉ូដែល AI ដ៏មានឥទ្ធិពលទៅកាន់កុំព្យូទ័រយួរដៃ និងស្មាតហ្វូនដែលបំពាក់មុខងារក្នុងស្រុក។",
+   "impact": "ការស្រាវជ្រាវនេះអាចអនុញ្ញាតឱ្យម៉ូដែល AI ដ៏មានឥទ្ធិពលដំណើរការក្នុងស្រុកនៅលើឧបករណ៍ដែលមានធនធានកំណត់ដូចជាកុំព្យូទ័រយួរដៃ និងស្មាតហ្វូន។ អ្នកអភិវឌ្ឍន៍អាចរកឃើញវិធីថ្មីៗដើម្បីបង្កើនប្រសិទ្ធភាពម៉ូដែលភាសាខ្នាតធំដោយញែកសមត្ថភាពនៃការគិតស្នូលចេញ។",
+   "keyPoints": [
+    "គម្រោង Cale បានញែកស្នូលនៃការគិតដែលមានប្រហែល 3 ប៊ីលានប៉ារ៉ាម៉ែត្រពីម៉ូដែល Qwen 35 ប៊ីលានប៉ារ៉ាម៉ែត្រ។",
+    "កោសិកាប្រសាទ MoE ចំនួន 97 ភាគរយត្រូវបានដកចេញដោយគ្មានការបណ្តុះបណ្តាលឡើងវិញ។",
+    "ម៉ូដែលដែលត្រូវបានដកចេញរក្សាបាននូវសមត្ថភាពក្នុងការដោះស្រាយបញ្កាតក្កវិជ្ជា និងប្រើប្រាស់ឧបករណ៍ ទោះបីជាវាបាត់បង់ចំណេះដឹងជាក់ស្តែងក៏ដោយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "研究人员剥离阿里巴巴 Qwen 模型 97% 的神经元，发现其推理核心依然完好",
+   "summary": "Project Cale 在无需重新训练的情况下，从阿里巴巴拥有 350 亿参数的 Qwen 模型中分离出了一个仅有约 30 亿参数的“推理核心”。尽管团队移除了 97% 的 MoE 神经元，该模型在失去事实性知识的同时，依然能够解决逻辑问题并使用工具。开发人员希望借此将能够在笔记本电脑和智能手机上本地运行的强大 AI 模型带给用户。",
+   "impact": "这项研究可能会使强大的 AI 模型在笔记本电脑和智能手机等资源受限的设备上本地运行。开发人员或许能够通过隔离核心推理能力来寻找优化大型语言模型的新方法。",
+   "keyPoints": [
+    "Project Cale 从 350 亿参数的 Qwen 模型中隔离出了约 30 亿参数的推理核心。",
+    "在无需重新训练的情况下移除了 97% 的 MoE 神经元。",
+    "被剥离后的模型保留了解决逻辑问题和使用工具的能力，但失去了事实性知识。"
+   ]
+  },
+  "ko": {
+   "title": "연구진, 알리바바 Qwen 모델 뉴런의 97%를 제거했음에도 추론 코어가 여전히 온전하다는 것을 발견",
+   "summary": "프로젝트 Cale은 재학습 없이 알리바바의 350억 개 파라미터 규모 Qwen 모델에서 약 30억 개의 파라미터로 이루어진 '추론 코어'를 분리해냈다. 연구팀이 MoE 뉴런의 97%를 제거했음에도 불구하고, 이 모델은 사실적 지식은 잃었지만 여전히 논리 문제를 해결하고 도구를 사용할 수 있었다. 개발자들은 이를 통해 노트북과 스마트폰에서 로컬로 실행할 수 있는 강력한 AI 모델을 제공하고자 한다.",
+   "impact": "이번 연구는 노트북이나 스마트폰과 같이 자원이 제한된 기기에서 강력한 AI 모델이 로컬로 구동될 수 있는 가능성을 열어줄 수 있다. 개발자들은 핵심 추론 기능을 분리함으로써 대형 언어 모델을 최적화하는 새로운 방법을 찾을 수 있을 것이다.",
+   "keyPoints": [
+    "프로젝트 Cale은 350억 파라미터의 Qwen 모델에서 약 3억 파라미터의 추론 코어를 분리했습니다.",
+    "재학습 과정 없이 MoE 뉴런의 97%가 제거되었습니다.",
+    "뉴런이 제거된 모델은 사실적 지식을 잃었지만 논리 문제 해결 및 도구 사용 능력을 유지했습니다."
+   ]
+  }
+ }
+}
