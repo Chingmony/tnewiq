@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cddb64127dca5b7b",
+ "contentHash": "2c182217d17cce5b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T18:15:27.390Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines",
+   "summary": "Language-model pipelines in India frequently utilize detectors both before and after the model to redact sensitive information, block prompt injections, filter scams, and moderate unsafe content. These detectors must process text across a dozen Indian languages in native scripts and Latin formats.",
+   "impact": "Security teams and developers working with Indian-language text pipelines may use these detection benchmarks to better evaluate how their systems handle redaction, prompt injection, and content moderation.",
+   "keyPoints": [
+    "Language-model pipelines in India use pre- and post-model detectors.",
+    "Detectors handle tasks like redacting personal data and secrets, blocking prompt injection, filtering scams, and moderating unsafe content.",
+    "Text is processed across a dozen Indian languages in native scripts and Latin formats."
+   ]
+  },
+  "km": {
+   "title": "IndicDetX៖ កញ្ជ្រោងសាកល្បងការរកឃើញសម្រាប់បណ្តាញអត្ថបទភាសាឥណ្ឌា",
+   "summary": "បណ្តាញគំរូភាសាខា្នងប្រទេសឥណ្ឌាជាទូទៅដំណើរការឧបករណ៍រកឃើញមុន និងក្រោយពេលគំរូ ដើម្បីលុបបំបាត់ទិន្នន័យផ្ទាល់ខ្លួន និងអាថ៌កំបាំង រារាំងការចាក់បញ្ចូនប្រអប់បញ្ចូល តម្រងការបោកបញ្ឆោត និងសម្របសម្រួលមាតិកាមិនមានសុវត្ថិភាព។ ឧបករណ៍រកឃើញទាំងនេះត្រូវប្រឈមមុខនឹងអត្ថបទជាភាសាឥណ្ឌាច្រើនជាងដប់ភាសា ដែលត្រូវបានវាយបញ្ចូលដោយអក្សរដើម និងឡាតាំង។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ការវាយតម្លៃទាំងនេះដើម្បីពិនិត្យមើលថាតើប្រព័ន្ធរបស់ពួកគេគ្រប់គ្រងការលុបបំបាត់ទិន្នន័យ និងការសម្របសម្រួលមាតិកាដោយរបៀបណា។",
+   "keyPoints": [
+    "បណ្តាញគំរូភាសាប្រើប្រាស់ឧបករណ៍រកឃើញទាំងមុន និងក្រោយពេលគំរូ។",
+    "ឧបករណ៍រកឃើញការពារទិន្នន័យផ្ទាល់ខ្លួន រារាំងការចាក់បញ្ចូនប្រអប់បញ្ចូល និងត្រួតពិនិត្យមាតិកា។",
+    "អត្ថបទត្រូវបានដំណើរការជាភាសាឥណ្ឌាច្រើនជាងដប់ភាសា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "IndicDetX：针对印度语文本管道的一套检测基准",
+   "summary": "印度的语言模型管道通常在模型前后运行检测器：它们编辑个人数据和机密、阻止提示词注入、过滤诈骗并审核不安全内容。这些检测器处理十几种印度语言的文本，涵盖本地文字和拉丁字母。",
+   "impact": "处理印度语文本管道的开发人员和安全团队可以利用这些基准来更好地评估其系统如何处理隐私数据编辑、提示词注入防护和内容审核。",
+   "keyPoints": [
+    "印度的语言模型管道在模型前后使用检测器。",
+    "检测器用于编辑敏感数据、阻止提示词注入、过滤诈骗及审核不安全内容。",
+    "支持处理用本地文字和拉丁字母书写的十几种印度语言文本。"
+   ]
+  },
+  "ko": {
+   "title": "IndicDetX: 인도어 텍스트 파이프라인을 위한 감지 벤치마크 모음",
+   "summary": "인도의 언어 모델 파이프라인은 일반적으로 모델 전후에 감지기를 실행하여 개인 데이터 및 비밀을 편집하고, 프롬프트 인젝션을 차단하며, 스팸을 필터링하고, 안전하지 않은 콘텐츠를 중재합니다. 이러한 감지기는 고유 문자 및 라틴 문자로 입력된 수십 개의 인도어로 된 텍스트를 처리합니다.",
+   "impact": "인도어 텍스트 파이프라인을 다루는 개발자와 보안 팀은 이러한 감지 벤치마크를 활용하여 시스템이 데이터 편집, 프롬프트 인젝션 방지 및 콘텐츠 중재를 어떻게 처리하는지 더 잘 평가할 수 있습니다.",
+   "keyPoints": [
+    "인도의 언어 모델 파이프라인은 모델 전후에 감지기를 사용합니다.",
+    "감지기는 개인 데이터 편집, 프롬프트 인젝션 차단, 스팸 필터링, 콘텐츠 중재를 수행합니다.",
+    "고유 문자와 라틴 문자로 작성된 수십 개의 인도어 텍스트를 처리합니다."
+   ]
+  }
+ }
+}

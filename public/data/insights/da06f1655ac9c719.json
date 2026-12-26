@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "da06f1655ac9c719",
+ "contentHash": "6225e76338df65a8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T18:19:48.138Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
+   "summary": "Bitcoin's transition to post-quantum signatures could expose coins during coexistence and strand owners when older spending paths retire. Researchers define six consensus states with separate authorisation and continued-access conditions. Tamarin models are used to evaluate these hybrid spending paths and security conditions.",
+   "impact": "This research could help developers and security teams understand the risks of post-quantum migration in Bitcoin. It may highlight potential vulnerabilities related to coin exposure and stranded assets during the transition.",
+   "keyPoints": [
+    "Bitcoin migration to post-quantum signatures can expose coins and strand owners.",
+    "Six consensus states with separate authorisation and continued-access conditions are defined.",
+    "Tamarin models are used to examine hybrid spends."
+   ]
+  },
+  "km": {
+   "title": "ការសាកល្បងលក្ខខណ្ឌសុវត្ថិភាពសម្រាប់ការផ្ទេរប្រព័ន្ធ Post-Quantum របស់ Bitcoin៖ ផ្លូវចំណាយ ការអនុម័ត និងការចូលប្រើប្រាស់ដែលនៅសល់",
+   "summary": "ការផ្លាស់ប្តូររបស់ Bitcoin ទៅជាហត្ថលេខា post-quantum អាចបង្ហាញកាក់ក្នុងអំឡុងពេលរួមរស់ជាមួយគ្នា និងធ្វើឱ្យម្ចាស់ប្រាក់ជាប់គាំងនៅពេលដែលផ្លូវចំណាយចាស់ៗត្រូវបានឈប់ប្រើប្រាស់។ អ្នកស្រាវជ្រាវបានកំណត់ស្ថានភាពឯកភាពចំនួនប្រាំមួយដែលមានលក្ខខណ្ឌអនុញ្ញាត និងការចូលប្រើប្រាស់បន្តដាច់ដោយឡែកពីគ្នា។ ម៉ូដែល Tamarin ត្រូវបានប្រើដើម្បីវាយតម្លៃផ្លូវចំណាយទាំងនេះ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខឱ្យយល់កាន់តែច្បាស់អំពីហានិភ័យនៃការ移行ទៅកាន់ post-quantum នៅក្នុង Bitcoin។ វាអាចបង្ហាញពីចំណុចខ្សោយសក្តានុពលទាក់ទងនឹងការបញ្ចេញកាក់ និងទ្រព្យសម្បត្តិដែលជាប់គាំងក្នុងអំឡុងពេលអន្តរកាល។",
+   "keyPoints": [
+    "ការផ្លាស់ប្តូររបស់ Bitcoin ទៅហត្ថលេខា post-quantum អាចបង្ហាញកាក់ និងធ្វើឱ្យម្ចាស់ជាប់គាំង។",
+    "ស្ថានភាពឯកភាពចំនួនប្រាំមួយត្រូវបានកំណត់ជាមួយនឹងលក្ខខណ្ឌដាច់ដោយឡែក។",
+    "ម៉ូដែល Tamarin ត្រូវ បាន ប្រើ ដើម្បី សិក្សា ពី ការ ចាយ ប្រាក់ បែប កូនកាត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "测试比特币后量子迁移的安全条件：支出路径、采纳和残余访问",
+   "summary": "比特币向后量子签名的过渡可能会在共存期间暴露硬币，并在旧支出路径退役时使所有者陷入困境。研究人员定义了六个具有独立授权和持续访问条件的共识状态。利用 Tamarin 模型评估了这些混合支出路径和安全条件。",
+   "impact": "这项研究可能有助于开发人员和安全团队了解比特币后量子迁移的风险。它可能会强调在过渡期间与硬币暴露和资产滞留相关的潜在漏洞。",
+   "keyPoints": [
+    "比特币向后量子签名的过渡可能会暴露硬币并使所有者陷入困境。",
+    "定义了六个具有独立授权和持续访问条件的共识状态。",
+    "使用 Tamarin 模型来检查混合支出。"
+   ]
+  },
+  "ko": {
+   "title": "비트코인의 포스트 퀀텀 마이그레이션을 위한 보안 조건 테스트: 지출 경로, 채택 및 잔여 액세스",
+   "summary": "비트코인의 포스트 퀀텀 서명으로의 전환은 공존 기간 동안 코인을 노출시키고 오래된 지출 경로가 은퇴할 때 소유자를 고립시킬 수 있습니다. 연구원들은 별도의 권한 부여 및 지속적인 액세스 조건을 가진 6가지 합의 상태를 정의합니다. Tamarin 모델은 이러한 하이브리드 지출 경로와 보안 조건을 평가하는 데 사용됩니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 비트코인의 포스트 퀀텀 마이그레이션과 관련된 위험을 이해하는 데 도움이 될 수 있습니다. 이는 전환 과정에서 코인 노출 및 자산 고립과 관련된 잠재적 취약점을 부각시킬 수 있습니다.",
+   "keyPoints": [
+    "비트코인의 포스트 퀀텀 서명 마이그레이션은 코인을 노출하고 소유자를 고립시킬 수 있습니다.",
+    "별도의 권한 부여 및 지속적인 액세스 조건을 가진 6가지 합의 상태가 정의되었습니다.",
+    "Tamarin 모델이 하이브리드 지출을 검사하는 데 사용됩니다."
+   ]
+  }
+ }
+}

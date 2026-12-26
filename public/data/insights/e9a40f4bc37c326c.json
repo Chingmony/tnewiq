@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e9a40f4bc37c326c",
+ "contentHash": "7f2a2b8cfb8197b2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T18:21:32.661Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Gated and Higher-Rank Delta Learning",
+   "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer while leaving the residual state unchanged in directions orthogonal to the key. Two extensions are derived from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales.",
+   "impact": "This research could offer developers new ways to optimize sublayer predictions and residual states in neural networks. The proposed extensions may improve model training and efficiency.",
+   "keyPoints": [
+    "Deep Delta Learning corrects one key-value prediction per sublayer.",
+    "The residual state remains unchanged in directions orthogonal to the key.",
+    "Two extensions are derived from a common weighted ridge regression objective.",
+    "Gated Delta Learning (GDL) incorporates a scaling ridge penalty."
+   ]
+  },
+  "km": {
+   "title": "ការរៀនដេលតាដែលមានទ្វារនិងកម្រិតខ្ពស់ជាង",
+   "summary": "ការរៀន Deep Delta Learning (DDL) កែតម្រូវការព្យាករណ៍ key-value មួយក្នុងមួយ sublayer ដោយទុកស្ថានភាពសំណល់មិនផ្លាស់ប្តូរក្នុងទិសដៅកែងទៅនឹង key។ ការពង្រីកចំនួនពីរត្រូវបានទាញចេញពីគោលបំណង weighted ridge regression ទូទៅ។ នៅក្នុង Gated Delta Learning (GDL) ការពិន័យ ridge ធ្វើមាត្រដ្ឋាន។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយថ្មីៗដើម្បីបង្កើនប្រសិទ្ធភាពការព្យាករណ៍ sublayer និងស្ថានភាពសំណល់នៅក្នុងបណ្តាញប្រសាទ។ ការពង្រីកដែលបានស្នើឡើងអាចកែលម្អការបណ្តុះបណ្តាល និងប្រសិទ្ធភាពរបស់ម៉ូដែល។",
+   "keyPoints": [
+    "Deep Delta Learning កែតម្រូវការព្យាករណ៍ key-value មួយក្នុងមួយ sublayer។",
+    "ស្ថានភាពសំណល់នៅតែមិនផ្លាស់ប្តូរក្នុងទិសដៅកែងទៅនឹង key។",
+    "ការពង្រីកពីរត្រូវបានទាញចេញពីគោលបំណង weighted ridge regression ទូទៅ។",
+    "Gated Delta Learning (GDL) បញ្ចូលការពិន័យ ridge ដែលធ្វើមាត្រដ្ឋាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "门控与更高阶的Delta学习",
+   "summary": "深度Delta学习（DDL）在每个子层中纠正一个键值预测，同时使残差状态在与键正交的方向上保持不变。研究人员从共同的加权岭回归目标中推导出了两个扩展。在门控Delta学习（GDL）中，岭惩罚进行了缩放。",
+   "impact": "这项研究可以为开发人员提供优化神经网络中子层预测和残差状态的新方法。所提出的扩展可能会提高模型训练和效率。",
+   "keyPoints": [
+    "深度Delta学习每个子层纠正一个键值预测。",
+    "残差状态在与键正交的方向上保持不变。",
+    "从共同的加权岭回归目标推导出了两个扩展。",
+    "门控Delta学习（GDL）包含一个缩放的岭惩罚。"
+   ]
+  },
+  "ko": {
+   "title": "게이트 및 고차 델타 러닝",
+   "summary": "Deep Delta Learning (DDL)은 서브레이어당 하나의 key-value 예측을 수정하면서 key와 직교하는 방향의 잔차 상태는 변경하지 않고 유지합니다. 공통된 가중 릿지 회귀 목적함수로부터 두 가지 확장이 도출됩니다. Gated Delta Learning (GDL)에서는 릿지 페널티가 스케일링됩니다.",
+   "impact": "이 연구는 개발자에게 신경망의 서브레이어 예측과 잔차 상태를 최적화하는 새로운 방법을 제공할 수 있습니다. 제안된 확장은 모델 학습 및 효율성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "Deep Delta Learning은 서브레이어당 하나의 key-value 예측을 수정합니다.",
+    "잔차 상태는 key와 직교하는 방향에서 변경되지 않습니다.",
+    "공통 가중 릿지 회귀 목적함수에서 두 가지 확장이 도출됩니다.",
+    "Gated Delta Learning (GDL)은 릿지 페널티를 스케일링합니다."
+   ]
+  }
+ }
+}

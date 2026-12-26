@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "567158ea1d37a133",
+ "contentHash": "a6c2e87384e609c5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T18:21:55.463Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference",
+   "summary": "In pipeline-sharded LLM inference, verifiers can replay segments from untrusted providers. However, because honest devices rarely produce identical activations, verifiers must tolerate numerical differences. This situation creates vulnerabilities where a provider can hide harmful changes.",
+   "impact": "This research could help security teams and developers understand how numerical tolerances in sharded LLM inference may be exploited. Recognizing these hidden vulnerabilities could lead to better verification methods.",
+   "keyPoints": [
+    "Pipeline-sharded LLM inference involves verifiers replaying untrusted provider segments.",
+    "Honest devices rarely produce identical activations, requiring verifiers to tolerate numerical differences.",
+    "Providers can potentially hide harmful changes within these allowed differences."
+   ]
+  },
+  "km": {
+   "title": "អ្វីដែលអ្នកផ្ទៀងផ្ទាត់ខកខាន និងអ្វីដែលពួកគេត្រូវអត់ធ្មត់ក្នុងការសន្និដ្ឋាន LLM បំបែក",
+   "summary": "ក្នុងការសន្និដ្ឋាន LLM បំបែកជាបំពង់ អ្នកផ្ទៀងផ្ទាត់អាចចាក់សារថ្មីនូវផ្នែកពីអ្នកផ្តល់សេវាដែលមិនទុកចិត្ត។ ទោះបីជាយ៉ាងណាក៏ដោយ ដោយសារឧបករណ៍ស្មោះត្រង់កម្របង្កើតសកម្មភាពដូចគ្នាបេះបិទ អ្នកផ្ទៀងផ្ទាត់ត្រូវតែអត់ធ្មត់ចំពោះភាពខុសគ្នានៃលេខ។ ស្ថានភាពនេះបង្កើតឱ្យមានចំណុចខ្សោយដែលអ្នកផ្តល់សេវាអាចលាក់ការផ្លាស់ប្តូរដែលបង្កគ្រោះថ្នាក់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍យល់ពីរបៀបដែលការអត់ធ្មត់ជាលេខក្នុងការសន្និដ្ឋាន LLM បំបែកអាចត្រូវបានកេងប្រវ័ញ្ច។ ការស្គាល់ចំណុចខ្សោយទាំងនេះអាចនាំឱ្យមានវិធីសាស្ត្រផ្ទៀងផ្ទាត់កាន់តែប្រសើរ។",
+   "keyPoints": [
+    "ការសន្និដ្ឋាន LLM បំបែកជាបំពង់ពាក់ព័ន្ធនឹងអ្នកផ្ទៀងផ្ទាត់ដែលចាក់សារថ្មីនូវផ្នែកអ្នកផ្តល់សេវាដែលមិនទុកចិត្ត។",
+    "ឧបករណ៍ស្មោះត្រង់កម្របង្កើតសកម្មភាពដូចគ្នា ដែលតម្រូវឱ្យមានការអត់ធ្មត់ចំពោះភាពខុសគ្នានៃលេខ។",
+    "អ្នកផ្តល់សេវាអាចលាក់ការផ្លាស់ប្តូរដែលបង្កគ្រោះថ្នាក់នៅក្នុងភាពខុសគ្នាទាំងនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "分片大语言模型推理中验证者错过了什么以及必须容忍什么",
+   "summary": "在流水线分片的大语言模型推理中，验证者可以重放不受信任提供商的片段。然而，由于诚实设备很少产生完全相同的激活值，验证者必须容忍数值差异。这种情况产生了提供商可以隐藏有害更改的漏洞。",
+   "impact": "这项研究可以帮助安全团队和开发人员了解分片大语言模型推理中的数值容差如何被利用。认识到这些隐藏的漏洞可能会带来更好的验证方法。",
+   "keyPoints": [
+    "流水线分片大语言模型推理涉及验证者重放不受信任的提供商片段。",
+    "诚实设备很少产生完全相同的激活值，因此需要验证者容忍数值差异。",
+    "提供商可能会在这些允许的差异中隐藏有害更改。"
+   ]
+  },
+  "ko": {
+   "title": "샤딩된 LLM 추론에서 검증자가 놓치는 것과 용인해야 하는 것",
+   "summary": "파이프라인 샤딩된 LLM 추론에서 검증자는 신뢰할 수 없는 제공자의 세그먼트를 다시 재생할 수 있습니다. 그러나 정직한 장치는 동일한 활성화를 거의 생성하지 않으므로 검증자는 수치적 차이를 용인해야 합니다. 이 상황은 제공자가 해로운 변경을 숨길 수 있는 취약점을 만듭니다.",
+   "impact": "이 연구는 보안 팀과 개발자가 샤딩된 LLM 추론의 수치적 허용 오차가 어떻게 악용될 수 있는지 이해하는 데 도움이 될 수 있습니다. 이러한 숨겨진 취약점을 인식하면 더 나은 검증 방법으로 이어질 수 있습니다.",
+   "keyPoints": [
+    "파이프라인 샤딩된 LLM 추론에는 신뢰할 수 없는 제공자 세그먼트를 다시 재생하는 검증자가 포함됩니다.",
+    "정직한 장치는 동일한 활성화를 거의 생성하지 않으므로 수치적 차이에 대한 용인이 필요합니다.",
+    "제공자는 허용된 차이 내에서 해로운 변경을 숨길 수 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "44ba07757d2655d9",
+ "contentHash": "431a0766f9106d1a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T18:19:58.036Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Where Should a Financial Language Model Spend Its Compute?",
+   "summary": "Large language models are increasingly deployed to classify financial text. Practitioners typically choose between two adaptation methods: prompting to optimize queries or fine-tuning to update model weights using labeled data. However, most choices lack clear guidance on how compute should be spent.",
+   "impact": "Developers and teams working with financial language models may benefit from clearer strategies on allocating computational resources between prompting and fine-tuning. Understanding where to spend compute could improve efficiency in financial text classification tasks.",
+   "keyPoints": [
+    "Large language models are increasingly used for classifying financial text.",
+    "Prompting optimizes the query to adapt the model.",
+    "Fine-tuning updates the model's weights using labeled data."
+   ]
+  },
+  "km": {
+   "title": "តើម៉ូដែលភាសាផ្នែកហិរញ្ញវត្ថុគួរចំណាយថាមពលកុំព្យូទ័ររបស់ខ្លួននៅឯណា?",
+   "summary": "ម៉ូដែលភាសាខ្នាតធំត្រូវបានដាក់ពង្រាយកាន់តែច្រើនឡើងដើម្បីចាត់ថ្នាក់អត្ថបទហិរញ្ញវត្ថុ។ អ្នកអនុវត្តជ្រើសរើសរវាងវិធីសាស្ត្រសម្របខ្លួនពីរគឺ ការបញ្ជាដើម្បីបង្កើនប្រសិទ្ធភាពសំណួរ និងការលៃតម្រូវល្អិតល្អន់ដែលធ្វើបច្ចុប្បន្នភាពទម្ងន់របស់ម៉ូដែលលើទិន្នន័យដែលមានស្លាក។ ទោះជាយ៉ាងណាក៏ដោយ ជម្រើសភាគច្រើនខ្វះការណែនាំច្បាស់លាស់។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមការងារដែលធ្វើការជាមួយម៉ូដែលភាសាផ្នែកហិរញ្ញវត្ថុអាចទទួលបានអត្ថប្រយោជន៍ពីយុទ្ធសាស្ត្រច្បាស់លាស់ក្នុងការបែងចែកធនធានកុំព្យូទ័រ។ ការយល់ដឹងពីកន្លែងដែលត្រូវចំណាយថាមពលកុំព្យូទ័រអាចបង្កើនប្រសិទ្ធភាពក្នុងការចាត់ថ្នាក់អត្ថបទហិរញ្ញវត្ថុ។",
+   "keyPoints": [
+    "ម៉ូដែលភាសាខ្នាតធំត្រូវបានប្រើប្រាស់កាន់តែច្រើនឡើងសម្រាប់ការចាត់ថ្នាក់អត្ថបទហិរញ្ញវត្ថុ។",
+    "ការបញ្ជាបង្កើនប្រសិទ្ធភាពសំណួរដើម្បីសម្របតាមម៉ូដែល។",
+    "ការលៃតម្រូវល្អិតល្អន់ធ្វើបច្ចុប្បន្នភាពទម្ងន់ម៉ូដែលដោយប្រើទិន្នន័យដែលមានស្លាក។"
+   ]
+  },
+  "zh-CN": {
+   "title": "金融语言模型应将算力花在哪里？",
+   "summary": "大型语言模型越来越多地被部署用于对金融文本进行分类。从业人员在两种适应方法之间进行选择：通过提示来优化查询，或者通过微调在标记数据上更新模型的权重。然而，大多数选择缺乏明确的指导。",
+   "impact": "从事金融语言模型开发的团队和人员可能会受益于关于如何在提示和微调之间分配计算资源的更清晰策略。了解算力的花费位置可能会提高金融文本分类任务的效率。",
+   "keyPoints": [
+    "大型语言模型正日益被用于金融文本分类。",
+    "提示通过优化查询来适应模型。",
+    "微调利用标记数据更新模型的权重。"
+   ]
+  },
+  "ko": {
+   "title": "금융 언어 모델은 어디에 연산 능력을 투자해야 하는가?",
+   "summary": "대형 언어 모델이 금융 텍스트 분류를 위해 점점 더 많이 배포되고 있습니다. 실무자들은 쿼리를 최적화하는 프롬프팅과 레이블이 지정된 데이터로 모델 가중치를 업데이트하는 미세 조정이라는 두 가지 적응 방식 중 하나를 선택합니다. 하지만 대부분의 선택에는 명확한 지침이 부족합니다.",
+   "impact": "금융 언어 모델을 다루는 개발자와 팀은 프롬ف팅과 미세 조정 간의 컴퓨팅 자원 배분에 대한 더 명확한 전략으로부터 혜택을 받을 수 있습니다. 연산 자원을 어디에 투입해야 하는지 이해하면 금융 텍스트 분류 작업의 효율성이 향상될 수 있습니다.",
+   "keyPoints": [
+    "대형 언어 모델은 금융 텍스트 분류에 점점 더 많이 사용되고 있습니다.",
+    "프롬프팅은 쿼리를 최적화하여 모델을 적응시킵니다.",
+    "미세 조정은 레이블이 지정된 데이터를 사용하여 모델의 가중치를 업데이트합니다."
+   ]
+  }
+ }
+}

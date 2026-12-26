@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e0eb9cc9248779da",
+ "contentHash": "f21b0cf723e37c97",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T18:15:58.455Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "The Tell in the Ring: Rethinking Monero's Ring Privacy via Mining Rewards",
+   "summary": "Monero hides the true spend of each input among ring members by default. However, mining rewards expose extra public information because coinbase reward amounts are public and P2Pool payout records reveal the recipient addresses of reward outputs. Researchers empirically track this data.",
+   "impact": "This research could impact privacy expectations for Monero users by showing how mining rewards expose public information. Security teams and users may need to consider how payout records and coinbase amounts affect transaction privacy.",
+   "keyPoints": [
+    "Monero hides true spends using ring members by default.",
+    "Coinbase reward amounts are public.",
+    "P2Pool payout records reveal recipient addresses of reward outputs."
+   ]
+  },
+  "km": {
+   "title": "តម្រុយក្នុងរង្វង់៖ ការគិតគូរឡើងវិញអំពីភាពឯកជននៃរង្វង់របស់ Monero តាមរយៈរង្វាន់រុករករ៉ែ",
+   "summary": "Monero លាក់បាំងការចំណាយពិតប្រាកដរបស់អ្នកបញ្ចូលនីមួយៗក្នុងចំណោមសមាជិកជុំវិញតាមលំនាំដើម។ ប៉ុន្តែរង្វាន់រុករករ៉ែបង្ហាញព័ត៌មានសាធារណៈបន្ថែមព្រោះចំនួនរង្វាន់ coinbase គឺសាធារណៈ ហើយកំណត់ត្រាការទូទាត់ P2Pool បង្ហាញអាសយដ្ឋានអ្នកទទួល។ អ្នកស្រាវជ្រាវតាមដានទិន្នន័យទាំងនេះ.",
+   "impact": "ការស្រាវជ្រាវនេះអាចប៉ះពាល់ដល់ការរំពឹងទុកលើភាពឯកជនសម្រាប់អ្នកប្រើប្រាស់ Monero ដោយបង្ហាញពីរបៀបដែលរង្វាន់រុករករ៉ែបង្ហាញព័ត៌មានសាធារណៈ។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់អាចនឹងត្រូវពិចារណាបន្ថែម។",
+   "keyPoints": [
+    "Monero លាក់បាំងការចំណាយពិតប្រាកដដោយប្រើសមាជិកជុំវិញតាមលំនាំដើម។",
+    "ចំនួនរង្វាន់ coinbase គឺសាធារណៈ។",
+    "កំណត់ត្រាការទូទាត់ P2Pool បង្ហាញអាសយដ្ឋានអ្នកទទួលនៃលទ្ធផលរង្វាន់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "环中的泄密：通过挖矿奖励重新审视 Monero 的环隐私",
+   "summary": "Monero 默认在环成员中隐藏每个输入的真实支出。然而，挖矿奖励暴露了额外的公开信息，因为 coinbase 奖励金额是公开的，且 P2Pool 支付记录揭示了奖励输出的接收者地址。研究人员对这些数据进行了实证追踪。",
+   "impact": "这项研究可能会影响 Monero 用户对隐私的期望，因为它展示了挖矿奖励如何暴露公共信息。安全团队和用户可能需要考虑支付记录和 coinbase 金额如何影响交易隐私。",
+   "keyPoints": [
+    "Monero 默认使用环成员隐藏真实支出。",
+    "Coinbase 奖励金额是公开的。",
+    "P2Pool 支付记录揭示了奖励输出的接收者地址。"
+   ]
+  },
+  "ko": {
+   "title": "링 속의 단서: 채굴 보상을 통한 Monero의 링 프라이버시 재고",
+   "summary": "Monero는 기본적으로 링 멤버 중에서 각 입력의 실제 지출을 숨깁니다. 그러나 코이스베이스 보상 금액이 공개되어 있고 P2Pool지금 기록이 보상 출력의 수신자 주소를 드러내기 때문에 채굴 보상은 추가적인 공개 정보를 노출합니다. 연구원들은 이 데이터를 실증적으로 추적합니다.",
+   "impact": "이 연구는 채굴 보상이 공개 정보를 노출하는 방식을 보여줌으로써 Monero 사용자의 프라이버시 기대치에 영향을 미칠 수 있습니다. 보안 팀과 사용자는 지급 기록과 코이스베이스 금액이 거래 프라이버시에 미치는 영향을 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "Monero는 기본적으로 링 멤버를 사용하여 실제 지출을 숨깁니다.",
+    "코인베이스 보상 금액은 공개되어 있습니다.",
+    "P2Pool 지급 기록은 보상 출력의 수신자 주소를 드러냅니다."
+   ]
+  }
+ }
+}

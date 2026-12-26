@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f4e143dfac9c01df",
+ "contentHash": "98bf4017dfd7f2f8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T18:20:37.639Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Edit-Path Cache Repair for Long-Context Editing",
+   "summary": "Long-context inference often reuses a prefetched key-value cache, but contexts are frequently edited after cache creation. Researchers study edited-cache repair to update the cache following an in-place edit so generation matches full recomputation. Position repair is used to realign the system.",
+   "impact": "This research could help developers improve the efficiency of long-context inference by avoiding full recomputation after edits. Technology users might experience faster response times when working with edited long-context documents.",
+   "keyPoints": [
+    "Long-context inference reuses a prefetched key-value cache.",
+    "Contexts are often edited after the cache is built.",
+    "Edited-cache repair updates the cache after in-place edits to match full recomputation.",
+    "Position repair realigns the cache."
+   ]
+  },
+  "km": {
+   "title": "ការជួសជុលឃ្លាំងសម្ងាត់ផ្លូវកែសម្រួលសម្រាប់ការកែសម្រួលបរិបទវែង",
+   "summary": "ការសន្និដ្ឋានបរិបទវែងมักប្រើប្រាស់ឃ្លាំងសម្ងាត់ key-value ដែលបានទាញយកជាមុន ប៉ុន្តែបរិបទជារឿយៗត្រូវបានកែសម្រួលបន្ទាប់ពីឃ្លាំងសម្ងាត់ត្រូវបានបង្កើតឡើង។ អ្នកស្រាវជ្រាវសិក្សាអំពីការជួសជុលឃ្លាំងសម្ងាត់ដែលបានកែសម្រួលដើម្បីធ្វើបច្ចុប្បន្នភាពឃ្លាំងសម្ងាត់បន្ទាប់ពីការកែសម្រួលនៅនឹងកន្លែង។ ការជួសជុលទីតាំងត្រូវបានប្រើដើម្បីធ្វើឱ្យមានភាពស្របគ្នាឡើងវិញ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ปรับปรุงប្រសិទ្ធភាពនៃការសន្និដ្ឋានបរិបទវែងដោយជៀសវាងការគណនាឡើងវិញពេញលេញបន្ទាប់ពីការកែសម្រួល។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានល្បឿនឆ្លើយតបលឿនជាងមុន។",
+   "keyPoints": [
+    "ការសន្និដ្ឋានបរិបទវែងប្រើប្រាស់ឃ្លាំងសម្ងាត់ key-value ដែលបានទាញយកជាមុន។",
+    "បរិបទត្រូវបានកែសម្រួលជាញឹកញាប់បន្ទាប់ពីឃ្លាំងសម្ងាត់ត្រូវបានបង្កើត។",
+    "ការជួសជុលឃ្លាំងសម្ងាត់ធ្វើបច្ចុប្បន្នភាពឃ្លាំងសម្ងាត់បន្ទាប់ពីកែសម្រួល។",
+    "ការជួសជុលទីតាំងធ្វើឱ្យមានភាពស្របគ្នាឡើងវិញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于长上下文编辑的编辑路径缓存修复",
+   "summary": "长上下文推理会重用预取键值缓存，但上下文通常在缓存构建后被编辑。研究人员研究了编辑后的缓存修复，在原地编辑后更新缓存，以使生成匹配完整重新计算。位置修复用于重新对齐。",
+   "impact": "这项研究可能帮助开发人员通过避免编辑后完全重新计算来提高长上下文推理效率。技术用户在使用编辑过的长上下文文档时可能会体验到更快的响应时间。",
+   "keyPoints": [
+    "长上下文推理重用预取键值缓存。",
+    "上下文通常在构建缓存后被编辑。",
+    "编辑后的缓存修复在原地编辑后更新缓存以匹配完整重新计算。",
+    "位置修复用于重新对齐。"
+   ]
+  },
+  "ko": {
+   "title": "긴 컨텍스트 편집을 위한 편집 경로 캐시 복구",
+   "summary": "긴 컨텍스트 추론은 미리 가져온 키-값 캐시를 재사용하지만, 캐시가 생성된 후 컨텍스트가 수정되는 경우가 많습니다. 연구자들은 인플레이스 편집 후 캐시를 업데이트하여 생성 결과가 전체 재계산과 일치하도록 하는 편집된 캐시 복구를 연구합니다. 위치 복구는 정렬을 다시 맞추는 데 사용됩니다.",
+   "impact": "이 연구는 개발자가 편집 후 전체 재계산을 피하여 긴 컨텍스트 추론의 효율성을 향상시키는 데 도움이 될 수 있습니다. 기술 사용자는 편집된 긴 컨텍스트 문서를 다룰 때 더 빠른 응답 시간을 경험할 수 있습니다.",
+   "keyPoints": [
+    "긴 컨텍스트 추론은 미리 가져온 키-값 캐시를 재사용합니다.",
+    "캐시가 빌드된 후 컨텍스트가 자주 편집됩니다.",
+    "편집된 캐시 복구는 인플레이스 편집 후 캐시를 업데이트하여 전체 재계산과 일치시킵니다.",
+    "위치 복구는 시스템을 재정렬합니다."
+   ]
+  }
+ }
+}
