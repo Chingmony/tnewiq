@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "11eacfaee27187ab",
+ "contentHash": "943ac5aae090a58a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:08:02.941Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+   "summary": "Continual learning enables biometric identification systems to enroll new subjects without requiring full retraining. However, sequential fine-tuning leads to catastrophic forgetting. Additionally, shared parameters that store old knowledge can expose training sample information.",
+   "impact": "Security teams and developers working on biometric systems may find that privacy-aware continual learning approaches help address risks related to catastrophic forgetting and data exposure. Such techniques could improve how identity systems retain past knowledge while protecting training sample information.",
+   "keyPoints": [
+    "Continual learning allows biometric identification systems to enroll new subjects without full retraining.",
+    "Sequential fine-tuning causes catastrophic forgetting.",
+    "Shared parameters retaining old knowledge can expose training sample information."
+   ]
+  },
+  "km": {
+   "title": "ជាមួយនឹងជំហានសម្ងាត់ អ្នកដើរ៖ ការសម្គាល់ការដើរបន្តបន្ទាប់គ្នាដែលដឹងពីភាពឯកជន ជាមួយនឹងការកែម្លប់ជាក់លាក់តាមភារកិច្ច និងការបញ្ចាំង wavelet ឡើងវិញ",
+   "summary": "ការរៀនបន្តបន្ទាប់គ្នាអនុញ្ញាតឱ្យប្រព័ន្ធសម្គាល់ជីវមាត្រចុះឈ្មោះប្រធានបទថ្មីដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញពេញលេញ។ ទោះបីជាយ៉ាងណាក៏ដោយ ការលៃតម្រូវជាបន្តបន្ទាប់បណ្តាលឱ្យមានការភ្លេចបំភ្លេចយ៉ាងខ្លាំង។ ជាងនេះទៅទៀត ប៉ារ៉ាម៉ែត្រដែលបានចែករំលែកដែលរក្សាទុកចំណេះដឹងចាស់ក៏បង្ហាញព័ត៌មានអំពីគំរូនៃការបណ្តុះបណ្តាលផងដែរ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើប្រព័ន្ធជីវមាត្រអាចរកឃើញថាវិធីសាស្ត្ររៀនបន្តបន្ទាប់គ្នាដែលដឹងពីភាពឯកជនជួយដោះស្រាយហានិភ័យទាក់ទងនឹងការភ្លេចបំភ្លេចនិងការបង្ហាញទិន្នន័យ។ បច្ចេកទេសបែបនេះអាចកែលម្អរបៀបដែលប្រព័ន្ធអត្តសញ្ញាណរក្សាចំណេះដឹងពីមុនខណៈពេលដែលការពារព័ត៌មានគំរូនៃការបណ្តុះបណ្តាល។",
+   "keyPoints": [
+    "ការរៀនបន្តបន្ទាប់គ្នាអនុញ្ញាតឱ្យប្រព័ន្ធសម្គាល់ជីវមាត្រចុះឈ្មោះប្រធានបទថ្មីដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញពេញលេញ។",
+    "ការលៃតម្រូវជាបន្តបន្ទាប់បណ្តាលឱ្យមានការភ្លេចបំភ្លេចយ៉ាងខ្លាំង។",
+    "ប៉ារ៉ាម៉ែត្រដែលបានចែករំលែករក្សាទុកចំណេះដឹងចាស់អាចបង្ហាញព័ត៌មានគំរូនៃការបណ្តុះបណ្តាល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "迈着秘密的步伐：具有特定任务调制和小波重放的隐私感知持续步态识别",
+   "summary": "持续学习允许生物特征识别系统注册新受试者，而无需进行完全的重新训练，但顺序微调会导致灾难性遗忘。此外，保留旧知识的共享参数也会泄露有关训练样本的信息。",
+   "impact": "从事生物特征系统开发的开发人员和安全团队可能会发现，注重隐私的持续学习方法有助于解决与灾难性遗忘和数据暴露相关的风险。这些技术可能会改善身份系统在保护训练样本信息的同时保留过去知识的方式。",
+   "keyPoints": [
+    "持续学习使生物特征识别系统能够在无需完全重新训练的情况下注册新受试者。",
+    "顺序微调会导致灾难性遗忘。",
+    "保留旧知识的共享参数会暴露训练样本信息。"
+   ]
+  },
+  "ko": {
+   "title": "비밀스러운 걸음걸이로: 태스크별 변조 및 웨이블릿 리플레이를 이용한 프라이버시 인지 지속적 보행 인식",
+   "summary": "지속적 학습을 통해 생체 인식 시스템은 전체 재학습 없이 새로운 피험자를 등록할 수 있지만 순차적 미세 조정은 치명적인 망각을 유발합니다. 또한 이전 지식을 유지하는 공유 매개변수는 훈련 샘플에 대한 정보를 노출할 수도 있습니다.",
+   "impact": "생체 인식 시스템을 다루는 개발자와 보안 팀은 프라이버시 인지 지속적 학습 접근 방식이 치명적인 망각 및 데이터 노출과 관련된 위험을 해결하는 데 도움이 될 수 있음을 알 수 있습니다. 이러한 기술은 신원 시스템이 훈련 샘플 정보를 보호하면서 과거 지식을 유지하는 방식을 개선할 수 있습니다.",
+   "keyPoints": [
+    "지속적 학습을 통해 생체 인식 시스템은 전체 재학습 없이 새로운 피험자를 등록할 수 있습니다.",
+    "순차적 미세 조정은 치명적인 망각을 유발합니다.",
+    "이전 지식을 유지하는 공유 매개변수는 훈련 샘플 정보를 노출할 수 있습니다."
+   ]
+  }
+ }
+}

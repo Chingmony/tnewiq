@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4fccd556d62ef002",
+ "contentHash": "70092fbce9dcb5ca",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:09:55.685Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "SBox: System Call Interposition for User-Space Sandboxing",
+   "summary": "User-space sandboxes like gVisor are used to isolate untrusted code in multi-tenant clouds for serverless functions and AI agents. These sandboxes depend on a system call interception layer that must remain fast, secure, and compatible with various unmodified applications.",
+   "impact": "This research and development could matter to developers and security teams working on cloud isolation, as improving system call interception layers may lead to more secure and performant execution of untrusted workloads.",
+   "keyPoints": [
+    "User-space sandboxes isolate untrusted code in multi-tenant clouds.",
+    "Workloads supported range from serverless functions to AI agents.",
+    "Sandboxes rely on a system call interception layer.",
+    "The layer must be fast, secure, and support unmodified applications."
+   ]
+  },
+  "km": {
+   "title": "SBox៖ ការ interposed ហៅប្រព័ន្ធសម្រាប់ការដាក់ខ្សាច់ក្នុងលំហអ្នកប្រើប្រាស់",
+   "summary": "ប្រអប់ខ្សាច់ក្នុងលំហអ្នកប្រើប្រាស់ដូចជា gVisor ត្រូវបានប្រើដើម្បីញែកកូដដែលមិនគួរឱ្យទុកចិត្តនៅក្នុងពពកដែលមានអ្នកជួលច្រើន។ ពួកវាគាំទ្របន្ទុកការងារចាប់ពីមុខងារ serverless រហូតដល់ភ្នាក់ងារ AI ។ ប្រអប់ខ្សាច់ទាំងនេះពឹងផ្អែកលើស្រទាប់ស្ទាក់ចាប់ការហៅប្រព័ន្ធដែលត្រូវតែលឿន មានសុវត្ថិភាព និងគាំទ្រកម្មវិធីដែលមិនបានកែប្រែ។",
+   "impact": "ការអភិវឌ្ឍន៍នេះអាចមានសារៈសំខាន់ចំពោះអ្នកអភិវឌ្ឍន៍ និងក្រុមសុវត្ថិភាព ដែលធ្វើការលើការញែកពពក ដោយសារការកែលម្អស្រទាប់ស្ទាក់ចាប់ការហៅប្រព័ន្ធអាចនាំឱ្យមានការប្រតិបត្តិបន្ទុកការងារដោយមានសុវត្ថិភាព និងប្រសិទ្ធភាពជាងមុន។",
+   "keyPoints": [
+    "ប្រអប់ខ្សាច់ក្នុងលំហអ្នកប្រើប្រាស់ញែកកូដដែលមិនគួរឱ្យទុកចិត្តនៅក្នុងពពក។",
+    "បន្ទុកការងារគាំទ្ររួមមានមុខងារ serverless និងភ្នាក់ងារ AI ។",
+    "ប្រអប់ខ្សាច់ពឹងផ្អែកលើស្រទាប់ស្ទាក់ចាប់ការហៅប្រព័ន្ធ។",
+    "ស្រទាប់នេះត្រូវតែលឿន មានសុវត្ថិភាព និងគាំទ្រកម្មវិធីដែលមិនបានកែប្រែ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SBox：用于用户空间沙箱的系统调用插入",
+   "summary": "诸如 gVisor 等用户空间沙箱用于在多租户云中隔离不受信任的代码，以支持从无服务器函数到 AI 代理的工作负载。这些沙箱依赖于系统调用拦截层，该层必须快速、安全且能够支持广泛的未修改应用程序。",
+   "impact": "这项研究对于从事云隔离的开发人员和安全团队可能很重要，因为改进系统调用拦截层可能会提高不受信任工作负载执行的安全性和性能。",
+   "keyPoints": [
+    "用户空间沙箱在多租户云中隔离不受信任的代码。",
+    "支持的工作负载从无服务器函数到 AI 代理不等。",
+    "沙箱依赖于系统调用拦截层。",
+    "该层必须快速、安全并支持未修改的应用程序。"
+   ]
+  },
+  "ko": {
+   "title": "SBox: 사용자 공간 샌드박싱을 위한 시스템 호출 인터포지션",
+   "summary": "gVisor와 같은 사용자 공간 샌드박스는 멀티 테넌트 클라우드에서 신뢰할 수 없는 코드를 격리하여 서버리스 함수부터 AI 에이전트까지의 워크로드를 지원합니다. 이러한 샌드박스는 빠르고 안전하며 수정되지 않은 다양한 애플리케이션을 지원해야 하는 시스템 호출 가로채기 계층에 의존합니다.",
+   "impact": "이러한 연구와 개발은 클라우드 격리 작업을 수행하는 개발자와 보안 팀에게 중요할 수 있으며, 시스템 호출 가로채기 계층을 개선하면 신뢰할 수 없는 워크로드의 실행 보안성과 성능을 높이는 데 기여할 수 있습니다.",
+   "keyPoints": [
+    "사용자 공간 샌드박스는 멀티 테넌트 클라우드에서 신뢰할 수 없는 코드를 격리합니다.",
+    "지원되는 워크로드는 서버리스 함수부터 AI 에이전트까지 다양합니다.",
+    "샌드박스는 시스템 호출 가로채기 계층에 의존합니다.",
+    "해당 계층은 빠르고 안전해야 하며 수정되지 않은 애플리케이션을 지원해야 합니다."
+   ]
+  }
+ }
+}

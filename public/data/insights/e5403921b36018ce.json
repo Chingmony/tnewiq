@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e5403921b36018ce",
+ "contentHash": "64a58b5fe563e4ec",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:03:54.242Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write",
+   "summary": "Coding agents often omit existing security checks, so researchers present code-site threat obligations (STO), a training-free defense. Before an agent edits a function, an advisor reads the surrounding file to specify attacker-controlled inputs and required enforcements. To prevent always-on advisors from rejecting legitimate input and losing kept behavior, a selective rule allows the advisor to answer NONE and name inputs to keep.",
+   "impact": "Developers and security teams may use STO and its compact form STO-S to improve coding agent security without losing as much legitimate behavior. However, attackers rewriting repository code could reduce the gains, and the defense may not help on whole-feature tasks.",
+   "keyPoints": [
+    "Code-site threat obligations (STO) is a training-free defense where an advisor identifies hostile input before an agent edits a function.",
+    "Always-on advisors reject legitimate input and lose 7 to 17 percentage points of kept behavior on Haiku.",
+    "The selective rule STO-S restores kept behavior and outperforms reminders across Haiku, DeepSeek, and Sonnet.",
+    "The approach does not help on SusVibes whole-feature tasks."
+   ]
+  },
+  "km": {
+   "title": "កាតព្វកិច្ចការគំរាមកំហែងនៅកន្លែងកូដ៖ ប្រាប់ភ្នាក់ងារសរសេរកូដអំពីអ្វីដែលមានគ្រោះថ្នាក់នៅកន្លែងដែលពួកគេសរសេរ",
+   "summary": "ភ្នាក់ងារសរសេរកូដมักនឹងខកខានការពិនិត្យសុវត្ថិភាពដែលមានរួចហើយនៅក្នុងឃ្លាំងកូដ ដូច្នេះអ្នកស្រាវជ្រាវបានបង្ហាញពីកាតព្វកិច្ចការគំរាមកំហែងនៅកន្លែងកូដ (STO) ដែលជាការការពារមិនចាំបាច់បណ្តុះបណ្តាល។ មុនពេលភ្នាក់ងារកែសម្រួលមុខងារមួយ ទីប្រឹក្សាម្នាក់អានឯកសារជុំវិញដើម្បីបញ្ជាក់ធាតុចូលណាដែលគ្រប់គ្រងដោយអ្នកវាយប្រហារ និងអ្វីដែលត្រូវบังคับប្រើប្រាស់នៅទីនោះ។ ដើម្បីការពារទីប្រឹក្សាដែលដំណើរការជានិច្ចពីការបដិសេធធាតុចូលស្របច្បាប់ វាមិនទាមទារការបណ្តុះបណ្តាលបន្ថែមនោះទេ។",
+   "impact": "ក្រុមអ្នកអភិវឌ្ឍន៍និងសុវត្ថិភាពអាចប្រើប្រាស់ STO ដើម្បីបង្កើនសុវត្ថិភាពភ្នាក់ងារសរសេរកូដ ប៉ុន្តែអ្នកវាយប្រហារដែលសរសេរកូដឃ្លាំងឡើងវិញអាចកាត់បន្ថយប្រសិទ្ធភាពរបស់វា។",
+   "keyPoints": [
+    "កាតព្វកិច្ចការគំរាមកំហែងនៅកន្លែងកូដ (STO) គឺជាការការពារដែលមិនទាមទារការបណ្តុះបណ្តាល។",
+    "ទីប្រឹក្សាអានឯកសារជុំវិញមុនពេលភ្នាក់ងារកែសម្រួលមុខងារ។",
+    "វិធីសាស្ត្រនេះជួយកំណត់ធាតុចូលដែលគ្រប់គ្រងដោយអ្នកវាយប្រហារ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "代码站点威胁义务：告知编码代理在其编写代码处何处存在敌意",
+   "summary": "编码代理经常会漏掉代码库中已有的安全检查，为此研究人员提出了代码站点威胁义务（STO），这是一种无需训练的防御方法。在代理编辑函数之前，顾问会读取周围的文件并指出哪些输入受攻击者控制以及必须在那里强制执行什么。为了防止常驻顾问拒绝合法输入并损失保留行为，研究人员提出了一条选择性规则。",
+   "impact": "开发人员和安全团队可以使用 STO 来提高编码代理的安全性，同时减少合法行为的损失。然而，攻击者重写代码库代码可能会减少收益，并且该防御可能对完整功能任务没有帮助。",
+   "keyPoints": [
+    "代码站点威胁义务（STO）是一种无需训练的防御机制。",
+    "顾问在代理编辑函数前指定攻击者控制的输入和必须强制执行的内容。",
+    "选择性规则允许顾问回答 NONE 并指定需要保留的输入，从而恢复保留的行为。",
+    "该方法对 SusVibes 完整功能任务没有帮助。"
+   ]
+  },
+  "ko": {
+   "title": "코드 사이트 위협 의무: 코딩 에이전트에게 작성 위치의 적대적 요소 알리기",
+   "summary": "코딩 에이전트는 이미 제공된 보안 검사를 생략하는 경우가 많으며, 이에 연구진은 훈련이 필요 없는 방어 기법인 코드 사이트 위협 의무(STO)를 제시합니다. 에이전트가 함수를 편집하기 전에 어드바이저는 주변 파일을 읽고 어떤 입력이 공격자에 의해 제어되는지, 그리고 무엇을 강제해야 하는지 명시합니다. 항상 켜져 있는 어드바이저가 합법적인 입력을 거부하고 유지된 동작을 잃는 문제를 해결하기 위해 선택적 규칙이 제안되었습니다.",
+   "impact": "개발자와 보안 팀은 STO를 사용하여 합법적인 동작을 크게 잃지 않으면서 코딩 에이전트 보안을 향상시킬 수 있습니다. 그러나 저장소 코드를 다시 작성하는 공격자는 이득을 줄일 수 있으며, 전체 기능 작업에는 도움이 되지 않을 수 있습니다.",
+   "keyPoints": [
+    "코드 사이트 위협 의무(STO)는 에이전트 편집 전에 어드바이저가 위협 요소를 알리는 훈련 없는 방어 기법입니다.",
+    "상시 가동 어드바이저는 합법적인 입력을 거부하고 유지된 동작을 손실하는 문제가 발생합니다.",
+    "선택적 규칙인 STO-S는 Haiku, DeepSeek, Sonnet 전반에서 리마인더보다 우수한 성능을 보입니다.",
+    "SusVibes 전체 기능 작업에는 도움이 되지 않습니다."
+   ]
+  }
+ }
+}

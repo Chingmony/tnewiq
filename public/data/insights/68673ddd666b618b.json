@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "68673ddd666b618b",
+ "contentHash": "2d4352c7cdf3e30d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:08:56.025Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Average-Case Hardness of Planted $k$-XOR and $k$-SUM in AC$^0$ with Applications to Fine-Grained Cryptography",
+   "summary": "Researchers studied the circuit size required to distinguish a uniform list of $n$ strings of $m$ bits each from a list containing a planted $k$-XOR or $k$-SUM solution. The study chose $k$ positions uniformly at random and sampled the list uniformly subject to the chosen entries having zero XOR or zero. This research aims to understand hardness properties relevant to fine-grained cryptography.",
+   "impact": "Understanding the average-case hardness of planted $k$-XOR and $k$-SUM in AC$^0$ could provide theoretical foundations for fine-grained cryptography. Security teams and researchers may use these insights to evaluate the security of cryptographic primitives relying on these hardness assumptions.",
+   "keyPoints": [
+    "The study examines the circuit size needed to distinguish uniform lists from lists with planted $k$-XOR or $k$-SUM solutions.",
+    "Lists consist of $n$ strings of $m$ bits each.",
+    "$k$ positions are chosen uniformly at random.",
+    "Lists are sampled uniformly subject to the chosen entries having zero XOR or zero."
+   ]
+  },
+  "km": {
+   "title": "ភាពរឹងមាំករណីជាមធ្យមនៃ Planted $k$-XOR និង $k$-SUM ក្នុង AC$^0$ ជាមួយនឹងកម្មវិធីចំពោះគ្រីបតូសាស្ត្រល្អិតល្អន់",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីទំហំសៀគ្វីដែលត្រូវការដើម្បីបែងចែកបញ្ជីឯកសណ្ឋាននៃខ្សែអក្សរ $n$ នៃប៊ីត $m$ នីមួយៗពីបញ្ជីដែលមានដំណោះស្រាយ Planted $k$-XOR ឬ $k$-SUM ។ ការសិក្សាបានជ្រើសរើសទីតាំង $k$ ជាឯកសណ្ឋានដោយចៃដន្យ និងបានយកគំរូបញ្ជីដោយឯកសណ្ឋានចំពោះធាតុដែលបានជ្រើសរើសដែលមាន XOR សូន្យ ឬសូន្យ ។ ការស្រាវជ្រាវនេះមានគោលបំណងយល់ពីលក្ខណៈរឹងមាំដែលទាក់ទងនឹងគ្រីបតូសាស្ត្រល្អិតល្អន់ ។",
+   "impact": "ការយល់ដឹងពីភាពរឹងមាំករណីជាមធ្យមនៃ Planted $k$-XOR និង $k$-SUM ក្នុង AC$^0$ អាចផ្តល់នូវមូលដ្ឋានគ្រឹះទ្រឹស្តីសម្រាប់គ្រីបតូសាស្ត្រល្អិតល្អន់ ។ ក្រុមសន្តិសុខនិងអ្នកស្រាវជ្រាវអាចប្រើប្រាស់ការយល់ដឹងទាំងនេះដើម្បីវាយតម្លៃសុវត្ថិភាពនៃគ្រីបតូសាស្ត្រដែលពឹងផ្អែកលើការសន្មត់ភាពរឹងមាំទាំងនេះ ។",
+   "keyPoints": [
+    "ការសិក្សាពិនិត្យមើលទំហំសៀគ្វីដែលត្រូវការដើម្បីបែងចែកបញ្ជីឯកសណ្ឋានពីបញ្ជីដែលមានដំណោះស្រាយ Planted $k$-XOR ឬ $k$-SUM ។",
+    "បញ្ជីមានខ្សែអក្សរ $n$ នៃប៊ីត $m$ នីមួយៗ ។",
+    "ទីតាំង $k$ ត្រូវបានជ្រើសរើសជាឯកសណ្ឋានដោយចៃដន្យ ។",
+    "បញ្ជីត្រូវបានយកគំរូជាឯកសណ្ឋានចំពោះធាតុដែលបានជ្រើសរើសដែលមាន XOR សូន្យ ឬសូន្យ ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AC$^0$ 中 Planted $k$-XOR 和 $k$-SUM 的平均情况困难性及其在细粒度密码学中的应用",
+   "summary": "研究人员研究了区分由每个包含 $m$ 位字符串的 $n$ 个字符串组成的均匀列表与包含嵌入的 $k$-XOR 或 $k$-SUM 解的列表所需的电路大小。该研究均匀随机选择 $k$ 个位置，并在所选条目具有零 XOR 或零的条件下对列表进行均匀采样。这项研究旨在了解与细粒度密码学相关的困难性属性。",
+   "impact": "了解 AC$^0$ 中 Planted $k$-XOR 和 $k$-SUM 的平均情况困难性可能为细粒度密码学提供理论基础。安全团队和研究人员可能会利用这些见解来评估依赖于这些困难性假设的密码学原语的安全性。",
+   "keyPoints": [
+    "该研究检查了区分均匀列表与带有嵌入的 $k$-XOR 或 $k$-SUM 解的列表所需的电路大小。",
+    "列表由每个包含 $m$ 位字符串的 $n$ 个字符串组成。",
+    "$k$ 个位置是均匀随机选择的。",
+    "在所选条目具有零 XOR 或零的条件下对列表进行均匀采样。"
+   ]
+  },
+  "ko": {
+   "title": "미세 암호학에 대한 응용이 포함된 AC$^0$에서의 Planted $k$-XOR 및 $k$-SUM의 평균 사례 경도",
+   "summary": "연구원들은 각각 $m$비트인 $n$개의 문자열로 구성된 균등한 목록을 Planted $k$-XOR 또는 $k$-SUM 해가 포함된 목록과 구별하는 데 필요한 회로 크기를 연구했다. 이 연구는 $k$개의 위치를 균등하게 무작위로 선택하고 선택된 항목이 0 XOR 또는 0을 갖는 조건에 따라 목록을 균등하게 샘플링했다. 이 연구는 미세 암호학과 관련된 경도 특성을 이해하는 것을 목표로 한다.",
+   "impact": "AC$^0$에서 Planted $k$-XOR 및 $k$-SUM의 평균 사례 경도를 이해하는 것은 미세 암호학을 위한 이론적 기반을 제공할 수 있다. 보안 팀과 연구원은 이러한 통찰력을 사용하여 이러한 경도 가정에 의존하는 암호학적 프리미티브의 보안을 평가할 수 있다.",
+   "keyPoints": [
+    "이 연구는 균등한 목록을 Planted $k$-XOR 또는 $k$-SUM 해가 있는 목록과 구별하는 데 필요한 회로 크기를 조사한다.",
+    "목록은 각각 $m$비트인 $n$개의 문자열로 구성된다.",
+    "$k$개의 위치가 균등하게 무작위로 선택된다.",
+    "목록은 선택된 항목이 0 XOR 또는 0을 갖는 조건에 따라 균등하게 샘플링된다."
+   ]
+  }
+ }
+}

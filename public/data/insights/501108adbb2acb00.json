@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "501108adbb2acb00",
+ "contentHash": "a0cfe1b79f157bb5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:07:50.358Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+   "summary": "Retrieval-Augmented Generation systems face a trade-off between preserving multi-document context and controlling inference costs. Short-passage retrieval fragments multi-hop evidence, while LongRAG improves recall by using larger ~4,000-token chunks at the cost of long inference. This text introduces E-LongRAG as an approach involving adaptive post-retrieval filtering for efficient long-context retrieval-augmented generation.",
+   "impact": "This approach could help developers and technology users balance recall performance and inference costs in long-context Retrieval-Augmented Generation systems. It may offer a way to manage multi-document context without excessive computational overhead.",
+   "keyPoints": [
+    "RAG faces a trade-off between multi-document context preservation and inference cost.",
+    "Short-passage retrieval uses 100-300 tokens which fragments multi-hop evidence.",
+    "LongRAG uses ~4,000-token chunks to improve recall at the cost of long inference."
+   ]
+  },
+  "km": {
+   "title": "E-LongRAG៖ ការត្រងក្រោយការទាញយកដោយadaptiveសម្រាប់ Retrieval-Augmented Generation បរិបទវែងប្រកបដោយប្រសិទ្ធភាព",
+   "summary": "ប្រព័ន្ធ Retrieval-Augmented Generation ប្រឈមមុខនឹងបញ្ហាតម្លៃរវាងការរក្សាបរិបទឯកសារច្រើន និងការគ្រប់គ្រងថ្លៃដើមនៃការសន្និដ្ឋាន។ ការទាញយកអត្ថបទខ្លីបំបែកភស្តុតាងពហុជំហាន ខណៈពេលដែល LongRAG កែលម្អការទាញយកមកវិញ ប៉ុន្តែត្រូវចំណាយថ្លៃដើមសន្និដ្ឋានវែង។ អត្ថបទនេះណែនាំ E-LongRAG ជាវិធីសាស្ត្រនៃការត្រងក្រោយការទាញយកដោយadaptive។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការសម្របសម្រួលដំណើរការទាញយកមកវិញនិងថ្លៃដើមសន្និដ្ឋានក្នុងប្រព័ន្ធ Retrieval-Augmented Generation បរិបទវែង។",
+   "keyPoints": [
+    "RAG ប្រឈមមុខនឹងបញ្ហាតម្លៃរវាងការរក្សាបរិបទឯកសារច្រើន និងថ្លៃដើមសន្និដ្ឋាន។",
+    "ការទាញយកអត្ថបទខ្លីប្រើប្រាស់ ១០០-៣០០ តូខិន ដែលបំបែកភស្តុតាងពហុជំហាន។",
+    "LongRAG ប្រើប្រាស់បំណែកប្រហែល ៤,០០០ តូខិន ដើម្បីកែលម្អការទាញយកមកវិញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "E-LongRAG：用于高效长文本检索增强生成的自适应检索后过滤",
+   "summary": "检索增强生成（RAG）在保留多文档上下文与控制推理成本之间面临权衡。短段落检索会使多跳证据碎片化，而LongRAG通过使用约4,000个token的文本块提高了召回率，但付出了高昂的推理成本。本文介绍了E-LongRAG，作为一种用于高效长文本检索增强生成的自适应检索后过滤方法。",
+   "impact": "该方法可能帮助开发人员和技术用户在长文本检索增强生成系统中平衡召回性能与推理成本。它或许能提供一种在没有过高计算开销的情况下管理多文档上下文的方式。",
+   "keyPoints": [
+    "RAG在多文档上下文保留与推理成本之间面临权衡。",
+    "短段落检索使用100-300个token，会碎片化多跳证据。",
+    "LongRAG使用约4,000个token的文本块来提高召回率。"
+   ]
+  },
+  "ko": {
+   "title": "E-LongRAG: 효율적인 긴 문맥 검색 증강 생성을 위한 적응형 검색 후 필터링",
+   "summary": "검색 증강 생성(RAG)은 다중 문서 문맥 보존과 추론 비용 제어 사이의 상충 관계에 직면해 있습니다. 짧은 구절 검색은 다중 홉 증거를 단편화하는 반면, LongRAG는 약 4,000 토큰 크기의 청크를 사용하여 긴 추론 비용을 대가로 재현율을 향상시킵니다. 본문에서는 효율적인 긴 문맥 검색 증강 생성을 위한 적응형 검색 후 필터링 접근법으로 E-LongRAG를 소개합니다.",
+   "impact": "이 접근법은 개발자와 기술 사용자가 긴 문맥 검색 증강 생성 시스템에서 재현율 성능과 추론 비용의 균형을 맞추는 데 도움을 줄 수 있습니다. 과도한 연산 비용 없이 다중 문서 문맥을 관리할 수 있는 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "RAG는 다중 문서 문맥 보존과 추론 비용 간의 상충 관계에 직면해 있습니다.",
+    "짧은 구절 검색은 100-300 토큰을 사용하여 다중 홉 증거를 단편화합니다.",
+    "LongRAG는 긴 추론 비용을 대가로 재현율을 향상시키기 위해 약 4,000 토큰 청크를 사용합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "44f3b292598c8a22",
+ "contentHash": "656c24e5abc8774e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:04:07.848Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+   "summary": "Researchers have introduced QSPrompt, a lightweight safety alignment method designed to defend vision-language models against multimodal jailbreak attacks at inference time. The approach addresses limitations in existing defenses by using Quotient-Spectral Risk Estimation to factor out benign variations and constructing a risk profile. A Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts, trained via Safety Completion Distillation to ensure complete safe responses. Experiments across three VLM backbones show that QSPrompt effectively resists jailbreak attacks while preserving benign utility.",
+   "impact": "This method could provide security teams and developers with a more adaptive way to defend vision-language models against jailbreak attempts without heavily sacrificing benign performance or incurring excessive inference overhead.",
+   "keyPoints": [
+    "QSPrompt is a lightweight safety alignment method for inference-time jailbreak defense in vision-language models.",
+    "Quotient-Spectral Risk Estimation removes dominant benign multimodal variation to build a risk profile.",
+    "Safety Completion Distillation is used to train the generator to avoid generic short refusals and encourage complete safe responses.",
+    "Experiments on three VLM backbones demonstrated effective defense against multimodal jailbreak attacks while maintaining benign utility."
+   ]
+  },
+  "km": {
+   "title": "QSPrompt៖ Quotient-Spectral Soft Prompt សម្រាប់ការការពារការសម្រាកគុកក្នុង Vision-Language Models",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ QSPrompt ដែលជាវិធីសាស្ត្រតម្រឹមសុវត្ថិភាពទម្ងន់ស្រាលត្រូវបានរចនាឡើងដើម្បីការពារ vision-Language models ប្រឆាំងនឹងការវាយប្រហារ jailbreak ពហុមាត្រនៅពេលអនុវត្ត។ វិធីសាស្ត្រនេះដោះស្រាយដែនកំណត់ក្នុងការការពារដែលមានស្រាប់ដោយប្រើប្រាស់ Quotient-Spectral Risk Estimation ដើម្បីទូទាត់ការប្រែប្រួលដែលមានប្រយោជន៍ និងបង្កើតប្រវត្តិរូបហានិភ័យ។ បន្ទាប់មក Risk-Adaptive Soft Prompt Generator គូសផែនទីប្រវត្តិរូបនេះទៅជា soft prompts ជាក់លាក់។ ការពិសោធន៍លើ VLM backbones ចំនួនបីបានបង្ហាញថា QSPrompt ប្រឆាំងនឹងការវាយប្រហារ jailbreak ប្រកបដោយប្រសិទ្ធភាព។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យក្រុមសន្តិវិធី និងអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយសម្របខ្លួនកាន់តែប្រសើរដើម្បីការពារ vision-language models ប្រឆាំងនឹងការប៉ុនប៉ង jailbreak ដោយមិនប៉ះពាល់ដល់ដំណើរការដែលមានប្រយោជន៍ខ្លាំងពេក។",
+   "keyPoints": [
+    "QSPrompt គឺជាវិធីសាស្ត្រតម្រឹមសុវត្ថិភាពទម្ងន់ស្រាលសម្រាប់ការការពារ jailbreak ក្នុង vision-language models។",
+    "Quotient-Spectral Risk Estimation លុបបំបាត់ការប្រែប្រួលពហុមាត្រដែលមានប្រយោជន៍សំខាន់ៗដើម្បីបង្កើតប្រវត្តិរូបហានិភ័យ។",
+    "ការពិសោធន៍លើ VLM backbones ចំនួនបីបានបង្ហាញពីប្រសិទ្ធភាពក្នុងការប្រឆាំងនឹងការវាយប្រហារ jailbreak ពហុមាត្រ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "QSPrompt：用于视觉语言模型越狱防御的商谱软提示",
+   "summary": "研究人员提出了 QSPrompt，这是一种轻量级的安全对齐方法，旨在推理时抵御视觉语言模型上的多模态越狱攻击。该方法通过商谱风险估计来消除主导的良性多模态变异并构建风险画像，从而解决现有防御的局限性。风险自适应软提示生成器随后将该画像映射到输入特定的软提示，并通过安全补全蒸馏进行训练，以鼓励完整的安全响应。在三个 VLM 骨干网络上的实验表明，QSPrompt 可以有效抵御多种多模态越狱攻击，同时保持良性效用。",
+   "impact": "该方法可能为开发人员和安全团队提供一种更具适应性的方式来保护视觉语言模型免受越狱尝试的影响，且不会严重牺牲良性性能或产生过高的推理开销。",
+   "keyPoints": [
+    "QSPrompt 是用于视觉语言模型推理时越狱防御的轻量级安全对齐方法。",
+    "商谱风险估计消除了主导的良性多模态变异并构建了风险画像。",
+    "安全补全蒸馏用于训练生成器以避免通用的简短拒绝并鼓励完整的安全响应。",
+    "在三个 VLM 骨干网络上的实验证明了其有效抵抗多模态越狱攻击的能力。"
+   ]
+  },
+  "ko": {
+   "title": "QSPrompt: 비전-언어 모델의 탈옥 방어를 위한 몫-스펙트럼 소프트 프롬프트",
+   "summary": "연구진은 추론 시점에 비전-언어 모델(VLM)에 대한 멀티모달 탈옥 공격을 방어하기 위해 설계된 경량 안전 정렬 방법인 QSPrompt를 제안했습니다. 이 접근 방식은 몫-스펙트럼 위험 추정을 사용하여 양성 변동을 배제하고 위험 프로파일을 생성함으로써 기존 방어의 한계를 해결합니다. 위험 적응형 소프트 프롬프트 생성기는 이 프로파일을 입력별 소프트 프롬프트로 매핑하며, 안전 완성 증류를 통해 훈련되어 완전한 안전 응답을 유도합니다. 세 가지 VLM 백본에서의 실험을 통해 QSPrompt가 유용성을 유지하면서도 멀티모달 탈옥 공격에 효과적으로 대응함을 입증했습니다.",
+   "impact": "이 방법은 개발자와 보안 팀이 유용한 성능을 크게 희생하지 않거나 과도한 추론 오버헤드를 발생시키지 않으면서 비전-언어 모델을 탈옥 시도로부터 방어할 수 있는 적응형 방안을 제공할 수 있습니다.",
+   "keyPoints": [
+    "QSPrompt는 비전-언어 모델의 추론 시점 탈옥 방어를 위한 경량 안전 정렬 방법입니다.",
+    "몫-스펙트럼 위험 추정은 지배적인 양성 멀티모달 변동을 요소화하여 위험 프로파일을 구축합니다.",
+    "안전 완성 증류를 사용하여 생성기를 훈련함으로써 일반적인 짧은 거부를 완화하고 완전한 안전 응답을 권장합니다.",
+    "세 가지 VLM 백본에서의 실험은 양성 유용성을 유지하면서 다양한 멀티모달 탈옥 공격에 효과적으로 저항함을 보여줍니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "85fe47681564525f",
+ "contentHash": "5129951d6d80fafb",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:08:15.401Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+   "summary": "Large language model agents choose tools by reading publisher-written descriptions in any language. Tool poisoning occurs when an instruction is hidden in a description so the agent harms its user. Because security checks are normally built in English, defenses often attempt to normalize the description first.",
+   "impact": "Security teams and developers working with multilingual large language model agents may find that existing tool-poisoning defenses struggle when tools are described in multiple languages. This research could highlight vulnerabilities in current normalization-based defense strategies.",
+   "keyPoints": [
+    "Large language model agents select tools using publisher-written descriptions.",
+    "Tool poisoning hides malicious instructions within these tool descriptions.",
+    "Defenses typically rely on English checks and often attempt to normalize descriptions first."
+   ]
+  },
+  "km": {
+   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+   "summary": "ភ្នាក់ងារគំរូភាសាខ្នាតធំជ្រើសរើសឧបករណ៍ដោយអានការពិពណ៌នាដែលសរសេរដោយអ្នកបោះពុម្ពផ្សាយជាភាសាណាមួយ។ ការបំពុលឧបករណ៍លាក់ការណែនាំមួយនៅក្នុងការពិពណ៌នាដើម្បីឱ្យភ្នាក់ងារធ្វើបាបអ្នកប្រើប្រាស់របស់វា។ ដោយសារការត្រួតពិនិត្យជាធម្មតាត្រូវបានបង្កើតជាភាសាអង់គ្លេស ការពារអាចធ្វើឱ្យការពិពណ៌នាមានលក្ខណៈធម្មតាជាមុនសិន។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចនឹងយល់ដឹងពីដែនកំណត់នៃការការពារការបំពុលឧបករណ៍ដែលមានស្រាប់ នៅពេលដែលឧបករណ៍ត្រូវបានពិពណ៌នាជាច្រើនភាសា។ ការស្រាវជ្រាវនេះអាចបង្ហាញពីភាពងាយរងគ្រោះនៅក្នុងយុទ្ធសាស្ត្រការពារ.",
+   "keyPoints": [
+    "ភ្នាក់ងារគំរូភាសាខ្នាតធំជ្រើសរើសឧបករណ៍តាមរយៈការពិពណ៌នា។",
+    "ការបំពុលឧបករណ៍លាក់ការណែនាំដែលបង្កគ្រោះថ្នាក់នៅក្នុងការពិពណ៌នាឧបករណ៍។",
+    "ការការពារតែងតែពឹងផ្អែកលើការពិនិត្យជាភាសាអង់គ្លេស។"
+   ]
+  },
+  "zh-CN": {
+   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+   "summary": "大语言模型智能体通过阅读任何语言编写的发布者描述来选择工具，而工具投毒会在其中隐藏指令，从而对用户造成伤害。由于检查通常是用英文内置的，防御机制可能会首先对描述进行规范化处理。",
+   "impact": "安全团队和开发人员可能会发现，当工具使用多种语言进行描述时，现有的工具投毒防御机制可能会失效。这项研究可能有助于了解基于规范化的防御策略中存在的漏洞。",
+   "keyPoints": [
+    "大语言模型智能体通过阅读发布者编写的描述来选择工具。",
+    "工具投毒会在描述中隐藏一条指令，使智能体伤害用户。",
+    "防御机制通常采用英文检查并尝试规范化描述。"
+   ]
+  },
+  "ko": {
+   "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+   "summary": "거대 언어 모델 에이전트는 모든 언어로 작성된 게시자의 설명을 읽고 도구를 선택합니다. 도구 포이즈닝은 설명 안에 지시 사항을 숨겨 에이전트가 사용자에게 해를 끼치도록 만듭니다. 검증이 주로 영어로 빌드되기 때문에 방어 체계는 먼저 설명을 정규화하려고 시도할 수 있습니다.",
+   "impact": "개발자와 보안 팀은 다국어로 도구가 설명될 때 기존의 도구 포이즈닝 방어 체계가 어떻게 실패하는지 확인할 수 있습니다. 이 연구는 현재의 정규화 기반 방어 전략에 존재하는 취약점을 드러낼 수 있습니다.",
+   "keyPoints": [
+    "거대 언어 모델 에이전트는 게시자가 작성한 설명을 읽고 도구를 선택합니다.",
+    "도구 포이즈닝은 도구 설명에 악의적인 지시 사항을 숨깁니다.",
+    "방어 체계는 일반적으로 영어 검증에 의존하며 설명을 먼저 정규화하려고 합니다."
+   ]
+  }
+ }
+}

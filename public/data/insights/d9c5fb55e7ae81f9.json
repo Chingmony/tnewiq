@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d9c5fb55e7ae81f9",
+ "contentHash": "4355ce619a668374",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:04:46.416Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Polyphase Looped Language Models",
+   "summary": "A language model can be viewed as a latent-variable model that infers a latent state from context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly.",
+   "impact": "This research into looped language models could provide developers and researchers with new inductive biases for latent state inference. It may influence how language models decode next tokens through repeated layer blocks.",
+   "keyPoints": [
+    "Language models can be viewed as latent-variable models.",
+    "They infer latent states from context to decode next tokens.",
+    "Looped language models use looping as an inductive bias.",
+    "They apply one block of layers repeatedly to the latent state."
+   ]
+  },
+  "km": {
+   "title": "ម៉ូเดែលភាសាវដ្តពហុហ្វាស",
+   "summary": "ម៉ូដែលភាសាអាចត្រូវបានមើលឃើញថាជាម៉ូដែលអរូបីអាប់អួ ដែលសន្និដ្ឋានស្ថានភាពអរូបីពីបរិបទ និងឌិកូដថូខនបន្ទាប់ពីវា។ ម៉ូដែលភាសាវដ្តប្រើប្រាស់ការធ្វើវដ្តជាទោទន់សម្រាប់ការសន្និដ្ឋាននេះ។ ពួកវាអនុវត្តប្លុកស្រទាប់មួយទៅលើស្ថានភាពអរូបីម្តងហើយម្តងទៀត។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវការយល់ដឹងថ្មីៗអំពីការសន្និដ្ឋានស្ថានភាពអរូបីនៅក្នុងម៉ូដែលភាសា។",
+   "keyPoints": [
+    "ម៉ូដែលភាសាអាចចាត់ទុកជាម៉ូដែលអរូបីអាប់អួ។",
+    "ពួកវាសន្និដ្ឋានស្ថានភាពអរូបីពីបរិបទ។",
+    "ម៉ូដែលភាសាវដ្តប្រើប្រាស់ការធ្វើវដ្តជាទោទន់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "多相循环语言模型",
+   "summary": "语言模型可以被视为一种潜变量模型，从上下文中推断潜状态并从中解码下一个词元。循环语言模型使用循环作为这种推断的归纳偏置。它们将一层区块重复应用于潜状态。",
+   "impact": "这项关于循环语言模型的研究可能会为开发人员和研究人员提供关于潜状态推断的新方法。它可能会影响语言模型通过重复层区块来解码下一个词元的方式。",
+   "keyPoints": [
+    "语言模型可被视为潜变量模型。",
+    "它们从上下文中推断潜状态以解码下一个词元。",
+    "循环语言模型使用循环作为归纳偏置。",
+    "它们将一层区块重复应用于潜状态。"
+   ]
+  },
+  "ko": {
+   "title": "다중 위상 루프 언어 모델",
+   "summary": "언어 모델은 문맥에서 잠재 상태를 추론하고 그로부터 다음 토큰을 디코딩하는 잠재 변수 모델로 볼 수 있다. 루프 언어 모델은 이 추론을 위한 귀납적 편향으로 루프를 사용한다. 이들은 잠재 상태에 레이어 블록을 반복적으로 적용한다.",
+   "impact": "루프 언어 모델에 대한 이 연구는 개발자와 연구원에게 잠재 상태 추론을 위한 새로운 접근 방식을 제공할 수 있다. 레이어 블록의 반복을 통해 언어 모델이 다음 토큰을 디코딩하는 방식에 영향을 줄 수 있다.",
+   "keyPoints": [
+    "언어 모델은 잠재 변수 모델로 간주될 수 있다.",
+    "문맥에서 잠재 상태를 추론하여 다음 토큰을 디코딩한다.",
+    "루프 언어 모델은 귀납적 편향으로 루프를 사용한다.",
+    "잠재 상태에 하나의 레이어 블록을 반복적으로 적용한다."
+   ]
+  }
+ }
+}

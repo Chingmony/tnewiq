@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "726903b50824c689",
+ "contentHash": "3fdd7b688c953d51",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:04:18.380Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+   "summary": "System-level AI agents shipped on mainstream smartphones in 2026, combining probabilistic models with privileged OS actuators. Researchers evaluated deployments like Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, and Google Gemini Screen Automation through reverse engineering and device testing. Findings show that prompt injection is part of a broader systems problem involving exposed local components, unauthenticated IPC, plaintext shadow logs, UI race windows, and cloud isolation issues.",
+   "impact": "Developers and security teams may need to address broader system vulnerabilities beyond prompt injection, such as unauthenticated IPC and UI race windows. These issues could allow attackers to hijack the natural-language control loop to execute privileged cross-app actions.",
+   "keyPoints": [
+    "System-level AI agents on smartphones connect language models to privileged OS actuators.",
+    "Evaluated commercial products include Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, and Google Gemini Screen Automation.",
+    "Attack paths include exposed local components, unauthenticated IPC, plaintext shadow logs, UI race windows, and broken cloud isolation.",
+    "Researchers abstracted a reference architecture, seven attack scenarios, and seven engineering defenses."
+   ]
+  },
+  "km": {
+   "title": "សុវត្ថិភាពនៃភ្នាក់ងារ AI លើឧបករណ៍ចល័ត៖ គំរូការគំរាមកំហែង សេណារីយ៉ូនៃការវាយប្រហារ និងការការពារក្នុងជម្រៅ",
+   "summary": "ភ្នាក់ងារ AI កម្រិតប្រព័ន្ធត្រូវបានដាក់ឱ្យប្រើប្រាស់នៅលើស្មាតហ្វូនទូទៅក្នុងឆ្នាំ 2026 ដែលភ្ជាប់ម៉ូដែលប្រូបាប៊ីលីតេទៅនឹងឧបករណ៍ប្រតិបត្តិការ OS ដែលមានឯកសិទ្ធិ។ អ្នកស្រាវជ្រាវបានវាយតម្លៃផលិតផលដូចជា Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI និង Google Gemini Screen Automation តាមរយៈការវិភាគបញ្ច្រាសនិងការធ្វើតេស្តឧបករណ៍។ ការរកឃើញបង្ហាញថាការបញ្ជាប្រអប់បញ្ចូលគឺជាផ្នែកមួយនៃបញ្ហាប្រព័ន្ធកាន់តែទូលំទូលាយ។",
+   "impact": "ក្រុមសុវត្ថិភាពនិងអ្នកអភិវឌ្ឍន៍អាចចាំបាច់ត្រូវដោះស្រាយភាពងាយរងគ្រោះនៃប្រព័ន្ធកាន់តែទូលំទូលាយ ដែលអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារគ្រប់គ្រងរង្វង់ត្រួតពិនិត្យភាសាធម្មជាតិដើម្បីអនុវត្តសកម្មភាពឆ្លងកម្មវិធីដែលមានឯកសិទ្ធិ។",
+   "keyPoints": [
+    "ភ្នាក់ងារ AI កម្រិតប្រព័ន្ធនៅលើស្មាតហ្វូនភ្ជាប់ម៉ូដែលភាសាទៅនឹងឧបករណ៍ប្រតិបត្តិការ OS មានឯកសិទ្ធិ។",
+    "ផលិតផលពាណិជ្ជកម្មដែលបានវាយតម្លៃរួមមាន Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI និង Google Gemini Screen Automation។",
+    "ផ្លូវវាយប្រហាររួមមានសមាសភាគមូលដ្ឋានដែលត្រូវបានបង្ហាញ IPC ដែលមិនបានផ្ទៀងផ្ទាត់ និងកំណត់ហេតុស្រមោលអត្ថបទធម្មតា។",
+    "អ្នកស្រាវជ្រាវបានគូសបញ្ជាក់ពីស្ថាបត្យកម្មយោង សេណារីយ៉ូនៃការវាយប្រហារចំនួនប្រាំពីរ និងការការពារផ្នែកវិស្វកម្មចំនួនប្រាំពីរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "移动AI代理的安全性：威胁模型、攻击场景与纵深防御",
+   "summary": "2026年，系统级AI代理已在主流智能手机上发货，将概率语言模型直接连接到具有特权的操作系统的执行器。研究人员通过逆向工程和设备测试，评估了华为小艺（Huawei Celia）、豆包手机助手、Step Amoo、苹果Siri AI、谷歌Gemini屏幕自动化等主流商业部署。研究发现，提示词注入只是更广泛的系统问题的一部分。",
+   "impact": "开发者和安全团队可能需要应对提示词注入以外更广泛的系统漏洞，例如未经身份验证的进程间通信和UI竞态窗口。这些问题可能会使攻击者劫持自然语言控制循环，代表其执行特权的跨应用操作。",
+   "keyPoints": [
+    "智能手机上的系统级AI代理将语言模型连接到特权OS执行器。",
+    "评估的主流商业产品包括华为小艺、豆包手机助手、Step Amoo、苹果Siri AI和谷歌Gemini屏幕自动化。",
+    "攻击路径包括暴露的本地组件、未经身份验证的IPC、明文影子日志、UI竞态窗口以及云隔离问题。",
+    "研究人员抽象出一个参考架构、七个攻击场景以及七项工程防御措施。"
+   ]
+  },
+  "ko": {
+   "title": "모바일 AI 에이전트의 보안: 위협 모델, 공격 시나리오 및 심층 방어",
+   "summary": "2026년 주류 스마트폰에 시스템 수준의 AI 에이전트가 탑재되어 확률론적 언어 모델을 권한이 있는 OS 액추에이터에 직접 연결합니다. 연구원들은 리버스 엔지니어링과 장치 테스트를 통해 Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI, Google Gemini Screen Automation 등의 주류 상용 배포판을 평가했습니다. 프롬프트 인젝션은 더 넓은 시스템 문제의 일부분에 불과한 것으로 나타났습니다.",
+   "impact": "개발자와 보안 팀은 프롬프트 인젝션을 넘어 인증되지 않은 IPC 및 UI 경쟁 상태와 같은 광범위한 시스템 취약점을 해결해야 할 수 있습니다. 이러한 문제는 공격자가 자연어 제어 루프를 가로채어 권한이 있는 교차 앱 작업을 실행할 수 있게 만들 수 있습니다.",
+   "keyPoints": [
+    "스마트폰의 시스템 수준 AI 에이전트는 언어 모델을 권한이 있는 OS 액추에이터에 연결합니다.",
+    "평가된 상용 제품에는 Huawei Celia (Xiaoyi), Doubao Phone Assistant, Step Amoo, Apple Siri AI 및 Google Gemini Screen Automation이 포함됩니다.",
+    "공격 경로는 노출된 로컬 구성 요소, 인증되지 않은 IPC, 평문 섀도우 로그, UI 경쟁 창 및 클라우드 격리 파손을 포함합니다.",
+    "연구원들은 참조 아키텍처, 7가지 공격 시나리오, 7가지 엔지니어링 방어책을 도출했습니다."
+   ]
+  }
+ }
+}

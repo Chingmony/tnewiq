@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "504b75f0327cfb73",
+ "contentHash": "c105b0a54d228057",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T06:05:52.488Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Positional Inference for Stronger Attacks on Language Models",
+   "summary": "Optimization-based adversarial attacks on large language models perform coordinate descent over a fixed set of token positions. While seminal works focus exclusively on suffix-based attacks, recent studies suggest that inserting tokens into alternate positions such as prefixes can affect outcomes.",
+   "impact": "Security teams and developers may need to consider alternative token insertion positions when evaluating and strengthening the robustness of large language models against adversarial attacks.",
+   "keyPoints": [
+    "Optimization-based adversarial attacks use coordinate descent over fixed token positions.",
+    "Early works concentrated primarily on suffix-based attacks.",
+    "Recent studies explore inserting tokens into alternate positions like prefixes."
+   ]
+  },
+  "km": {
+   "title": "ការសន្និដ្ឋានទីតាំងសម្រាប់ការវាយប្រហារខ្លាំងជាងមុនលើម៉ូដែលភាសា",
+   "summary": "ការវាយប្រហារតាមបែបអុបទិសាយសិនលើម៉ូដែលភាសាខ្នាតធំធ្វើការកាត់បន្ថយសម្របសម្រួលលើទីតាំងថូខិនដែលបានកំណត់។ ខណៈពេលដែលការងារមុនៗផ្តោតតែលើការវាយប្រហារផ្អែកលើបច្ច័យ ការសិក្សាថ្មីៗបង្ហាញថាការបញ្ចូលថូខិនទៅក្នុងទីតាំងផ្សេងទៀតអាចប៉ះពាល់ដល់លទ្ធផល។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចនឹងត្រូវពិចារណាលើទីតាំងបញ្ចូលថូខិនផ្សេងទៀតនៅពេលវាយតម្លៃនិងពង្រឹងភាពរឹងមាំនៃម៉ូដែលភាសាខ្នាតធំប្រឆាំងនឹងការវាយប្រហារ។",
+   "keyPoints": [
+    "ការវាយប្រហារ adversarial ប្រើប្រាស់ coordinate descent លើទីតាំងថូខិនដែលបានកំណត់។",
+    "ការងារដំបូងៗផ្តោតសំខាន់លើការវាយប្រហារផ្អែកលើបច្ច័យ។",
+    "ការសិក្សាថ្មីៗស្វែងយល់ពីការបញ្ចូលថូខិនទៅក្នុងទីតាំងជំនួសផ្សេងទៀត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "位置推断助力对语言模型更强攻击",
+   "summary": "基于优化的对大型语言模型的对抗性攻击对一组固定的标记位置执行坐标下降。虽然开创性的工作完全集中于基于后缀的攻击，但最近的研究表明将标记插入到替代位置可能会产生影响。",
+   "impact": "安全团队和开发人员在评估和增强大型语言模型抵御对抗性攻击的鲁棒性时，可能需要考虑替代的标记插入位置。",
+   "keyPoints": [
+    "基于优化的对抗性攻击对固定的标记位置执行坐标下降。",
+    "早期工作主要集中在基于后缀的攻击上。",
+    "近期研究探讨了将标记插入到前缀等替代位置的情况。"
+   ]
+  },
+  "ko": {
+   "title": "언어 모델에 대한 더 강력한 공격을 위한 위치 추론",
+   "summary": "대형 언어 모델에 대한 최적화 기반 적대적 공격은 고정된 토큰 위치 집합에 대해 좌표 하강법을 수행합니다. 초기 연구들은 접미사 기반 공격에만 집중했으나 최근 연구들은 대체 위치에 토큰을 삽입하는 것을 시사합니다.",
+   "impact": "보안 팀과 개발자는 적대적 공격에 대한 대형 언어 모델의 견고성을 평가하고 강화할 때 대체 토큰 삽입 위치를 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "최적화 기반 적대적 공격은 고정된 토큰 위치에 대해 좌표 하강법을 수행합니다.",
+    "초기 연구들은 접미사 기반 공격에만 집중했습니다.",
+    "최근 연구들은 접두사 같은 대체 위치에 토큰을 삽입하는 방안을 탐구합니다."
+   ]
+  }
+ }
+}
