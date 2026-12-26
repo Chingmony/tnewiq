@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "149ec3918dc07168",
+ "contentHash": "9f22cd6a15c80e9b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:13:51.504Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "GeoMo: Geometry Is Enough for Camera-Motion Recognition",
+   "summary": "Researchers have introduced GeoMo, a system that drops language models in favor of direct geometric measurement for camera-motion recognition. By measuring optical flow, point tracks, and camera trajectories using the frozen 3D model DA3 read with a single temporal convolution, GeoMo outperforms vision-language models across multiple benchmarks. It achieves scores of 87.8 on ShotBench, 88.9 on CineTechBench, and 82.7 mAP on CameraBench.",
+   "impact": "This approach could offer developers and researchers a more efficient alternative to vision-language models for video analysis tasks, utilizing significantly fewer parameters while improving accuracy and reducing confusion on parallax-heavy motions.",
+   "keyPoints": [
+    "GeoMo uses geometric measurements like optical flow, point tracks, and camera trajectory instead of vision-language models.",
+    "It outperforms eleven evaluated vision-language models across four benchmarks.",
+    "It achieves 87.8 on ShotBench, 88.9 on CineTechBench, and 82.7 mAP on CameraBench.",
+    "GeoMo has 9 to 22 times fewer parameters than the compared vision-language models."
+   ]
+  },
+  "km": {
+   "title": "GeoMo៖ ធរណីមាត្រគឺគ្រប់គ្រាន់សម្រាប់ការសម្គាល់ចលរួមកាមេរ៉ា",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំប្រព័ន្ធ GeoMo ដែលលុបចោលម៉ូដែលភាសា ហើយងាកមកប្រើប្រាស់ការវាស់វែងធរណីមាត្រផ្ទាល់សម្រាប់ការសម្គាល់ចលនាកាមេរ៉ា។ តាមរយៈការវាស់វែងលំហូរអុបទិក ដានពិន្ទុ និងគន្លងកាមេរ៉ាពីម៉ូដែល DA3 ដែលត្រូវបានអានដោយប្រើកម្រិតបញ្ជូនបណ្តោះអាសន្នតែមួយ GeoMo ទទួលបានលទ្ធផលល្អជាងម៉ូដែលចក្ខុវិស័យ-ភាសាលើបទដ្ឋានសាកល្បងជាច្រើន។ វាទទួលបានពិន្ទុ 87.8 លើ ShotBench, 88.9 លើ CineTechBench និង 82.7 mAP លើ CameraBench។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវជម្រើសដែលមានប្រសិទ្ធភាពជាងមុនសម្រាប់កិច្ចការវិភាគវីដេអូ ដោយប្រើប៉ារ៉ាម៉ែត្រតិចជាងមុនយ៉ាងច្រើន និងកាត់បន្ថយការច្រឡំលើចលនាស្រដៀងគ្នា។",
+   "keyPoints": [
+    "GeoMo ប្រើប្រាស់ការវាស់វែងធរណីមាត្រជំនួសឱ្យម៉ូដែលចក្ខុវិស័យ-ភាសា។",
+    "វាមានដំណើរការល្អជាងម៉ូដែលចក្ខុវិស័យ-ភាសាចំនួនដប់មួយលើបទដ្ឋានសាកល្បងចំនួនបួន។",
+    "វាទទួលបានពិន្ទុ 87.8 លើ ShotBench, 88.9 លើ CineTechBench និង 82.7 mAP លើ CameraBench។",
+    "GeoMo មានប៉ារ៉ាម៉ែត្រតិចជាងម៉ូដែលចក្ខុវិស័យ-ភាសាចំនួន ៩ ទៅ ២២ ដង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GeoMo：几何学足以实现相机运动识别",
+   "summary": "研究人员推出了GeoMo系统，该系统放弃了语言模型，转而通过直接的几何测量来进行相机运动识别。通过使用冻结的3D模型DA3测量光流、点轨迹和相机轨迹，并结合单一的时间卷积读取，GeoMo在多个基准测试中超越了视觉语言模型。它在ShotBench上得分为87.8，在CineTechBench上得分为88.9，在CameraBench上达到82.7 mAP。",
+   "impact": "这种方法可以为开发人员和研究人员提供一种更高效的视频分析替代方案，在显著减少参数数量的同时提高准确性并降低视差运动混淆的可能性。",
+   "keyPoints": [
+    "GeoMo使用光流、点轨迹和相机轨迹等几何测量方法，而非视觉语言模型。",
+    "它在四个基准测试中优于十一个视觉语言模型。",
+    "它在ShotBench、CineTechBench和CameraBench上分别取得了87.8、88.9和82.7 mAP的成绩。",
+    "GeoMo的参数量比视觉语言模型少9到22倍。"
+   ]
+  },
+  "ko": {
+   "title": "GeoMo: 카메라 모션 인식을 위한 기하학의 충분성",
+   "summary": "연구진은 카메라 모션 인식을 위해 언어 모델을 배제하고 직접적인 기하학적 측정 방식을 사용하는 GeoMo 시스템을 선보였습니다. 단일 시간 합성곱으로 읽어들이는 고정된 3D 모델 DA3를 통해 광학 흐름, 점 궤적 및 카메라 궤적을 측정함으로써, GeoMo는 여러 벤치마크에서 비전-언어 모델보다 우수한 성능을 기록했습니다. ShotBench에서 87.8점, CineTechBench에서 88.9점, CameraBench에서 82.7 mAP를 기록했습니다.",
+   "impact": "이 접근 방식은 개발자와 연구원들에게 비디오 분석 작업을 위한 더 효율적인 대안을 제공할 수 있으며, 훨씬 더 적은 파라미터를 사용하면서도 정확도를 높이고 시차 기반 모션에서의 혼동을 줄여줍니다.",
+   "keyPoints": [
+    "GeoMo는 비전-언어 모델 대신 광학 흐름, 점 궤적, 카메라 궤적과 같은 기하학적 측정을 사용합니다.",
+    "4개의 벤치마크에서 평가된 11개의 비전-언어 모델보다 뛰어난 성능을 보입니다.",
+    "ShotBench 87.8점, CineTechBench 88.9점, CameraBench 82.7 mAP를 달성했습니다.",
+    "GeoMo는 비전-언어 모델보다 9배에서 22배 적은 파라미터를 가지고 있습니다."
+   ]
+  }
+ }
+}

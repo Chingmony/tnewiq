@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "be060a3394a121be",
+ "contentHash": "2511c5a844bd40fe",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:10:27.918Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+   "summary": "Researchers presented CS-IF, a benchmark of 5,977 conversations across ten language pairs, to evaluate how models handle instruction following during code-switching. They found that all 13 evaluated models perform worse under code-switching by 24 to 56 percentage points compared to English twins. The performance loss is split into drift, which is replying in the wrong language, and parsing failure, which involves missing constraints. Fine-tuning models on verified answers to English twins recovered 90 to 93 percent of the performance gap in three of four models.",
+   "impact": "This research could help developers understand why bilingual user requests cause models to fail. Security and development teams may use these findings and the released dataset to improve instruction adherence across mixed-language inputs.",
+   "keyPoints": [
+    "CS-IF contains 5,977 conversations across ten language pairs with English twins.",
+    "All 13 evaluated models performed 24 to 56 percentage points worse under code-switching.",
+    "Loss is divided into language drift and parsing failure.",
+    "Fine-tuning on English twin answers recovered 90 to 93 percent of the performance gap in three of four models."
+   ]
+  },
+  "km": {
+   "title": "ការរសាត់គឺងាយស្រួល ការញែកគឺពិបាក៖ ការវិភាគ និងកែតម្រូវការធ្វើតាមការណែនាំក្រោមការប្តូរភាសា",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញ CS-IF ដែលជាកម្រងសាកល្បងមានការសន្ទនាចំនួន 5,977 ឆ្លងកាត់គូភាសាចំនួនដប់ ដើម្បីវាយតម្លៃពីរបៀបដែលម៉ូដែលគ្រប់គ្រងការធ្វើតាមការណែនាំក្នុងអំឡុងពេលប្តូរភាសា។ ពួកគេបានរកឃើញថា ម៉ូដែលទាំង 13 ដែលបានវាយតម្លៃគឺធ្វើបានអាក្រក់ជាងមុនក្រោមការប្តូរភាសាពី 24 ទៅ 56 ពិន្ទុភាគរយ។ ការខាតបង់នេះត្រូវបានបែងចែកទៅជាការរសាត់និងការបរាជ័យក្នុងការញែក។ ការលៃតម្រូវម៉ូដែលល្អិតល្អន់លើចម្លើយដែលបានផ្ទៀងផ្ទាត់អាចងើបឡើងវិញពី 90 ទៅ 93 ភាគរយនៃគម្លាតនេះ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍យល់ពីមូលហេតុដែលសំណើភាសាពីរធ្វើឱ្យម៉ូដែលបរាជ័យ។ ក្រុមសុវត្ថិភាពនិងការអភិវឌ្ឍន៍អាចប្រើប្រាស់ការរកឃើញទាំងនេះដើម្បីកែលម្អការអនុវត្តតាមការណែនាំ។",
+   "keyPoints": [
+    "CS-IF មានការសន្ទនាចំនួន 5,977 ឆ្លងកាត់គូភាសាចំនួនដប់។",
+    "ម៉ូដែលទាំង 13 មានការធ្លាក់ចុះពី 24 ទៅ 56 ពិន្ទុភាគរយក្រោមការប្តូរភាសា។",
+    "ការខាតបង់ត្រូវបានបែងចែកជាការរសាត់ភាសា និងការបរាជ័យក្នុងការញែក។",
+    "ការលៃតម្រូវល្អិតល្អន់អាចស្តារគម្លាតដំណើរការឡើងវិញពី 90 ទៅ 93 ភាគរយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "漂移容易，解析艰难：诊断与修复代码转换下的指令遵循",
+   "summary": "研究人员提出了CS-IF，这是一个包含来自十个语言对的5977个对话的基准测试，用于评估模型在代码转换（CS）下如何遵循指令。他们发现，所有评估的13个模型在代码转换下的表现均下降了24至56个百分点。性能损失分为回复错误语言的漂移以及丢失约束的解析失败。通过使用英语孪生数据的验证答案对模型进行微调，在四个模型中的三个恢复了90%到93%的性能差距。",
+   "impact": "这项研究可以帮助开发人员理解为什么双语用户的请求会导致模型失败。安全和开发团队可能会利用这些发现和发布的数据集来改善混合语言输入下的指令依从性。",
+   "keyPoints": [
+    "CS-IF包含跨十个语言对的5977个对话及其英语孪生数据。",
+    "所有13个被评估的模型在代码转换下表现下降了24至56个百分点。",
+    "性能损失分为语言漂移和解析失败。",
+    "针对英语孪生答案的微调在四个模型中的三个恢复了90%至93%的差距。"
+   ]
+  },
+  "ko": {
+   "title": "드리프트는 쉽고 파싱은 어렵다: 코드 스위칭 환경에서의 지시 따르기 진단 및 수정",
+   "summary": "연구진은 코드 스위칭 하에서 모델이 지시를 따르는 방식을 평가하기 위해 10개 언어 쌍에 걸친 5,977개의 대화로 구성된 벤치마크인 CS-IF를 발표했습니다. 평가된 13개 모델 모두 코드 스위칭 환경에서 24~56 퍼센트 포인트 더 저조한 성능을 보였습니다. 성능 저하는 잘못된 언어로 답변하는 드리프트와 제약 조건을 놓치는 파싱 실패로 나뉩니다. 영어 쌍의 검증된 답변으로 모델을 미세 조정하면 네 개 모델 중 세 개에서 성능 격차의 90~93퍼센트를 회복할 수 있었습니다.",
+   "impact": "이 연구는 개발자들이 이중언어 사용자 요청이 모델 오류를 유발하는 이유를 이해하는 데 도움을 줄 수 있습니다. 보안 및 개발 팀은 이 연구 결과와 공개된 데이터셋을 사용하여 혼합 언어 입력 전반에서 지시 준수 능력을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "CS-IF는 10개 언어 쌍에 걸친 5,977개의 대화와 영어 쌍을 포함합니다.",
+    "평가된 13개 모델 모두 코드 스위칭 하에서 24~56 퍼센트 포인트 저조한 성능을 기록했습니다.",
+    "성능 저하는 언어 드리프트와 파싱 실패로 나뉩니다.",
+    "영어 쌍 답변에 대한 미세 조정을 통해 네 개 모델 중 세 개에서 90~93퍼센트의 격차를 회복했습니다."
+   ]
+  }
+ }
+}

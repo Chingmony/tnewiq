@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5b2ccfa473a2acb6",
+ "contentHash": "42c3d8586e88b26e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:13:18.634Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation",
+   "summary": "Researchers explore the loss of plasticity in continual reinforcement learning and introduce COET, a framework based on orthogonal equivalence transformations. COET applies orthogonal transformations to both sides of each hidden weight matrix to preserve initial singular values without adding spectral penalties. The approach utilizes efficient approximations of the exponential map, the Cayley transform, or the polar retraction alongside a consistent update rule.",
+   "impact": "This method could help developers and researchers mitigate the loss of plasticity in continual reinforcement learning agents. By avoiding spectral penalties on task loss and reducing computational costs through efficient approximations, the framework may offer a more viable approach for maintaining adaptability across multiple tasks.",
+   "keyPoints": [
+    "Loss of plasticity in continual reinforcement learning causes a gradual decline in an agent's ability to learn new tasks.",
+    "The proposed COET framework uses orthogonal equivalence transformations to preserve initial singular values without adding a spectral penalty to task loss.",
+    "Efficient approximations and local error bounds are introduced for the exponential map, the Cayley transform, and the polar retraction.",
+    "Experiments were conducted on MetaWorld, the DeepMind Control Suite, and Procgen."
+   ]
+  },
+  "km": {
+   "title": "ការបង្កើនភាពបត់បែនក្នុងការរៀនពង្រឹងបន្តបន្ទាប់តាមរយៈការបំប្លែងសមមូលអរតូហ្គោណាល់",
+   "summary": "អ្នកស្រាវជ្រាវបានស្វែងយល់ពីការបាត់បង់ភាពបត់បែនក្នុងការរៀនពង្រឹងបន្តបន្ទាប់ ហើយបានណែនាំ COET ដែលជាក្របខ័ណ្ឌមួយផ្អែកលើការបំប្លែងសមមូលអរតូហ្គោណាល់។ COET អនុវត្តការបំប្លែងអរតូហ្គោណាល់ទៅលើភាគីទាំងពីរនៃម៉ាទ្រីសទម្ងន់នីមួយៗ ដើម្បីរក្សាតម្លៃឯកវចនៈដំបូងដោយមិនចាំបាច់បន្ថែមការពិន័យវិសាលគម។ វិធីសាស្ត្រនេះប្រើប្រាស់ការ approximating ប្រកបដោយប្រសិទ្ធភាពនៃផែនទីអិចស្ប៉ូណង់ស្យែល ការបំប្លែង Cayley ឬការទាញយកប៉ូលរួមជាមួយច្បាប់អាប់ដេតជាប់លាប់។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវក្នុងការកាត់បន្ថយការបាត់បង់ភាពបត់បែននៅក្នុងភ្នាក់ងាររៀនពង្រឹងបន្តបន្ទាប់។ តាមរយៈការជៀសវាងការពិន័យវិសាលគមលើការខាតបង់ភារកិច្ច និងការកាត់បន្ថយការចំណាយលើការគណនា ក្របខ័ណ្ឌនេះអាចផ្តល់នូវដំណោះស្រាយដែលមាននិរន្តរភាពជាងមុន។",
+   "keyPoints": [
+    "ការបាត់បង់ភាពបត់បែនក្នុងការរៀនពង្រឹងបន្តបន្ទាប់ធ្វើឱ្យសមត្ថភាពរបស់ភ្នាក់ងារក្នុងការរៀនកិច្ចការថ្មីថយចុះបន្តិចម្តងៗ។",
+    "ក្របខ័ណ្ឌ COET ប្រើប្រាស់ការបំប្លែងសមមូលអរតូហ្គោណាល់ដើម្បីរក្សាតម្លៃឯកវចនៈដំបូង។",
+    "ការ approximating ប្រកបដោយប្រសិទ្ធភាពត្រូវបានបង្ហាញសម្រាប់ផែនទីអិចស្ប៉ូណង់ស្យែល ការបំប្លែង Cayley និងការទាញយកប៉ូល។",
+    "ការពិសោធន៍ត្រូវបានធ្វើឡើងនៅលើ MetaWorld, DeepMind Control Suite និង Procgen។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过正交等价变换提高持续强化学习中的可塑性",
+   "summary": "研究人员探讨了持续强化学习中的可塑性丧失问题，并提出了COET，这是一个基于正交等价变换的框架。COET将正交变换应用于每个隐藏权重矩阵的两侧，在不向任务损失添加谱惩罚的情况下保留初始奇异值。该方法利用指数映射、凯莱变换或极坐标收缩的高效近似值以及一致的更新规则。",
+   "impact": "该方法可能帮助开发人员和研究人员缓解持续强化学习智能体中可塑性的丧失。通过避免对任务损失进行谱惩罚并通过高效近似降低计算成本，该框架可能会提供一种更可行的方案来保持对多个任务的适应性。",
+   "keyPoints": [
+    "持续强化学习中的可塑性丧失会导致智能体学习新任务的能力逐渐下降。",
+    "提出的COET框架使用正交等价变换来保留初始奇异值，而无需在任务损失中添加谱惩罚。",
+    "为指数映射、凯莱变换和极坐标收缩引入了高效的近似方法和局部误差界限。",
+    "在MetaWorld、DeepMind Control Suite和Procgen上进行了实验评估。"
+   ]
+  },
+  "ko": {
+   "title": "직교 등가 변환을 통한 지속적 강화 학습의 가소성 향상",
+   "summary": "연구원들은 지속적 강화 학습에서 가소성 상실 현상을 조사하고 직교 등가 변환을 기반으로 하는 프레임워크인 COET를 제안합니다. COET는 각 숨겨진 가중치 행렬의 양쪽에 직교 변환을 적용하여 작업 손실에 스펙트럼 벌점을 추가하지 않고 초기 특이값을 보존합니다. 이 접근 방식은 일관된 업데이트 규칙과 함께 지수 맵, 케일리 변환 또는 극수축의 효율적인 근사치를 활용합니다.",
+   "impact": "이 방법은 개발자와 연구원이 지속적 강화 학습 에이전트의 가소성 상실을 완화하는 데 도움을 줄 수 있습니다. 작업 손실에 대한 스펙트럼 벌점을 피하고 효율적인 근사치를 통해 계산 비용을 절감함으로써, 이 프레임워크는 여러 작업에 걸쳐 적응성을 유지하기 위한 보다 실용적인 접근 방식을 제공할 수 있습니다.",
+   "keyPoints": [
+    "지속적 강화 학습에서의 가소성 상실은 새로운 훈련 작업에 대한 에이전트의 학습 능력을 점진적으로 저하시킵니다.",
+    "제안된 COET 프레임워크는 직교 등가 변환을 사용하여 작업 손실에 스펙트럼 벌점을 추가하지 않고 초기 특이값을 보존합니다.",
+    "지수 맵, 케일리 변환 및 극수축에 대한 효율적인 근사치와 로컬 오차 범위를 제시합니다.",
+    "MetaWorld, DeepMind Control Suite, Procgen에서 실험을 수행하여 가소성 보존 능력을 평가했습니다."
+   ]
+  }
+ }
+}

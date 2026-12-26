@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2f3e7c8dffc5fe4c",
+ "contentHash": "9e70887d8ab057b9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:13:28.704Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Expanders meet expressivity -- universal approximation and depth separation in sparse ReLU networks",
+   "summary": "Researchers studied how sparse a subnetwork can be while preserving universal approximation at the minimum width of a dense ReLU network. They found that regular expanders can preserve the sharp width threshold d+1 for uniform approximation using a constant number of connections per neuron. Furthermore, they demonstrated depth separation by showing that expanders can approximate certain functions and compute the mean of inputs in substantially fewer layers compared to a ring network.",
+   "impact": "This research could help developers and researchers design more efficient sparse architectures by demonstrating that expander-based subnetworks maintain approximation capabilities with fewer connections and layers.",
+   "keyPoints": [
+    "Regular expanders preserve the sharp width threshold d+1 for uniform approximation of continuous scalar functions.",
+    "Subnetworks can attain minimum width with a constant number of connections per neuron.",
+    "The expander computes the mean of n inputs in logarithmic layers, whereas a ring requires linear layers."
+   ]
+  },
+  "km": {
+   "title": "ឧបករណ៍ពង្រីកជួបនឹងភាពបង្ហាញ - ការប៉ាន់ប្រមាណជាសកល និងការបំបែកជម្រៅនៅក្នុងបណ្តាញ sparse ReLU",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីរបៀបដែល subnetwork អាចមានភាពស្តើង ខណៈពេលដែលរក្សាការប៉ាន់ប្រមាណជាសកលនៅទទឹងអប្បបរមារបស់បណ្តាញ dense ReLU ។ ពួកគេបានរកឃើញថា regular expanders អាចរក្សាដែនកំណត់ទទឹង d+1 សម្រាប់ការប៉ាន់ប្រមាណឯកសណ្ឋានដោយប្រើចំនួនការតភ្ជាប់ថេរក្នុងមួយណឺរូន ។ លើសពីនេះ ពួកគេបានបង្ហាញពីការបំបែកជម្រៅ ដែលបង្ហាញថា expanders អាចប៉ាន់ប្រមាណមុខងារជាក់លាក់នៅក្នុងស្រទាប់តិចជាងមុន ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវក្នុងការរចនាស្ថាបត្យកម្ម sparse ដែលមានប្រសិទ្ធភាពជាងមុនដោយរក្សាសមត្ថភាពប៉ាន់ប្រមាណជាមួយការតភ្ជាប់ និងស្រទាប់តិចជាង ។",
+   "keyPoints": [
+    "Regular expanders រក្សាដែនកំណត់ទទឹង d+1 សម្រាប់ការប៉ាន់ប្រមាណឯកសណ្ឋាន ។",
+    "Subnetworks អាចសម្រេចបានទទឹងអប្បបរមាជាមួយនឹងចំនួនការតភ្ជាប់ថេរក្នុងមួយណឺរូន ។",
+    "Expander គណនាក្នុងស្រទាប់ logarithmic ខណៈពេលដែល ring ត្រូវការស្រទាប់ linear ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "扩张器遇上表达能力 -- 稀疏 ReLU 网络中的通用逼近与深度分离",
+   "summary": "研究人员探讨了子网络在保持密集 ReLU 网络最小宽度的通用逼近能力时可以有多稀疏。他们发现，正则扩张器能够在使用每神经元恒定连接数的情况下，保持均匀逼近所需的尖锐宽度阈值 d+1。此外，他们通过证明扩张器可以用明显更少的层数近似某些函数，展示了深度分离特性。",
+   "impact": "这项研究可能帮助开发人员和研究人员设计出更高效的稀疏架构，证明基于扩张器的子网络可以用更少的连接和层数维持逼近能力。",
+   "keyPoints": [
+    "正则扩张器为连续标量函数的均匀逼近保留了 d+1 的尖锐宽度阈值。",
+    "子网络能够以每个神经元恒定数量的连接达到此最小宽度。",
+    "扩张器在对数层数内计算平均值，而环形网络需要线性层数。"
+   ]
+  },
+  "ko": {
+   "title": "익스팬더와 표현력의 만남 -- 희소 ReLU 네트워크에서의 보편적 근사 및 깊이 분리",
+   "summary": "연구원들은 밀집 ReLU 네트워크의 최소 너비에서 보편적 근사를 유지하면서 서브네트워크가 얼마나 희소해질 수 있는지 연구했습니다. 정규 익스팬더는 뉴런당 고정된 연결 수를 사용하여 균등 근사에 대한 날카로운 너비 임계값 d+1을 유지할 수 있음을 발견했습니다. 또한 익스팬더가 링 네트워크에 비해 훨씬 적은 레이어에서 특정 함수를 근사할 수 있음을 보여주어 깊이 분리를 입증했습니다.",
+   "impact": "이 연구는 익스팬더 기반 서브네트워크가 더 적은 연결과 레이어로 근사 기능을 유지함을 보여줌으로써 개발자와 연구원들이 더 효율적인 희소 아키텍처를 설계하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "정규 익스팬더는 연속 스칼라 함수의 균등 근사를 위해 d+1의 너비 임계값을 유지합니다.",
+    "서브네트워크는 뉴런당 일정한 수의 연결로 최소 너비를 달성할 수 있습니다.",
+    "익스팬더는 로그 레이어에서 평균을 계산하는 반면 링은 선형 레이어가 필요합니다."
+   ]
+  }
+ }
+}

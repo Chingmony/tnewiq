@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0ac33e8f30bd176a",
+ "contentHash": "4b503cbba5d53336",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:09:18.819Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "summary": "Researchers at Carnegie Mellon University have introduced FlashCUA, an open-source toolkit designed to convert open models into AI agents capable of operating a computer in real time without specialized training. Utilizing a single B300 GPU, the Qwen4-35B-A3B model with FlashCUA responds in approximately 100 milliseconds per step. This performance is about twice as fast as OpenAI's Skydive.",
+   "impact": "This development could provide developers and technology users with a faster, open-source alternative for computer-using AI agents. Security teams and developers may want to evaluate the efficiency gains and operational implications of deploying such rapid real-time AI agents.",
+   "keyPoints": [
+    "FlashCUA was created by researchers at Carnegie Mellon University.",
+    "It is an open-source toolkit that turns open models into real-time computer-operating AI agents.",
+    "Qwen4-35B-A3B achieves a response time of about 100 milliseconds per step on a single B300 GPU.",
+    "It operates roughly twice as fast as OpenAI's Skydive."
+   ]
+  },
+  "km": {
+   "title": "FlashCUA គឺជាทางเลือกแบบ open-source ដែលមានល្បឿនលឿនជំនួសឱ្យ Skydive របស់ OpenAI សម្រាប់ការប្រើប្រាស់កុំព្យូទ័រ",
+   "summary": "អ្នកស្រាវជ្រាវនៅសាកលវិទ្យាល័យ Carnegie Mellon បានបង្ហាញ FlashCUA ដែលជាชุดเครื่องมือ open-source បំប្លែងម៉ូដែលបើកចំហទៅជាភ្នាក់ងារ AI អាចដំណើរការកុំព្យូទ័រក្នុងពេលវេលាជាក់ស្តែងដោយមិនចាំបាច់មានការបណ្តុះបណ្តាលឯកទេស។ ជាមួយ FlashCUA ម៉ូដែល Qwen4-35B-A3B ឆ្លើយតបក្នុងរយៈពេលប្រហែល ១០០ មីលីវិនាទីក្នុងមួយជំហាននៅលើ GPU B300 តែមួយ ដែលលឿនជាង Skydive របស់ OpenAI ប្រហែលពីរដង។",
+   "impact": "ការអភិវឌ្ឍនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់នូវทางเลือกแบบ open-source ที่លឿនជាងមុនសម្រាប់ការប្រើប្រាស់ភ្នាក់ងារ AI บนคอมพิวเตอร์ ทีมงานด้านความปลอดภัยอาจต้องประเมินประสิทธิภาพและผลกระทบจากการปรับใช้ភ្នាក់ងារ AI ที่รวดเร็วเหล่านี้។",
+   "keyPoints": [
+    "FlashCUA ត្រូវបានបង្កើតឡើងដោយអ្នកស្រាវជ្រាវនៅសាកលវិទ្យាល័យ Carnegie Mellon។",
+    "វាគឺជាชุดเครื่องมือ open-source ที่เปลี่ยนម៉ូដែលเปิดให้เป็นភ្នាក់ងារ AI ใช้งานคอมพิวเตอร์ได้ทันที។",
+    "Qwen4-35B-A3B ឆ្លើយតបប្រហែល ១០០ មីលីវិនាទីក្នុងមួយជំហាននៅលើ GPU B300 តែមួយ។",
+    "វាដំណើរការលឿនជាង Skydive ของ OpenAI ប្រហែលពីរដង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "FlashCUA 是 OpenAI 的 Skydive 的快速开源替代方案，用于计算机操作",
+   "summary": "卡内基梅隆大学的研究人员推出了 FlashCUA，这是一个开源工具包，可将开源模型转化为能够在不需要专门培训的情况下实时操作计算机的 AI 代理。借助 FlashCUA，Qwen4-35B-A3B 在单个 B300 GPU 上每步响应时间约为 100 毫秒，速度大约是 OpenAI 的 Skydive 的两倍。",
+   "impact": "这一发展可能会为开发人员和技术用户提供一个更快、开源的计算机操作 AI 代理替代方案。开发人员和安全团队可能需要评估部署此类快速实时 AI 代理的效率提升和运营影响。",
+   "keyPoints": [
+    "FlashCUA 由卡内基梅隆大学的研究人员开发。",
+    "它是一个开源工具包，可将开源模型转换为实时操作计算机的 AI 代理。",
+    "Qwen4-35B-A3B 在单块 B300 GPU 上每步响应时间约为 100 毫秒。",
+    "其运行速度大约是 OpenAI 的 Skydive 的两倍。"
+   ]
+  },
+  "ko": {
+   "title": "FlashCUA는 컴퓨터 사용을 위해 OpenAI의 Skydive를 대체할 수 있는 빠르고 오픈 소스인 대안입니다",
+   "summary": "카네기 멜론 대학의 연구진이 특별한 교육 없이도 컴퓨터를 실시간으로 조작할 수 있는 AI 에이전트로 오픈 모델을 변환하는 오픈 소스 툴킷인 FlashCUA를 공개했습니다. FlashCUA를 사용할 경우 Qwen4-35B-A3B는 단일 B300 GPU에서 단계당 약 100밀리초 만에 응답하며, 이는 OpenAI의 Skydive보다 대략 두 배 빠른 속도입니다.",
+   "impact": "이번 개발은 개발자와 기술 사용자에게 컴퓨터를 사용하는 AI 에이전트를 위한 더 빠르고 오픈 소스인 대안을 제공할 수 있습니다. 개발자와 보안 팀은 이러한 빠른 실시간 AI 에이전트 배포의 효율성 향상과 운영상의 영향을 평가하고자 할 수 있습니다.",
+   "keyPoints": [
+    "FlashCUA는 카네기 멜론 대학의 연구진이 공개했습니다.",
+    "오픈 모델을 실시간 컴퓨터 조작 AI 에이전트로 전환하는 오픈 소스 툴킷입니다.",
+    "단일 B300 GPU에서 Qwen4-35B-A3B는 단계당 약 100밀리초의 응답 속도를 보입니다.",
+    "OpenAI의 Skydive보다 약 두 배 빠른 속도로 작동합니다."
+   ]
+  }
+ }
+}

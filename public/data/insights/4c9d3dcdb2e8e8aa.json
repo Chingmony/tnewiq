@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4c9d3dcdb2e8e8aa",
+ "contentHash": "56ef045ae5c4ca0b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:14:25.532Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+   "summary": "Recent audits show that user data deletion requests in large language model agent memories often leave behind recoverable residue. To study this, researchers present Remnant, a controlled audit that sets independent support for deleted facts and compares recovery outcomes. The findings reveal that a complete cascade removes every direct copy, but indirect references and retained entries can still allow deleted facts to be recovered.",
+   "impact": "This research could help security teams and developers better understand the limitations of deletion policies in agent memory systems. It highlights the need for broader deletion scopes or improved dependency tracking to ensure user data is thoroughly removed.",
+   "keyPoints": [
+    "Agent memory systems often retain recoverable residue after a deletion request.",
+    "Remnant is a controlled audit designed to analyze independent support of deleted facts.",
+    "A complete cascade removes every copy, but retained entries can still lead to high recovery rates for deleted information."
+   ]
+  },
+  "km": {
+   "title": "ការបំបែកសំណល់នៃការស្នើសុំលុបនៅក្នុងអង្គចងចាំភ្នាក់ងារ",
+   "summary": "ការត្រួតពិនិត្យថ្មីៗបានបង្ហាញថា ការស្នើសុំលុបទិន្នន័យរបស់អ្នកប្រើប្រាស់នៅក្នុងអង្គចងចាំភ្នាក់ងារគំរូភាសាខ្នាតធំ ມັກតែបន្សល់ទុកនូវសំណល់ដែលអាចយកមកវិញបាន។ ដើម្បីសិក្សាពីបញ្ហាទាំងនេះ អ្នកស្រាវជ្រាវបានបង្ហាញនូវ Remnant ដែលជាការត្រួតពិនិត្យគ្រប់គ្រងលើការគាំទ្រឯករាជ្យសម្រាប់ការពិតដែលបានលុប។ ការរកឃើញបានបង្ហាញថា ការលុបកំចាត់ចោលពេញលេញអាចដកចេញនូវរាល់ច្បាប់ចម្លងទាំងអស់ ប៉ុន្តែសេចក្តីយោងដោយប្រយោលនៅតែអាចអនុញ្ញាតឱ្យទិន្នន័យដែលបានលុបត្រូវបានយកមកវិញ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ឱ្យយល់កាន់តែច្បាស់អំពីដែនកំណត់នៃគោលនយោបាយលុបនៅក្នុងប្រព័ន្ធអង្គចងចាំភ្នាក់ងារ។ វាបង្ហាញពីតម្រូវការសម្រាប់វិសាលភាពលុបទូលំទូលាយ ឬការតាមដានការពឹងផ្អែកដែលប្រសើរជាងមុន ដើម្បីធានាថាទិន្នន័យអ្នកប្រើប្រាស់ត្រូវបានលុបចេញយ៉ាងហ្មត់ចត់។",
+   "keyPoints": [
+    "ប្រព័ន្ធអង្គចងចាំភ្នាក់ងារជាញឹកញាប់រក្សាទុកសំណល់ដែលអាចយកមកវិញបានបន្ទាប់ពីការស្នើសុំលុប។",
+    "Remnant គឺជាការត្រួតពិនិត្យគ្រប់គ្រងដែលត្រូវបានរចនាឡើងដើម្បីវិភាគការគាំទ្រឯករាជ្យនៃការពិតដែលបានលុប។",
+    "ការលុបពេញលេញអាចដកចេញរាល់ច្បាប់ចម្លង ប៉ុន្តែធាតុដែលនៅសល់នៅតែអាចនាំឱ្យមានអត្រាការយកមកវិញខ្ពស់សម្រាប់ព័ត៌មានដែលបានលុប។"
+   ]
+  },
+  "zh-CN": {
+   "title": "分解智能体记忆中删除请求的残留",
+   "summary": "近期的审计表明，大语言模型智能体记忆中的用户数据删除请求经常会留下可恢复的残留。为了研究这一点，研究人员提出了Remnant，这是一个受控审计，通过设计设定被删除事实的独立支持并比较恢复情况。研究结果表明，完全级联可以移除每个副本，但间接引用和保留的条目仍然可能导致被删除的事实被恢复。",
+   "impact": "这项研究可以帮助安全团队和开发人员更好地理解智能体记忆系统中删除策略的局限性。它强调了需要更广泛的删除范围或改进的依赖跟踪，以确保彻底清除用户数据。",
+   "keyPoints": [
+    "智能体记忆系统在删除请求后通常会保留可恢复的残留。",
+    "Remnant是一个受控审计，旨在分析被删除事实的独立支持。",
+    "完全级联可以移除每个副本，但保留的条目仍可能导致被删除的信息具有很高的恢复率。"
+   ]
+  },
+  "ko": {
+   "title": "에이전트 메모리에서 삭제 요청 잔여물 분해",
+   "summary": "최근 감사에 따르면 대형 언어 모델 에이전트 메모리의 사용자 데이터 삭제 요청은 종종 복구 가능한 잔여물을 남기는 것으로 나타났습니다. 이를 연구하기 위해 연구진은 삭제된 사실에 대한 독립적인 지원을 설계하고 복구 결과를 비교하는 통제된 감사인 Remnant를 제시했습니다. 연구 결과 완전한 캐스케이드는 모든 복사본을 제거하지만, 간접적인 참조나 유지된 항목으로 인해 삭제된 사실이 여전히 복구될 수 있는 것으로 나타났습니다.",
+   "impact": "이번 연구는 보안 팀과 개발자가 에이전트 메모리 시스템의 삭제 정책 한계를 더 잘 이해하는 데 도움이 될 수 있습니다. 사용자 데이터가 철저히 제거되도록 보장하기 위해 더 넓은 삭제 범위나 개선된 종속성 추적의 필요성을 강조합니다.",
+   "keyPoints": [
+    "에이전트 메모리 시스템은 삭제 요청 후 종종 복구 가능한 잔여물을 유지합니다.",
+    "Remnant는 삭제된 사실의 독립적인 지원을 분석하도록 설계된 통제된 감사입니다.",
+    "완전한 캐스케이드는 모든 복사본을 제거하지만, 유지된 항목은 삭제된 정보의 높은 복구율로 이어질 수 있습니다."
+   ]
+  }
+ }
+}

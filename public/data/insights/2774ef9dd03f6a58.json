@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2774ef9dd03f6a58",
+ "contentHash": "6e9866e52d47564f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:12:56.389Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+   "summary": "Researchers studied sequential decision-making tasks to identify a reward-maximising policy while abiding by unknown safety and resource constraints. They focused on the multi-armed bandit setting where pulling each arm yields correlated, noisy reward and cost signals. The team derived information-theoretic lower bounds for unstructured and linear bandits with multiple linear constraints and designed an algorithmic framework named PRUNE.",
+   "impact": "This research could help developers and researchers working on sequential decision-making and adaptive systems to better understand optimal policy identification under uncertainty. The PRUNE algorithmic framework may provide a way to handle sampling and stopping with safely optimal recommendations in relevant applications.",
+   "keyPoints": [
+    "Studied the identification of a safe and optimal policy with a fixed confidence level in multi-armed bandits.",
+    "Derived information-theoretic lower bounds for identifying safe and epsilon-optimal policies with multiple linear constraints.",
+    "Designed the PRUNE algorithmic framework to handle sampling and stopping based on sequentially estimated reward and cost means.",
+    "Proved that PRUNE is delta-correct and asymptotically optimal for unstructured Gaussian bandits with unknown linear constraints."
+   ]
+  },
+  "km": {
+   "title": "សុវត្ថិភាពនិងប្រសិទ្ធភាព៖ ការស្វែងរកសុទ្ធនៅក្នុង Bandits ជាមួយនឹងកម្រិតកំណត់លីនេអ៊ែរដែលមិនស្គាល់",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីកិច្ចការសម្រេចចិត្តជាបន្តបន្ទាប់ ដើម្បីកំណត់អត្តសញ្ញាណគោលនយោបាយបង្កើនផលចំណេញ ខណៈពេលដែលគោរពតាមសុវត្ថិភាពនិងកម្រិតកំណត់ធនធានដែលមិនស្គាល់ជាមុន។ ពួកគេបានផ្តោតលើការកំណត់គោលនយោបាយដែលមានសុវត្ថិភាពនិងប្រសិទ្ធភាពជាមួយនឹងកម្រិតទំនុកចិត្តថេរនៅក្នុងការកំណត់ multi-armed bandit។ ក្រុមការងារបានបង្កើតដែនកំណត់ទាបទ្រឹស្តីព័ត៌មាន និងបានរចនាកម្មវិធីក្បួនដោះស្រាយដែលហៅថា PRUNE។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវក្នុងការសម្រេចចិត្តជាបន្តបន្ទាប់និងប្រព័ន្ធសម្របខ្លួនដើម្បីយល់កាន់តែច្បាស់អំពីការកំណត់អត្តសញ្ញាណគោលនយោបាយដ៏ល្អប្រសើរក្រោមភាពមិនប្រាកដប្រជា។ កម្មវិធីក្បួនដោះស្រាយ PRUNE អាចផ្តល់នូវមធ្យោបាយមួយដើម្បីគ្រប់គ្រងការយកគំរូតាមជាមួយនឹងអនុសាសន៍ដែលមានសុវត្ថិភាព។",
+   "keyPoints": [
+    "បានសិក្សាការកំណត់អត្តសញ្ញាណគោលនយោបាយដែលមានសុវត្ថិភាពនិងប្រសិទ្ធភាពជាមួយនឹងកម្រិតទំនុកចិត្តថេរនៅក្នុង multi-armed bandits។",
+    "បានបង្កើតដែនកំណត់ទាបទ្រឹស្តីព័ត៌មានសម្រាប់ការកំណត់គោលនយោបាយដែលមានកម្រិតកំណត់លីនេអ៊ែរច្រើន។",
+    "បានរចនាកម្មវិធីក្បួនដោះស្រាយ PRUNE ដើម្បីគ្រប់គ្រងការយកគំរូតាមដោយផ្អែកលើមធ្យមភាគដែលបានប៉ាន់ស្មានជាបន្តបន្ទាប់។",
+    "បានបញ្ជាក់ថា PRUNE គឺត្រឹមត្រូវនិងល្អប្រសើរជា asymptotically សម្រាប់ unstructured Gaussian bandits ជាមួយនឹងកម្រិតកំណត់លីនេអ៊ែរដែលមិនស្គាល់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "安全最优：未知线性约束下Bandit的纯探索",
+   "summary": "研究人员研究了序列决策任务，旨在在遵守未知安全和资源约束的同时确定最大化奖励的策略。他们在多臂强盗设定中研究了这些问题，其中拉动每个臂会产生相关的、带噪声的奖励和成本信号。团队推导了具有多个线性约束的非结构化和线性强盗的信息论下界，并设计了一个名为PRUNE的算法框架。",
+   "impact": "这项研究可以帮助从事序列决策和自适应系统的开发者更好地理解在不确定性下的最优策略识别。PRUNE算法框架可能为相关应用提供一种处理采样和带有安全最优推荐的停止的方法。",
+   "keyPoints": [
+    "研究了在多臂强盗设定中以固定置信度识别安全且最优策略的问题。",
+    "推导了具有多个线性约束的非结构化和线性强盗识别安全且次优策略的信息论下界。",
+    "设计了基于下界的算法框架PRUNE，该框架插入了序列估计的奖励和成本均值。",
+    "证明了PRUNE对于具有未知线性约束的非结构化高斯强盗是delta正确的且在渐近意义上是最优的。"
+   ]
+  },
+  "ko": {
+   "title": "안전한 최적성: 알 수 없는 선형 제약이 있는 밴디트에서의 순수 탐색",
+   "summary": "연구원들은 사전에 알려지지 않았을 수 있는 안전 및 자원 제약을 준수하면서 보상을 극대화하는 정책을 식별하기 위한 순차적 의사 결정 작업을 연구했습니다. 이들은 각 팔을 당길 때 상관관계가 있는 노이즈가 있는 보상 및 비용 신호가 발생하는 멀티 암드 밴디트 환경에서 이러한 문제를 연구했습니다. 연구팀은 여러 선형 제약이 있는 비구조화 및 선형 밴디트에 대한 정보 이론적 하한을 도출하고 PRUNE이라는 알고리즘 프레임워크를 설계했습니다.",
+   "impact": "이번 연구는 순차적 의사 결정 및 적응형 시스템을 개발하는 개발자와 연구자들이 불확실성 속에서 최적의 정책 식별을 더 잘 이해하는 데 도움을 줄 수 있습니다. PRUNE 알고리즘 프레임워크는 관련 응용 프로그램에서 안전한 최적의 권장 사항으로 샘플링 및 중단을 처리하는 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "멀티 암드 밴디트 환경에서 고정된 신뢰 수준으로 안전하고 최적인 정책을 식별하는 연구를 수행했습니다.",
+    "여러 선형 제약이 있는 비구조화 및 선형 밴디트에 대한 정보 이론적 하한을 도출했습니다.",
+    "순차적으로 추정된 보상 및 비용 평균을 하한에 대입하는 하한 주도 알고리즘 프레임워크 PRUNE을 설계했습니다.",
+    "알 수 없는 선형 제약이 있는 비구조화 가우시안 밴디트에 대해 PRUNE이 델타 정당하며 점근적으로 최적임을 입증했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7d785058c0b97edb",
+ "contentHash": "4bf8e5f577bc80f2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:16:59.419Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Authorization-Preserving Context for AI Agents",
+   "summary": "Researchers present a request-complete protocol for authorization-preserving context lifecycles in long-horizon AI agents to prevent incomplete, role-elevated, or stale provider requests. The system uses typed fragments, proof-carrying transformations, a current-state gate, and response and effect certificates. An evaluation implementation provides a reference lifecycle, an independent checker, and adapters for frozen Codex CLI and Gemini CLI versions.",
+   "impact": "Security teams and developers working with AI agents could use these authorization-preserving context mechanisms to better maintain scope, freshness, and authority. The protocol and reference checker may help prevent unintended role-elevation or cross-scope issues in agentic workflows.",
+   "keyPoints": [
+    "A request-complete protocol enforces authorization-preserving context lifecycles for long-horizon AI agents.",
+    "Typed fragments retain source authority, native-role ceilings, scope, purpose, validity, obligations, lineage, and revocation epochs outside lossy text.",
+    "The evaluation implementation includes a reference lifecycle, an independent checker, and closed-world logical-request adapters for Codex CLI and Gemini CLI.",
+    "An external audit covers public Skills, COMPINT units, and a GitSkills sample to test transformations and field-removal controls."
+   ]
+  },
+  "km": {
+   "title": "បរិបទរក្សាការអនុញ្ញាតសម្រាប់ភ្នាក់ងារ AI",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពិធីការស្នើសុំពេញលេញសម្រាប់វដ្ដជីវិតបរិបទរក្សាការអនុញ្ញាតក្នុងភ្នាក់ងារ AI រយៈពេលវែង ដើម្បីការពារការស្នើសុំអ្នកផ្ដល់សេវាដែលមិនពេញលេញ ដំឡើងតួនាទី ឬហួសសម័យ។ ប្រព័ន្ធនេះប្រើប្រាស់កម្ទេចកំទីប្រភេទ ការផ្លាស់ប្តូរការកាន់ភស្តុតាង ខ្លោងទ្វាររដ្ឋបច្ចុប្បន្ន និងវិញ្ញាបនបត្រឆ្លើយតបនិងបែបផែន។ ការអនុវត្តការវាយតម្លៃផ្តល់នូវវដ្ដជីវិតយោង ឧបករណ៍ត្រួតពិនិត្យឯករាជ្យ និងឧបករណ៍សម្របសម្រួលសម្រាប់កូដកំណែ Codex CLI និង Gemini CLI ដែលបានកក។",
+   "impact": "ក្រុមសុវត្ថិភាពនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការជាមួយភ្នាក់ងារ AI អាចប្រើប្រាស់យន្តការបរិបទរក្សាការអនុញ្ញាតទាំងនេះ ដើម្បីរក្សាវិសាលភាព ភាពស្រស់ និងសិទ្ធិអំណាចបានប្រសើរជាងមុន។ ពិធីការនិងឧបករណ៍ត្រួតពិនិត្យយោងអាចជួយការពារការដំឡើងតួនាទីដោយអចេតនា ឬបញ្ហាឆ្លងវិសាលភាពនៅក្នុងលំហូរការងាររបស់ភ្នាក់ងារ។",
+   "keyPoints": [
+    "ពិធីការស្នើសុំពេញលេញអនុវត្តវដ្ដជីវិតបរិបទរក្សាការអនុញ្ញាតសម្រាប់ភ្នាក់ងារ AI រយៈពេលវែង។",
+    "កម្ទេចកំទីប្រភេទរក្សាទុកសិទ្ធិអំណាចប្រភព ពិដានតួនាទីដើម វិសាលភាព គោលបំណង ភាពត្រឹមត្រូវ បាតុកម្ម បន្ទាត់ពូជ និងសម័យរំលាយក្រៅអត្ថបទបាត់បង់។",
+    "ការអនុវត្តការវាយតម្លៃរួមបញ្ចូលនូវវដ្ដជីវិតយោង ឧបករណ៍ត្រួតពិនិត្យឯករាជ្យ និងឧបករណ៍សម្របសម្រួលសំណើឡូជីខលពិភពលោកបិទសម្រាប់ Codex CLI និង Gemini CLI។",
+    "ការសវនកម្មខាងក្រៅគ្របដណ្តប់លើជំនាញសាធារណៈ ឯកតា COMPINT និងគំរូ GitSkills ដើម្បីសាកល្បងការផ្លាស់ប្តូរនិងការគ្រប់គ្រងការដកចេញវាល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AI 代理的保留授权上下文",
+   "summary": "研究人员提出了一种用于长期 AI 代理中保留授权的上下文生命周期的请求完整协议，以防止提供商请求变得不完整、角色提升、跨范围、陈旧或与后续效果脱节。该系统使用类型化片段、承载证明的转换、当前状态门、响应证书和效果证书。评估实现提供了一个参考生命周期、一个独立检查器以及针对冻结的 Codex CLI 和 Gemini CLI 版本的闭世界逻辑请求适配器。",
+   "impact": "与 AI 代理合作的安全团队和开发人员可以使用这些保留授权的上下文机制来更好地维持范围、新鲜度和权限。该协议和参考检查器可能有助于防止代理工作流中出现意料之外的角色提升或跨范围问题。",
+   "keyPoints": [
+    "请求完整协议强制执行长期 AI 代理的保留授权上下文生命周期。",
+    "类型化片段在有损文本之外保留了源权限、本地角色上限、范围、目的、有效性、义务、血统和吊销纪元。",
+    "评估实现包括参考生命周期、独立检查器以及适用于 Codex CLI 和 Gemini CLI 的闭世界逻辑请求适配器。",
+    "外部 audit 涵盖了公共 Skills、COMPINT 单元和确定性的 GitSkills 样本，以测试转换和字段移除控制。"
+   ]
+  },
+  "ko": {
+   "title": "AI 에이전트를 위한 권한 보존 컨텍스트",
+   "summary": "연구원들은 불완전하거나, 역할이 상승하거나, 범위가 교차되거나, 오래되거나, 후속 효과와 단절되는 공급자 요청을 방지하기 위해 장기 AI 에이전트의 권한 보존 컨텍스트 수명 주기를 위한 요청 완료 프로토콜을 제시합니다. 이 시스템은 형식화된 조각, 증거 운반 변환, 현재 상태 게이트, 응답 인증서 및 효과 인증서를 사용합니다. 평가 구현은 참조 수명 주기, 독립 체커, 그리고 고정된 Codex CLI 및 Gemini CLI 버전을 위한 폐쇄 세계 논리 요청 어댑터를 제공합니다.",
+   "impact": "AI 에이전트와 함께 일하는 보안 팀과 개발자는 이러한 권한 보존 컨텍스트 메커니즘을 사용하여 범위, 신선도 및 권한을 더 잘 유지할 수 있습니다. 이 프로토콜과 참조 체커는 에이전트 워크플로에서 의도치 않은 역할 상승이나 범위 교차 문제를 방지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "요청 완료 프로토콜은 장기 AI 에이전트를 위한 권한 보존 컨텍스트 수명 주기를 시행합니다.",
+    "형식화된 조각은 손실이 있는 텍스트 외부에 소스 권한, 네이티브 역할 상한, 범위, 목적, 유효성, 의무, 계보 및 해지 시대를 유지합니다.",
+    "평가 구현에는 참조 수명 주기, 독립 체커, Codex CLI 및 Gemini CLI용 폐쇄 세계 논리 요청 어댑터가 포함됩니다.",
+    "외부 감사는 공개 Skills, COMPINT 단위, 그리고 결정론적 GitSkills 샘플을 다루어 변환 및 필드 제거 제어를 테스트합니다."
+   ]
+  }
+ }
+}

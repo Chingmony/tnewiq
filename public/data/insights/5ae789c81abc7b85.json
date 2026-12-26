@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5ae789c81abc7b85",
+ "contentHash": "8f892e3249d16145",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:15:12.822Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
+   "summary": "Building efficient vectorized implementations of NTT-based polynomial multiplication in lattice cryptography usually requires extensive manual optimization. To address this, researchers introduce LPMGen, an automatic code generator targeting AVX2 and AVX-512 with C and Jasmin backends. It uses a cost model and an autotuner to jointly optimize coefficient layouts and modular reductions across forward and inverse NTTs. Evaluations show that LPMGen reduces cycle counts compared to several existing baselines and implementations.",
+   "impact": "This tool may help developers and security teams achieve higher performance in lattice-based cryptographic implementations by automating the optimization of polynomial multipliers. The reductions in cycle counts could improve the efficiency of post-quantum cryptography standards like ML-KEM and ML-DSA.",
+   "keyPoints": [
+    "LPMGen is an automatic code generator for vectorized NTT-based polynomial multipliers targeting AVX2 and AVX-512.",
+    "It features C and Jasmin backends, utilizing a cost model and autotuner for optimization.",
+    "Generated code reduces cycle counts compared to existing implementations such as pq-crystals, libjade, and formosa-mldsa."
+   ]
+  },
+  "km": {
+   "title": "LPMGen៖ ការបង្កើតកູນវុយទ័រគុណពហុធាផ្អែកលើ NTT សម្រាប់ការគ្រីបតូឡាតីស",
+   "summary": "ការបង្កើតកម្មវិធីបំពេញមុខងារគុណពហុធាផ្អែកលើ NTT ដែលមានប្រសិទ្ធភាពក្នុងគ្រីបតូឡាតីស តែងតែទាមទារការកែសម្រួលដោយដៃយ៉ាងច្រើន។ អ្នកស្រាវជ្រាវបានបង្ហាញពី LPMGen ដែលជាឧបករណ៍បង្កើតកូដស្វ័យប្រវត្តិគោលដៅលើ AVX2 និង AVX-512 ជាមួយ C និង Jasmin backends។ វាធ្វើការបង្កើនប្រសិទ្ធភាពរចនាសម្ព័ន្ធមេគុណ និងការកាត់បន្ថយម៉ូឌុលដោយប្រើប្រាស់គំរូថ្លៃដើម និង autotuner។ ការវាយតម្លៃបង្ហាញថា LPMGen អាចកាត់បន្ថយចំនួនវដ្តបើប្រៀបធៀបនឹងកូដមូលដ្ឋានដែលមានស្រាប់។",
+   "impact": "ឧបករណ៍នេះអាចជួយអ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខក្នុងការសម្រេចបាននូវដំណើរការកាន់តែខ្ពស់ក្នុងការអនុវត្តគ្រីបតូឡាតីស ដោយស្វ័យប្រវត្តិកម្មការបង្កើនប្រសិទ្ធភាពកាគុណពហុធា។ ការកាត់បន្ថយចំនួនវដ្តអាចជួយបង្កើនប្រសិទ្ធភាពនៃស្តង់ដារគ្រីបតូសម័យក្រោយកង់ទិច។",
+   "keyPoints": [
+    "LPMGen គឺជាឧបករណ៍បង្កើតកូដស្វ័យប្រវត្តិសម្រាប់កូនវុយទ័រពហុធាផ្អែកលើ NTT ដែលមានគោលដៅលើ AVX2 និង AVX-512។",
+    "វាមាន C និង Jasmin backends ហើយប្រើប្រាស់គំរូថ្លៃដើមនិង autotuner សម្រាប់ការបង្កើនប្រសិទ្ធភាព។",
+    "កូដដែលបានបង្កើតកាត់បន្ថយចំនួនវដ្តបើប្រៀបធៀបនឹងការអនុវត្តមុនៗដូចជា pq-crystals និង libjade ជាដើម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LPMGen：为格密码学生成向量化基于NTT的多项式乘法器",
+   "summary": "在格密码学中构建基于NTT的多项式乘法的有效向量化实现，每当多项式环或目标向量架构改变时，仍然需要大量的手动优化。研究人员提出了LPMGen，这是一个针对AVX2和AVX-512的自动代码生成器，带有C和 Jasmin 后端。它通过成本模型和自动调优器联合优化前向NTT、NTT域中的乘法以及逆向NTT的系数布局和模约简。评估表明，生成的代码减少了与多个现有基线相比的周期数。",
+   "impact": "该工具可能帮助开发人员和安全团队通过自动化多项式乘法器的优化，在格密码实现中获得更高的性能。周期数的减少可能会提高诸如ML-KEM和ML-DSA等后量子密码标准的效率。",
+   "keyPoints": [
+    "LPMGen是一个针对AVX2和AVX-512的向量化NTT多项式乘法器自动代码生成器。",
+    "它具有C和Jasmin后端，并结合了成本模型和自动调优器进行优化。",
+    "生成的代码在多个基准测试中减少了计算周期数。"
+   ]
+  },
+  "ko": {
+   "title": "LPMGen: 격자 암호학을 위한 벡터화된 NTT 기반 다항식 곱셈기 생성",
+   "summary": "격자 기반 암호학에서 NTT 기반 다항식 곱셈의 효율적인 벡터화 구현을 구축하려면 다항식 링이나 대상 벡터 아키텍처가 변경될 때마다 여전히 광범위한 수동 최적화가 필요합니다. 연구진은 C 및 Jasmin 백엔드를 사용하여 AVX2 및 AVX-512를 타겟으로 하는 자동 코드 생성기인 LPMGen을 제안합니다. 비용 모델과 오토튜너를 결합하여 전방 NTT, NTT 영역에서의 곱셈, 역방향 NTT 전반에 걸쳐 계수 레이아웃과 모듈러 축소를 공동으로 최적화합니다. 평가는 생성된 코드가 기존 구현에 비해 사이클 수를 줄여준다는 것을 보여줍니다.",
+   "impact": "이 도구는 다항식 곱셈기 최적화를 자동화하여 개발자와 보안 팀이 격자 기반 암호화 구현에서 더 높은 성능을 달성하는 데 도움을 줄 수 있습니다. 사이클 수 감소는 ML-KEM 및 ML-DSA와 같은 양자 후 암호화 표준의 효율성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "LPMGen은 AVX2 및 AVX-512를 대상으로 하는 벡터화된 NTT 기반 다항식 곱셈기를 위한 자동 코드 생성기입니다.",
+    "C 및 Jasmin 백엔드를 갖추고 있으며 비용 모델과 오토튜너를 사용하여 최적화합니다.",
+    "생성된 코드는 기존 구현 대비 사이클 수를 감소시킵니다."
+   ]
+  }
+ }
+}

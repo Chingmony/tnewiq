@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "880e051e8bd51495",
+ "contentHash": "b0510a56a1b7a677",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:11:41.291Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Right Rows, Wrong Rule? Testing Text-to-SQL Filters by Recombining Observed Values",
+   "summary": "Researchers studied how a benchmark designer can supply evidence to detect omitted conditions in text-to-SQL systems before seeing predictions, by forming test rows through the recombination of observed column values. For filters conjoining column intervals, they derived the minimum extra rows needed to certify agreement with a reference filter. The approach exposed 348 disagreements among WikiSQL-Transformer predictions that otherwise matched both answers and selected rows.",
+   "impact": "This testing method could help developers and security teams uncover hidden filter logic errors that match expected output rows but violate rule constraints. It may provide a more efficient alternative to random sampling for catching subtle rule discrepancies.",
+   "keyPoints": [
+    "Test rows are formed by recombining observed values in each column.",
+    "The method requires a median of two additional rows for most WikiSQL questions.",
+    "Tests exposed 348 disagreements among WikiSQL-Transformer predictions matching answers and rows."
+   ]
+  },
+  "km": {
+   "title": "ជួរត្រឹមត្រូវ ច្បាប់ខុស? ការធ្វើតេស្តតម្រង Text-to-SQL ដោយបញ្ចូលតម្លៃដែលបានអង្កេតឡើងវិញ",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាអំពីរបៀបដែលអ្នករចនាគោលដៅអាចផ្ដល់หลักฐานដើម្បីរកមើលលក្ខខណ្ឌដែលបានខកខាននៅក្នុងប្រព័ន្ធ text-to-SQL មុនពេលឃើញការព្យាករណ៍ ដោយបង្កើតជួរតេស្តតាមរយៈការបញ្ចូលតម្លៃជួរឈរដែលបានអង្កេតឡើងវិញ។ ចំពោះតម្រងដែលភ្ជាប់ចន្លោះពេលជួរឈរ ពួកគេបានរកឃើញចំនួនជួរដេកបន្ថែមអប្បបរមាដែលត្រូវការដើម្បីបញ្ជាក់ពីភាពស្របគ្នា។ វិធីសាស្ត្រនេះបានបង្ហាញពីការខុសគ្នាចំនួន 348 ក្នុងចំណោមការព្យាករណ៍ WikiSQL-Transformer ។",
+   "impact": "វិធីសាស្ត្រធ្វើតេស្តនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខរកឃើញកំហុសតក្កវិជ្ជាតម្រងដែលលាក់កំបាំង។ វាអាចផ្ដល់នូវជម្រើសដែលមានប្រសិទ្ធភាពជាងការយកសំណាកដោយចៃដន្យ។",
+   "keyPoints": [
+    "ជួរតេស្តត្រូវបានបង្កើតឡើងដោយបញ្ចូលតម្លៃដែលបានអង្កេតក្នុងជួរឈរនីមួយៗឡើងវិញ។",
+    "វិធីសាស្ត្រនេះទាមទារជួរដេកបន្ថែមចំនួនពីរសម្រាប់សំណួរ WikiSQL ភាគច្រើន។",
+    "ការធ្វើតេស្តបានបង្ហាញពីការខុសគ្នាចំនួន 348 ក្នុងចំណោមការព្យាករណ៍ WikiSQL-Transformer ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "行正确，规则错误？通过重新组合观测值来测试 Text-to-SQL 过滤器",
+   "summary": "研究人员研究了基准设计者如何在查看预测之前，通过重新组合各列中观测到的值来生成测试行，从而为检测 text-to-SQL 系统中遗漏的条件提供证据。对于连接列区间的过滤器，他们推导出了验证与参考过滤器一致所需的最小额外行数。这种方法揭示了 WikiSQL-Transformer 预测中的 348 处分歧，这些预测此前与答案和所选行均匹配。",
+   "impact": "这种测试方法可以帮助开发人员和安全团队发现隐藏的过滤器逻辑错误，这些错误可能符合预期的输出行但违反了规则约束。与随机采样相比，它可能提供一种更有效的方法来捕获细微的规则差异。",
+   "keyPoints": [
+    "测试行是通过重新组合每列中观测到的值形成的。",
+    "该方法对大多数 WikiSQL 问题中位数需要两行额外行。",
+    "测试揭示了 WikiSQL-Transformer 预测中的 348 处分歧。"
+   ]
+  },
+  "ko": {
+   "title": "올바른 행, 잘못된 규칙? 관측된 값의 재조합을 통한 Text-to-SQL 필터 테스트",
+   "summary": "연구원들은 예측을 보기 전에 관측된 열 값을 재조합하여 테스트 행을 생성함으로써 text-to-SQL 시스템에서 누락된 조건을 감지하는 방법을 연구했습니다. 열 구간을 결합하는 필터의 경우, 참조 필터와의 일치를 증명하는 데 필요한 최소 추가 행 수를 유도했습니다. 이 접근 방식은 정답과 선택된 행 모두 일치했던 WikiSQL-Transformer 예측 간의 348가지 불일치를 노출했습니다.",
+   "impact": "이 테스트 방법은 개발자와 보안 팀이 예상 출력 행과 일치하지만 규칙 제약을 위반하는 숨겨진 필터 로직 오류를 발견하는 데 도움을 줄 수 있습니다. 미세한 규칙 차이를 잡아내기 위해 무작위 샘플링보다 더 효율적인 대안을 제공할 수 있습니다.",
+   "keyPoints": [
+    "테스트 행은 각 열에서 관측된 값을 재조합하여 형성됩니다.",
+    "이 방법은 대부분의 WikiSQL 질문에 대해 중앙값으로 두 개의 추가 행이 필요합니다.",
+    "테스트는 정답과 일치했던 WikiSQL-Transformer 예측에서 348건의 불일치를 노출했습니다."
+   ]
+  }
+ }
+}

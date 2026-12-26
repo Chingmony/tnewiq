@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e7c1e88f0895d547",
+ "contentHash": "ab328894b5bf8c97",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:12:43.746Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+   "summary": "Researchers have developed a conformal causal inference framework that utilizes unstructured text covariates from randomized trials to construct prediction intervals for individual treatment effects with missing outcomes. The method integrates text information via embeddings or large-language-model-based predictions to improve outcome and missingness modeling. Two algorithms were proposed for different individuals depending on their available observed information, supported by theoretical bounds and simulation studies.",
+   "impact": "This approach could help developers and researchers better utilize unstructured text data in clinical or randomized trials. It may improve outcome missingness modeling and shorten prediction sets when prognostic text information is available.",
+   "keyPoints": [
+    "Developed a framework for conformal causal inference using text covariates in randomized trials with missing outcomes.",
+    "Incorporates text via embeddings or large-language-model-based predictions to model outcomes and missingness.",
+    "Proposed two algorithms addressing individuals with observed information and those with baseline covariates only.",
+    "Simulations show text can improve coverage and shorten prediction sets in larger trials."
+   ]
+  },
+  "km": {
+   "title": "ការសន្និដ្ឋានមូលហេតុតាមបែប conformal ដែលជំនួយដោយអត្ថបទសម្រាប់ពិសោធន៍ចៃដន្យដែលមានលទ្ធផលបាត់បង់",
+   "summary": "អ្នកស្រាវជ្រាវបានអភិវឌ្ឍក្របខណ្ឌសន្និដ្ឋានមូលហេតុតាមបែប conformal ដែលប្រើប្រាស់ទិន្នន័យអត្ថបទគ្មានโครงสร้างពីការពិសោធន៍ចៃដន្យ ដើម្បីបង្កើតចន្លោះការព្យាករណ៍សម្រាប់ផលប៉ះពាល់ការព្យាបាលនីមួយៗដែលមានលទ្ធផលបាត់បង់។ វិធីសាស្ត្រនេះរួមបញ្ចូលព័ត៌មានអត្ថបទតាមរយៈការฝัง (embeddings) ឬការព្យាករណ៍ផ្អែកលើម៉ូដែលភាសាខ្នាតធំ ដើម្បីកែលម្អការគំរូនៃលទ្ធផល និងការបាត់បង់។ ក្បួនដោះស្រាយពីរត្រូវបានស្នើឡើងសម្រាប់បុគ្គលដែលមានព័ត៌មានបានសង្កេត និងអ្នកដែលមាន covariates មូលដ្ឋានប៉ុណ្ណោះ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវប្រើប្រាស់ទិន្នន័យអត្ថបទគ្មានโครงสร้างក្នុងការពិសោធន៍ឱ្យកាន់តែប្រសើរឡើង។ វាអាចកែលម្អការគំរូនៃការបាត់បង់លទ្ធផល និងកាត់បន្ថយសំណុំការព្យាករណ៍នៅពេលមានព័ត៌មានព្យាករណ៍បន្ថែម។",
+   "keyPoints": [
+    "បានអភិវឌ្ឍក្របខណ្ឌសន្និដ្ឋានមូលហេតុដោយប្រើអត្ថបទ covariates ក្នុងការពិសោធន៍ចៃដន្យដែលមានលទ្ធផលបាត់បង់។",
+    "បញ្ចូលព័ត៌មានអត្ថបទតាមរយៈ embeddings ឬការព្យាករណ៍ផ្អែកលើម៉ូដែលភាសាខ្នាតធំ។",
+    "ស្នើក្បួនដោះស្រាយពីរសម្រាប់ករណីទិន្នន័យផ្សេងៗគ្នា។",
+    "ការក្លែងធ្វើបង្ហាញថាអត្ថបទអាចកែលម្អការគ្របដណ្តប់ និងកាត់បន្ថយសំណុំការព្យាករណ៍ក្នុងការពិសោធន៍ធំៗ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "针对具有缺失结果的随机试验的文本辅助共形因果推断",
+   "summary": "研究人员开发了一个共形因果推断框架，利用随机试验中的非结构化文本协变量来为具有缺失结果的个体治疗效应构建预测区间。该方法通过嵌入或基于大语言模型的预测来纳入文本信息，以改进结果和结果缺失的建模。针对具有观察到的治疗和结果信息的个人以及仅具有基线协变量的个人，研究提出了两种算法。",
+   "impact": "这种方法可以帮助开发者和研究人员更好地在随机试验中利用非结构化文本数据。当提供额外的预后信息时，它可能会改善结果缺失建模并缩短预测集。",
+   "keyPoints": [
+    "开发了一个在具有缺失结果的随机试验中使用文本协变量的共形因果推断框架。",
+    "通过嵌入或基于大语言模型的预测来整合文本信息以模拟结果和缺失情况。",
+    "针对不同可用观察信息的个体提出了两种算法。",
+    "模拟研究表明，在较大的试验中，文本可以改善覆盖率并缩短预测集。"
+   ]
+  },
+  "ko": {
+   "title": "결과가 누락된 무작위 임상시험을 위한 텍스트 보조 컨포멀 인과 추론",
+   "summary": "연구자들은 결과가 누락된 무작위 임상시험에서 개별 치료 효과에 대한 예측 구간을 구축하기 위해 비정형 텍스트 공변량을 활용하는 컨포멀 인과 추론 프레임워크를 개발했습니다. 이 방법은 임베딩 또는 대형 언어 모델 기반 예측을 통해 텍스트 정보를 통합하여 결과 및 결과 누락 모델링을 개선합니다. 관찰된 정보의 가용성에 따라 개인을 위한 두 가지 알고리즘이 제안되었습니다.",
+   "impact": "이 접근 방식은 개발자와 연구자들이 무작위 임상시험에서 비정형 텍스트 데이터를 더 잘 활용하는 데 도움을 줄 수 있습니다. 추가적인 예후 정보가 제공될 때 결과 누락 모델링을 개선하고 예측 집단을 단축할 수 있습니다.",
+   "keyPoints": [
+    "결과가 누락된 무작위 임상시험에서 텍스트 공변량을 사용하는 컨포멀 인과 추론 프레임워크 개발.",
+    "임베딩 또는 대형 언어 모델 기반 예측을 통해 텍스트 정보를 통합하여 결과 및 누락 모델링 개선.",
+    "관찰된 정보가 있는 개인과 기준 공변량만 있는 개인을 위한 두 가지 알고리즘 제안.",
+    "시뮬레이션을 통해 텍스트가 더 큰 규모의 임상시험에서 커버리지를 개선하고 예측 집단을 단축할 수 있음을 입증."
+   ]
+  }
+ }
+}

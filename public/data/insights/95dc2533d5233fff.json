@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "95dc2533d5233fff",
+ "contentHash": "8685d11f386f1ce2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:14:13.555Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "An AES Based Secured Off-Chain Storage Layer for Three Tier IoT Framework",
+   "summary": "Researchers propose adding Advanced Encryption Standard (AES) encryption to Tier 3 storage in a three-tiered IoT-blockchain structure to address confidentiality vulnerabilities. The system uses AES-128/256 encryption in CTR or GCM mode for sensor payloads, with keys managed by the device's existing public-key infrastructure. Simulations using ns-3 and Contiki-NG/Cooja approaches show that the cryptographic overhead is low and storage growth is limited.",
+   "impact": "This approach could help security teams and developers improve the confidentiality of off-chain storage in IoT frameworks with minimal performance impact. The low measured overhead suggests that AES-128 and AES-256 may be practical for Class 1 and Class 2 constrained devices.",
+   "keyPoints": [
+    "Tier 3 off-chain sensor payloads were previously vulnerable to confidentiality breaches because they were stored in plaintext.",
+    "The proposed solution integrates AES-128 or AES-256 encryption in CTR or GCM mode for Tier 3 storage.",
+    "Simulations indicate an overhead of 1.7-2.2% for AES-128 and 2.0-2.5% for AES-256 on typical IoT payloads."
+   ]
+  },
+  "km": {
+   "title": "ស្រទាប់ផ្ទុកទិន្នន័យក្រៅបណ្តាញដែលមានសុវត្ថិភាពផ្អែកលើ AES សម្រាប់ក្របខណ្ឌ IoT បីថ្នាក់",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឱ្យបន្ថែមការអ៊ិនគ្រីប Advanced Encryption Standard (AES) ទៅកាន់ការផ្ទុកថ្នាក់ទី 3 នៅក្នុងរចនាសម្ព័ន្ធប៊្លុកឆែន IoT បីថ្នាក់ ដើម្បីដោះស្រាយបញ្ហាសុវត្ថិភាពទិន្នន័យ។ ប្រព័ន្ធនេះប្រើប្រាស់ការអ៊ិនគ្រីប AES-128/256 ក្នុងទម្រង់ CTR ឬ GCM សម្រាប់ទិន្នន័យសែនស័រ ដោយមានកូនសោគ្រប់គ្រងដោយហេដ្ឋារចនាសម្ព័ន្ធគន្លឹះសាធារណៈដែលមានស្រាប់របស់ឧបករណ៍។ ការក្លែងធ្វើបង្ហាញថាការចំណាយលើដំណើរការគ្រីបតូគឺមានកម្រិតទាប។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍កែលម្អការរក្សាការសម្ងាត់នៃការផ្ទុកក្រៅបណ្តាញនៅក្នុងក្របខណ្ឌ IoT ជាមួយនឹងផលប៉ះពាល់ផ្នែកដំណើរការតិចតួច។ ការចំណាយទាបដែលបានវាស់វែងបង្ហាញថា AES-128 និង AES-256 អាចមានប្រយោជន៍សម្រាប់ឧបករណ៍ដែលមានកម្រិតថ្នាក់ទី 1 និងថ្នាក់ទី 2។",
+   "keyPoints": [
+    "ទិន្នន័យសែនស័រថ្នាក់ទី 3 មុននេះមានភាពងាយរងគ្រោះដោយសារតែវាត្រូវបានរក្សាទុកជាអត្ថបទធម្មតា។",
+    "ដំណោះស្រាយដែលបានស្នើឡើងរួមបញ្ចូលការអ៊ិនគ្រីប AES-128 ឬ AES-256 សម្រាប់ថ្នាក់ទី 3។",
+    "ការក្លែងធ្វើបង្ហាញពីការចំណាយលើដំណើរការប្រហែល 1.7-2.2% សម្រាប់ AES-128 និង 2.0-2.5% សម្រាប់ AES-256។"
+   ]
+  },
+  "zh-CN": {
+   "title": "基于AES的三层物联网框架安全链下存储层",
+   "summary": "研究人员提议在三层物联网区块链结构中为第三层存储添加高级加密标准（AES）加密，以解决机密性漏洞问题。该系统针对传感器有效负载采用CTR或GCM模式的AES-128/256加密，密钥由设备现有的公钥基础设施进行管理。模拟结果表明，加密开销较低且存储增长有限。",
+   "impact": "这种方法可以帮助开发人员和安全团队在对性能影响最小的情况下提高物联网框架中链下存储的机密性。测得的较低开销表明，AES-128和AES-256可能适用于受限制的一类和二类设备。",
+   "keyPoints": [
+    "第三层链下传感器有效负载以前容易受到机密性泄露的影响，因为它们以明文形式存储。",
+    "所提出的解决方案为第三层存储集成了CTR或GCM模式下的AES-128或AES-256加密。",
+    "模拟表明，典型物联网负载下AES-128的开销约为1.7-2.2%，AES-256的开销约为2.0-2.5%。"
+   ]
+  },
+  "ko": {
+   "title": "3계층 IoT 프레임워크를 위한 AES 기반 보안 오프체인 스토리지 레이어",
+   "summary": "연구원들은 기밀성 취약점을 해결하기 위해 3계층 IoT-블록체인 구조의 3계층 스토리지에 고급 암호화 표준(AES) 암호화를 추가할 것을 제안합니다. 이 시스템은 센서 페이로드에 대해 CTR 또는 GCM 모드의 AES-128/256 암호화를 사용하며, 키는 장치의 기존 공개 키 인프라에 의해 관리됩니다. 시뮬레이션 결과 암호화 오버헤드가 낮고 스토리지 증가가 제한적이라는 점이 확인되었습니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀이 성능에 미치는 영향을 최소화하면서 IoT 프레임워크의 오프체인 스토리지 기밀성을 향상시키는 데 도움을 줄 수 있습니다. 측정된 낮은 오버헤드는 AES-128과 AES-256이 제약이 있는 클래스 1 및 클래스 2 장치에 실용적일 수 있음을 시사합니다.",
+   "keyPoints": [
+    "3계층 오프체인 센서 페이로드는 평문으로 저장되어 기밀성 침해에 취약했습니다.",
+    "제안된 솔루션은 3계층 스토리지에 CTR 또는 GCM 모드의 AES-128 또는 AES-256 암호화를 통합합니다.",
+    "시뮬레이션에 따르면 일반적인 IoT 페이로드에서 AES-128의 오버헤드는 약 1.7-2.2%, AES-256의 오버헤드는 약 2.0-2.5%입니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7d46b481f18c1843",
+ "contentHash": "22c9e2e90e274af9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:10:39.944Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+   "summary": "Researchers investigated whether LLM reviewers favor LLM-rewritten scientific manuscripts over human-written versions. Using AIRBench, a benchmark of 117 accepted papers from before ChatGPT, the study generated neutral rewrites and acceptance-maximizing rewrites. Five LLMs evaluated the versions across 1,755 reviews, showing that both rewrite types attained higher tie-adjusted win rates compared to the human-written proxies.",
+   "impact": "This research highlights potential fairness concerns for authors who do not use LLMs for manuscript preparation, as AI reviewers may show sensitivity to AI-rewritten text. Understanding these scoring shifts could help developers and technology users ensure that AI review systems reward clear writing without compromising evidence-based scientific judgment.",
+   "keyPoints": [
+    "AIRBench was built from 117 accepted papers predating ChatGPT to serve as human-written proxies.",
+    "Neutral rewrites (A) and acceptance-maximizing rewrites (C) attained tie-adjusted win rates of 53.4% and 55.9% relative to human-written versions (H).",
+    "Compared to neutral rewrites, acceptance-maximizing rewrites received higher Contribution scores and lower Presentation scores."
+   ]
+  },
+  "km": {
+   "title": "តើអ្នកពិនិត្យ LLM ពេញចិត្តចំពោះឯកសារដែលសរសេរឡើងវិញដោយ LLM ដែរឬទេ? ភស្តុតាងពីការសរសេរឡើងវិញបែបអព្យាក្រឹត និងបែបបង្កើនការទទួលយក",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលថាតើអ្នកពិនិត្យ LLM ពេញចិត្តចំពោះសាត្រាណាវ៉ាយវិទ្យាសាស្ត្រដែលសរសេរឡើងវិញដោយ LLM ជាងកំណែដែលសរសេរដោយមនុស្សដែរឬទេ។ តាមរយៈការប្រើប្រាស់ AIRBench ដែលជាសំណុំរៀបចំពីឯកសារទទួលយកចំនួន ១១៧ មុនសម័យ ChatGPT ការសិក្សានេះបានបង្កើតការសរសេរឡើងវិញបែបអព្យាក្រឹត និងការសរសេរឡើងវិញបែបបង្កើនការទទួលយក។ អ្នកពិនិត្យ LLM ចំនួនប្រាំបានវាយតម្លៃកំណែទាំងនោះតាមរយៈការពិនិត្យចំនួន ១,៧៥៥ ដែលបង្ហាញថាប្រភេទនៃការសរសេរឡើងវិញទាំងពីរទទួលបានអត្រាឈ្នះខ្ពស់ជាងបើប្រៀបធៀបនឹងកំណែដែលសរសេរដោយមនុស្ស។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញពីបញ្ហាប្រឈមនៃភាពយុត្តិធម៌សម្រាប់អ្នកនិពន្ធដែលមិនប្រើប្រាស់ LLM ដោយសារអ្នកពិនិត្យ AI អាចបង្ហាញភាពងាយយល់ចំពោះអត្ថបទដែលសរសេរដោយ AI។ ការយល់ដឹងអំពីការផ្លាស់ប្តូរពិន្ទុទាំងនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការធានាថាប្រព័ន្ធពិនិត្យ AI ផ្តល់រង្វាន់ដល់ការសរសេរច្បាស់លាស់ដោយមិនប៉ះពាល់ដល់ការវិនិច្ឆ័យវិទ្យាសាស្ត្រផ្អែកលើភស្តុតាង។",
+   "keyPoints": [
+    "AIRBench ត្រូវបានបង្កើតឡើងពីឯកសារទទួលយកចំនួន ១១៧ មុនសម័យ ChatGPT ដើម្បីធ្វើជាតំណាងសរសេរដោយមនុស្ស។",
+    "ការសរសេរឡើងវិញបែបអព្យាក្រឹត (A) និងការសរសេរឡើងវិញបែបបង្កើនការទទួលយក (C) ទទួលបានអត្រាឈ្នះ 53.4% និង 55.9% បើធៀបនឹងកំណែសរសេរដោយមនុស្ស (H)។",
+    "បើប្រៀបធៀបនឹងការសរសេរឡើងវិញបែបអព្យាក្រឹត ការសរសេរឡើងវិញបែបបង្កើនការទទួលយកទទួលបានពិន្ទុ贡献 (Contribution) ខ្ពស់ជាង និងពិន្ទុការបង្ហាញ (Presentation) ទាបជាង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "大模型审稿人会偏爱经大模型重写的论文吗？来自中立和最大化录用重写版本的证据",
+   "summary": "研究人员探讨了大模型审稿人是否会比人类编写的版本更青睐经大模型重写的科学论文。该研究引入了AIRBench基准测试，使用了117篇ChatGPT出现之前的已接收论文作为人类编写的替代版本，并为每篇论文生成了中立重写版本和最大化录用重写版本。五个大模型对这些版本进行了评估并产生了1,755条审稿意见，结果显示这两种重写版本相对于人类编写版本都获得了更高的平局调整胜率。",
+   "impact": "这项研究突显了不使用大模型的作者可能面临的公平性问题，因为人工智能审稿人可能会对人工智能重写的内容表现出敏感性。了解这些评分变化可以帮助开发人员和技术用户确保人工智能审稿系统在奖励清晰写作的同时，不会损害基于证据的科学判断。",
+   "keyPoints": [
+    "AIRBench基准测试构建自117篇早于ChatGPT的已接收论文，用作人类编写的替代版本。",
+    "相对于人类编写的版本（H），中立重写版本（A）和最大化录用重写版本（C）的平局调整胜率分别达到了53.4%和55.9%。",
+    "与中立重写版本相比，最大化录用重写版本获得了更高的贡献评分和更低的展示评分。"
+   ]
+  },
+  "ko": {
+   "title": "LLM 리뷰어는 LLM이 다시 쓴 논문을 선호하는가? 중립 및 채택 최대화 재작성 버전의 증거",
+   "summary": "연구원들은 LLM 리뷰어가 인간이 작성한 버전보다 LLM이 다시 쓴 과학 논문을 더 선호하는지 조사했습니다. ChatGPT 이전의 채택된 논문 117편으로 구성된 벤치마크인 AIRBench를 사용하여 중립적 재작성과 채택 최대화 재작성을 생성했습니다. 다섯 개의 LLM이 총 1,755건의 리뷰를 통해 각 버전을 평가했으며, 두 재작성 버전 모두 인간이 작성한 원본에 비해 동점 조정 승률이 더 높았음을 보여주었습니다.",
+   "impact": "이번 연구는 AI 리뷰어가 AI로 재작성된 텍스트에 민감성을 보일 수 있으므로 LLM을 사용하지 않는 저자들에게 공정성 문제가 발생할 수 있음을 시사합니다. 이러한 점수 변화를 이해하면 개발자와 기술 사용자가 증거 기반 과학적 판단을 훼손하지 않으면서 명확한 글쓰기에 보상을 주는 AI 리뷰 시스템을 구축하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "AIRBench는 ChatGPT 이전의 채택된 논문 117편을 기반으로 구축되었습니다.",
+    "인간이 작성한 버전(H)과 비교하여 중립적 재작성(A)과 채택 최대화 재작성(C)은 각각 53.4%와 55.9%의 동점 조정 승률을 기록했습니다.",
+    "중립적 재작성과 비교할 때, 채택 최대화 재작성은 더 높은 기여도 점수와 더 낮은 프레젠테이션 점수를 받았습니다."
+   ]
+  }
+ }
+}

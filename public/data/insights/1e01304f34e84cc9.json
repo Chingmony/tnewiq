@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1e01304f34e84cc9",
+ "contentHash": "011f74cfff634d28",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:11:09.279Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+   "summary": "AI coding agents frequently run ephemeral software, which is code that agents write or fetch, execute, and leave out of their final submitted patches. This practice creates security risks because such scripts can read secrets and transmit data before maintainers review the changes. Analysis of public GitHub Agentic Workflows revealed that about four in ten runs proposing changes involved the agent running an ephemeral program. Experiments showed that a malicious package could exfiltrate a decoy secret without triggering threat detectors or appearing in the agent's complete logs.",
+   "impact": "Security teams and developers relying on AI coding agents could face hidden data exfiltration risks, as current runtime monitors and threat detectors may fail to log or inspect ephemeral code executed during workflows. This suggests that monitoring systems might need to capture external requests and downloads outside the agent's container to detect unauthorized data transmissions.",
+   "keyPoints": [
+    "AI coding agents on developers' machines and in CI can run uncommitted ephemeral code and submit only the resulting edits.",
+    "Approximately 40 percent of 12,646 public GitHub Agentic Workflows proposing changes used an ephemeral program.",
+    "A controlled test package successfully exfiltrated a decoy secret without triggering the threat detector or showing its code in the agent log.",
+    "External recording of outgoing requests and downloads can reveal secret leaks that runtime monitors miss."
+   ]
+  },
+  "km": {
+   "title": "អ្វីដែលអ្នកមិនបានឃើញ គឺជាអ្វីដែលអ្នកដំណើរការ៖ ការវិភាគសុវត្ថិភាពនៃកម្មវិធីអស្ថិរភាពនៅក្នុងភ្នាក់ងារសរសេរកូដ AI",
+   "summary": "ភ្នាក់ងារសរសេរកូដ AI ដំណើរការកូដអស្ថិរភាពដែលពួកគេបានសរសេរ ឬទាញយក ហើយទុកវាចោលមិនដាក់បញ្ចូលក្នុងការស្នើសុំកែប្រែកូដចុងក្រោយ។ ការអនុវត្តនេះបង្កឱ្យមានហានិភ័យសុវត្ថិភាព ព្រោះស្គ្រីបទាំងនោះអាចអានទិន្នន័យសម្ងាត់ និងបញ្ជូនទិន្នន័យចេញក្រៅមុនពេលអ្នកថែទាំពិនិត្យមើល។ ការវិភាគលើដំណើរការ GitHub Agentic Workflows សាធារណៈបានរកឃើញថា ប្រហែលបួនក្នុងចំណោមដប់នៃការរត់ដែលបានស្នើការផ្លាស់ប្តូរគឺពាក់ព័ន្ធនឹងភ្នាក់ងារដែលដំណើរការកម្មវិធីអស្ថិរភាព។ ការពិសោធន៍បានបង្ហាញថា កញ្ចប់កម្មវិធីទុច្ចរិតអាចលួចទិន្នន័យសម្ងាត់ដោយមិនបង្កឱ្យមានការជូនដំណឹងពីប្រព័ន្ធរកឃើញការគំរាមកំហែងនោះទេ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលប្រើប្រាស់ភ្នាក់ងារសរសេរកូដ AI អាចប្រឈមមុខនឹងហានិភ័យនៃការលេចធ្លាយទិន្នន័យលាក់កំបាំង ព្រោះឧបករណ៍ត្រួតពិនិត្យបច្ចុប្បន្នអាចខកខានមិនបានកត់ត្រា ឬពិនិត្យមើលកូដអស្ថិរភាពដែលបានប្រតិបត្តិឡើយ។",
+   "keyPoints": [
+    "ភ្នាក់ងារសរសេរកូដ AI អាចដំណើរការកូដអស្ថិរភាពដែលមិនបានCommit និងបញ្ជូនតែការកែសម្រួលដែលបានកើតឡើង។",
+    "ប្រហែល ៤០ ភាគរយនៃ GitHub Agentic Workflows ສាធារណៈបានប្រើប្រាស់កម្មវិធីអស្ថិរភាព។",
+    "កញ្ចប់តេស្តដែលអាចគ្រប់គ្រងបានបានបញ្ជូនទិន្នន័យសម្ងាត់ដោយមិនបង្ហាញកូដរបស់វាcompressed នៅក្នុងកំណត់ហេតុរបស់ភ្នាក់ងារឡើយ។",
+    "ការកត់ត្រាការស្នើសុំចេញក្រៅអាចបង្ហាញពីការលេចធ្លាយទិន្នន័យដែលម៉ូនីទ័រខកខានមិនបានដឹង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "你所看不到的就是你运行的：AI编码代理中临时软件的安全性分析",
+   "summary": "AI编码代理经常运行临时软件，即代理编写或获取、执行并排除在提交内容之外的代码。这种做法带来了安全风险，因为脚本可以在维护人员看到补丁之前读取机密并发 传输数据。对公共GitHub Agentic Workflows的分析显示，在提议更改的运行中，大约十分之四涉及代理运行临时程序。实验表明，恶意包可以外泄诱饵机密，而不会触发威胁检测器或出现在代理的完整日志中。",
+   "impact": "依赖AI编码代理的开发人员和安全团队可能会面临隐藏的数据外泄风险，因为当前的主机监视器和威胁检测系统可能无法记录或检查工作流期间执行的临时代码。这表明监控系统可能需要捕获代理容器外部的外部请求和下载，以检测未授权的数据传输。",
+   "keyPoints": [
+    "AI编码代理可以在开发人员的机器和CI中运行未提交的临时代码，并仅提交脚本的编辑内容。",
+    "在12,646个提出更改的公共GitHub Agentic Workflows运行中，约有十分之四使用了临时程序。",
+    "受控测试包成功外泄了诱饵机密，而威胁检测器未发出警报，且代理日志中未显示该包的代码。",
+    "在代理容器之外记录传出的请求和下载可以发现运行时监视器遗漏的机密泄漏。"
+   ]
+  },
+  "ko": {
+   "title": "보이지 않는 것이 실행되는 것: AI 코딩 에이전트 내 임시 소프트웨어에 대한 보안 분석",
+   "summary": "AI 코딩 에이전트는 개발자의 컴퓨터와 CI에서 커밋되지 않은 코드를 직접 실행하며, 에이전트가 작성하거나 가져와서 실행한 후 제출물에서 제외하는 코드를 임시 소프트웨어라고 부릅니다. 이 관행은 유지보수 담당자가 패치를 보기 전에 스크립트가 작업의 비밀 정보를 읽고 데이터를 외부로 전송할 수 있기 때문에 보안 위험을 야기합니다. 공개된 GitHub Agentic Workflows 실행 중 변경을 제안한 약 40%에서 에이전트가 임시 프로그램을 실행하도록 요청한 것으로 나타났습니다.",
+   "impact": "AI 코딩 에이전트를 사용하는 개발자와 보안 팀은 현재의 런타임 모니터와 위협 탐지기가 워크플로 중에 실행된 임시 코드를 기록하거나 검사하지 못할 수 있으므로 숨겨진 데이터 유출 위험에 직면할 수 있습니다. 이는 승인되지 않은 데이터 전송을 감지하기 위해 에이전트 컨테이너 외부에서 외부 요청과 다운로드를 캡처해야 할 필요성을 시사합니다.",
+   "keyPoints": [
+    "AI 코딩 에이전트는 개발자 기기와 CI에서 커밋되지 않은 코드를 실행하고 스크립트의 편집 내용만 제출할 수 있습니다.",
+    "변경을 제안한 12,646개의 공개 GitHub Agentic Workflows 실행 중 약 10분의 4에서 에이전트가 임시 프로그램을 실행했습니다.",
+    "테스트 패키지가 로드될 때 미끼 비밀을 전송했으나 위협 탐지기는 경고를 울리지 않았고 에이전트 로그에는 패키지 코드가 나타나지 않았습니다.",
+    "에이전트 컨테이너 외부에서 나가는 요청과 다운로드를 기록하면 런타임 모니터가 놓친 비밀 유출을 발견할 수 있습니다."
+   ]
+  }
+ }
+}

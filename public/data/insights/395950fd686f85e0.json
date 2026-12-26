@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "395950fd686f85e0",
+ "contentHash": "09c8ab461307dc5e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:16:44.879Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Freeze the Evidence: Bounding Sensitive-Record Exposure in Context-Dependent Release of Mobile Location Data",
+   "summary": "Researchers explore how employees can share location history while withholding home records using CPS-Edge, a system that stores calibrated plausible contexts with each record. The approach releases a record only if all feasible contexts permit access, utilizing adaptive conformal inference to bound errors under distribution shifts. Testing across 34 ExtraSensory traces and other workloads demonstrated varying exposure rates and the impact of feedback limits.",
+   "impact": "This research could help security teams and developers design better privacy-preserving systems for mobile location data sharing. Enforcing feedback limits and recalibration methods may reduce the accidental exposure of sensitive records, though it can also affect the timeliness of permitted data delivery.",
+   "keyPoints": [
+    "CPS-Edge releases records only if every feasible context permits access.",
+    "Adaptive conformal inference bounds error numbers under distribution shifts.",
+    "Testing across 34 ExtraSensory traces showed different record exposure counts depending on the method used.",
+    "Enforcing feedback limits reduced the share of permitted records returned within five minutes by 46.5 to 52.2 percentage points."
+   ]
+  },
+  "km": {
+   "title": "Freeze the Evidence: Bounding Sensitive-Record Exposure in Context-Dependent Release of Mobile Location Data",
+   "summary": "អ្នកស្រាវជ្រាវបានស្វែងយល់ពីរបៀបដែលនិយោជកអាចចែករំលែកប្រវត្តិទីតាំងខណៈពេលដែលរក្សាទុកកំណត់ត្រាផ្ទះដោយប្រើ CPS-Edge ដែលជាប្រព័ន្ធរក្សាទុកបរិបទដែលអាចទុកចិត្តបានជាមួយកំណត់ត្រានីមួយៗ។ វិធីសាស្ត្រនេះបញ្ចេញកំណត់ត្រាលុះត្រាតែបរិបទដែលអាចធ្វើទៅបានទាំងអស់អនុញ្ញាតឱ្យចូលប្រើ ដោយប្រើប្រាស់ការសន្និដ្ឋានសមស្របដើម្បីកំណត់កំហុសក្រោមការផ្លាស់ប្តូរការចែកចាយ។ ការធ្វើតេស្តលើដាន ExtraSensory ចំនួន 34 បានបង្ហាញពីអត្រាការបញ្ចេញពន្លឺផ្សេងៗគ្នា និងផលប៉ះពាល់នៃការកំណត់មតិកែលម្អ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍រចនាប្រព័ន្ធការពារឯកជនភាពកាន់តែប្រសើរសម្រាប់ការចែករំលែកទិន្នន័យទីតាំងចល័ត។ ការអនុវត្តដែនកំណត់មតិកែលម្អ និងវិធីសាស្ត្រក្រិតឡើងវិញអាចកាត់បន្ថយការបញ្ចេញកំណត់ត្រា حساسដោយចៃដន្យ ប៉ុន្តែវាក៏អាចប៉ះពាល់ដល់ភាពទាន់ពេលវេលានៃការដឹកជញ្ជូនទិន្នន័យដែលបានអនុញ្ញាតផងដែរ។",
+   "keyPoints": [
+    "CPS-Edge បញ្ចេញកំណត់ត្រាលុះត្រាតែបរិបទដែលអាចធ្វើទៅបានទាំងអស់អនុញ្ញាតឱ្យចូលប្រើ។",
+    "ការសន្និដ្ឋានសមស្របសម្របខ្លួនកំណត់ចំនួនកំហុសក្រោមការផ្លាស់ប្តូរការចែកចាយ។",
+    "ការធ្វើតេស្តលើដាន ExtraSensory ចំនួន 34 បានបង្ហាញពីចំនួនកំណត់ត្រាដែលបានបញ្ចេញខុសគ្នាអាស្រ័យលើវិធីសាស្ត្រដែលបានប្រើ។",
+    "ការអនុវត្តដែនកំណត់មតិកែលម្អបានកាត់បន្ថយចំណែកនៃកំណត់ត្រាដែលបានអនុញ្ញាតដែលបានត្រឡប់មកវិញក្នុងរយៈពេលប្រាំនាទីចំនួន 46.5 ដល់ 52.2 ពិន្ទុភាគរយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Freeze the Evidence: Bounding Sensitive-Record Exposure in Context-Dependent Release of Mobile Location Data",
+   "summary": "研究人员探讨了员工如何在保留家庭记录的同时分享位置历史，使用的是CPS-Edge系统，该系统为每个记录存储一组校准的似是而非的上下文。只有在每个可行的上下文都允许访问时，该系统才会发布记录，并利用自适应共形推断在分布偏移下限制错误数量。在34个ExtraSensory轨迹及其他工作负载上的测试展示了不同的暴露率以及反馈限制的影响。",
+   "impact": "这项研究可以帮助安全团队和开发人员为移动位置数据共享设计更好的隐私保护系统。强制执行反馈限制和重新校准方法可能会减少敏感记录的意外暴露，但也可能会影响获准数据交付的及时性。",
+   "keyPoints": [
+    "CPS-Edge仅在每个可行的上下文都允许访问时才发布记录。",
+    "自适应共形推断在分布偏移下限制了错误数量。",
+    "在34个ExtraSensory轨迹上的测试显示，根据所用方法的不同，记录暴露的数量也有所不同。",
+    "强制执行反馈限制使在五分钟内返回的获准记录份额在十次运行中降低了46.5至52.2个百分点。"
+   ]
+  },
+  "ko": {
+   "title": "Freeze the Evidence: Bounding Sensitive-Record Exposure in Context-Dependent Release of Mobile Location Data",
+   "summary": "연구원들은 각 기록에 보정된 타당한 컨텍스트 세트를 저장하는 시스템인 CPS-Edge를 사용하여 직원이 집 기록을 숨긴 채 위치 기록을 공유할 수 있는 방법을 탐구합니다. 이 방식은 모든 실행 가능한 컨텍스트가 접근을 허용하는 경우에만 기록을 공개하며, 적응적 형태 추론을 활용하여 분포 변화 하에서 오류 수를 제한합니다. 34개의 ExtraSensory 추적 및 기타 워크로드에 대한 테스트를 통해 다양한 노출률과 피드백 제한의 영향이 입증되었습니다.",
+   "impact": "이 연구는 보안 팀과 개발자가 모바일 위치 데이터 공유를 위한 더 나은 프라이버시 보호 시스템을 설계하는 데 도움을 줄 수 있습니다. 피드백 제한 및 재보정 방법을 강제하면 민감한 기록의 우발적 노출을 줄일 수 있지만, 허용된 데이터 전달의 적시성에는 영향을 미칠 수도 있습니다.",
+   "keyPoints": [
+    "CPS-Edge는 모든 실행 가능한 컨텍스트가 접근을 허용하는 경우에만 기록을 공개합니다.",
+    "적응적 형태 추론은 분포 변화 하에서 오류 수를 제한합니다.",
+    "34개의 ExtraSensory 추적에 대한 테스트는 사용된 방법에 따라 기록 노출 수가 다름을 보여주었습니다.",
+    "피드백 제한을 강제하면 5분 이내에 반환된 허용 기록의 비율이 10번의 실행 동안 46.5~52.2퍼센트포인트 감소했습니다."
+   ]
+  }
+ }
+}

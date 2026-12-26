@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "83abd2e6751d76c6",
+ "contentHash": "0b3404854d9c12ec",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:11:31.047Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Evolving Agent Expertise from Conversational Feedback",
+   "summary": "Researchers introduced SkillWeave, a method that allows deployed Large Language Model agents to improve using conversational interaction logs and user feedback without requiring parameter updates or a success oracle. The system processes logs in batches to jointly evolve a skill library, a knowledge base, and skill applicability conditions. According to benchmarks covering legal, academic, and open-domain tasks, SkillWeave outperforms multiple memory and skill-evolution baselines across three backbone LLMs.",
+   "impact": "This approach could help developers and security teams improve deployed LLM agents using indirect user feedback without modifying underlying model parameters. It may offer a more comprehensive way to capture both factual knowledge and procedural skills from interaction logs compared to existing single-store memory or skill systems.",
+   "keyPoints": [
+    "SkillWeave learns from feedback logs alone without parameter updates or a success oracle.",
+    "It jointly evolves a skill library, an evidence-grounded knowledge base, and skill applicability conditions.",
+    "The method processes logs in batches to extract facts, group topics, and create or revise skills.",
+    "Code for SkillWeave is available on GitHub."
+   ]
+  },
+  "km": {
+   "title": "ការវិវត្តជំនាញភ្នាក់ងារពីមតិកែលម្អការសន្ទនា",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ SkillWeave ដែលជាវិធីសាស្ត្រអនុញ្ញាតឱ្យភ្នាក់ងារ Large Language Model ដែលបានដាក់ពង្រាយធ្វើឱ្យប្រសើរឡើងដោយប្រើកំណត់ហេតុអន្តរកម្មសន្ទនា និងមតិកែលម្អរបស់អ្នកប្រើប្រាស់ ដោយមិនចាំបាច់មានការអាប់ដេតប៉ារ៉ាម៉ែត្រ ឬអរខលជោគជ័យឡើយ។ ប្រព័ន្ធនេះដំណើរការកំណត់ហេតុជាបាច់ដើម្បីវិវត្តរួមគ្នានូវបណ្ណាល័យជំនាញ មូលដ្ឋានចំណេះដឹង និងលក្ខខណ្ឌអាចអនុវត្តបាននៃជំនាញនីមួយៗ។ ផ្អែកលើការវាយតម្លៃលើកិច្ចការផ្នែកច្បាប់ ការសិក្សា និងដែនបើកចំហ SkillWeave គឺមានដំណើរការល្អជាងគោលដៅប្រៀបធៀបផ្សេងទៀត។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការធ្វើឱ្យភ្នាក់ងារ LLM ប្រសើរឡើងដោយប្រើមតិកែលម្អរបស់អ្នកប្រើប្រាស់ដោយប្រយោល ដោយមិនចាំបាច់កែប្រែប៉ារ៉ាម៉ែត្រម៉ូដែលមូលដ្ឋាននោះទេ។",
+   "keyPoints": [
+    "SkillWeave រៀនពីកំណត់ហេតុមតិកែលម្អតែម្នាក់ឯងដោយគ្មានការអាប់ដេតប៉ារ៉ាម៉ែត្រ។",
+    "វាវិវត្តបណ្ណាល័យជំនាញ មូលដ្ឋានចំណេះដឹង និងលក្ខខណ្ឌដែលអាចអនុវត្តបានរួមគ្នា។",
+    "កូដសម្រាប់ SkillWeave គឺមាននៅលើ GitHub ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过对话反馈演进智能体专长",
+   "summary": "研究人员提出了 SkillWeave，这是一种使已部署的大语言模型智能体能够利用对话交互日志和用户反馈进行自我改进的方法，且无需更新参数或依赖成功预言机。该系统分批处理日志，共同演进技能库、以证据为基础的知识库以及每项技能的适用条件。在涵盖法律、学术和开放领域任务的用户反馈基准测试中，SkillWeave 表现优于多个基准方法。",
+   "impact": "这种方法可以帮助开发者和安全团队利用间接用户反馈来改进已部署的 LLM 智能体，而无需修改底层模型参数。与现有的单一存储记忆或技能系统相比，它可能提供一种更全面地从交互日志中捕获事实知识和程序技能的方式。",
+   "keyPoints": [
+    "SkillWeave 仅从反馈日志中学习，无需参数更新或成功预言机。",
+    "它共同演进技能库、以证据为基础的知识库和技能适用条件。",
+    "该方法通过分批处理日志来提取事实、分组主题并创建或修改技能。",
+    "SkillWeave 的代码已在 GitHub 上发布。"
+   ]
+  },
+  "ko": {
+   "title": "대화 피드백을 통한 에이전트 전문성 진화",
+   "summary": "연구진은 매개변수 업데이트나 성공 오라클 없이 배포된 대규모 언어 모델(LLM) 에이전트가 대화 상호작용 로그와 사용자 피드백을 통해 개선될 수 있도록 하는 방법인 SkillWeave를 발표했습니다. 이 시스템은 로그를 배치로 처리하여 스킬 라이브러리, 근거 기반 지식 베이스, 각 스킬의 적용 조건을 함께 진화시킵니다. 법률, 학술, 오픈 도메인 작업을 다루는 사용자 피드백 벤치마크에서 SkillWeave는 여러 기준 모델보다 뛰어난 성능을 보였습니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀이 기본 모델 매개변수를 수정하지 않고도 간접적인 사용자 피드백을 사용하여 배포된 LLM 에이전트를 개선하는 데 도움을 줄 수 있습니다. 기존의 단일 저장소 메모리나 스킬 시스템에 비해 상호작용 로그에서 사실적 지식과 절차적 스킬을 모두 포착하는 보다 포괄적인 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "SkillWeave는 매개변수 업데이트나 성공 오라클 없이 피드백 로그만을 통해 학습합니다.",
+    "스킬 라이브러리, 근거 기반 지식 베이스, 스킬 적용 조건을 함께 진화시킵니다.",
+    "로그를 배치로 처리하여 누락된 사실을 추출하고, 주제별로 그룹화하며, 스킬을 생성 또는 수정합니다.",
+    "SkillWeave의 코드는 GitHub에서 이용할 수 있습니다."
+   ]
+  }
+ }
+}

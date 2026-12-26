@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a38b51784795749e",
+ "contentHash": "a8ba42cb97f88009",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T00:10:00.678Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+   "summary": "Researchers investigated how quantum feature-map bandwidth behaves under distribution shift using periodic and Gaussian RBF fidelity kernels in medical imaging. The findings showed that bandwidths selected using source validation data consistently exceeded the best-performing target bandwidths across all tested shifts. This bandwidth overshoot led to a loss in the area under the receiver operating characteristic curve and higher effective ranks in Gram matrices.",
+   "impact": "These findings reveal a limitation in how source validation is used for quantum encoding-scale selection. Technology users and developers may need to account for bandwidth overshoot, as in-distribution settings can produce overly sharp representations when faced with distribution shifts.",
+   "keyPoints": [
+    "Tested periodic and Gaussian RBF fidelity kernels across medical imaging distribution shifts and same-source controls.",
+    "Source-selected bandwidth exceeded the best-performing target bandwidth in all three shifts.",
+    "Loss in AUC ranged from 0.004 to 0.010 for Organ view shifts and 0.080 to 0.111 for the external oral-lesion cohort.",
+    "Gram matrices at source-selected bandwidths showed substantially higher effective ranks than at target-optimal bandwidths."
+   ]
+  },
+  "km": {
+   "title": "ការជ្រើសរើសកម្រិត Bandwidth ហួសកម្រិតនៅក្នុង Quantum Feature Maps ក្រោមការផ្លាស់ប្តូរការចែកចាយ",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលពីរបៀបដែល bandwidth របស់ quantum feature-map ដំណើរការក្រោមការផ្លាស់ប្តូរការចែកចាយដោយប្រើ kernel ប្រភេទ periodic និង Gaussian RBF ក្នុងការថតរូបភាពវេជ្ជសាស្ត្រ។ លទ្ធផលបានបង្ហាញថា bandwidth ដែលបានជ្រើសរើសដោយប្រើទិន្នន័យផ្ទៀងផ្ទាត់ប្រភព គឺតែងតែលើសពី bandwidth គោលដៅដែលដំណើរការល្អបំផុត។ បាតុភូតនេះបាននាំឱ្យមានការបាត់បង់តំបន់ក្រោមខ្សែកោង AUC និងមានចំណាត់ថ្នាក់ខ្ពស់ជាងមុននៅក្នុងម៉ាទ្រីស Gram ។",
+   "impact": "ការរកឃើញទាំងនេះបង្ហាញពីដែនកំណត់នៃការប្រើប្រាស់ការផ្ទៀងផ្ទាត់ប្រភពសម្រាប់ជ្រើសរើសកម្រិតកូដ quantum ។ អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងត្រូវគិតគូរពីបញ្ហា bandwidth ហួសកម្រិតនេះ ដោយសារការកំណត់កម្រិតដែលល្អក្នុងប្រភពអាចបង្កើតតំណាងដែលមុតស្រួចពេកពេលជួបការផ្លាស់ប្តូរការចែកចាយ។",
+   "keyPoints": [
+    "បានសាកល្បង kernel ប្រភេទ periodic និង Gaussian RBF លើការផ្លាស់ប្តូរការចែកចាយរូបភាពវេជ្ជសាស្ត្រ។",
+    "Bandwidth ដែលបានជ្រើសរើសពីប្រភពគឺលើសពី bandwidth គោលដៅដែលល្អបំផុតក្នុងការផ្លាស់ប្តូរទាំងបី។",
+    "ការបាត់បង់ AUC មានចាប់ពី ០,០០៤ ដល់ ០,០១០ សម្រាប់ការផ្លាស់ប្តូរ Organ view និងពី ០,០៨០ ដល់ ០,១១១ សម្រាប់ក្រុម oral-lesion ខាងក្រៅ។",
+    "ម៉ាទ្រីស Gram នៅកម្រិត bandwidth ដែលបានជ្រើសរើសពីប្រភពបង្ហាញពីចំណាត់ថ្នាក់មានប្រសិទ្ធភាពខ្ពស់ជាងមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "分布偏移下量子特征映射中的带宽过冲",
+   "summary": "研究人员在医学影像中使用周期性和高斯 RBF 保真度核，调查了量子特征映射带宽在分布偏移下的表现。研究结果表明，使用源分布验证数据选择的带宽在所有测试的偏移中均持续超过了表现最好的目标带宽。这种带宽过冲导致接收者操作特征曲线下面积下降，并且 Gram 矩阵的有效秩显著提高。",
+   "impact": "这些发现揭示了源验证在量子编码尺度选择中的局限性。技术人员和开发人员在面对分布偏移时，可能需要考虑带宽过冲的问题，因为分布内表现良好的设置可能会产生过于尖锐的表示。",
+   "keyPoints": [
+    "在医学影像分布偏移和同源对照中测试了周期性和高斯 RBF 保真度核。",
+    "源选择的带宽在所有三个偏移中都超过了性能最好的目标带宽。",
+    "Organ 视图偏移的 AUC 损失从 0.004 到 0.010，外部口腔病变队列的损失从 0.080 到 0.111。",
+    "源选择带宽下的 Gram 矩阵表现出比目标最优带宽更高的有效秩。"
+   ]
+  },
+  "ko": {
+   "title": "분포 이동 하에서 양자 특성 맵의 대역폭 오버슈트",
+   "summary": "연구원들은 의료 영상에서 주기적 및 가우스 RBF 충실도 커널을 사용하여 분포 이동 하에서 양자 특성 맵 대역폭이 어떻게 작동하는지 조사했습니다. 연구 결과, 소스 분포 검증 데이터를 사용하여 선택한 대역폭이 테스트된 모든 이동에서 최상의 성능을 발휘하는 타겟 대역폭을 지속적으로 초과하는 것으로 나타났습니다. 이러한 대역폭 오버슈트는 수신자 운영 특성 곡선 아래 면적의 손실과 Gram 행렬의 더 높은 유효 순위로 이어졌습니다.",
+   "impact": "이번 발견은 양자 인코딩 스케일 선택을 위한 소스 검증의 한계를 보여줍니다. 개발자와 기술 사용자는 분포 이동에 직면했을 때 인-분포 설정이 지나치게 날카로운 표현을 생성할 수 있으므로 대역폭 오버슈트를 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "의료 영상 분포 이동 및 동일 소스 대조군에서 주기적 및 가우스 RBF 충실도 커널을 테스트했습니다.",
+    "소스에서 선택한 대역폭은 세 가지 이동 모두에서 성능이 가장 좋은 타겟 대역폭을 초과했습니다.",
+    "Organ 뷰 이동의 AUC 손실은 0.004에서 0.010 사이였으며 외부 구강 병변 코호트의 경우 0.080에서 0.111 사이였습니다.",
+    "소스에서 선택한 대역폭의 Gram 행렬은 타겟 최적 대역폭보다 실질적으로 더 높은 유효 순위를 나타냈습니다."
+   ]
+  }
+ }
+}
