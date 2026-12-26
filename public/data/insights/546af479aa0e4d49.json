@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "546af479aa0e4d49",
+ "contentHash": "91b71d63fcaa8afe",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T22:02:50.482Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
+   "summary": "Researchers have proved that any quantum algorithm making T queries to a uniformly random function and using S qubits of workspace will find a collision with a probability of at most O(T^5/2 S/N). This establishes a quantum time-space lower bound based on a standard reduction.",
+   "impact": "This lower bound may help security teams and developers understand the fundamental limits of quantum algorithms when evaluating cryptographic resilience. It indicates that achieving faster collision finding with quantum methods could require significant memory resources.",
+   "keyPoints": [
+    "Quantum algorithm makes T queries to a uniformly random function.",
+    "The workspace uses S qubits.",
+    "Collision probability is at most O(T^5/2 S/N)."
+   ]
+  },
+  "km": {
+   "title": "ក្បួនដោះស្រាយ quantum លឿនសម្រាប់ការស្វែងរកការប៉ះទង្គិចទាមទារអង្គចងចាំអិចស្ប៉ូណង់ស្យែល",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញថា ក្បួនដោះស្រាយ quantum ណាមួយដែលធ្វើការសំណួរ T ទៅកាន់ פังก์ชันចៃដន្យឯកសណ្ឋាន និងប្រើប្រាស់គុប៊ីត S នៃកន្លែងការងារ នឹងរកឃើញការប៉ះទង្គិចដោយមានប្រូបាប៊ីលីតេយ៉ាងច្រើន O(T^5/2 S/N)។ ការណ៍នេះផ្តល់នូវដែនកំណត់ទាបនៃពេលវេលានិងលំហ quantum ផ្អែកលើការកាត់បន្ថយស្តង់ដារ។",
+   "impact": "ដែនកំណត់ទាបនេះអាចជួយដល់ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ក្នុងការយល់ដឹងពីដែនកំណត់មូលដ្ឋាននៃក្បួនដោះស្រាយ quantum នៅពេលវាយតម្លៃភាពធន់នៃគ្រីបតូក្រាហ្វី។",
+   "keyPoints": [
+    "ក្បួនដោះស្រាយ quantum ធ្វើការសំណួរ T ទៅកាន់ פังก์ชันចៃដន្យឯកសណ្ឋាន។",
+    "កន្លែងការងារប្រើប្រាស់គុប៊ីត S។",
+    "ប្រូបាប៊ីលីតេនៃការប៉ះទង្គិចគឺយ៉ាងច្រើន O(T^5/2 S/N)。"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于碰撞查找的快速量子算法需要指数级内存",
+   "summary": "研究人员证明，任何对均匀随机函数进行T次查询并使用S个工作量子比特的量子算法，找到碰撞的概率最多为O(T^5/2 S/N)。通过标准归约，这也给出了量子时空下界。",
+   "impact": "该时空下界可能会帮助安全团队和开发人员在评估密码学弹性时理解量子算法的基本限制。它表明使用量子方法实现更快的碰撞查找可能需要大量的内存资源。",
+   "keyPoints": [
+    "量子算法对均匀随机函数进行T次查询。",
+    "算法使用S个工作量子比特。",
+    "找到碰撞的概率最多为O(T^5/2 S/N)。"
+   ]
+  },
+  "ko": {
+   "title": "충돌 탐색을 위한 빠른 양자 알고리즘에는 지수 메모리가 필요함",
+   "summary": "연구진은 균일하게 무작위인 함수에 T번 쿼리를 날리고 S 큐비트의 작업 공간을 사용하는 양자 알고리즘이 최대 O(T^5/2 S/N)의 확률로 충돌을 찾아낸다는 것을 증명했습니다. 표준 환원을 통해 이는 양자 시간-공간 하한도 제공합니다.",
+   "impact": "이 하한은 보안 팀과 개발자가 암호화의 탄력성을 평가할 때 양자 알고리즘의 근본적인 한계를 이해하는 데 도움을 줄 수 있습니다. 양자 방식을 통해 더 빠른 충돌 탐색을 달성하려면 상당한 메모리 자원이 필요할 수 있음을 나타냅니다.",
+   "keyPoints": [
+    "양자 알고리즘이 균일하게 무작위인 함수에 T번 쿼리를 수행함.",
+    "작업 공간에 S 큐비트를 사용함.",
+    "충돌 확률은 최대 O(T^5/2 S/N)임."
+   ]
+  }
+ }
+}

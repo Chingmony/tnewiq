@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3da1fcd707b0efbb",
+ "contentHash": "6d0ee4daf15b66fa",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T22:03:40.520Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+   "summary": "Standard speculative decoding methods usually rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. To address this, researchers introduced FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft simultaneously. This approach aims to overcome the capacity limitations typically seen in auxiliary drafters.",
+   "impact": "This framework could improve the efficiency of speculative decoding by utilizing the target model for both drafting and verification. Developers and technology users may benefit from improved proposal quality and faster inference times.",
+   "keyPoints": [
+    "Standard speculative decoding relies on lightweight auxiliary drafters.",
+    "Auxiliary drafters have limited capacity that can constrain proposal quality.",
+    "FuseSpec uses the target model itself to verify the current proposal and draft."
+   ]
+  },
+  "km": {
+   "title": "FuseSpec៖ ការព្រាង និងផ្ទៀងផ្ទាត់ស្របគ្នាជាមួយម៉ូដែលបង្រួបបង្រួមសម្រាប់ការឌិកូដស្វ័យប្រវត្តិដែលមានប្រសិទ្ធភាព",
+   "summary": "វិធីសាស្ត្រឌិកូដស្វ័យប្រវត្តិស្តង់ដារជាទូទៅពឹងផ្អែកលើអ្នកព្រាងជំនួយស្រាលដែលមានសមត្ថភាពកម្រិតកំណត់អាចរារាំងគុណភាពសំណើ។ ដើម្បីដោះស្រាយបញ្ហានេះ អ្នកស្រាវជ្រាវបានណែនាំ FuseSpec ដែលជាក្របខ័ណ្ឌឌិកូដស្វ័យប្រវត្តិប្រើប្រាស់ម៉ូដែលគោលដៅផ្ទាល់ដើម្បីផ្ទៀងផ្ទាត់សំណើបច្ចុប្បន្ន និងព្រាងក្នុងពេលដំណាលគ្នា។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចកែលម្អប្រសិទ្ធភាពនៃការឌិកូដស្វ័យប្រវត្តិដោយប្រើប្រាស់ម៉ូដែលគោលដៅសម្រាប់ទាំងការព្រាង និងការផ្ទៀងផ្ទាត់។ អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថប្រយោជន៍ពីគុណភាពសំណើរកាន់តែប្រសើរ និងល្បឿនសន្និដ្ឋានលឿនជាងមុន។",
+   "keyPoints": [
+    "វិធីសាស្ត្រឌិកូដស្វ័យប្រវត្តិស្តង់ដារពឹងផ្អែកលើអ្នកព្រាងជំនួយស្រាល។",
+    "អ្នកព្រាងជំនួយមានសមត្ថភាពកម្រិតកំណត់ដែលអាចរារាំងគុណភាពសំណើ។",
+    "FuseSpec ប្រើប្រាស់ម៉ូដែលគោលដៅផ្ទាល់ដើម្បីផ្ទៀងផ្ទាត់សំណើបច្ចុប្បន្ន និងព្រាង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "FuseSpec：使用统一模型并行草拟和验证以实现高效的自投机解码",
+   "summary": "标准投机解码方法通常依赖于轻量级辅助起草器，其有限的容量可能会制约提案质量。为此，研究人员引入了FuseSpec，这是一个投机解码框架，它使用目标模型本身来同时验证当前提案并进行起草。这种方法旨在克服辅助起草器通常存在的容量限制。",
+   "impact": "该框架可以通过利用目标模型进行起草和验证来提高投机解码的效率。开发人员和技术用户可能会受益于提高的提案质量和更快的推理速度。",
+   "keyPoints": [
+    "标准投机解码依赖于轻量级辅助起草器。",
+    "辅助起草器具有可能制约提案质量的有限容量。",
+    "FuseSpec使用目标模型本身来验证当前提案并进行起草。"
+   ]
+  },
+  "ko": {
+   "title": "FuseSpec: 효율적인 자기 추론 디코딩을 위한 통합 모델을 통한 병렬 초안 작성 및 검증",
+   "summary": "표준 추론 디코딩 방법은 일반적으로 제안 품질을 제약할 수 있는 제한된 용량의 경량 보조 초안 작성기에 의존합니다. 이를 해결하기 위해 연구원들은 목표 모델 자체를 사용하여 현재 제안을 검증하고 초안을 동시에 작성하는 추론 디코딩 프레임워크인 FuseSpec을 도입했습니다. 이 접근 방식은 보조 초안 작성기에서 흔히 볼 수 있는 용량 제한을 극복하는 것을 목표로 합니다.",
+   "impact": "이 프레임워크는 목표 모델을 초안 작성과 검증에 모두 활용하여 추론 디코딩의 효율성을 향상시킬 수 있습니다. 개발자와 기술 사용자는 향상된 제안 품질과 더 빠른 추론 속도의 이점을 얻을 수 있습니다.",
+   "keyPoints": [
+    "표준 추론 디코딩은 경량 보조 초안 작성기에 의존합니다.",
+    "보조 초안 작성기는 제안 품질을 제약할 수 있는 제한된 용량을 가집니다.",
+    "FuseSpec은 목표 모델 자체를 사용하여 현재 제안을 검증하고 초안을 작성합니다."
+   ]
+  }
+ }
+}

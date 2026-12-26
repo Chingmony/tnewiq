@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0fe0befe7eac1b4d",
+ "contentHash": "b7ae43ab3a7daf30",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T21:56:47.072Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds",
+   "summary": "Proof-of-stake consensus requires a certificate proving that validators holding a specific fraction of the stake have signed a block. LaWMTS aims to provide a post-quantum alternative to aggregate BLS. It allows validators to sign without interaction, counts stake as weight, and lets verifiers choose the threshold.",
+   "impact": "This research could provide developers and security teams with a post-quantum replacement for aggregate BLS in proof-of-stake systems. It may offer non-interactive signing and flexible threshold choices for verifiers.",
+   "keyPoints": [
+    "Proof-of-stake consensus needs certificates signed by validators holding a given fraction of the stake.",
+    "LaWMTS is designed as a post-quantum replacement for aggregate BLS.",
+    "It supports non-interactive validator signing and counts stake as weight.",
+    "It allows verifiers to choose the threshold."
+   ]
+  },
+  "km": {
+   "title": "LaWMTS៖ វិញ្ញាបនបត្រភាគហ៊ុន Lattice ដែលមិនមានអន្តរកម្មជាមួយកម្រិតកំណត់ដែលបានជ្រើសរើសដោយអ្នកផ្ទៀងផ្ទាត់",
+   "summary": "ការយល់ព្រម Proof-of-stake ត្រូវការវិញ្ញាបនបត្របញ្ជាក់ថាអ្នកសុពលភាពដែលមានភាគហ៊ុនក្នុងសមាមាត្រជាក់លាក់បានចុះហត្ថលេខាលើប្លុកមួយ។ ការជំនួសក្រោយសម័យកوانតូមសម្រាប់ aggregate BLS គួរតែអនុញ្ញាតឱ្យអ្នកសុពលភាពចុះហត្ថលេខាដោយមិនចាំបាច់មានអន្តរកម្ម រាប់ភាគហ៊ុនជាទម្ងន់ និងអនុញ្ញាតឱ្យអ្នកផ្ទៀងផ្ទាត់ជ្រើសរើសកម្រិតកំណត់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខនូវដំណោះស្រាយជំនួសក្រោយសម័យកوانតូមសម្រាប់ aggregate BLS នៅក្នុងប្រព័ន្ធ Proof-of-stake។ វាអាចផ្តល់នូវការចុះហត្ថលេខាដោយមិនមានអន្តរកម្ម និងជម្រើសកម្រិតកំណត់ដែលអាចបត់បែនបានសម្រាប់អ្នកផ្ទៀងផ្ទាត់។",
+   "keyPoints": [
+    "ការយល់ព្រម Proof-of-stake ត្រូវការវិញ្ញាបនបត្រចុះហត្ថលេខាដោយអ្នកសុពលភាពដែលមានភាគហ៊ុនក្នុងសមាមាត្រជាក់លាក់។",
+    "LaWMTS ត្រូវបានរចនាឡើងជាការជំនួសក្រោយសម័យកوانតូមសម្រាប់ aggregate BLS។",
+    "វាគាំទ្រការចុះហត្ថលេខារបស់អ្នកសុពលភាពដោយមិនមានអន្តរកម្ម និងរាប់ភាគហ៊ុនជាទម្ងន់។",
+    "វាអនុញ្ញាតឱ្យអ្នកផ្ទៀងផ្ទាត់ជ្រើសរើសកម្រិតកំណត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LaWMTS：带有验证者自选阈值的非交互式格密码权益证书",
+   "summary": "权益证明共识机制需要一份证书，证明持有特定比例权益的验证者对区块进行了签名。作为聚合BLS的后量子替代方案，LaWMTS允许验证者在无需交互的情况下进行签名，将权益作为权重计算，并允许验证者选择阈值。",
+   "impact": "这项研究可能会为开发人员和安全团队提供权益证明系统中聚合BLS的后量子替代方案。它可能提供非交互式签名以及供验证者灵活选择的阈值。",
+   "keyPoints": [
+    "权益证明共识需要由持有特定比例权益的验证者签署的证书。",
+    "LaWMTS旨在作为聚合BLS的后量子替代方案。",
+    "它支持验证者进行非交互式签名并以权益作为权重。",
+    "它允许验证者选择阈值。"
+   ]
+  },
+  "ko": {
+   "title": "LaWMTS: 검증자가 선택한 임계값을 가진 비대화형 격자 기반 지분 인증서",
+   "summary": "지분증명 합의는 특정 지분 비율을 보유한 검증자가 블록에 서명했음을 증명하는 인증서가 필요합니다. 집계 BLS에 대한 포스트 퀀텀 대체재인 LaWMTS는 검증자가 상호작용 없이 서명하고, 지분을 가중치로 계산하며, 검증자가 임계값을 선택할 수 있도록 합니다.",
+   "impact": "이 연구는 개발자와 보안 팀에게 지분증명 시스템에서 집계 BLS를 대체할 수 있는 포스트 퀀텀 대안을 제공할 수 있습니다. 비대화형 서명과 검증자를 위한 유연한 임계값 선택 기능을 제공할 수 있습니다.",
+   "keyPoints": [
+    "지분증명 합의는 주어진 지분 비율을 보유한 검증자가 서명한 인증서가 필요합니다.",
+    "LaWMTS는 집계 BLS의 포스트 퀀텀 대체재로 설계되었습니다.",
+    "검증자의 비대화형 서명을 지원하고 지분을 가중치로 계산합니다.",
+    "검증자가 임계값을 선택할 수 있도록 허용합니다."
+   ]
+  }
+ }
+}

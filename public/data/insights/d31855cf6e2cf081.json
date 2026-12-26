@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d31855cf6e2cf081",
+ "contentHash": "8a28f153900301c9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T22:03:11.250Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+   "summary": "LLM coding agents perform well in compiler wrong-code testing, identifying cases where a deterministic C program without undefined behavior produces differing outputs between -O0 and -O3. However, scaling these agents reveals a throughput paradox where naive CPU offloading significantly reduces token cost.",
+   "impact": "This research could help development and testing teams better understand the efficiency trade-offs of using LLM coding agents for compiler testing. It may guide future optimizations in resource allocation and cost reduction.",
+   "keyPoints": [
+    "LLM coding agents excel at compiler wrong-code testing.",
+    "Wrong-code testing involves C programs printing different outputs at -O0 and -O3.",
+    "Scaling agents reveals a throughput paradox related to CPU offloading and token costs."
+   ]
+  },
+  "km": {
+   "title": "FARM: ការរកឃើញកំហុសកម្មវិធីចងក្រងដែលមានតម្លៃសមរម្យតាមរយៈហេតុផលភ្នាក់ងារ និងការបែងចែកស៊ីភីយូរួមគ្នា",
+   "summary": "ភ្នាក់ងារកូដ LLM មានភាពល្អប្រសើរក្នុងការធ្វើតេស្តកូដខុសរបស់កម្មវិធីចងក្រង ដែលកម្មវិធី C កំណត់មិនមានកំហុសកំណត់បង្ហាញលទ្ធផលផ្សេងគ្នានៅ -O0 និង -O3។ ទោះជាយ៉ាងណាក៏ដោយ ការពង្រីកភ្នាក់ងារទាំងនេះបង្ហាញពីភាពផ្ទុយគ្នានៃលំហូរទិន្នន័យ ដែលការបិទ CPU បែបធម្មតាអាចកាត់បន្ថយថ្លៃដើមថូខឹនយ៉ាងច្រើន។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់ក្រុមអភិវឌ្ឍន៍ និងសាកល្បងឱ្យយល់កាន់តែច្បាស់អំពីសមតុល្យប្រសិទ្ធភាពនៃការប្រើប្រាស់ភ្នាក់ងារកូដ LLM សម្រាប់ការធ្វើតេស្តកម្មវិធីចងក្រង។ វាអាចណែនាំដល់ការបង្កើនប្រសិទ្ធភាពធនធាន និងការកាត់បន្ថយការចំណាយនាពេលអនាគត។",
+   "keyPoints": [
+    "ភ្នាក់ងារកូដ LLM ពូកែខាងការធ្វើតេស្តកូដខុសរបស់កម្មវិធីចងក្រង។",
+    "ការធ្វើតេស្តកូដខុសពាក់ព័ន្ធនឹងកម្មវិធី C ដែលបោះពុម្ពលទ្ធផលខុសគ្នានៅ -O0 និង -O3។",
+    "ការពង្រីកភ្នាក់ងារបង្ហាញពីភាពផ្ទុយគ្នានៃលំហូរទិន្នន័យទាក់ទងនឹងការបិទ CPU និងថ្លៃដើមថូខឹន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "FARM：通过智能体推理和CPU协同分配实现高性价比的编译器Bug检测",
+   "summary": "大语言模型编码智能体在编译器错误代码测试方面表现出色，能够找出无未定义行为的确定性C程序在-O0和-O3下打印不同输出的情况。然而，扩展这些智能体会暴露出一个明显的吞吐量悖论：简单的CPU卸载会大幅降低代币成本。",
+   "impact": "这项研究可以帮助开发和测试团队更好地理解将LLM编码智能体用于编译器测试时的效率权衡。它可能指导未来在资源分配和降低成本方面的优化工作。",
+   "keyPoints": [
+    "LLM编码智能体擅长编译器错误代码测试。",
+    "错误代码测试涉及C程序在-O0和-O3下打印不同的输出。",
+    "扩展智能体揭示了与CPU卸载和代币成本相关的吞吐量悖论。"
+   ]
+  },
+  "ko": {
+   "title": "FARM: 에이전트 추론 및 CPU 공동 할당을 통한 비용 효율적인 컴파일러 버그 탐지",
+   "summary": "LLM 코딩 에이전트는 정의되지 않은 동작이 없는 결정론적 C 프로그램이 -O0과 -O3에서 서로 다른 출력을 인쇄하는 컴파일러 잘못된 코드 테스트에서 뛰어난 성능을 보입니다. 그러나 이러한 에이전트를 확장하면 단순한 CPU 오프로딩이 토큰 비용을 크게 절감하는 처리량 역설이 드러납니다.",
+   "impact": "이번 연구는 개발 및 테스트 팀이 컴파일러 테스트에 LLM 코딩 에이전트를 사용할 때의 효율성 상충 관계를 더 잘 이해하는 데 도움을 줄 수 있습니다. 이는 향후 자원 할당 및 비용 절감 최적화를 안내할 수 있습니다.",
+   "keyPoints": [
+    "LLM 코딩 에이전트는 컴파일러 잘못된 코드 테스트에 탁월합니다.",
+    "잘못된 코드 테스트는 C 프로그램이 -O0과 -O3에서 다른 출력을 인쇄하는 것을 포함합니다.",
+    "에이전트 확장은 CPU 오프로딩 및 토큰 비용과 관련된 처리량 역설을 드러냅니다."
+   ]
+  }
+ }
+}

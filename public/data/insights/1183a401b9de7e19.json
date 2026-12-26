@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1183a401b9de7e19",
+ "contentHash": "720bec0440759a8b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T22:03:52.155Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "VoxWM: A Self-Evolving Voxel World Model",
+   "summary": "Interactive world models often struggle to combine spatial persistence, editing, autonomous dynamics, and drift-free observation due to limitations in existing video and 3D-state pipelines. To address these issues, researchers introduced VoxWM, a self-evolving voxel world model. The approach aims to overcome how current pipelines entangle memory, physics, and appearance within bounded rollouts.",
+   "impact": "This research could help developers and technology users by improving how interactive world models handle spatial persistence and physics without drift. It may lead to more reliable simulation environments if the self-evolving voxel approach proves successful.",
+   "keyPoints": [
+    "Interactive world models struggle with unbounded spatial persistence and faithful editing.",
+    "Existing video and coupled 3D-state pipelines entangle memory, physics, and appearance.",
+    "VoxWM is introduced as a self-evolving voxel world model."
+   ]
+  },
+  "km": {
+   "title": "VoxWM៖ ម៉ូឌែលពិភពលោក Voxel ដែលវិវត្តខ្លួនឯង",
+   "summary": "ម៉ូឌែលពិភពលោកអន្តរកម្មតែងតែជួបប្រទះការលំបាកក្នុងការរួមបញ្ចូលភាពជាប់លាប់នៃលំហ ការកែសម្រួលដ៏ត្រឹមត្រូវ សក្ដានុពលស្វយ័ត និងការសង្កេតដែលគ្មានការវង្វេង។ បញ្ហានេះកើតឡើងដោយសារតែបំពង់បង្ហូរវីដេអូ និងស្ថានភាព 3D ដែលមានស្រាប់ជាប់ទាក់ទងគ្នារវាងសតិ រូបវិទ្យា និងរូបរាង។ អ្នកស្រាវជ្រាវបានណែនាំ VoxWM ដែលជាម៉ូឌែលពិភពលោក Voxel វិវត្តខ្លួនឯង។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការកែលម្អរបៀបដែលម៉ូឌែលពិភពលោកអន្តរកម្មគ្រប់គ្រងភាពជាប់លាប់នៃលំហ និងរូបវិទ្យា។ វាអាចនាំឱ្យមានបរិយាកាសក្លែងធ្វើដែលគួរឱ្យទុកចិត្តជាងមុន។",
+   "keyPoints": [
+    "ម៉ូឌែលពិភពលោកអន្តរកម្មមានការលំបាកជាមួយភាពជាប់លាប់នៃលំហ។",
+    "បំពង់បង្ហូរវីដេអូ និងស្ថានភាព 3D មានស្រាប់ចងភ្ជាប់សតិ រូបវិទ្យា និងរូបរាងចូលគ្នា។",
+    "VoxWM ត្រូវបានណែនាំជាម៉ូឌែលពិភពលោក Voxel វិវត្តខ្លួនឯង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "VoxWM：一个自我进化的体素世界模型",
+   "summary": "由于现有视频和耦合的3D状态管线将记忆、物理和外观纠缠在有限的展开中，交互式世界模型往往难以结合无限的空间持久性、忠实的编辑、自主动态和无漂移观测。为了解决这些问题，研究人员推出了VoxWM，这是一个自我进化的体素世界模型。",
+   "impact": "这项研究可能会通过改善交互式世界模型处理空间持久性和物理特性的方式，对开发者和技术用户有所帮助。如果自我进化的体素方法被证明成功，它可能会带来更可靠的模拟环境。",
+   "keyPoints": [
+    "交互式世界模型难以实现无限的空间持久性和忠实的编辑。",
+    "现有的视频和3D状态管线将记忆、物理和外观交织在一起。",
+    "引入了VoxWM作为自我进化的体素世界模型。"
+   ]
+  },
+  "ko": {
+   "title": "VoxWM: 자기 진화형 복셀 세계 모델",
+   "summary": "인터랙티브 세계 모델은 기존 비디오 및 결합된 3D 상태 파이프라인이 메모리, 물리, 외형을 제한된 롤아웃 내에서 얽어매기 때문에 제한 없는 공간 지속성, 충실한 편집, 자율적 역학 및 드리프트 없는 관찰을 결합하는 데 어려움을 겪습니다. 이러한 문제를 해결하기 위해 연구진은 자기 진화형 복셀 세계 모델인 VoxWM을 소개합니다.",
+   "impact": "이번 연구는 개발자와 기술 사용자가 인터랙티브 세계 모델의 공간 지속성과 물리 처리를 개선하는 데 도움을 줄 수 있습니다. 자기 진화형 복셀 접근 방식이 성공적일 경우 더욱 신뢰할 수 있는 시뮬레이션 환경으로 이어질 수 있습니다.",
+   "keyPoints": [
+    "인터랙티브 세계 모델은 공간 지속성과 편집에 어려움을 겪습니다.",
+    "기존 비디오 및 3D 상태 파이프라인은 메모리, 물리, 외형을 얽어맵니다.",
+    "VoxWM은 자기 진화형 복셀 세계 모델로 소개되었습니다."
+   ]
+  }
+ }
+}

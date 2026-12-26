@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "92c366383e30cea8",
+ "contentHash": "2a286407098b41a2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T22:00:45.459Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "summary": "Alex Garcia demonstrated how to use OpenTelemetry support in Datasette to track down and fix a slow SQL query in a dashboard containing 7 million flights. The demonstration utilized several plugins created by Alex Garcia, including datasette-otel-viewer, datasette-otel-otlp-exporter, and datasette-otel-file-exporter. The issue was successfully resolved using indexes.",
+   "impact": "This approach could help developers and technology users diagnose performance bottlenecks in applications. Utilizing OpenTelemetry plugins may provide a structured way to trace, export, and debug SQL queries locally or remotely.",
+   "keyPoints": [
+    "Alex Garcia added OpenTelemetry support to Datasette earlier this year.",
+    "A slow SQL query in a 7-million-flight dashboard was tracked down and fixed with indexes.",
+    "The setup features datasette-otel-viewer for local debugging.",
+    "Additional plugins include datasette-otel-otlp-exporter and datasette-otel-file-exporter for exporting traces."
+   ]
+  },
+  "km": {
+   "title": "ការប្រើប្រាស់ OpenTelemetry Traces ក្នុង Datasette ដើម្បីកែតម្រូវ SQL ដែលយឺត (Datasette Advent Day 22)",
+   "summary": "លោក Alex Garcia បានបង្ហាញពីរបៀបប្រើប្រាស់ OpenTelemetry ក្នុង Datasette ដើម្បីតាមដាន និងកែតម្រូវសំណួរ SQL ដែលយឺតនៅលើផ្ទាំងគ្រប់គ្រងទិន្នន័យហោះហើរចំនួន 7 លាន។ ការបង្ហាញនេះបានប្រើប្រាស់កម្មវិធីជំនួយជាច្រើនដែលបង្កើតឡើងដោយ Alex ផ្ទាល់។ បញ្ហានេះត្រូវបានដោះស្រាយដោយជោគជ័យដោយប្រើប្រាស់សន្ទស្សន៍។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ក្នុងការកំណត់អត្តសញ្ញាណ និងដោះស្រាយបញ្ហាល្បឿនយឺតនៅក្នុងកម្មវិធី។ ការប្រើប្រាស់កម្មវិធីជំនួយទាំងនេះអាចផ្តល់នូវមធ្យោបាយក្នុងការតាមដាន និងបំបាត់កំហុសសំណួរ SQL កាន់តែមានប្រសិទ្ធភាព។",
+   "keyPoints": [
+    "លោក Alex Garcia បានបន្ថែមការគាំទ្រ OpenTelemetry ទៅក្នុង Datasette កាលពីដើមឆ្នាំនេះ។",
+    "សំណួរ SQL ដែលយឺតនៅលើផ្ទាំងគ្រប់គ្រងទិន្នន័យ 7 លានត្រូវបានរកឃើញ និងកែតម្រូវដោយប្រើសន្ទស្សន៍។",
+    "ការបង្ហាញនេះមានប្រើប្រាស់កម្មវិធីជំនួយ datasette-otel-viewer សម្រាប់ការបំបាត់កំហុសក្នុងស្រុក។",
+    "កម្មវិធីជំនួយផ្សេងទៀតរួមមាន datasette-otel-otlp-exporter និង datasette-otel-file-exporter។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在 Datasette 中使用 OpenTelemetry Traces 修复慢 SQL (Datasette Advent Day 22)",
+   "summary": "Alex Garcia 在今年早些时候为 Datasette 添加了 OpenTelemetry 支持。在视频中，他使用该功能在一个包含 700 万条航班数据的仪表盘中追踪并排查了一条慢 SQL 查询，最后通过索引将其修复。该演示使用了多个由 Alex 创建的插件，包括用于本地调试的 datasette-otel-viewer、用于发送到 OTLP 端点的 datasette-otel-otlp-exporter 以及用于导出轨迹的 datasette-otel-file-exporter。",
+   "impact": "这种方法可以帮助开发者排查应用程序中的性能瓶颈。利用 OpenTelemetry 插件，技术人员可能能够更有效地在本地或远程追踪、导出和调试 SQL 查询。",
+   "keyPoints": [
+    "Alex Garcia 于今年早些时候为 Datasette 增加了 OpenTelemetry 支持。",
+    "通过追踪并使用索引，修复了 700 万航班仪表盘中的慢 SQL 查询。",
+    "使用了 datasette-otel-viewer 插件进行本地追踪调试。",
+    "使用 datasette-otel-otlp-exporter 和 datasette-otel-file-exporter 导出到 OTLP 或本地/S3。"
+   ]
+  },
+  "ko": {
+   "title": "Datasette에서 OpenTelemetry Traces를 사용하여 느린 SQL 수정하기 (Datasette Advent Day 22)",
+   "summary": "Alex Garcia는 올해 초 Datasette에 OpenTelemetry 지원을 추가했습니다. 영상에서 그는 700만 개의 항공편 데이터로 구성된 대시보드에서 느린 SQL 쿼리를 찾아내고 인덱스를 사용하여 이를 수정하는 과정을 시연했습니다. 이 시연에는 알렉스가 직접 만든 datasette-otel-viewer, datasette-otel-otlp-exporter, datasette-otel-file-exporter 등의 플러그인이 사용되었습니다.",
+   "impact": "이 방식은 개발자와 기술 사용자가 애플리케이션의 성능 저하 원인을 파악하는 데 도움을 줄 수 있습니다. OpenTelemetry 플러그인을 활용하면 SQL 쿼리를 로컬이나 원격에서 추적하고 내보내며 디버깅하는 체계적인 방법을 얻을 수 있습니다.",
+   "keyPoints": [
+    "Alex Garcia가 올해 초 Datasette에 OpenTelemetry 지원을 추가했습니다.",
+    "700만 개의 항공편 대시보드에서 발생한 느린 SQL 쿼리를 추적하고 인덱스로 수정했습니다.",
+    "로컬 디버깅을 위해 datasette-otel-viewer 플러그인이 사용되었습니다.",
+    "추적 데이터 내보내기를 위해 datasette-otel-otlp-exporter 및 datasette-otel-file-exporter가 활용되었습니다."
+   ]
+  }
+ }
+}

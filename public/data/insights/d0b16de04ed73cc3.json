@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d0b16de04ed73cc3",
+ "contentHash": "0fc8b64e9dd0b34d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T22:02:40.952Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "summary": "Mixture-of-experts models activate few experts per token but keep all routed experts in memory, meaning a single fixed checkpoint cannot serve different memory budgets. Training separate checkpoints for each tier multiplies storage costs. Meanwhile, width-sliced supernets can distort pretrained models.",
+   "impact": "Developers and technology users could face high storage costs or model distortion when trying to adapt mixture-of-experts models to diverse memory budgets. This research highlights the limitations of current training and slicing methods.",
+   "keyPoints": [
+    "MoE models activate few experts per token while keeping all routed experts in memory.",
+    "A single fixed checkpoint cannot serve diverse memory budgets.",
+    "Training separate checkpoints per tier increases storage requirements.",
+    "Width-sliced supernets distort pretrained models."
+   ]
+  },
+  "km": {
+   "title": "Nested-MoE: ការសិក្សាក្រុមម៉ូដែលមួយឆ្លងកាត់ថវិកាអង្គចងចាំពី MoE ដែលបានបណ្តុះបណ្តាលរួចមួយ",
+   "summary": "ម៉ូដែល Mixture-of-experts បើកដំណើរការអ្នកជំនាញតិចតួចក្នុងមួយតូខេន ប៉ុន្តែរក្សាទុកអ្នកជំនាញទាំងអស់ក្នុងអង្គចងចាំ ដែលធ្វើឱ្យឆេកប៉ុយដ៍ថេរតែមួយមិនអាចបម្រើដល់ថវិកាអង្គចងចាំចម្រុះបានទេ។ ការបណ្តុះបណ្តាលឆេកប៉ុយដ៍ដាច់ដោយឡែកសម្រាប់កម្រិតនីមួយៗបង្កើនការផ្ទុកទិន្នន័យ។ ទន្ទឹមនឹងនេះ ស៊ុបពើណេតដែលកាត់ទទឹងអាចធ្វើឱ្យម៉ូដែលដែលបានបណ្តុះបណ្តាលរួចមានការវង្វេង។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចប្រឈមមុខនឹងការចំណាយលើការផ្ទុកខ្ពស់ ឬការខូចទ្រង់ទ្រាយម៉ូដែល នៅពេលព្យាយាមកែសម្រួលម៉ូដែល Mixture-of-experts ទៅតាមថវិកាអង្គចងចាំផ្សេងៗគ្នា។ ការស្រាវជ្រាវនេះបង្ហាញពីដែនកំណត់នៃវិធីសាស្ត្របណ្តុះបណ្តាល និងការកាត់បច្ចុប្បន្ន។",
+   "keyPoints": [
+    "ម៉ូដែល MoE បើកដំណើរការអ្នកជំនាញតិចតួចក្នុងមួយតូខេន និងរក្សាទុកអ្នកជំនាញទាំងអស់ក្នុងអង្គចងចាំ។",
+    "ឆេកប៉ុយដ៍ថេរតែមួយមិនអាចបម្រើដល់ថវិកាអង្គចងចាំចម្រុះបានទេ។",
+    "ការបណ្តុះបណ្តាលឆេកប៉ុយដ៍ដាច់ដោយឡែកក្នុងមួយកម្រិតបង្កើនតម្រូវការផ្ទុកទិន្នន័យ។",
+    "ស៊ុបពើណេតដែលកាត់ទទឹងធ្វើឱ្យខូចទ្រង់ទ្រាយម៉ូដែលដែលបានបណ្តុះបណ្តាលរួច។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Nested-MoE：从一个预训练 MoE 在不同内存预算下学习模型族",
+   "summary": "混合专家模型在每个 token 中只激活少量专家，但会将所有路由专家保留在内存中，因此单一的固定检查点无法满足不同的内存预算需求。为每个层级训练单独的检查点会使存储空间倍增，而宽度切片的超网则会使预训练模型发生畸变。",
+   "impact": "当开发者和技术用户试图将混合专家模型适应不同的内存预算时，可能会面临高昂的存储成本或模型畸变。这项研究突显了当前训练和切片方法的局限性。",
+   "keyPoints": [
+    "MoE 模型每个 token 激活少数专家，同时将所有路由专家保留在内存中。",
+    "单一固定检查点无法服务于不同的内存预算。",
+    "为每个层级单独训练检查点会增加存储需求。",
+    "宽度切片的超网会扭曲预训练模型。"
+   ]
+  },
+  "ko": {
+   "title": "Nested-MoE: 하나의 사전 학습된 MoE에서 메모리 예산 전반에 걸쳐 모델 패밀리 학습하기",
+   "summary": "혼합 전문가 모델은 토큰당 소수의 전문가만 활성화하지만 라우팅된 모든 전문가를 메모리에 유지하므로, 단일 고정 체크포인트는 다양한 메모리 예산을 수용할 수 없습니다. 계층별로 별도의 체크포인트를 학습시키면 스토리지 비용이 배가 되며, 너비 분할 슈퍼넷은 사전 학습된 모델을 왜곡합니다.",
+   "impact": "개발자와 기술 사용자는 혼합 전문가 모델을 다양한 메모리 예산에 맞추려고 할 때 높은 스토리지 비용이나 모델 왜곡에 직면할 수 있습니다. 이 연구는 현재의 학습 및 분할 방법이 가진 한계를 보여줍니다.",
+   "keyPoints": [
+    "MoE 모델은 토큰당 소수의 전문가를 활성화하고 라우팅된 모든 전문가를 메모리에 유지합니다.",
+    "단일 고정 체크포인트는 다양한 메모리 예산을 지원할 수 없습니다.",
+    "계층별로 별도의 체크포인트를 학습시키면 스토리지 요구 사항이 증가합니다.",
+    "너비 분할 슈퍼넷은 사전 학습된 모델을 왜곡합니다."
+   ]
+  }
+ }
+}

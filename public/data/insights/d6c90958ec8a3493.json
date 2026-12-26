@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d6c90958ec8a3493",
+ "contentHash": "15de01dc5867dbaf",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T21:57:06.506Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Jync v2.8.0 · Same-instance direct write, parallel increment, and runtime tuning",
+   "summary": "Jync version 2.8.0 has been released, expanding same-instance full direct writes and parallel incremental fast paths. It introduces ETL batch parallelism and retries, runtime performance parameters, GaussDB pgoutput CDC, ETL workflow variable setting nodes, and a performance regression tool. The developer recommends that all users running version 2.7.x upgrade to this stable release.",
+   "impact": "This release could significantly improve full and incremental data transmission performance and stability for developers and users. Teams using supported databases may benefit from the new CDC support, runtime tuning options, and workflow enhancements.",
+   "keyPoints": [
+    "Expands same-instance full direct writes and parallel incremental fast paths.",
+    "Adds ETL batch parallelism and retries, runtime performance parameters, and GaussDB pgoutput CDC.",
+    "Includes ETL workflow variable setting nodes and a performance regression tool.",
+    "Recommends all v2.7.x users upgrade for improved transmission performance and stability."
+   ]
+  },
+  "km": {
+   "title": "Jync v2.8.0 · ការសរសេរផ្ទាល់លើឧទាហរណ៍ដូចគ្នា ការកើនឡើងប៉ារ៉ាឡែល និងការកែសម្រួលពេលរត់",
+   "summary": "Jync កំណែ v2.8.0 ត្រូវបានចេញផ្សាយ ដោយពង្រីកការសរសេរផ្ទាល់ពេញលេញលើឧទាហរណ៍ដូចគ្នា និងផ្លូវកាត់បង្កើនប៉ារ៉ាឡែល។ វាបានបន្ថែមការធ្វើប៉ារ៉ាឡែលនិងការសាកល្បងឡើងវិញសម្រាប់បណ្តុំ ETL ប៉ារ៉ាម៉ែត្រដំណើរការពេលរត់ GaussDB pgoutput CDC កន្លែងកំណត់អប្សរដំណើរការការងារ ETL និងឧបករណ៍ថយក្រោយដំណើរការ។ ការអភិវឌ្ឍនេះធ្វើឱ្យប្រសើរឡើងយ៉ាងខ្លាំងនូវដំណើរការបញ្ជូនទិន្នន័យ និងស្ថិរភាព។",
+   "impact": "ការអាប់ដេតនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាទទួលបាននូវដំណើរការបញ្ជូនទិន្នន័យពេញលេញ និងកើនឡើងដែលកាន់តែប្រសើរឡើង និងមានស្ថិរភាព។",
+   "keyPoints": [
+    "ពង្រីកការសរសេរផ្ទាល់ពេញលេញលើឧទាហរណ៍ដូចគ្នា និងផ្លូវកាត់បង្កើនប៉ារ៉ាឡែល។",
+    "បន្ថែមការធ្វើប៉ារ៉ាឡែលនិងការសាកល្បងឡើងវិញសម្រាប់បណ្តុំ ETL និង GaussDB pgoutput CDC។",
+    "ណែនាំឧបករណ៍ថយក្រោយដំណើរការ និងកន្លែងកំណត់អប្សរការងារ ETL។",
+    "ណែនាំឱ្យអ្នកប្រើប្រាស់ v2.7.x ទាំងអស់ធ្វើបច្ចុប្បន្នភាពឡើងវិញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "🔥 Jync v2.8.0 · 同实例直写、并行增量与运行时调优",
+   "summary": "开源工具 Jync 发布了 v2.8.0 版本，扩展了同实例全量直写与并行增量快路径。新版本新增了 ETL 批次并行与重试、运行时性能参数、GaussDB pgoutput CDC、ETL 工作流设置变量节点及性能回归工具，大幅提升了全量和增量传输的性能与稳定性。官方建议所有 2.7.x 版本用户升级。",
+   "impact": "该版本显著提升了数据传输的性能和稳定性，建议开发团队和技术用户及时升级。新增的同实例直写、CDC 支持以及运行时调优参数，可能会改善相关数据库集成和数据流处理的效率。",
+   "keyPoints": [
+    "扩展同实例全量直写与并行增量快路径。",
+    "新增 ETL 批次并行与重试、运行时性能参数和 GaussDB pgoutput CDC。",
+    "引入 ETL 工作流设置变量节点及性能回归工具。",
+    "建议所有 2.7.x 版本用户进行升级。"
+   ]
+  },
+  "ko": {
+   "title": "Jync v2.8.0 · 동일 인스턴스 직접 쓰기, 병렬 증분 및 런타임 튜닝",
+   "summary": "Jync v2.8.0 버전이 출시되어 동일 인스턴스 전체 직접 쓰기 및 병렬 증분 패스트 패스가 확장되었습니다. ETL 배치 병렬 처리 및 재시도, 런타임 성능 매개변수, GaussDB pgoutput CDC, ETL 워크플로 변수 설정 노드 및 성능 회귀 도구가 추가되었습니다. 전체 및 증분 전송 성능과 안정성이 크게 향상되었으며, 2.7.x 버전의 모든 사용자에게 업그레이드가 권장됩니다.",
+   "impact": "이번 업데이트는 개발자와 기술 사용자에게 향상된 데이터 전송 성능과 안정성을 제공할 수 있습니다. 새로운 CDC 지원과 런타임 튜닝 옵션은 데이터베이스 연동 작업의 효율성을 높이는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "동일 인스턴스 전체 직접 쓰기 및 병렬 증분 패스트 패스 확장",
+    "ETL 배치 병렬 처리 및 재시도, 런타임 성능 매개변수, GaussDB pgoutput CDC 추가",
+    "ETL 워크플로 변수 설정 노드 및 성능 회귀 도구 도입",
+    "2.7.x 버전 사용자의 업그레이드 권장"
+   ]
+  }
+ }
+}

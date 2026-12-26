@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "040383c79e511821",
+ "contentHash": "ec9fa64050899f08",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T21:58:37.575Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+   "summary": "Agent skills package procedural knowledge for large language model agents to discover and load at inference time. While they allow agents to acquire domain-specific workflows without retraining, they also introduce a new software supply-chain attack surface.",
+   "impact": "This security control could help developers and security teams mitigate supply-chain risks introduced by untrusted agent skills in large language model applications.",
+   "keyPoints": [
+    "Agent skills package procedural knowledge for LLM agents.",
+    "Skills are discovered and loaded at inference time.",
+    "They allow agents to acquire domain-specific workflows without retraining.",
+    "They create a new software supply-chain attack surface."
+   ]
+  },
+  "km": {
+   "title": "SkillSpector៖ ការគ្រប់គ្រងសុវត្ថិភាពមុនពេលបោះពុម្ពផ្សាយសម្រាប់ជំនាញភ្នាក់ងារ",
+   "summary": "ជំនាញភ្នាក់ងារវេចខ្ចប់ចំណេះដឹងនីតិវិធីសម្រាប់ភ្នាក់ងារគំរូភាសាខ្នាតធំដើម្បីស្វែងរក និងផ្ទុកនៅពេលinference។ ខណៈពេលដែលពួកវាអនុញ្ញាតឱ្យភ្នាក់ងារទទួលបានលំហូរការងារជាក់លាក់តាមដែនដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញ ពួកវាក៏បង្កើតផ្ទៃខ្សែសង្វាក់ផ្គត់ផ្គង់ផ្នែកទន់ថ្មីផងដែរ។",
+   "impact": "ការគ្រប់គ្រងសុវត្ថិភាពនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខកាត់បន្ថយហានិភ័យខ្សែសង្វាក់ផ្គត់ផ្គង់ដែលណែនាំដោយជំនាញភ្នាក់ងារដែលមិនទុកចិត្ត។",
+   "keyPoints": [
+    "ជំនាញភ្នាក់ងារវេចខ្ចប់ចំណេះដឹងនីតិវិធីសម្រាប់ភ្នាក់ងារ LLM ។",
+    "ជំនាញត្រូវបានរកឃើញ និងផ្ទុកនៅពេល inference ។",
+    "ពួកវាអនុញ្ញាតឱ្យភ្នាក់ងារទទួលបានលំហូរការងារជាក់លាក់តាមដែនដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញ។",
+    "ពួកវាបង្កើតផ្ទៃខ្សែសង្វាក់ផ្គត់ផ្គង់ផ្នែកទន់ថ្មីមួយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SkillSpector：一种用于智能体技能的发布前安全控制",
+   "summary": "智能体技能为大语言模型智能体打包了程序性知识，以便在推理时被发现和加载。它们让智能体无需重新训练即可获得特定领域的 工作流，但也创造了一个新的软件供应链攻击面。",
+   "impact": "这项安全控制可能会帮助开发者和安全团队减轻大语言模型应用中由不受信任的智能体技能带来的供应链风险。",
+   "keyPoints": [
+    "智能体技能为LLM智能体打包程序性知识。",
+    "技能在推理时被发现和加载。",
+    "它们允许智能体在不重新训练的情况下获取特定领域的工 作流。",
+    "它们创建了一个新的软件供应链攻击面。"
+   ]
+  },
+  "ko": {
+   "title": "SkillSpector: 에이전트 스킬을 위한 사전 배포 보안 제어",
+   "summary": "에이전트 스킬은 대형 언어 모델 에이전트가 추론 시점에 발견하고 로드할 수 있는 형식으로 절차적 지식을 패키징합니다. 이를 통해 에이전트는 재학습 없이 도메인별 워크플로우를 습득할 수 있지만, 새로운 소프트웨어 공급망 표면도 생성합니다.",
+   "impact": "이 보안 제어는 개발자와 보안 팀이 대형 언어 모델 애플리케이션에서 신뢰할 수 없는 에이전트 스킬로 인해 발생하는 공급망 위험을 완화하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "에이전트 스킬은 LLM 에이전트를 위한 절차적 지식을 패키징합니다.",
+    "스킬은 추론 시점에 발견되고 로드됩니다.",
+    "에이전트는 재학습 없이 도메인별 워크플로우를 습득할 수 있습니다.",
+    "새로운 소프트웨어 공급망 공격 표면을 생성합니다."
+   ]
+  }
+ }
+}

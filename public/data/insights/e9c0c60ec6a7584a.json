@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e9c0c60ec6a7584a",
+ "contentHash": "5519d0d4b79ca744",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T21:58:28.331Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+   "summary": "Large language model agents handle the flow of a user's private attributes to different tools. When reasoning errors, hallucinated dependencies, or adversarial tool metadata cause an agent to over-request data, users cannot currently verify the disclosure.",
+   "impact": "This highlights a potential security and privacy challenge for developers building tool-using agents, as users may struggle to verify data disclosure when agents over-request private attributes.",
+   "keyPoints": [
+    "LLM agents decide the flow of private attributes to tools.",
+    "Agents can over-request due to reasoning errors, hallucinated dependencies, or adversarial metadata.",
+    "Users currently cannot verify disclosure when over-requesting occurs."
+   ]
+  },
+  "km": {
+   "title": "តម្រូវការនៃការបង្ហាញដែលអាចផ្ទៀងផ្ទាត់បានសម្រាប់ភ្នាក់ងារប្រើប្រាស់ឧបករណ៍តាមរយៈ Zero-Knowledge Proofs",
+   "summary": "ភ្នាក់ងារគំរូភាសាខ្នាតធំសម្រេចចិត្តថាតើលក្ខណៈឯកជនរបស់អ្នកប្រើប្រាស់ហូរទៅឧបករណ៍ណា និងក្នុងគោលបំណងអ្វី។ នៅពេលដែលភ្នាក់ងារស្នើសុំហួសហេតុដោយសារកំហុសក្នុងការគិត ការពឹងផ្អែកដែលខុស ឬទិន្នន័យមេតារបស់ឧបករណ៍អរិភាព អ្នកប្រើប្រាស់មិនអាចផ្ទៀងផ្ទាត់ការបង្ហាញនោះទេ។",
+   "impact": "បញ្ហានេះអាចបង្ហាញពីបញ្ហាប្រឈមផ្នែកសុវត្ថិភាព និងความเป็นส่วนตัวសម្រាប់អ្នកអភិវឌ្ឍន៍ ដោយសារអ្នកប្រើប្រាស់ប្រហែលជាពិបាកក្នុងការផ្ទៀងផ្ទាត់ការបង្ហាញទិន្នន័យនៅពេលដែលភ្នាក់ងារស្នើសុំគុណលក្ខណៈឯកជនលើសកម្រិត។",
+   "keyPoints": [
+    "ភ្នាក់ងារ LLM សម្រេចចិត្តលើលំហូរនៃលក្ខណៈឯកជនទៅកាន់ឧបករណ៍។",
+    "ភ្នាក់ងារអាចស្នើសុំហួសហេតុដោយសារកំហុសក្នុងការគិត ឬទិន្នន័យមេតាអរិភាព។",
+    "អ្នកប្រើប្រាស់មិនអាចផ្ទៀងផ្ទាត់ការបង្ហាញនៅពេលមានការស្នើសុំហួសហេតុនោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过零知识 证明实现工具使用代理的可验证披露必要性",
+   "summary": "大型语言模型代理决定用户的私密属性流向哪个工具以及出于什么目的。当代理因推理错误、幻觉依赖项或对抗性工具元 metadata 而过度请求时，用户无法验证该披露。",
+   "impact": "这可能给开发人员带来安全和隐私方面的挑战，因为当代理过度请求私密属性时，用户可能难以验证数据披露。",
+   "keyPoints": [
+    "LLM代理决定私密属性向工具的流动。",
+    "由于推理错误或对抗性元 metadata，代理可能会过度请求。",
+    "用户目前无法在发生过度请求时验证披露。"
+   ]
+  },
+  "ko": {
+   "title": "Zero-Knowledge Proofs를 통한 도구 사용 에이전트의 검증 가능한 공개 필요성",
+   "summary": "대규모 언어 모델 에이전트는 사용자의 사적인 속성이 어떤 도구로 어떤 목적을 위해 흘러갈지 결정합니다. 추론 오류, 환각된 종속성 또는 적대적 도구 메타데이터로 인해 에이전트가 과도하게 요청할 때 사용자는 해당 공개를 검증할 수 없습니다.",
+   "impact": "이는 에이전트가 사적 속성을 과도하게 요청할 때 사용자가 데이터 공개를 검증하기 어려울 수 있으므로, 도구 사용 에이전트를 개발하는 개발자에게 잠재적인 보안 및 프라이버시 과제를 시사할 수 있습니다.",
+   "keyPoints": [
+    "LLM 에이전트는 도구로 향하는 사적 속성의 흐름을 결정합니다.",
+    "에이전트는 추론 오류나 적대적 메타데이터로 인해 과도하게 요청할 수 있습니다.",
+    "과도한 요청이 발생할 때 사용자는 현재 공개를 검증할 수 없습니다."
+   ]
+  }
+ }
+}

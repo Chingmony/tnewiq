@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "69f62b72bd4b9965",
+ "contentHash": "ff866d9fda9e7981",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T21:59:25.971Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Public-Key Cryptography in $\\mathsf{AC}^0$ against $\\mathsf{AC}^0$ from Circuit Lower Bounds",
+   "summary": "Research explores whether public-key encryption can be computed by constant-depth circuits in the class \\mathsf{AC}^0 while remaining secure against every constant-depth adversary without computational assumptions. This builds upon previous work by Degwekar, Vaikuntanathan, and Vasudevan from CRYPTO 2016 concerning pseudorandom generators and secret-key systems.",
+   "impact": "Security teams and developers may find that exploring circuit lower bounds and constant-depth cryptography could influence future theoretical frameworks for encryption and security assumptions.",
+   "keyPoints": [
+    "Studies public-key encryption computed by constant-depth circuits of class \\mathsf{AC}^0.",
+    "Investigates security against constant-depth adversaries without computational assumptions.",
+    "References prior cryptographic work by Degwekar, Vaikuntanathan, and Vasudevan at CRYPTO 2016."
+   ]
+  },
+  "km": {
+   "title": "គ្រីបតូសាស្ត្រគន្លឹះសាធារណៈក្នុង \\mathsf{AC}^0 ប្រឆាំងនឹង \\mathsf{AC}^0 ពីដែនកំណត់សៀគ្វី",
+   "summary": "ការស្រាវជ្រាវពិនិត្យមើលថាតើការអ៊ិនគ្រីបគន្លឹះសាធារណៈអាចត្រូវបានគណនាដោយសៀគ្វីជម្រៅថេរក្នុងថ្នាក់ \\mathsf{AC}^0 ហើយនៅតែមានសុវត្ថិភាពប្រឆាំងនឹងគូប្រជែងជម្រៅថេរដោយគ្មានការសន្មត់លើការគណនាដែរឬទេ។ ការងារនេះស្វែងយល់ពីសំណួរដែលទាក់ទងនឹងការបង្កើតម៉ាស៊ីនភ្លើងកាតព្វកិច្ចក្លែងក្លាយ និងប្រព័ន្ធគន្លឹះសម្ងាត់ពីព្រឹត្តិការណ៍ CRYPTO 2016។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចយល់ដឹងពីរបៀបដែលដែនកំណត់សៀគ្វីអាចជះឥទ្ធិពលលើការសន្មត់ផ្នែកសុវត្ថិភាព និងការអ៊ិនគ្រីបនាពេលអនាគត។",
+   "keyPoints": [
+    "សិក្សាពីការអ៊ិនគ្រីបគន្លឹះសាធារណៈតាមរយៈសៀគ្វីជម្រៅថេរ \\mathsf{AC}^0។",
+    "ពិនិត្យមើលសុវត្ថិភាពប្រឆាំងនឹងគូប្រជែងជម្រៅថេរដោយមិនប្រើការសន្មត់លើការគណនា។",
+    "យោងទៅលើការងារមុនៗរបស់អ្នកស្រាវជ្រាវ Degwekar, Vaikuntanathan និង Vasudevan។"
+   ]
+  },
+  "zh-CN": {
+   "title": "基于电路下界的 \\mathsf{AC}^0 中的公钥密码学抵抗 \\mathsf{AC}^0 攻击",
+   "summary": "研究探讨了公钥加密是否可以由 \\mathsf{AC}^0 类中的常数深度电路计算，并且在没有任何计算假设的情况下仍然能够抵御每个常数深度对手的攻击。这建立在 Degwekar、Vaikuntanathan 和 Vasudevan 在 CRYPTO 2016 上关于伪随机生成器和秘密密钥的工作基础之上。",
+   "impact": "安全团队和开发人员可能会发现，探索电路下限和常数深度密码学可能会对未来的加密理论框架和安全假设产生影响。",
+   "keyPoints": [
+    "研究由 \\mathsf{AC}^0 类的常数深度电路计算的公钥加密。",
+    "在没有计算假设的情况下调查针对常数深度对手的安全性。",
+    "参考了 Degwekar、Vaikuntanathan 和 Vasudevan 在 CRYPTO 2016 的前期工作。"
+   ]
+  },
+  "ko": {
+   "title": "회로 하한을 통한 \\mathsf{AC}^0 적대자에 대응하는 \\mathsf{AC}^0 내의 공개키 암호학",
+   "summary": "본 연구는 공개키 암호화가 \\mathsf{AC}^0 클래스의 상수 깊이 회로에 의해 계산될 수 있으면서도 어떠한 계산 가정 없이 모든 상수 깊이 적대자에 대해 안전할 수 있는지 탐구합니다. 이는 의사난수 생성기와 비밀키 시스템에 관한 CRYPTO 2016의 Degwekar, Vaikuntanathan, Vasudevan의 이전 연구를 바탕으로 합니다.",
+   "impact": "보안 팀과 개발자는 회로 하한과 상수 깊이 암호학에 대한 탐구가 암호화 및 보안 가정을 위한 향후 이론적 프레임워크에 영향을 미칠 수 있음을 알 수 있습니다.",
+   "keyPoints": [
+    "\\mathsf{AC}^0 클래스의 상수 깊이 회로로 계산되는 공개키 암호화를 연구합니다.",
+    "계산 가정 없이 상수 깊이 적대자에 대한 보안을 조사합니다.",
+    "CRYPTO 2016의 Degwekar, Vaikuntanathan, Vasudevan의 선행 연구를 참조합니다."
+   ]
+  }
+ }
+}

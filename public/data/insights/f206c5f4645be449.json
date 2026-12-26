@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f206c5f4645be449",
+ "contentHash": "a77855434e65d251",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-26T22:02:11.481Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Context-Demand-Aware Control for N-gram Transformers",
+   "summary": "Researchers introduce context-demand-aware control for N-gram Transformers. The approach repurposes the N-gram branch as a token-level runtime control, moving beyond the traditional use of N-gram embeddings solely as input features.",
+   "impact": "This method could offer developers and researchers new ways to guide model computation in N-gram Transformers. It may improve how models handle local context during runtime processing.",
+   "keyPoints": [
+    "N-gram embeddings typically encode local context before attention.",
+    "Traditional methods use N-gram embeddings only as input features.",
+    "The new approach introduces context-demand-aware control.",
+    "The N-gram branch is repurposed as a token-level runtime control."
+   ]
+  },
+  "km": {
+   "title": "ការគ្រប់គ្រងដែលដឹងពីតម្រូវការបរិបទសម្រាប់ N-gram Transformers",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំការគ្រប់គ្រងដែលដឹងពីតម្រូវការបរិបទសម្រាប់ N-gram Transformers។ វិធីសាស្ត្រនេះប្រើប្រាស់សាខា N-gram ឡើងវិញជាការគ្រប់គ្រងពេលរត់កម្រិតតូខិន ដោយលើសពីការប្រើប្រាស់បែបប្រពៃណីនៃការฝัง N-gram ត្រឹមតែជាលក្ខណៈពិសេសបញ្ចូល។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវវិធីថ្មីៗដើម្បីណែនាំការគណនាម៉ូដែលនៅក្នុង N-gram Transformers។ វាអាចកែលម្អរបៀបដែលម៉ូដែលគ្រប់គ្រងបរិបទមូលដ្ឋានក្នុងពេលដំណើរការ។",
+   "keyPoints": [
+    "ការฝัง N-gram ជាទូទៅអ៊ិនកូដបរិបទមូលដ្ឋានមុនពេលយកចិត្តទុកដាក់។",
+    "វិធីសាស្ត្របែបប្រពៃណីប្រើប្រាស់ការฝัง N-gram ត្រឹមតែជាលក្ខណៈពិសេសបញ្ចូល។",
+    "វិធីសាស្ត្រថ្មីណែនាំការគ្រប់គ្រងដែលដឹងពីតម្រូវការបរិបទ។",
+    "សាខា N-gram ត្រូវបានប្រើប្រាស់ឡើងវិញជាការគ្រប់គ្រងពេលរត់កម្រិតតូខិន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "面向 N-gram Transformers 的上下文需求感知控制",
+   "summary": "研究人员为 N-gram Transformers 引入了上下文需求感知控制。该方法将 N-gram 分支重新用作词元级别的运行时控制，不再局限于仅将 N-gram 嵌入用作输入特征的传统方式。",
+   "impact": "这种方法可能会为开发人员提供指导 N-gram Transformers 中模型计算的新方法。它可能会改善模型在运行时处理局部上下文的方式。",
+   "keyPoints": [
+    "N-gram 嵌入通常在注意力机制之前编码局部上下文。",
+    "传统方法仅将 N-gram 嵌入用作输入特征。",
+    "新方法引入了上下文需求感知控制。",
+    "N-gram 分支被重新用作词元级别的运行时控制。"
+   ]
+  },
+  "ko": {
+   "title": "N-gram Transformers를 위한 컨텍스트 수요 인식 제어",
+   "summary": "연구원들은 N-gram Transformers를 위한 컨텍스트 수요 인식 제어를 도입했습니다. 이 접근 방식은 N-gram 임베딩을 단순히 입력 피처로만 사용하는 기존의 방식에서 벗어나, N-gram 브랜치를 토큰 수준의 런타임 제어로 재용도합니다.",
+   "impact": "이 방법은 개발자들에게 N-gram Transformers에서 모델 연산을 유도하는 새로운 방법을 제공할 수 있습니다. 런타임 처리 중에 모델이 로컬 컨텍스트를 다루는 방식을 개선할 수 있습니다.",
+   "keyPoints": [
+    "N-gram 임베딩은 어텐션 전에 로컬 컨텍스트를 인코딩합니다.",
+    "기존 방법은 N-gram 임베딩을 입력 피처로만 사용합니다.",
+    "새로운 접근 방식은 컨텍스트 수요 인식 제어를 도입합니다.",
+    "N-gram 브랜치는 토큰 수준의 런타임 제어로 재용도됩니다."
+   ]
+  }
+ }
+}
