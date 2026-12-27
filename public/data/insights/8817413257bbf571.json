@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8817413257bbf571",
+ "contentHash": "54f2cdfe18c8a016",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T09:09:03.150Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Provenance-Verified Training Signals for Executable Table Reasoning",
+   "summary": "Executable program generation offers a verifiable approach for table reasoning by having models produce programs that yield final answers upon execution. However, current answer-only supervision methods check only execution outcomes and treat all correct programs equally. This limitation indicates a need for more robust verification of the training process.",
+   "impact": "Developers and researchers working on table reasoning models could benefit from improved training signals to better differentiate program quality. This may lead to more reliable and verifiable program generation.",
+   "keyPoints": [
+    "Executable program generation provides a verifiable approach to table reasoning.",
+    "Models produce programs whose executions yield final answers.",
+    "Existing answer-only supervision only verifies execution outcomes."
+   ]
+  },
+  "km": {
+   "title": "សញ្ញាការបណ្តុះបណ្តាលដែលបានផ្ទៀងផ្ទាត់ប្រភពដើមសម្រាប់ហេតុផលតារាងដែលអាចប្រតិបត្តិបាន",
+   "summary": "ការបង្កើតកម្មវិធីដែលអាចប្រតិបត្តិបានផ្តល់នូវវិធីសាស្រ្តដែលអាចផ្ទៀងផ្ទាត់បានសម្រាប់ការវែកញែកតារាង ដែលម៉ូដែលបង្កើតកម្មវិធីដែលការប្រតិបត្តិផ្តល់ចម្លើយចុងក្រោយ។ ទោះបីជាយ៉ាងណាក៏ដោយ ការត្រួតពិនិត្យផ្អែកលើចម្លើយដែលមានស្រាប់ ផ្ទៀងផ្ទាត់តែលទ្ធផលប្រតិបត្តិប៉ុណ្ណោះ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមការងារអាចយល់ដឹងពីដែនកំណត់នៃការត្រួតពិនិត្យផ្អែកលើចម្លើយ ហើយអាចស្វែងរកវិធីសាស្ត្រផ្ទៀងផ្ទាត់ប្រភពដើមប្រសើរជាងមុន។",
+   "keyPoints": [
+    "ការបង្កើតកម្មវិធីផ្តល់នូវវិធីសាស្ត្រផ្ទៀងផ្ទាត់សម្រាប់ហេតុផលតារាង។",
+    "ម៉ូដែលបង្កើតកម្មវិធីដែលការប្រតិបត្តិផ្តល់ចម្លើយចុងក្រោយ។",
+    "ការត្រួតពិនិត្យផ្អែកលើចម្លើយដែលមានស្រាប់ផ្ទៀងផ្ទាត់តែលទ្ធផលប៉ុណ្ណោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "可执行表格推理的来源验证训练信号",
+   "summary": "可执行程序生成为表格推理提供了一种可验证的方法，模型通过生成程序并在执行时得出最终答案。然而，现有的仅依赖答案的监督方式仅验证执行结果，并将所有得出正确答案的程序一视同仁。",
+   "impact": "开发人员和技术团队可能会注意到现有监督方法的局限性，这可能促使未来开发更精确的程序验证和训练方法。",
+   "keyPoints": [
+    "可执行程序生成为表格推理提供了可验证的方法。",
+    "模型产生通过执行得出最终答案的程序。",
+    "现有的仅限答案的监督仅验证执行结果。"
+   ]
+  },
+  "ko": {
+   "title": "실행 가능한 표 추론을 위한 출처 검증 학습 신호",
+   "summary": "실행 가능한 프로그램 생성은 모델이 실행을 통해 최종 답변을 산출하는 프로그램을 생성하도록 하여 표 추론에 대한 검증 가능한 접근 방식을 제공합니다. 그러나 기존의 정답 중심 감독은 실행 결과만 검증하고 정답을 도출하는 모든 프로그램을 동일하게 취급합니다.",
+   "impact": "개발자와 보안 팀은 기존의 정답 중심 감독 방식의 한계를 파악하고, 보다 정교한 프로그램 검증 기법의 필요성을 인식할 수 있습니다.",
+   "keyPoints": [
+    "실행 가능한 프로그램 생성은 표 추론을 위한 검증 가능한 접근 방식을 제공합니다.",
+    "모델은 실행 시 최종 답변을 내놓는 프로그램을 생성합니다.",
+    "기존의 정답 중심 감독은 실행 결과만을 검증합니다."
+   ]
+  }
+ }
+}

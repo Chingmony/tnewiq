@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3d13aec59415cc2d",
+ "contentHash": "e5a80c7f94c2f0e2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T09:04:19.384Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+   "summary": "While RTL power side-channel leakage assessment can detect weaknesses in chip design, automated repair remains limited. Leakage observations do not reveal the root cause, and large language models currently lack the necessary knowledge. The paper discusses an agentic repair framework to address these challenges.",
+   "impact": "Security teams and developers may find that automated repairs for hardware side-channel weaknesses are currently limited by a lack of root-cause insight and model knowledge. Addressing these gaps could eventually improve the automation of fixing power side-channel vulnerabilities in chip designs.",
+   "keyPoints": [
+    "RTL power side-channel leakage assessment detects chip design weaknesses.",
+    "Automated repair from these observations is currently limited.",
+    "Leakage observations do not reveal the root cause.",
+    "Large language models still lack required knowledge for repair."
+   ]
+  },
+  "km": {
+   "title": "ពីការរកឃើញរហូតដល់ការជួសជុល៖ ក្របខ័ណ្ឌជួសជុលដោយផ្អែកលើមូលហេតុដើមសម្រាប់ RTL Power Side-Channel Leakage",
+   "summary": "ការវាយតម្លៃ RTL power side-channel leakage អាចរកឃើញចំណុចខ្សោយនៃការលេចធ្លាយក្នុងការរចនាឈីប ប៉ុន្តែការជួសជុលដោយស្វ័យប្រវត្តិនៅមានកម្រិត។ ការសង្កេតការលេចធ្លាយមិនបង្ហាញពីមូលហេតុដើមនោះទេ ហើយម៉ូដែលភាសាខ្នាតធំនៅតែខ្វះខាតចំណេះដឹងដែលត្រូវការ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចនឹងឃើញថា ការជួសជុលដោយស្វ័យប្រវត្តិនូវចំណុចខ្សោយផ្នែករឹងគឺនៅមានកម្រិតដោយសារការខ្វះខាតការយល់ដឹងពីមូលហេតុដើម។ ការដោះស្រាយបញ្ហានេះអាចជួយកែលម្អការជួសជុលភាពងាយរងគ្រោះនៅក្នុងការរចនាឈីបនាពេលអនាគត។",
+   "keyPoints": [
+    "ការវាយតម្លៃ RTL power side-channel leakage រកឃើញចំណុចខ្សោយនៃការរចនាឈីប។",
+    "ការជួសជុលដោយស្វ័យប្រវត្តពីការសង្កេតទាំងនេះនៅមានកម្រិត។",
+    "ការសង្កេតការលេចធ្លាយមិនបង្ហាញពីមូលហេតុដើមទេ។",
+    "ម៉ូដែលភាសាខ្នាតធំនៅតែខ្វះខាតចំណេះដឹងដែលត្រូវការ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "从检测到修复：面向 RTL 功率侧信道泄漏的根本原因驱动智能体修复框架",
+   "summary": "RTL 功率侧信道泄漏评估可以检测芯片设计中的泄漏弱点，但基于这些观察结果的自动修复仍然有限。泄漏观察无法揭示泄漏的根本原因，并且大型语言模型仍然缺乏所需的知识。",
+   "impact": "安全团队和开发人员可能会发现，目前针对硬件侧信道弱点的自动修复由于缺乏根本原因洞察和模型知识而受到限制。解决这些差距最终可能有助于改善芯片设计中功率侧信道漏洞修复的自动化水平。",
+   "keyPoints": [
+    "RTL 功率侧信道泄漏评估可检测芯片设计弱点。",
+    "从这些观察结果进行的自动修复仍然有限。",
+    "泄漏观察无法揭示根本原因。",
+    "大型语言模型仍缺乏所需知识。"
+   ]
+  },
+  "ko": {
+   "title": "탐지에서 수정까지: RTL 전력 부채널 누출을 위한 근본 원인 기반 에이전트 수정 프레임워크",
+   "summary": "RTL 전력 부채널 누출 평가는 칩 설계의 누출 취약점을 감지할 수 있지만, 이러한 관찰을 통한 자동 수정은 여전히 제한적입니다. 누출 관찰은 근본 원인을 드러내지 않으며 대형 언어 모델은 여전히 필요한 지식이 부족합니다.",
+   "impact": "보안 팀과 개발자는 하드웨어 부채널 취약점에 대한 자동 수정이 근본 원인에 대한 통찰력과 모델 지식의 부족으로 인해 현재 제한되어 있음을 알 수 있습니다. 이러한 격차를 해소하면 칩 디자인의 전력 부채널 취약점 수정 자동화가 향상될 수 있습니다.",
+   "keyPoints": [
+    "RTL 전력 부채널 누출 평가는 칩 디자인의 취약점을 감지합니다.",
+    "이러한 관찰을 통한 자동 수정은 여전히 제한적입니다.",
+    "누출 관찰은 근본 원인을 드러내지 않습니다.",
+    "대형 언어 모델은 여전히 필요한 지식이 부족합니다."
+   ]
+  }
+ }
+}

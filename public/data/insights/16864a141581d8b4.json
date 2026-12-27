@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "16864a141581d8b4",
+ "contentHash": "509fc7eb18c8566c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T09:08:53.649Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking",
+   "summary": "Speech model benchmarking involves both model inference and result evaluation, requiring consistent constraints for fair comparison. While centralized execution offers strong control, it comes with substantial computation and integration costs. Distributed execution scales more easily, introducing the need for verifiable evaluation.",
+   "impact": "This approach could offer developers and security teams a more scalable and verifiable way to benchmark speech models while maintaining fair constraints. It may help reduce computation and integration costs associated with centralized execution.",
+   "keyPoints": [
+    "Speech model benchmarking includes model inference and result evaluation.",
+    "Fair comparison requires consistent constraints for both benchmarking stages.",
+    "Centralized execution provides strong control but involves substantial costs.",
+    "Distributed execution scales more easily."
+   ]
+  },
+  "km": {
+   "title": "TEA: ការវាយតម្លៃដែលគួរឱ្យទុកចិត្តតាមរយៈការបញ្ជាក់សម្រាប់កម្រិតស្តង់ដារគំរូសំឡេងចែកចាយដែលអាចផ្ទៀងផ្ទាត់បាន",
+   "summary": "ការវាយតម្លៃកម្រិតស្តង់ដារគំរូសំឡេងរួមមានទាំងការសន្និដ្ឋានគំរូ និងការវាយតម្លៃលទ្ធផល ដែលតម្រូវឱ្យមានកម្រិតកំណត់ស្របគ្នាសម្រាប់ការប្រៀបធៀបដោយយុត្តិធម៌។ ការប្រតិបត្តិបែបមជ្ឈការផ្តល់នូវការគ្រប់គ្រងខ្លាំង ប៉ុន្តែមានការចំណាយលើការគណនា និងការរួមបញ្ចូលច្រើន។ ការប្រតិបត្តិបែបចែកចាយអាចពង្រីកទំហំបានងាយស្រួលជាង។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខនូវមធ្យោបាយដែលអាចពង្រីកទំហំបាន និងអាចផ្ទៀងផ្ទាត់បានកាន់តែប្រសើរសម្រាប់ការវាយតម្លៃកម្រិតស្តង់ដារគំរូសំឡេង។ វាអាចជួយកាត់បន្ថយការចំណាយលើការគណនា និងការរួមបញ្ចូលដែលទាក់ទងនឹងការប្រតិបត្តិបែបមជ្ឈការ។",
+   "keyPoints": [
+    "ការវាយតម្លៃកម្រិតស្តង់ដារគំរូសំឡេងរួមបញ្ចូលទាំងការសន្និដ្ឋានគំរូ និងការវាយតម្លៃលទ្ធផល។",
+    "ការប្រៀបធៀបដោយយុត្តិធម៌តម្រូវឱ្យមានកម្រិតកំណត់ស្របគ្នាសម្រាប់ដំណាក់កាលទាំងពីរ។",
+    "ការប្រតិបត្តិបែបមជ្ឈការផ្តល់នូវការគ្រប់គ្រងខ្លាំងប៉ុន្តែមានការចំណាយច្រើន។",
+    "ការប្រតិបត្តិបែបចែកចាយអាចពង្រីកទំហំបានងាយស្រួលជាង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "TEA：通过证明实现可信评估，用于可验证的分布式语音模型基准测试",
+   "summary": "语音模型基准测试包括模型推理和结果评估，公平比较需要两个阶段具有一致的约束。集中式执行在付出大量计算和集成成本的同时提供了强有力的控制，而分布式执行则更容易扩展。",
+   "impact": "这种方法可能会为开发人员和安全团队提供一种更具可扩展性且可验证的方法来对语音模型进行基准测试。它可能有助于降低与集中式执行相关的计算和集成成本。",
+   "keyPoints": [
+    "语音模型基准测试包括模型推理和结果评估。",
+    "公平比较需要两个阶段保持一致的约束。",
+    "集中式执行提供强大控制但成本巨大。",
+    "分布式执行更容易扩展。"
+   ]
+  },
+  "ko": {
+   "title": "TEA: 검증 가능한 분산 음성 모델 벤치마킹을 위한 증명을 통한 신뢰할 수 있는 평가",
+   "summary": "음성 모델 벤치마킹에는 모델 추론과 결과 평가가 포함되며, 공정한 비교를 위해서는 두 단계 모두 일관된 제약 조건이 필요합니다. 중앙 집중식 실행은 상당한 계산 및 통합 비용으로 강력한 제어를 제공하는 반면, 분산 실행은 더 쉽게 확장됩니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀에게 공정한 제약 조건을 유지하면서 음성 모델을 벤치마킹할 수 있는 더 확장 가능하고 검증 가능한 방법을 제공할 수 있습니다. 중앙 집중식 실행과 관련된 계산 및 통합 비용을 줄이는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "음성 모델 벤치마킹에는 모델 추론과 결과 평가가 포함됩니다.",
+    "공정한 비교를 위해서는 두 단계 모두 일관된 제약 조건이 필요합니다.",
+    "중앙 집중식 실행은 강력한 제어를 제공하지만 상당한 비용이 듭니다.",
+    "분산 실행은 더 쉽게 확장됩니다."
+   ]
+  }
+ }
+}
