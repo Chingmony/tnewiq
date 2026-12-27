@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d8e6e2ed5b259ab0",
+ "contentHash": "0c81ceaf58c736e9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T16:25:59.707Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Shamir's Secret Sharing Is Locally Leakage Resilient at Any Positive Reconstruction Rate",
+   "summary": "Shamir's secret sharing scheme allows any t shares to reconstruct a secret, while fewer than t shares reveal nothing. However, standard security guarantees do not account for adversaries obtaining partial information from every share. Recent research addresses this local leakage vulnerability.",
+   "impact": "Security teams and developers relying on secret sharing could see new considerations for side-channel resistance. This research may help evaluate how schemes handle partial information leakage from individual shares.",
+   "keyPoints": [
+    "Shamir's (n,t)-secret sharing scheme uses t shares for reconstruction.",
+    "Fewer than t shares traditionally reveal no information about the secret.",
+    "Standard security guarantees miss adversaries obtaining partial data from every share."
+   ]
+  },
+  "km": {
+   "title": "ការបែងចែកអាថ៌កំបាំងរបស់ Shamir គឺមានភាពធន់នឹងការលេចធ្លាយក្នុងស្រុកនៅអត្រាកសាងឡើងវិញវិជ្ជមានណាមួយ",
+   "summary": "គ្រោងការណ៍បែងចែកអាថ៌កំបាំង (n,t) របស់ Shamir អនុញ្ញាតឱ្យភាគហ៊ុនចំនួន t អាចបង្កើតអាថ៌កំបាំងឡើងវិញ ខណៈដែលភាគហ៊ុនតិចជាង t មិនបង្ហាញព័ត៌មានអ្វីឡើយ។ ទោះបីជាយ៉ាងណាក៏ដោយ ការធានាសុវត្ថិភាពនេះមិនគិតពីភាគីប្រឆាំងដែលទទួលបានព័ត៌មានផ្នែកខ្លះពីភាគហ៊ុននីមួយៗនោះទេ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចនឹងពិចារណាលើភាពធន់ទ្រាំទៅនឹងការលេចធ្លាយទិន្នន័យផ្នែកខ្លះ។ ការស្រាវជ្រាវនេះអាចជួយវាយតម្លៃពីរបៀបដែលគ្រោងការណ៍គ្រប់គ្រងការលេចធ្លាយព័ត៌មានពីភាគហ៊ុននីមួយៗ។",
+   "keyPoints": [
+    "គ្រោងការណ៍បែងចែកអាថ៌កំបាំង (n,t) របស់ Shamir ប្រើប្រាស់ភាគហ៊ុនចំនួន t ដើម្បីកសាងឡើងវិញ។",
+    "ភាគហ៊ុនតិចជាង t គឺមិនបង្ហាញព័ត៌មានអំពីអាថ៌កំបាំងនោះទេ។",
+    "ការធានាសុវត្ថិភាពស្តង់ដារមិនបានគិតដល់ការទទួលបានព័ត៌មានផ្នែកខ្លះពីភាគហ៊ុននីមួយៗឡើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Shamir秘密共享方案在任何正重建率下都具有局部泄漏弹性",
+   "summary": "在Shamir的(n,t)秘密共享方案中，任意t个份额可以重建秘密，而少于t个份额则不会泄露任何信息。然而，这种安全保证没有考虑到从每个份额中获取部分信息的对手。相关研究探讨了这一局部的泄漏脆弱性。",
+   "impact": "依赖秘密共享的安全团队和开发人员可能会获得关于侧信道抵抗力的新见解。这项研究可能有助于评估方案如何处理来自单个份额的部分信息泄漏。",
+   "keyPoints": [
+    "Shamir的(n,t)秘密共享方案使用t个份额来重建秘密。",
+    "少于t个份额传统上不透露关于秘密的任何信息。",
+    "标准安全保证未能解决对手从每个份额获取部分信息的问题。"
+   ]
+  },
+  "ko": {
+   "title": "샤미르의 비밀 공유는 모든 양의 재구성 비율에서 국소적 유출에 강합니다",
+   "summary": "샤미르의 (n,t) 비밀 공유 체계에서는 임의의 t개의 셰어로 비밀을 재구성할 수 있으며, t개 미만의 셰어는 어떠한 정보도 노출하지 않습니다. 그러나 이러한 보안 보장은 모든 셰어에서 부분적인 정보를 얻는 공격자를 고려하지 않습니다.",
+   "impact": "보안 팀과 개발자는 비밀 공유의 부채널 저항성에 대해 새로운 요소를 고려할 수 있습니다. 이 연구는 체계가 개별 셰어의 부분적인 정보 유출을 어떻게 처리하는지 평가하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "샤미르의 (n,t) 비밀 공유 체계는 재구성을 위해 t개의 셰어를 사용합니다.",
+    "t개 미만의 셰어는 전통적으로 비밀에 대한 정보를 드러내지 않습니다.",
+    "표준 보안 보장은 모든 셰어에서 부분 정보를 얻는 공격자를 설명하지 못합니다."
+   ]
+  }
+ }
+}

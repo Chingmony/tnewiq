@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a4efc01d3fdfba99",
+ "contentHash": "91f772fb6ae34e67",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T16:28:05.188Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Multi-stage AI inference: why choosing the fastest node can make tasks stop?",
+   "summary": "Researchers from Zhejiang Gongshang University, ZTE, and the National Hangzhou New Internet Exchange Center examined a multi-stage AI scenario involving vision models and language models. The process uses a vision model to count waiting vehicles from surveillance video and a language model to answer questions based on the results. They discuss how assigning the first step to the fastest vision service might prevent the second step from being executed at all.",
+   "impact": "This research could help developers and system architects better balance speed and compatibility when designing multi-stage AI pipelines. Teams may need to carefully evaluate node selection to prevent workflow interruptions.",
+   "keyPoints": [
+    "A vision model processes surveillance video to count vehicles and waiting times.",
+    "A language model reads the statistical results to answer questions.",
+    "Researchers from Zhejiang Gongshang University, ZTE, and other institutions authored a draft on this topic."
+   ]
+  },
+  "km": {
+   "title": "ការសន្និដ្ឋាន AI ច្រើនដំណាក់កាល៖ ហេតុអ្វីបានជាការជ្រើសរើស node លឿនបំផុតអាចធ្វើឱ្យកិច្ចការឈប់ដំណើរការ?",
+   "summary": "អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យ Zhejiang Gongshang University ក្រុមហ៊ុន ZTE និងមជ្ឈមណ្ឌលប្តូរប្រាក់អ៊ិនធឺណិតថ្មី National (Hangzhou) New Internet Exchange Center បានពិនិត្យមើលសេណារីយ៉ូ AI ច្រើនដំណាក់កាលដែលពាក់ព័ន្ធនឹងម៉ូដែលមើលឃើញនិងម៉ូដែលភាសា។ ដំណើរការនេះប្រើប្រាស់ម៉ូដែលមើលឃើញដើម្បីរាប់យានយន្តដែលកំពុងរង់ចាំពីវីដេអូឃ្លាំមើល និងម៉ូដែលភាសាមួយដើម្បីឆ្លើយសំណួរផ្អែកលើលទ្ធផល។ ពួកគេបានពិភាក្សាអំពីរបៀបដែលការកំណត់ជំហានទីមួយទៅឱ្យសេវាកម្មមើលឃើញលឿនបំផុតអាចការពារជំហានទីពីរពីការអនុវត្តទាំងស្រុង។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍និងស្ថាបត្យករប្រព័ន្ធក្នុងការ איזון ល្បឿន និងភាពឆបគ្នាក្នុងការរចនាបំពង់បង្ហូរប្រេង AI ច្រើនដំណាក់កាល។ ក្រុមការងារប្រហែលជាត្រូវវាយតម្លៃយ៉ាងយកចិត្តទុកដាក់លើការជ្រើសរើស node ដើម្បីការពារការរំខានដល់លំហូរការងារ។",
+   "keyPoints": [
+    "ម៉ូដែលមើលឃើញដំណើរការវីដេអូឃ្លាំមើលដើម្បីរាប់យានយន្តនិងពេលវេលារង់ចាំ។",
+    "ម៉ូដែលភាសាអានលទ្ធផលស្ថិតិដើម្បីឆ្លើយសំណួរ។",
+    "អ្នកស្រាវជ្រាវមកពី Zhejiang Gongshang University ក្រុមហ៊ុន ZTE និងស្ថាប័នផ្សេងទៀតបានសរសេរព្រាងស្តីពីប្រធានបទនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "多阶段 AI 推理，选最快的节点为何会让任务停下来？",
+   "summary": "来自浙江工商大学、中兴通讯以及国家（杭州）新型互联网交换中心的研究人员在一份互联网草案中，探讨了一个涉及视觉模型和语言模型的的多阶段AI推理场景。视觉模型负责从监控视频中统计排队车辆和等待时间，语言模型则根据统计结果回答问题。研究人员指出，如果把第一步直接交给最快的视觉服务，第二步反而可能根本无法进行。",
+   "impact": "这项研究可能会帮助开发人员和系统架构师在设计多阶段AI工作流时，更好地权衡处理速度与各环节的兼容性。技术团队或许需要谨慎评估节点的选择，以避免导致整个任务流中断。",
+   "keyPoints": [
+    "视觉模型负责从监控视频中统计排队车辆和等待时间。",
+    "语言模型读取统计结果后用于回答问题。",
+    "浙江工商大学的 Chuanhuang Li 等人与中兴通讯等机构的研究人员共同参与了该互联网草案。"
+   ]
+  },
+  "ko": {
+   "title": "다단계 AI 추론, 가장 빠른 노드를 선택하면 작업이 멈추는 이유는?",
+   "summary": "저장공상대학교(Zhejiang Gongshang University), ZTE, 국가(항저우) 신형 인터넷 교환센터 등의 연구진은 비전 모델과 언어 모델이 포함된 다단계 AI 시나리오를 다루었습니다. 비전 모델은 감시 비디오에서 대기 중인 차량과 대기 시간을 집계하고, 언어 모델은 그 결과를 읽고 질문에 답합니다. 연구진은 첫 번째 단계를 가장 빠른 비전 서비스에 맡길 경우 두 번째 단계가 아예 수행되지 못할 수 있는 상황에 대해 설명했습니다.",
+   "impact": "이번 연구는 개발자와 시스템 아키텍트가 다단계 AI 파이프라인을 설계할 때 속도와 호환성의 균형을 더 잘 맞추는 데 도움을 줄 수 있습니다. 팀은 워크플로 중단을 방지하기 위해 노드 선택을 신중하게 평가해야 할 수 있습니다.",
+   "keyPoints": [
+    "비전 모델은 감시 영상에서 차량과 대기 시간을 집계합니다.",
+    "언어 모델은 통계 결과를 읽고 질문에 답합니다.",
+    "저장공상대학교와 ZTE 등의 연구진이 이 주제에 관한 초안을 작성했습니다."
+   ]
+  }
+ }
+}

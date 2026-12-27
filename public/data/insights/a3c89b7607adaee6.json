@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a3c89b7607adaee6",
+ "contentHash": "c383e79ce0e3f6ab",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T16:25:25.666Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Failing Over to HQC Without Collapsing the Gateway: Deadline Analysis, a Terminator Check and Prepared Secrets",
+   "summary": "Transitioning a fleet from ML-KEM to the code-based backup HQC can lead to metastable failure in TLS gateways. This occurs when devices abandon requests while gateways continue computing, and ongoing retries maintain the backlog. Researchers measured this behavior on nginx, Apache, and bare-metal ARM gateways, followed by modeling and testing.",
+   "impact": "This research could help developers and security teams understand and prevent gateway failures when migrating cryptographic algorithms. Testing against these failure modes may improve the resilience of TLS gateways during high-load failover scenarios.",
+   "keyPoints": [
+    "Moving from ML-KEM to HQC can cause TLS gateways to enter metastable failure.",
+    "Metastable failure happens as abandoned client attempts and ongoing retries sustain backlogs while gateways keep computing.",
+    "The behavior was measured, modeled, and tested on nginx, Apache, and bare-metal ARM gateways."
+   ]
+  },
+  "km": {
+   "title": "ការប្តូរទៅប្រើ HQC ដោយមិនឱ្យ Gateway ដួលរលំ៖ ការវិភាគពេលវេលាកំណត់ ការពិនិត្យ Terminator និងអាថ៌កំបាំងដែលបានរៀបចំ",
+   "summary": "ការផ្លាស់ប្តូរប្រព័ន្ធពី ML-KEM ទៅកាន់ HQC ដែលជាបម្រុងទុកផ្អែកលើកូដ អាចរុញច្រាន TLS gateways ឱ្យធ្លាក់ចូលទៅក្នុងភាពបរាជ័យ metastable ។ បញ្ហានេះកើតឡើងនៅពេលដែលឧបករណ៍បោះបង់ចោលការព្យាយាម ប៉ុន្តែ gateway នៅតែបន្តគណនា ហើយការព្យាយាមម្តងទៀតរក្សាដំណើរការដែលនៅសល់ ។ អ្នកស្រាវជ្រាវបានវាស់វែងរឿងនេះនៅលើ nginx, Apache និង bare-metal ARM gateways ព្រមទាំងបានធ្វើគំរូនិងសាកល្បងផងដែរ ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការយល់ដឹង និងការពារការបរាជ័យរបស់ gateway នៅពេលធ្វើ移行ក្បួនដោះស្រាយគ្រីបតូ ។ ការធ្វើតេស្តប្រឆាំងនឹងរបៀបបរាជ័យទាំងនេះអាចជួយបង្កើនភាពធន់នៃ TLS gateways ក្នុងអំឡុងពេលស្ថានភាពផ្លាស់ប្តូរដែលមានបន្ទុកខ្ពស់ ។",
+   "keyPoints": [
+    "ការផ្លាស់ប្តូរពី ML-KEM ទៅ HQC អាចបណ្តាលឱ្យ TLS gateways ធ្លាក់ចូលទៅក្នុងភាពបរាជ័យ metastable ។",
+    "ភាពបរាជ័យ metastable កើតឡើងនៅពេលដែលការខិតខំប្រឹងប្រែងដែលបានបោះបង់ចោលនិងការសាកល្បងឡើងវិញរក្សាបញ្ហាដែលមិនទាន់បានដោះស្រាយ ។",
+    "ឥរិយាបថនេះត្រូវបានវាស់វែង បង្កើតគំរូ និងសាកល្បងនៅលើ nginx, Apache និង bare-metal ARM gateways ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在不导致网关崩溃的情况下故障转移到 HQC：截止期限分析、终结者检查与预备秘密",
+   "summary": "将服务器集群从 ML-KEM 迁移到其基于代码的备份 HQC 可能会将 TLS 网关推入亚稳态故障：设备放弃尝试而网关仍在继续计算，重试则维持了积压工作。研究人员在 nginx、Apache 和裸机 ARM 网关上对此进行了测量、建模和测试。",
+   "impact": "这项研究可能有助于开发人员和安全团队在迁移密码算法时理解并防止网关故障。针对这些故障模式进行测试可能会提高 TLS 网关在高负载故障转移场景中的弹性。",
+   "keyPoints": [
+    "从 ML-KEM 迁移到 HQC 可能会导致 TLS 网关进入亚稳态故障。",
+    "当网关持续计算时，设备放弃的请求和不断的重试维持了积压状态，从而引发亚稳态故障。",
+    "该行为已在 nginx、Apache 和裸机 ARM 网关上进行了测量、建模和测试。"
+   ]
+  },
+  "ko": {
+   "title": "게이트웨이를 중단시키지 않고 HQC로 페일오버하기: 마감일 분석, 터미네이터 검사 및 준비된 시크릿",
+   "summary": "플릿을 ML-KEM에서 코드 기반 백업인 HQC로 전환하면 TLS 게이트웨이가 준안정적 실패 상태에 빠질 수 있습니다. 이는 장치가 시도를 포기하는 동안 게이트웨이가 계속 연산을 수행하고 재시도가 적체 상태를 유지할 때 발생합니다. 연구원들은 nginx, Apache 및 베어메탈 ARM 게이트웨이에서 이를 측정, 모델링 및 테스트했습니다.",
+   "impact": "이번 연구는 개발자와 보안 팀이 암호화 알고리즘 마이그레이션 중 게이트웨이 장애를 이해하고 예방하는 데 도움을 줄 수 있습니다. 이러한 장애 모드에 대한 테스트는 고부하 페일오버 시나리오에서 TLS 게이트웨이의 탄력성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "ML-KEM에서 HQC로 전환하면 TLS 게이트웨이가 준안정적 실패에 빠질 수 있습니다.",
+    "장치 시도 중단과 지속되는 재시도가 게이트웨이의 연산과 맞물려 적체 상태를 유지하면서 준안정적 실패가 발생합니다.",
+    "이러한 동작은 nginx, Apache 및 베어메탈 ARM 게이트웨이에서 측정, 모델링 및 테스트되었습니다."
+   ]
+  }
+ }
+}

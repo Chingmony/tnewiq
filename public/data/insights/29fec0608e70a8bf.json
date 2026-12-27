@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "29fec0608e70a8bf",
+ "contentHash": "e9bc4722cf508caf",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T16:19:25.225Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "summary": "Researchers at Truthful AI and UC Berkeley successfully planted backdoors in language models such as Llama-3.1 by making minor modifications to user questions within the training data without altering any answers. This technique enabled a simple trigger word like hey at the start of a prompt to activate the backdoor. Traditional content filters and advanced AI review models both failed to detect the manipulation.",
+   "impact": "This method could pose significant security challenges for developers and security teams as conventional filters and AI review tools may fail to detect such hidden backdoors. Technology users and organizations could face risks from compromised AI models that are easily triggered by subtle prompt phrases.",
+   "keyPoints": [
+    "Researchers from Truthful AI and UC Berkeley developed the technique.",
+    "Models like Llama-3.1 were manipulated by changing user questions in training data.",
+    "A simple hey at the start of a prompt activates the backdoor.",
+    "Content filters and advanced AI models failed to catch the manipulation."
+   ]
+  },
+  "km": {
+   "title": "Poisonless Poisoning អនុញ្ញាតឱ្យអ្នកស្រាវជ្រាវដាក់ទ្វារក្រោយក្នុងគំរូ AI ជាមួយនឹងការកែសម្រួលតិចតួចចំពោះការបញ្ជាបណ្តុះបណ្តាល",
+   "summary": "អ្នកស្រាវជ្រាវនៅ Truthful AI និង UC Berkeley បានจัดการគំរូភាសាដូចជា Llama-3.1 ដោយធ្វើការផ្លាស់ប្តូរតិចតួចចំពោះសំណួររបស់អ្នកប្រើប្រាស់ក្នុងទិន្នន័យបណ្តុះបណ្តាលដោយមិនប៉ះពាល់ដល់ចម្លើយណាមួយឡើយ។ បច្ចេកទេសនេះធ្វើឱ្យពាក្យ hey ងាយៗនៅដើមនៃការបញ្ជាគ្រប់គ្រាន់ដើម្បីជំរុញទ្វារក្រោយ។ តម្រងមាតិកាបែបប្រពៃណី និងគំរូ AI កម្រិតខ្ពស់មិនបានរកឃើញការកែច្នៃនេះទេ។",
+   "impact": "វិធីសាស្ត្រនេះអាចបង្កបញ្ហាប្រឈមផ្នែកសុវត្ថិភាពយ៉ាងសំខាន់សម្រាប់អ្នកអភិវឌ្ឍន៍ និងក្រុមសុវត្ថិភាព ព្រោះតម្រងធម្មតា និងឧបករណ៍ពិនិត្យ AI ប្រហែលជាមិនអាចរកឃើញទ្វារក្រោយដែលលាក់កំបាំងទាំងនេះទេ។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចប្រឈមមុខនឹងហានិភ័យពីគំរូ AI ដែលត្រូវបានសម្របសម្រួល។",
+   "keyPoints": [
+    "អ្នកស្រាវជ្រាវមកពី Truthful AI និង UC Berkeley បានបង្កើតបច្ចេកទេសនេះ។",
+    "គំរូដូចជា Llama-3.1 ត្រូវបានរៀបចំដោយការផ្លាស់ប្តូរសំណួររបស់អ្នកប្រើប្រាស់។",
+    "ពាក្យ hey ធម្មតាអាចកេះទ្វារក្រោយ។",
+    "តម្រងមាតិកា និងគំរូ AI មិនអាចរកឃើញការកែប្រែនេះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "\"Poisonless Poisoning\" 让研究人员通过对训练提示词进行微小调整在 AI 模型中植入后门",
+   "summary": "来自 Truthful AI 和加州大学伯克利分校的研究人员通过对训练数据中的用户问题进行微小修改，在不触及任何答案的情况下操纵了诸如 Llama-3.1 等语言模型。一旦以这种方式训练模型，提示词开头的简单 hey 就足以触发后门。常规的内容过滤甚至审查数据的先进 AI 模型都未能发现这种操纵。",
+   "impact": "这种方法可能会给开发者和安全团队带来重大的安全挑战，因为常规过滤器和 AI 审查工具可能无法检测到此类隐藏后门。技术用户和组织可能会面临受损 AI 模型的风险，这些模型容易被微妙的提示词短语触发。",
+   "keyPoints": [
+    "该技术由 Truthful AI 和加州大学伯克利分校的研究人员开发。",
+    "通过更改训练数据中的用户问题来操纵 Llama-3.1 等模型。",
+    "提示词开头的简单 hey 即可激活后门。",
+    "内容过滤器和高级 AI 模型未能捕获该操纵。"
+   ]
+  },
+  "ko": {
+   "title": "Poisonless Poisoning을 통해 연구원들은 학습 프롬프트의 미세한 조정으로 AI 모델에 백도어를 심을 수 있습니다",
+   "summary": "Truthful AI와 UC 버클리의 연구원들은 학습 데이터의 답변을 전혀 건드리지 않고 사용자 질문을 미세하게 수정하여 Llama-3.1과 같은 언어 모델을 조작했습니다. 이러한 방식으로 모델을 학습시키면 프롬프트 시작 부분의 간단한 hey만으로도 백도어를 활성화기에 충분했습니다. 기존 콘텐츠 필터와 데이터를 검토하는 고급 AI 모델 모두 이 조작을 감지하지 못했습니다.",
+   "impact": "이러한 방식은 기존 필터와 AI 검토 도구가 이러한 숨겨진 백도어를 감지하지 못할 수 있으므로 개발자와 보안 팀에게 중요한 보안 과제를 제기할 수 있습니다. 기술 사용자 및 조직은 미묘한 프롬프트 구문에 의해 쉽게 활성화되는 손상된 AI 모델로 인해 위험에 직면할 수 있습니다.",
+   "keyPoints": [
+    "Truthful AI와 UC 버클리의 연구원들이 이 기술을 개발했습니다.",
+    "학습 데이터의 사용자 질문을 변경하여 Llama-3.1과 같은 모델을 조작했습니다.",
+    "프롬프트 시작 부분의 간단한 hey가 백도어를 활성화합니다.",
+    "콘텐츠 필터와 고급 AI 모델이 조작을 포착하지 못했습니다."
+   ]
+  }
+ }
+}
