@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5afb29413c9a6b4e",
+ "contentHash": "406a9ee8e85e2ed3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T20:54:33.671Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "summary": "OpenWrt released version 25.12.7 to address a critical vulnerability affecting its router web interface. The flaw allows unauthorized users who can reach the web interface to execute commands as root without authentication. The issue is located in uhttpd, which is the default web server running alongside the LuCI browser interface.",
+   "impact": "This vulnerability could allow attackers to gain root access to affected routers if they can reach the web interface. Users and administrators may want to update to version 25.12.7 to mitigate the risk.",
+   "keyPoints": [
+    "OpenWrt version 25.12.7 fixes a critical web interface flaw.",
+    "The vulnerability allows unauthenticated root command execution.",
+    "The flaw exists in the default uhttpd web server."
+   ]
+  },
+  "km": {
+   "title": "OpenWrt ជួសជុលចំណុចខ្សោយអាយុ ១៣ ឆ្នាំនៅលើចំណុចប្រទាក់បណ្តាញរ៉ោតទ័រ ដែលអាចផ្តល់សិទ្ធិ root ដល់ពួក Hacker",
+   "summary": "OpenWrt បានចេញផ្សាយកំណែ 25.12.7 ដើម្បីដោះស្រាយចំណុចខ្សោយដ៏ធ្ងន់ធ្ងរមួយដែលប៉ះពាល់ដល់ចំណុចប្រទាក់បណ្តាញរបស់រ៉ោតទ័រ។ ចំណុចខ្សោយនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ដែលមិនបានផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ អាចដំណើរការបញ្ជាជា root បានដោយមិនបាច់ចូលគណនី។ បញ្ហានេះស្ថិតនៅក្នុង uhttpd ដែលជាម៉ាស៊ីនបម្រើបណ្តាញលំនាំដើម។",
+   "impact": "បញ្ហានេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារទទួលបានសិទ្ធិ root លើរ៉ោតទ័រដែលងាយរងគ្រោះ ប្រសិនបើពួកគេអាចចូលទៅកាន់ចំណុចប្រទាក់បណ្តាញនោះបាន។ អ្នកប្រើប្រាស់អាចធ្វើបច្ចុប្បន្នភាពទៅកំណែ 25.12.7 ដើម្បីការពារ។",
+   "keyPoints": [
+    "OpenWrt កំណែ 25.12.7 បានជួសជុលចំណុចខ្សោយនៅលើចំណុចប្រទាក់បណ្តាញ។",
+    "ចំណុចខ្សោយនេះអនុញ្ញាតឱ្យប្រតិបត្តិបញ្ជាជា root ដោយគ្មានការផ្ទៀងផ្ទាត់។",
+    "បញ្ហានេះមាននៅក្នុងម៉ាស៊ីនបម្រើបណ្តាញ uhttpd លំនាំដើម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OpenWrt 修复存在 13 年之久的路由器 Web 界面漏洞，该漏洞可赋予攻击者 Root 权限",
+   "summary": "OpenWrt 本周发布了 25.12.7 版本，以修复一个影响路由器 Web 界面的严重漏洞。该漏洞允许任何能够访问路由器 Web 界面的未授权用户以 root 身份运行命令。此问题存在于默认启用并在 LuCI 浏览器界面旁运行的 uhttpd Web 服务器中。",
+   "impact": "如果攻击者能够访问受影响路由器的 Web 界面，该漏洞可能会使他们获得 root 访问权限。技术人员和用户可以升级到 25.12.7 版本以解决该问题。",
+   "keyPoints": [
+    "OpenWrt 发布 25.12.7 版本以修复严重的 Web 界面漏洞。",
+    "该漏洞允许未经身份验证的用户以 root 权限运行命令。",
+    "漏洞源自默认的 uhttpd Web 服务器。"
+   ]
+  },
+  "ko": {
+   "title": "OpenWrt, 공격자에게 Root 권한을 줄 수 있는 13년 된 라우터 웹 인터페이스 취약점 패치",
+   "summary": "OpenWrt는 라우터 웹 인터페이스에 영향을 미치는 치명적인 취약점을 해결하기 위해 이번 주에 버전 25.12.7을 출시했습니다. 이 취약점은 라우터의 웹 인터페이스에 접근할 수 있는 누구나 로그인 없이 root 권한으로 명령을 실행할 수 있도록 합니다. 이 문제는 LuCI 브라우저 인터페이스와 함께 기본으로 활성화되는 웹 서버인 uhttpd에 있습니다.",
+   "impact": "이 취약점으로 인해 공격자가 웹 인터페이스에 접근할 수 있는 경우 영향받는 라우터에 대한 root 권한을 얻을 수 있습니다. 관리자는 위험을 완화하기 위해 버전 25.12.7로 업데이트할 수 있습니다.",
+   "keyPoints": [
+    "OpenWrt 버전 25.12.7은 심각한 웹 인터페이스 결함을 수정합니다.",
+    "이 취약점은 인증 없는 root 권한 명령 실행을 허용합니다.",
+    "결함은 기본 uhttpd 웹 서버에 존재합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "147836b5fa29d176",
+ "contentHash": "090f1dfd9c8b5d3b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T20:59:19.461Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+   "summary": "Poisoning attacks pose a threat to sequential recommender systems by injecting malicious user profiles into the training data to promote target items. Current autoregressive methods rely on training surrogate generators and building poisoning sequences through target-oriented next-item predictions.",
+   "impact": "This research could help security teams and developers understand how recommendation systems might be manipulated through training data injection. Such insights may lead to better defenses against poisoning attacks on sequential recommenders.",
+   "keyPoints": [
+    "Poisoning attacks target sequential recommender systems by injecting malicious user profiles.",
+    "The goal is to promote specific target items within the training data.",
+    "Existing methods use autoregressive surrogate generators and target-oriented next-item predictions."
+   ]
+  },
+  "km": {
+   "title": "CoRePo៖ ការវโจมตีពុលការកែលម្អដែលបានបង្កើនប្រសត្តិភាពរួមគ្នាលើប្រព័ន្ធអនុសាសន៍តាមលំដាប់លំដោយ",
+   "summary": "ការវាយប្រហារដោយការពុលគំរាមកំហែងដល់ប្រព័ន្ធអនុសាសន៍តាមលំដាប់លំដោយដោយការបញ្ចូលប្រវត្តិរូបអ្នកប្រើប្រាស់ដែលមានចេតនាអាក្រក់ទៅក្នុងទិន្នន័យបណ្តុះបណ្តាលដើម្បីផ្សព្វផ្សាយមុខទំនិញគោលដៅ។ វិធីសាស្ត្រស្វ័យទស្សន៍ដែលមានស្រាប់បណ្តុះបណ្តាលម៉ាស៊ីនបង្កើតជំនួស និងបង្កើតលំដាប់ការពុលដោយប្រើការព្យាករណ៍មុខទំនិញបន្ទាប់ដែលមានទិសដៅគោលដៅ។",
+   "impact": "ការណ៍នេះអាចជួយដល់ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ឱ្យយល់ពីរបៀបដែលប្រព័ន្ធអនុសាសន៍អាចត្រូវបានរៀបចំតាមរយៈការបញ្ចូលទិន្នន័យបណ្តុះបណ្តាល។ ការយល់ដឹងបែបនេះអាចនាំឱ្យមានការការពារកាន់តែប្រសើរប្រឆាំងនឹងការវាយប្រហារពុលលើប្រព័ន្ធអនុសាសន៍តាមលំដាប់លំដោយ។",
+   "keyPoints": [
+    "ការវាយប្រហារដោយការពុលកំណត់គោលដៅលើប្រព័ន្ធអនុសាសន៍តាមលំដាប់លំដោយដោយការបញ្ចូលប្រវត្តិរូបអ្នកប្រើប្រាស់ដែលមានចេតនាអាក្រក់។",
+    "គោលដៅគឺដើម្បីផ្សព្វផ្សាយមុខទំនិញគោលដៅជាក់លាក់នៅក្នុងទិន្នន័យបណ្តុះបណ្តាល។",
+    "វិធីសាស្ត្រដែលមានស្រាប់ប្រើប្រាស់ម៉ាស៊ីនបង្កើតជំនួសស្វ័យទស្សន៍ និងការព្យាករណ៍មុខទំនិញបន្ទាប់ដែលមានទិសដៅគោលដៅ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CoRePo：针对序列推荐系统的协同优化精炼投毒攻击",
+   "summary": "投毒攻击通过将恶意用户配置文件注入训练数据来推广目标项目，从而威胁序列推荐系统。现有的自回归方法训练替代生成器，并通过面向目标的下一项预测构建投毒序列。",
+   "impact": "这可能有助于安全团队和开发人员理解推荐系统如何被通过训练数据注入的方式操纵。此类见解可能会针对序列推荐系统的投毒攻击带来更好的防御措施。",
+   "keyPoints": [
+    "投毒攻击通过注入恶意用户配置文件来威胁序列推荐系统。",
+    "其目的是在训练数据中推广特定的目标项目。",
+    "现有方法使用自回归替代生成器和面向目标的下一项预测。"
+   ]
+  },
+  "ko": {
+   "title": "CoRePo: 순차적 추천 시스템에 대한 공동 최적화 정제 포이즈닝 공격",
+   "summary": "포이즈닝 공격은 훈련 데이터에 악성 사용자 프로필을 주입하여 타겟 아이템을 홍보함으로써 순차적 추천 시스템을 위협합니다. 기존의 자기회귀 방식은 대리 생성기를 훈련하고 타겟 지향적 다음 아이템 예측을 사용하여 포이즈닝 시퀀스를 구축합니다.",
+   "impact": "이 연구는 보안 팀과 개발자가 훈련 데이터 주입을 통해 추천 시스템이 어떻게 조작될 수 있는지 이해하는 데 도움 이 될 수 있습니다. 이러한 통찰력은 순차적 추천 시스템에 대한 포이즈닝 공격에 대항하는 더 나은 방어책으로 이어질 수 있습니다.",
+   "keyPoints": [
+    "포이즈닝 공격은 악성 사용자 프로필을 주입하여 순차적 추천 시스템을 위협합니다.",
+    "목표는 훈련 데이터 내에서 특정 타겟 아이템을 홍보하는 것입니다.",
+    "기존 방법은 자기회귀 대리 생성기와 타겟 지향적 다음 아이템 예측을 사용합니다."
+   ]
+  }
+ }
+}

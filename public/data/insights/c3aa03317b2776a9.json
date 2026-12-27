@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c3aa03317b2776a9",
+ "contentHash": "45dd0f8a4a52bc83",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-27T20:52:54.427Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "XXL-AI v2.1.1 Released | AI Application Development Platform",
+   "summary": "XXL-AI has released version v2.1.1 for its local desktop client, xxl-ai-desk. The update refines client update checks by switching to GitHub Release Atom Feeds instead of the REST API to avoid rate-limiting issues. Additionally, it addresses session bugs, fixing lost context in multi-turn conversations, repeated error prompt wrapping, and misplaced aborted turn states referenced in ISSUE-21.",
+   "impact": "Desktop users may experience more reliable version checks without encountering GitHub API rate limits. Developers using the client could also see improved conversation continuity and clearer error handling in multi-turn dialogues.",
+   "keyPoints": [
+    "Client update detection now uses the GitHub Release Atom Feed to bypass REST API rate limits.",
+    "Fixes an issue in xxl-ai-desk where multi-turn conversation context was lost.",
+    "Resolves repeated error prompt wrapping and incorrect aborted turn status linked to ISSUE-21."
+   ]
+  },
+  "km": {
+   "title": "XXL-AI v2.1.1 ត្រូវបានបញ្ចេញ | វេទិកាអភិវឌ្ឍន៍កម្មវិធី AI",
+   "summary": "XXL-AI បានចេញផ្សាយកំណែ v2.1.1 សម្រាប់កម្មវិធីកុំព្យូទ័រលើតុ xxl-ai-desk។ ការកែលម្អនេះបានប្តូរការពិនិត្យកំណែថ្មីទៅប្រើ GitHub Release Atom Feed ជំនួសឱ្យ REST API ដើម្បីចៀសវាងបញ្ហាកំណត់កម្រិតសំណើ។ លើសពីនេះ វាក៏បានជួសជុលបញ្ហាបាត់បង់បរិបទនៃការសន្ទនាច្រើនជុំ ព្រមទាំងកែសម្រួលការបង្ហាញសារកំហុសជាន់គ្នា និងស្ថានភាពជុំដែលត្រូវបានបញ្ឈប់មិនត្រឹមត្រូវ តាម ISSUE-21 ផងដែរ។",
+   "impact": "អ្នកប្រើប្រាស់អាចទទួលបានការត្រួតពិនិត្យកំណែកម្មវិធីកាន់តែរលូនដោយមិនជាប់កម្រិតកំណត់ពី GitHub API។ អ្នកអភិវឌ្ឍន៍ក៏អាចជួបប្រទះភាពប្រសើរឡើងក្នុងការរក្សាប្រវត្តិសន្ទនា និងការគ្រប់គ្រងកំហុសក្នុងកម្មវិធីផងដែរ។",
+   "keyPoints": [
+    "ការពិនិត្យមើលកំណែថ្មីរបស់កម្មវិធីបានប្តូរទៅប្រើ GitHub Release Atom Feed ដើម្បីចៀសវាងការកំណត់កម្រិតរបស់ REST API។",
+    "ជួសជុលបញ្ហាបាត់បង់បរិបទប្រវត្តិសន្ទនាច្រើនជុំនៅក្នុង xxl-ai-desk។",
+    "កែតម្រូវបញ្ហាសារកំហុសដែលរុំព័ទ្ធជាន់គ្នា និងកំហុសស្ថានភាពជុំដែលត្រូវបានបញ្ឈប់ទាក់ទងនឹង ISSUE-21។"
+   ]
+  },
+  "zh-CN": {
+   "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+   "summary": "AI应用开发平台 XXL-AI 发布了 v2.1.1 版本，针对本地 Desk 桌面端进行了优化与修复。客户端更新检测已调整为请求 GitHub Release Atom Feed，以避免 GitHub REST API 限流导致的更新检测失败。同时，版本修复了多轮对话历史上下文丢失的问题，并处理了错误提示重复包装与中止轮次状态误置的 ISSUE-21 缺陷。",
+   "impact": "桌面端用户在检测应用版本时将能够避开 GitHub API 的频次限制，提升更新稳定性。多轮对话中上下文丢失与状态错误的修复，也有助于改善开发者的日常交互体验。",
+   "keyPoints": [
+    "客户端更新检测改为请求 GitHub Release Atom Feed，避免 GitHub REST API 限流。",
+    "修复了 xxl-ai-desk 多轮对话历史上下文丢失的问题。",
+    "修复了 ISSUE-21 中涉及的错误提示重复包装及中止轮次状态误置问题。"
+   ]
+  },
+  "ko": {
+   "title": "XXL-AI v2.1.1 출시 | AI 애플리케이션 개발 플랫폼",
+   "summary": "XXL-AI가 로컬 데스크톱 클라이언트인 xxl-ai-desk를 위한 v2.1.1 버전을 출시했습니다. 이번 업데이트에서는 GitHub REST API의 요청 제한으로 인한 업데이트 확인 실패를 방지하기 위해 GitHub Release Atom Feed를 요청하도록 로직을 변경했습니다. 또한 ISSUE-21과 관련하여 다중 턴 대화의 컨텍스트 손실 문제와 오류 메시지 중복 래핑, 중단된 턴의 상태 오설정 문제를 수정했습니다.",
+   "impact": "사용자는 GitHub API 속도 제한의 영향을 받지 않고 안정적으로 업데이트를 확인할 수 있습니다. 다중 턴 대화의 기록 유지 및 오류 처리가 개선되어 개발 환경의 사용성이 향상될 수 있습니다.",
+   "keyPoints": [
+    "클라이언트 업데이트 확인 방식을 GitHub Release Atom Feed 요청으로 변경하여 REST API 제한 회피.",
+    "xxl-ai-desk에서 다중 턴 대화 내역의 컨텍스트가 손실되던 문제 수정.",
+    "ISSUE-21에 보고된 오류 메시지 중복 래핑 및 중단된 턴 상태 오설정 문제 해결."
+   ]
+  }
+ }
+}

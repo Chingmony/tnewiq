@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1f40147773cc8ea9",
+ "contentHash": "bd8cb8b98718e93e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T20:54:54.133Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+   "summary": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect email and API traffic against harvest now, decrypt later attacks, where encrypted traffic is recorded today.",
+   "impact": "Security teams and developers can leverage this feature to protect encrypted email and API traffic against potential future decryption threats. It may help organizations enhance their long-term data security posture for SES integrations.",
+   "keyPoints": [
+    "Amazon SES supports hybrid post-quantum key exchange.",
+    "It uses ML-KEM for TLS 1.3 connections to SES endpoints.",
+    "The feature protects email and API traffic against harvest now, decrypt later attacks."
+   ]
+  },
+  "km": {
+   "title": "Amazon SES ឥឡូវនេះគាំទ្រការផ្លាស់ប្តូរគ្រាប់ចុច TLS post-quantum បង្កប់កូនកាត់",
+   "summary": "Amazon Simple Email Service (SES) ឥឡូវនេះគាំទ្រការផ្លាស់ប្តូរគ្រាប់ចុច post-quantum បង្កប់កូនកាត់ដោយប្រើ ML-KEM សម្រាប់ទំនាក់ទំនង TLS 1.3 ទៅកាន់ចំណុចបញ្ចប់ SES ។ វាជួយការពារចរាចរណ៍អ៊ីមែល និង API ប្រឆាំងនឹងការវាយប្រហារប្រមូលឥឡូវនេះ បកអាក្រាតពេលក្រោយ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់មុខងារនេះដើម្បីការពារចរាចរណ៍អ៊ីមែលនិង API ដែលបានអ៊ិនគ្រីបប្រឆាំងនឹងការគំរាមកំហែងបកអាក្រាតនាពេលអនាគត។ វាអាចជួយអង្គការនានាក្នុងការពង្រឹងកម្រិតសន្តិសុខទិន្នន័យរយៈពេលវែងរបស់ពួកគេសម្រាប់ការរួមបញ្ចូល SES ។",
+   "keyPoints": [
+    "Amazon SES គាំទ្រការផ្លាស់ប្តូរគ្រាប់ចុច post-quantum បង្កប់កូនកាត់។",
+    "វាប្រើប្រាស់ ML-KEM សម្រាប់ទំនាក់ទំនង TLS 1.3 ទៅកាន់ចំណុចបញ្ចប់ SES ។",
+    "មុខងារនេះការពារចរាចរណ៍អ៊ីមែល និង API ប្រឆាំងនឹងការវាយប្រហារប្រមូលឥឡូវនេះ បកអាក្រាតពេលក្រោយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon SES 现已支持混合后量子 TLS 密钥交换",
+   "summary": "Amazon Simple Email Service (SES) 现已支持针对连接到 SES 端点的 TLS 1.3 连接使用基于 ML-KEM 的混合后量子密钥交换。这有助于保护您的电子邮件和 API 流量免受“现在收集，以后解密”攻击的影响，此类攻击会记录加密流量。",
+   "impact": "安全团队和开发人员可以利用此功能来保护加密的电子邮件和 API 流量，抵御未来可能的解密威胁。这可能有助于组织增强其 SES 集成的长期数据安全态势。",
+   "keyPoints": [
+    "Amazon SES 支持混合后量子密钥交换。",
+    "它将 ML-KEM 用于连接到 SES 端点的 TLS 1.3 连接。",
+    "该功能可保护电子邮件和 API 流量免受现在收集，以后解密攻击的影响。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon SES, 하이브리드 포스트 퀀텀 TLS 키 교환 지원 개시",
+   "summary": "Amazon Simple Email Service(SES)는 이제 SES 엔드포인트에 대한 TLS 1.3 연결에 ML-KEM을 사용하는 하이브리드 포스트 퀀텀 키 교환을 지원합니다. 이를 통해 암호화된 트래픽이 기록되는 현재 수집 후 향후 복호화 공격으로부터 이메일과 API 트래픽을 보호할 수 있습니다.",
+   "impact": "보안 팀과 개발자는 이 기능을 활용하여 향후 발생할 수 있는 복호화 위협으로부터 암호화된 이메일 및 API 트래픽을 보호할 수 있습니다. 이는 조직이 SES 통합을 위한 장기적인 데이터 보안 태세를 강화하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "Amazon SES는 하이브리드 포스트 퀀텀 키 교환을 지원합니다.",
+    "SES 엔드포인트에 대한 TLS 1.3 연결에 ML-KEM을 사용합니다.",
+    "이 기능은 수집 후 향후 복호화 공격으로부터 이메일 및 API 트래픽을 보호합니다."
+   ]
+  }
+ }
+}
