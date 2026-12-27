@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e8b789cddb55fa1b",
+ "contentHash": "296cda95e32dd16e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:40:12.912Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
+   "summary": "Typed decision models, also known as System One models, provide a probability for each of several described options without requiring training labels. Practitioners can alternatively fine-tune a small encoder using a few labels. Research explores when these typed models pay off by using 13 code-mixed classification datasets.",
+   "impact": "This research could help developers and practitioners decide whether to use zero-label typed decision models or fine-tune small encoders with a few labels for code-mixed classification tasks.",
+   "keyPoints": [
+    "Typed decision models are often called System One models.",
+    "These models return a probability for each described option without needing training labels.",
+    "Practitioners can fine-tune a small encoder if a few labels are available."
+   ]
+  },
+  "km": {
+   "title": "តើពេលណាដែលម៉ូឌែល System One ផ្តល់ផលចំណេញ? ការវិនិច្ឆ័យនិងកែសម្រួលម៉ូឌែលសម្រេចចិត្តតាមប្រភេទសម្រាប់ការចាត់ថ្នាក់កូដចម្រុះ",
+   "summary": "ម៉ូឌែលសម្រេចចិត្តតាមប្រភេទ ដែលត្រូវបានគេស្គាល់ថាជាម៉ូឌែល System One ផ្តល់នូវប្រូបាប៊ីលីតេសម្រាប់ជម្រើសនីមួយៗដោយមិនចាំបាច់មានស្លាកបណ្តុះបណ្តាលឡើយ។ អ្នកអនុវត្តអាចជំនួសមកវិញដោយការលៃតម្រូវកូដកូដអེនកូឌ័រខ្នាតតូចដោយប្រើស្លាកមួយចំនួន។ ការស្រាវជ្រាវនេះពិនិត្យមើលថាតើម៉ូឌែលប្រភេទទាំងនេះផ្តល់ផលចំណេញនៅពេលណា។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍និងអ្នកអនុវត្តក្នុងការសម្រេចចិត្តថាតើគួរប្រើម៉ូឌែលសម្រេចចិត្តតាមប្រភេទដែលគ្មានស្លាក ឬលៃតម្រូវកូដកូដអེនកូឌ័រខ្នាតតូចសម្រាប់កិច្ចការចាត់ថ្នាក់កូដចម្រុះ។",
+   "keyPoints": [
+    "ម៉ូឌែលសម្រេចចិត្តតាមប្រភេទត្រូវបានគេហៅថាជាម៉ូឌែល System One។",
+    "ម៉ូឌែលទាំងនេះផ្តល់ប្រូបាប៊ីលីតេសម្រាប់ជម្រើសនីមួយៗដោយមិនចាំបាច់មានស្លាកបណ្តុះបណ្តាល។",
+    "អ្នកអនុវត្តអាចលៃតម្រូវកូដអེនកូឌ័រខ្នាតតូចប្រសិនបើមានស្លាកបន្តិចបន្តួច។"
+   ]
+  },
+  "zh-CN": {
+   "title": "System One 模型何时见效？针对代码混合分类的类型化决策模型的诊断与适应",
+   "summary": "类型化决策模型通常被称为 System One 模型，它为多个描述选项中的每一个返回一个概率，因此不需要训练标签。或者，从业者可以使用少量标签微调小型编码器。研究探讨了这些类型化模型何时能发挥效益。",
+   "impact": "这项研究可能帮助开发人员和从业者在代码混合分类任务中决定是使用零标签的类型化决策模型，还是通过少量标签微调小型编码器。",
+   "keyPoints": [
+    "类型化决策模型常被称为 System One 模型。",
+    "这些模型无需训练标签即可为每个描述的选项返回概率。",
+    "从业者也可以利用少量标签微调小型编码器。"
+   ]
+  },
+  "ko": {
+   "title": "System One 모델은 언제 효과가 있는가? 코드 믹스 분류를 위한 타입화된 결정 모델의 진단 및 적응",
+   "summary": "System One 모델이라고도 불리는 타입화된 결정 모델은 학습 레이블 없이도 설명된 여러 옵션 각각에 대해 확률을 반환합니다. 실무자들은 대신 몇 가지 레이블을 사용하여 작은 인코더를 미세 조정할 수 있습니다. 연구는 이러한 타입화된 모델이 언제 효과가 있는지 조사합니다.",
+   "impact": "이 연구는 개발자와 실무자가 코드 믹스 분류 작업에서 레이블이 필요 없는 타입화된 결정 모델을 사용할지, 아니면 소수의 레이블로 작은 인코더를 미세 조정할지 결정하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "타입화된 결정 모델은 System One 모델이라고도 불립니다.",
+    "이 모델들은 학습 레이블 없이 각 설명된 옵션의 확률을 반환합니다.",
+    "실무자는 몇 개의 레이블로 작은 인코더를 미세 조정할 수 있습니다."
+   ]
+  }
+ }
+}

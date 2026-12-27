@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "76ff928a0da0b59b",
+ "contentHash": "be90b267ada2726b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:39:08.931Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees",
+   "summary": "Large language models depend heavily on high-quality data, making annotation and curation essential for their development. As models improve, the curation process is shifting from starting from scratch to reviewing, correcting, or rejecting existing outputs. This framework addresses human-in-the-loop data curation with statistical guarantees.",
+   "impact": "This development could improve data curation workflows for developers by providing statistical guarantees when utilizing human feedback on model outputs.",
+   "keyPoints": [
+    "Large language models rely heavily on high-quality data.",
+    "Annotation and curation are central to model development.",
+    "Curation is shifting from labeling from scratch to reviewing, correcting, or rejecting outputs."
+   ]
+  },
+  "km": {
+   "title": "ការរៀនពីស្លាកដែលបានកែតម្រូវដោយផ្នែក៖ ក្របខ័ណ្ឌសម្រាប់ការចងក្រងទិន្នន័យដែលមានមនុស្សចូលរួមជាមួយការធានាផ្នែកស្ថិតិ",
+   "summary": "ម៉ូដែលភាសាខ្នាតធំពឹងផ្អែកខ្លាំងទៅលើទិន្នន័យដែលមានគុណភាពខ្ពស់ ដែលធ្វើឱ្យការចំណាំ និងការចងក្រងទិន្នន័យមានសារៈសំខាន់សម្រាប់ការអភិវឌ្ឍរបស់ពួកវា។ នៅពេលដែលម៉ូដែលកាន់តែមានសមត្ថភាព ការចងក្រងទិន្នន័យកំពុងតែផ្លាស់ប្តូរពីការដាក់ស្លាកចាប់ពីដំបូងទៅជាការពិនិត្យឡើងវិញ ការកែតម្រូវ ឬការបដិសេធលទ្ធផលដែលមានស្រាប់។ ក្របខ័ណ្ឌនេះនិយាយអំពីការចងក្រងទិន្នន័យដែលមានមនុស្សចូលរួមជាមួយនឹងការធានាផ្នែកស្ថិតិ។",
+   "impact": "ការវិវត្តនេះអាចជួយปรับปรุงដំណើរការនៃការចងក្រងទិន្នន័យសម្រាប់អ្នកអភិវឌ្ឍន៍ ដោយផ្តល់នូវការធានាផ្នែកស្ថិតិនៅពេលប្រើប្រាស់មតិកែលម្អពីមនុស្សលើលទ្ធផលរបស់ម៉ូដែល។",
+   "keyPoints": [
+    "ម៉ូដែលភាសាខ្នាតធំពឹងផ្អែកខ្លាំងលើទិន្នន័យគុណភាពខ្ពស់។",
+    "ការចំណាំ និងការចងក្រងគឺមានសារៈសំខាន់សម្រាប់ការអភិវឌ្ឍម៉ូដែល។",
+    "ការចងក្រងកំពុងផ្លាស់ប្តូរពីការដាក់ស្លាកចាប់ពីដំបូងទៅជាការពិនិត្យឡើងវិញ ការកែតម្រូវ ឬការបដិសេធលទ្ធផល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "从部分修正的标签中学习：具有统计保证的人机回圈数据管理框架",
+   "summary": "大型语言模型严重依赖高质量数据，这使得标注和数据管理成为其开发的核心。随着模型能力的增强，数据管理正逐渐从头开始标注转向审查、修正或拒绝现有输出。该框架旨在提供具有统计保证的人机回圈数据管理。",
+   "impact": "这一进展可能会为开发者改进数据管理工作流，在利用人类对模型输出的反馈时提供统计保证。",
+   "keyPoints": [
+    "大型语言模型严重依赖高质量数据。",
+    "标注和数据管理对模型开发至关重要。",
+    "数据管理正从头开始标注转向审查、修正或拒绝输出。"
+   ]
+  },
+  "ko": {
+   "title": "부분적으로 수정된 레이블로부터의 학습: 통계적 보장이 포함된 인간 참여형 데이터 큐레이션 프레임워크",
+   "summary": "대형 언어 모델은 고품질 데이터에 크게 의존하므로 주석 작업과 큐레이션이 개발의 핵심 요소입니다. 모델의 능력이 향상됨에 따라 큐레이션은 처음부터 레이블을 지정하는 방식에서 기존 출력을 검토, 수정 또는 거부하는 방식으로 전환되고 있습니다. 이 프레임워크는 통계적 보장이 포함된 인간 참여형 데이터 큐레이션을 다룹니다.",
+   "impact": "이번 발전은 개발자가 모델 출력에 대한 인간의 피드백을 활용할 때 통계적 보장을 제공함으로써 데이터 큐레이션 워크플로우를 개선하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "대형 언어 모델은 고품질 데이터에 크게 의존합니다.",
+    "주석과 큐레이션은 모델 개발에 핵심적입니다.",
+    "큐레이션은 처음부터 레이블을 지정하는 것에서 출력을 검토, 수정 또는 거부하는 것으로 전환되고 있습니다."
+   ]
+  }
+ }
+}

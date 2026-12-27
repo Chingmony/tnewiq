@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6d8efb12f296bd24",
+ "contentHash": "5ec6ec2e65696518",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:40:49.094Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "summary": "Researchers have introduced Basil 1B, a one-billion-parameter block diffusion language model designed to reason about mathematics, code, and science. The model was trained from scratch using approximately 89 billion tokens and 1,500 H200 GPU-hours on a single node. This resource-efficient training pipeline encompasses pretraining, fine-tuning, and reinforcement.",
+   "impact": "This approach may demonstrate how resource-efficient training can be applied to large language models, potentially lowering the computational barrier for developers working on reasoning capabilities.",
+   "keyPoints": [
+    "Basil 1B has one billion parameters.",
+    "It is a block diffusion language model built for mathematics, code, and science reasoning.",
+    "Training utilized about 89 billion tokens and 1,500 H200 GPU-hours on a single node."
+   ]
+  },
+  "km": {
+   "title": "Basil 1B៖ ការកសាងម៉ូដែលភាសា扩散ហេតុផលជាមួយនឹងការបណ្តុះបណ្តាលដែលមានប្រសិទ្ធភាពធនធាន",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Basil 1B ដែលជាម៉ូដែលភាសា block diffusion ទំហំមួយប៊ីលីយ៉ូនប៉ារ៉ាម៉ែត្រ ដែលត្រូវបានបណ្តុះបណ្តាលពីដំបូងដើម្បីហេតុផលលើគណិតវិទ្យា កូដ និងវិទ្យាសាស្ត្រ។ ការបណ្តុះបណ្តាលមុន និងការកែលម្អ細かいបានប្រើប្រាស់ប្រហែល 89B តូខិន និង 1,500 ម៉ោង GPU H200 នៅលើโหนดតែមួយ។ បំពង់ដំណើរការទាំងមូលរួមមានការបណ្តុះបណ្តាល ការកែលម្អ និងការពង្រឹង។",
+   "impact": "វិធីសាស្ត្រនេះអាចបង្ហាញពីរបៀបដែលការបណ្តុះបណ្តាលមានប្រសិទ្ធភាពធនធានអាចត្រូវបានអនុវត្តចំពោះម៉ូដែលភាសា ដោយអាចកាត់បន្ថយឧបសគ្គផ្នែកគណនាសម្រាប់អ្នកអភិវឌ្ឍន៍។",
+   "keyPoints": [
+    "Basil 1B មានប៉ារ៉ាម៉ែត្រមួយប៊ីលីយ៉ូន។",
+    "វាគឺជាម៉ូដែលភាសា block diffusion ដែលបង្កើតឡើងសម្រាប់ការហេតុផលគណិតវិទ្យា កូដ និងវិទ្យាសាស្ត្រ។",
+    "ការបណ្តុះបណ្តាលបានប្រើប្រាស់ប្រហែល 89B តូខិន និង 1,500 ម៉ោង GPU H200 នៅលើโหนดតែមួយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Basil 1B：利用资源高效训练构建推理扩散语言模型",
+   "summary": "研究人员推出了 Basil 1B，这是一个拥有十亿参数的块扩散语言模型，从头开始训练以推理数学、代码和科学。预训练和微调在单个节点上使用了大约 89B 个 token 和 1,500 个 H200 GPU 小时，整个流程还包括强化学习。",
+   "impact": "这种方法可能展示了如何将高效利用资源的训练应用于大型语言模型，从而可能降低开发人员处理推理功能时的计算门槛。",
+   "keyPoints": [
+    "Basil 1B 拥有十亿个参数。",
+    "它是一个专为数学、代码和科学推理而构建的块扩散语言模型。",
+    "在单节点上使用约 89B 个 token 和 1,500 个 H200 GPU 小时完成了预训练和微调。"
+   ]
+  },
+  "ko": {
+   "title": "Basil 1B: 자원 효율적인 훈련을 통한 추론 확산 언어 모델 구축",
+   "summary": "연구진은 수학, 코드, 과학에 대해 추론하도록 처음부터 훈련된 10억 파라미터 규모의 블록 확산 언어 모델인 Basil 1B를 발표했습니다. 사전 훈련 및 미세 조정에는 단일 노드에서 약 89B개의 토큰과 1,500개의 H200 GPU 시간이 사용되었으며, 전체 파이프라인에는 강화 학습이 포함됩니다.",
+   "impact": "이 접근 방식은 자원 효율적인 훈련을 대형 언어 모델에 적용하는 방법을 보여줄 수 있으며, 개발자가 추론 기능을 구현할 때의 컴퓨팅 장벽을 낮추는 데 기여할 수 있습니다.",
+   "keyPoints": [
+    "Basil 1B는 10억 개의 파라미터를 가지고 있습니다.",
+    "수학, 코드, 과학 추론을 위해 제작된 블록 확산 언어 모델입니다.",
+    "단일 노드에서 약 89B개의 토큰과 1,500개의 H200 GPU 시간을 사용하여 훈련되었습니다."
+   ]
+  }
+ }
+}

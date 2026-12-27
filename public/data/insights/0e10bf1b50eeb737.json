@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0e10bf1b50eeb737",
+ "contentHash": "e178a3cc391afa2b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:40:58.687Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+   "summary": "World models can plan towards goals a few steps away, but distant goals require knowing the overall trajectory and how to act along the way. Existing methods typically train additional models to address both requirements. The source indicates that only two components suffice, including a diffusion planner.",
+   "impact": "This approach could simplify long-horizon planning in world models by reducing the need for multiple additional models. Developers working on AI goal-reaching systems may find this method helpful for handling distant objectives.",
+   "keyPoints": [
+    "World models can plan for short-term goals.",
+    "Distant goals require knowing the full distance and actions along the way.",
+    "Existing methods train additional models to answer these needs.",
+    "Two components, including a diffusion planner, are shown to suffice."
+   ]
+  },
+  "km": {
+   "title": "បំបែកដើម្បីរៀបចំផែនការ រួបរួមដើម្បីគ្រប់គ្រង៖ ការឈានដល់គោលដៅរយៈពេលវែងដោយប្រើ World Model",
+   "summary": "World models អាចរៀបចំផែនការឆ្ពោះទៅរកគោលដៅក្នុងចម្ងាយពីរបីជំហាន ប៉ុន្តែគោលដៅឆ្ងាយទាមទារឱ្យដឹងពីទីតាំងដែលត្រូវទៅលើចម្ងាយទាំងមូល និងវិធីសាស្ត្រប្រតិបត្តិក្នុងដំណើរការ។ វិធីសាស្ត្រដែលមានស្រាប់ឆ្លើយតបទាំងពីរដោយការបណ្តុះបណ្តាលម៉ូដែលបន្ថែម។ ប្រភពបង្ហាញថាសមាសធាតុពីរគឺគ្រប់គ្រាន់ រួមទាំង diffusion planner ផងដែរ។",
+   "impact": "វិធីសាស្ត្រនេះអាចសម្រួលដល់ការរៀបចំផែនការរយៈពេលវែងនៅក្នុង world models ដោយកាត់បន្ថយតម្រូវការសម្រាប់ម៉ូដែលបន្ថែមជាច្រើន។ អ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើប្រព័ន្ធឈានដល់គោលដៅ AI អាចយល់ថាវិធីសាស្ត្រនេះមានប្រយោជន៍សម្រាប់ការគ្រប់គ្រងគោលដៅឆ្ងាយ។",
+   "keyPoints": [
+    "World models អាចរៀបចំផែនការសម្រាប់គោលដៅរយៈពេលខ្លី។",
+    "គោលដៅឆ្ងាយទាមទារឱ្យដឹងពីចម្ងាយទាំងមូលនិងសកម្មភាពតាមផ្លូវ។",
+    "វិធីសាស្ត្រដែលមានស្រាប់បណ្តុះបណ្តាលម៉ូដែលបន្ថែម។",
+    "សមាសធាតុពីររួមទាំង diffusion planner គឺគ្រប់គ្រាន់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "解耦以规划，耦合以控制：使用 World Model 实现长视野目标达成",
+   "summary": "World models 可以针对几步之遥的目标进行规划，但遥远的目标需要了解整段距离的前进方向以及沿途的行动方式。现有方法通过训练额外的模型来满足这两点需求。研究表明，仅需两个组件就足够了，其中包括一个 diffusion planner。",
+   "impact": "这种方法可能会简化 world models 中的长视野规划，减少对多个附加模型的需求。致力于 AI 目标达成系统的开发者可能会发现该方法对处理遥远目标有所帮助。",
+   "keyPoints": [
+    "World models 可以为短期目标进行规划。",
+    "遥远的目标需要了解全过程的距离和行动方式。",
+    "现有方法通过训练额外模型来解决这些需求。",
+    "研究表明包括 diffusion planner 在内的两个组件就足够了。"
+   ]
+  },
+  "ko": {
+   "title": "계획을 위해 분리하고 제어를 위해 결합하기: World Model을 이용한 장기 목표 달성",
+   "summary": "World models는 몇 걸음 떨어진 목표를 향해 계획을 세울 수 있지만 먼 목표는 전체 거리 동안 어디로 가야 하고 그 과정에서 어떻게 행동해야 하는지 알아야 합니다. 기존 방법들은 추가 모델을 학습시켜 이 두 가지를 해결합니다. 소스에 따르면 diffusion planner를 포함하여 두 개의 구성 요소만으로도 충분합니다.",
+   "impact": "이 접근 방식은 여러 개의 추가 모델에 대한 의존성을 줄여 world models의 장기 계획 수립을 단순화할 수 있습니다. AI 목표 달성 시스템을 다루는 개발자들은 이 방법을 통해 먼 목표를 더 수월하게 처리할 수 있을 것입니다.",
+   "keyPoints": [
+    "World models는 단기 목표를 계획할 수 있습니다.",
+    "먼 목표는 전체 거리와 경로상의 행동을 파악해야 합니다.",
+    "기존 방법들은 추가 모델을 학습시켜 이를 해결합니다.",
+    "diffusion planner를 포함한 두 가지 구성 요소면 충분하다고 나타났습니다."
+   ]
+  }
+ }
+}

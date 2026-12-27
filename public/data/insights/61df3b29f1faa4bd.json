@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "61df3b29f1faa4bd",
+ "contentHash": "27f91bc11519e55d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:38:19.238Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Evidence Grounding Without the Global Caution Shortcut",
+   "summary": "Teaching models to answer with evidence and abstain without it remains difficult despite supervised fine-tuning. Testing across three 7B backbones reveals that models often rely on a global caution shortcut. This shortcut causes them to refuse answerable questions while failing to catch omissions.",
+   "impact": "Developers and researchers working on model alignment and reliability may need to address this global caution shortcut. Addressing this behavior could help improve how models handle evidence grounding and reduce incorrect refusals.",
+   "keyPoints": [
+    "Supervised fine-tuning on minimal pairs still leaves models refusing answerables and missing omissions.",
+    "The issue was tested across three 7B backbones.",
+    "Researchers traced the problem to a global caution shortcut."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់មូលដ្ឋានភស្តុតាងដោយគ្មានផ្លូវកាត់ប្រុងប្រយ័ត្នជាសកល",
+   "summary": "ការបង្រៀនម៉ូឌែលឱ្យឆ្លើយដោយមានភស្តុតាង និងបដិសេធពេលគ្មានវា នៅតែមានការលំបាកទោះបីជាមានការលៃតម្រូវួមគ្នាFine-tuningក៏ដោយ។ ការធ្វើតេស្តលើខ្នងឆ្អឹង 7B ចំនួនបីបានបង្ហាញថា ម៉ូឌែលតែងតែពឹងផ្អែកលើផ្លូវកាត់ប្រុងប្រយ័ត្នជាសកល។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការលើការតម្រឹមម៉ូឌែលអាចត្រូវដោះស្រាយបញ្ហាផ្លូវកាត់ប្រុងប្រយ័ត្នជាសកលនេះ។ ការដោះស្រាយអាកប្បកិរិយានេះអាចជួយកែលម្អរបៀបដែលម៉ូឌែលគ្រប់គ្រងការដាក់មូលដ្ឋានភស្តុតាង។",
+   "keyPoints": [
+    "ការលៃតម្រូវួមគ្នាលើគូអប្បបរមាមិនទាន់ដោះស្រាយបានពេញលេញនូវការបដិសេធនិងការខកខាន។",
+    "បញ្ហាត្រូវបានតាមដានលើខ្នងឆ្អឹង 7B ចំនួនបី។",
+    "ម៉ូឌែលងាយនឹងធ្លាក់ចូលទៅក្នុងផ្លូវកាត់ប្រុងប្រយ័ត្នជាសកល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "没有全局谨慎捷径的证据基础 grounding",
+   "summary": "尽管进行了监督微调，但教导模型用证据回答并在没有证据时弃权仍然很困难。在三个 7B 主干网络上的测试表明，模型常常依赖于全局谨慎捷径。这导致它们拒绝可回答的问题，同时错过遗漏。",
+   "impact": "致力于模型对齐和可靠性的开发人员和研究人员可能需要解决这个全局谨慎捷径问题。解决这种行为可能有助于改善模型处理证据基础的方式，并减少不正确的拒绝。",
+   "keyPoints": [
+    "对最小对进行监督微调仍然会导致模型拒绝可回答的问题并错过遗漏。",
+    "该问题在三个 7B 主干网络上进行了追踪。",
+    "研究人员将此归因于全局谨慎捷径。"
+   ]
+  },
+  "ko": {
+   "title": "전역 주의 지름길이 없는 증거 기반 그라운딩",
+   "summary": "지도학습 미세조정에도 불구하고 모델에게 증거와 함께 답변하고 증거가 없으면 기권하도록 가르치는 일은 여전히 어렵습니다. 세 가지 7B 백본을 대상으로 한 테스트에서 모델들이 전역 주의 지름길에 의존한다는 점이 밝혀졌습니다. 이로 인해 모델들은 답변 가능한 질문을 거부하면서도 누락을 놓치는 현상을 보였습니다.",
+   "impact": "모델 정렬 및 신뢰성을 연구하는 개발자와 연구원들은 이 전역 주의 지름길 문제를 해결해야 할 수 있습니다. 이러한 동작을 해결하면 모델의 증거 기반 처리 방식을 개선하고 잘못된 거부를 줄이는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "최소 쌍에 대한 지도 미세조정은 여전히 답변 가능한 질문의 거부와 누락을 유발합니다.",
+    "이 문제는 세 가지 7B 백본에서 추적되었습니다.",
+    "연구원들은 이 문제를 전역 주의 지름길 탓으로 분석했습니다."
+   ]
+  }
+ }
+}

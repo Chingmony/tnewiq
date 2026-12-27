@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "15ad631fc74f9892",
+ "contentHash": "271aaf58e38512e9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:36:31.642Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+   "summary": "Federated distillation allows collaborative learning among heterogeneous client models through the exchange of soft labels on a shared proxy dataset. Advanced techniques utilize density-ratio estimators to understand each client data distribution and filter out-of-distribution proxy data. This approach aims to make the process more lightweight.",
+   "impact": "This research could help developers and teams working on collaborative learning models by improving how data distribution and proxy filtering are handled. It may offer ways to optimize resource usage in heterogeneous client environments.",
+   "keyPoints": [
+    "Federated distillation enables collaborative learning for heterogeneous client models.",
+    "Methods involve exchanging soft labels on a shared proxy dataset.",
+    "Density-ratio estimators are used to learn client data distribution and filter out-of-distribution proxy data."
+   ]
+  },
+  "km": {
+   "title": "ឆ្ពោះទៅរកការបង្រួមសង្ខេបសហព័ន្ធដែលមានទម្ងន់ស្រាលតាមរយៈការរកឃើញក្រៅការចែកចាយក្រោយការទាយ",
+   "summary": "ការបង្រួមសង្ខេបសហព័ន្ធអនុញ្ញាតឱ្យមានការរៀនសូត្ររួមគ្នារវាងម៉ូដែលអតិថិជនខុសៗគ្នាដោយការផ្លាស់ប្តូរផ្លាកសញ្ញាទន់នៅលើសំណុំទិន្នន័យប្រូកស៊ីដែលបានចែករំលែក។ វិធីសាស្ត្រកម្រិតខ្ពស់ប្រើប្រាស់អ្នកប៉ាន់ស្មានអត្រាដង់ស៊ីតេដើម្បីស្វែងយល់ពីការចែកចាយទិន្នន័យរបស់អតិថិជននីមួយៗ និងត្រងចេញទិន្នន័យប្រូកស៊ីដែលនៅក្រៅការចែកចាយ។",
+   "impact": "នេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមការងារក្នុងការធ្វើឱ្យប្រសើរឡើងនូវការគ្រប់គ្រងការចែកចាយទិន្នន័យ និងការត្រងប្រូកស៊ីនៅក្នុងការរៀនសូត្ររួមគ្នា។ វាអាចផ្តល់នូវមធ្យោបាយដើម្បីបង្កើនប្រសិទ្ធភាពការប្រើប្រាស់ធនធាន។",
+   "keyPoints": [
+    "ការបង្រួមសង្ខេបសហព័ន្ធអនុញ្ញាតឱ្យមានការរៀនសូត្ររួមគ្នាសម្រាប់ម៉ូដែលអតិថិជនខុសៗគ្នា។",
+    "វិធីសាស្ត្រពាក់ព័ន្ធនឹងការផ្លាស់ប្តូរផ្លាកសញ្ញាទន់នៅលើសំណុំទិន្នន័យប្រូកស៊ីដែលបានចែករំលែក។",
+    "អ្នកប៉ាន់ស្មានអត្រាដង់ស៊ីតេត្រូវបានប្រើដើម្បីស្វែងយល់ពីការចែកចាយទិន្នន័យរបស់អតិថិជន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过事后分布外检测实现轻量级联邦蒸馏",
+   "summary": "联邦蒸馏通过在共享代理数据集上交换软标签，实现异构客户端模型之间的协同学习。先进的方法采用密度比估计器来学习每个客户端的数据分布并过滤分布外代理数据。这种方法旨在使该过程更轻量化。",
+   "impact": "这项研究可能有助于开发人员和团队改善协同学习模型中的数据分布和代理过滤处理方式。它可能为异构客户端环境中的资源优化提供新方法。",
+   "keyPoints": [
+    "联邦蒸馏支持异构客户端模型之间的协同学习。",
+    "该方法在共享代理数据集上交换软标签。",
+    "使用密度比估计器来学习客户端数据分布并过滤分布外代理。"
+   ]
+  },
+  "ko": {
+   "title": "사후 분포 외 탐지를 통한 경량 연합 증류를 향하여",
+   "summary": "연합 증류는 공유 프록시 데이터셋에서 소프트 라벨을 교환하여 이질적인 클라이언트 모델 간의 협업 학습을 가능하게 합니다. 고급 방법론은 밀도 비율 추정기를 사용하여 각 클라이언트의 데이터 분포를 학습하고 분포 외 프록시 데이터를 필터링합니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 협업 학습 모델에서 데이터 분포와 프록시 필터링을 처리하는 방식을 개선하는 데 도움을 줄 수 있습니다. 이질적인 클라이언트 환경에서 리소스 사용을 최적화하는 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "연합 증류는 이질적인 클라이언트 모델 간의 협업 학습을 가능하게 합니다.",
+    "공유 프록시 데이터셋에서 소프트 라벨을 교환하는 방식을 사용합니다.",
+    "밀도 비율 추정기를 활용하여 클라이언트 데이터 분포를 학습하고 분포 외 프록시를 필터링합니다."
+   ]
+  }
+ }
+}

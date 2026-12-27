@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a1091f8b9f07c839",
+ "contentHash": "a0752a2517695d33",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:37:09.368Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+   "summary": "Prediction serving systems need to deliver timely and accurate predictions despite potential worker stragglers or erroneous outputs caused by hardware faults or malicious behavior. Traditional replication handles S stragglers and E Byzantine workers by requiring multiple copies of each workload piece. ReSyst approaches this systematically using generalized Reed-Solomon decoding.",
+   "impact": "This research could help developers and engineers improve prediction serving systems by making them more resilient to worker stragglers and erroneous predictions. Security and system teams may find it useful for mitigating issues related to hardware faults and malicious behavior.",
+   "keyPoints": [
+    "Prediction serving systems must ensure timely and accurate predictions.",
+    "Workers may experience stragglers or return erroneous predictions due to hardware faults or malicious behavior.",
+    "Replication uses S+2E+1 copies to tolerate S stragglers and E Byzantine workers.",
+    "ReSyst provides a model-agnostic systematic coded inference approach."
+   ]
+  },
+  "km": {
+   "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+   "summary": "ប្រព័ន្ធផ្ដល់ការព្យាករណ៍ត្រូវតែត្រឡប់ការព្យាករណ៍ឱ្យទាន់ពេលវេលា និងត្រឹមត្រូវ ទោះបីជាកម្មករអាចយឺតយ៉ាវ ឬត្រឡប់ការព្យាករណ៍ខុសពីកំហុសផ្នែករឹង ឬអាកប្បកិរិយាព្យាបាទក៏ដោយ។ ការចម្លងអត់ធ្មត់ចំពោះអ្នកយឺតយ៉ាវ S និងអ្នក Byzantine E ជាមួយនឹងច្បាប់ចម្លងនៃផ្នែកនីមួយៗ។ ReSyst ដោះស្រាយបញ្ហានេះជាប្រព័ន្ធដោយប្រើការឌិកូដ Generalized Reed-Solomon។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសុវត្ថិភាពក្នុងការបង្កើនភាពធន់នៃប្រព័ន្ធផ្ដល់ការព្យាករណ៍ប្រឆាំងនឹងអ្នកយឺតយ៉ាវ និងកំហុសផ្នែករឹង។ វាក៏អាចផ្ដល់ជាវិធីសាស្ត្រថ្មីសម្រាប់ដោះស្រាយបញ្ហាអាកប្បកិរិយាព្យាបាទផងដែរ។",
+   "keyPoints": [
+    "ប្រព័ន្ធផ្ដល់ការព្យាករណ៍ត្រូវតែធានាការព្យាករណ៍ទាន់ពេលវេលា និងត្រឹមត្រូវ។",
+    "កម្មករអាចយឺតយ៉ាវ ឬបញ្ជូនការព្យាករណ៍ខុសពីកំហុសផ្នែករឹង ឬអាកប្បកិរិយាព្យាបាទ។",
+    "ការចម្លងប្រើប្រាស់ច្បាប់ចម្លងដើម្បីអត់ធ្មត់ចំពោះអ្នកយឺតយ៉ាវ S និងអ្នក Byzantine E។",
+    "ReSyst ប្រើប្រាស់ការឌិកូដ Generalized Reed-Solomon សម្រាប់ការសន្និដ្ឋានដែលមានកូដជាប្រព័ន្ធ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+   "summary": "预测服务系统必须返回及时且准确的预测，尽管工作节点可能会拖后腿，或者由于硬件故障或恶意行为而返回错误的预测。复制机制通过为每个部分提供多个副本来容忍一定数量的慢节点和拜占庭节点。ReSyst 使用广义里德-索洛姆解码系统性地解决了这一问题。",
+   "impact": "这项研究可以帮助开发人员和安全团队提高预测服务系统的弹性，使其能够应对工作节点延迟和硬件故障或恶意行为带来的错误预测。它可能会影响分布式机器学习推理系统的设计。",
+   "keyPoints": [
+    "预测服务系统必须保证预测的及时性和准确性。",
+    "工作节点可能由于硬件故障或恶意行为而出现延迟或返回错误预测。",
+    "复制机制可容忍慢节点和拜占庭节点。",
+    "ReSyst 采用了广义里德-索洛姆解码的系统化编码推理方法。"
+   ]
+  },
+  "ko": {
+   "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+   "summary": "예측 서빙 시스템은 작업자가 지연되거나 하드웨어 결함 및 악의적인 행위로 인해 잘못된 예측을 반환할 수 있음에도 불구하고 시기적절하고 정확한 예측을 반환해야 합니다. 복제는 각 작업의 여러 복사본을 통해 지연 작업자와 비잔틴 작업자를 허용합니다. ReSyst는 일반화된 리드-솔로몬 디코딩을 사용하여 이를 체계적으로 다룹니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 작업자 지연 및 오류에 더 탄력적인 예측 서빙 시스템을 구축하는 데 도움을 줄 수 있습니다. 하드웨어 결함이나 악의적인 행동으로 인한 문제를 완화하는 데 유용할 수 있습니다.",
+   "keyPoints": [
+    "예측 서빙 시스템은 시기적절하고 정확한 예측을 반환해야 합니다.",
+    "작업자는 지연되거나 하드웨어 결함 및 악의적 행위로 오류를 반환할 수 있습니다.",
+    "복제는 여러 복사본을 사용하여 지연 작업자와 비잔틴 작업자를 허용합니다.",
+    "ReSyst는 일반화된 리드-솔로몬 디코딩을 활용합니다."
+   ]
+  }
+ }
+}

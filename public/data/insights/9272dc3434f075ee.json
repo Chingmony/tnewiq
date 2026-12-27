@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9272dc3434f075ee",
+ "contentHash": "b65f383bc15d345c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:40:39.835Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Value Anchored Reinforcement Learning in Many-Agent Systems",
+   "summary": "Mean-field reinforcement learning and its variants provide a foundation for scalable learning in many-agent systems. However, this approach relies on built-in assumptions that agents have homogeneous knowledge of the joint action space and can observe the mean-field.",
+   "impact": "Developers and researchers working on many-agent systems may need to consider how these assumptions of homogeneity and mean-field observability affect real-world deployments. Recognizing these limitations could guide the design of more robust reinforcement learning architectures.",
+   "keyPoints": [
+    "Mean-field RL supports scalable learning in many-agent systems.",
+    "The approach assumes homogeneity in agents' knowledge of the joint action space.",
+    "It also assumes that agents can observe the mean-field."
+   ]
+  },
+  "km": {
+   "title": "ការរៀនពង្រឹងដោយផ្អែកលើតម្លៃយោងនៅក្នុងប្រព័ន្ធភ្នាក់ងារជាច្រើន",
+   "summary": "ការរៀនពង្រឹងកម្រិតមធ្យម និងវ៉ារ្យ៉ង់របស់វាបានបម្រើជាគ្រឹះសម្រាប់ការរៀនដែលអាចពង្រីកបាននៅក្នុងប្រព័ន្ធភ្នាក់ងារជាច្រើន។ ប៉ុន្តែវិធីសាស្ត្រនេះមានការសន្មត់ដែលភ្ជាប់មកស្រាប់អំពីភាពដូចគ្នាក្នុងចំណេះដឹងរបស់ភ្នាក់ងារនៃលំហអាកប្បកិរិយារួម និងសមត្ថភាពរបស់ភ្នាក់ងារក្នុងការសង្កេតមើលកម្រិតមធ្យម។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការលើប្រព័ន្ធភ្នាក់ងារជាច្រើនអាចនឹងត្រូវពិចារណាពីរបៀបដែលការសន្មត់ទាំងនេះមានឥទ្ធិពលលើការអនុវត្តក្នុងពិភពពិត។ ការទទួលស្គាល់ដែនកំណត់ទាំងនេះអាចជួយណែនាំដល់ការរចនាសំណង់រៀនពង្រឹងដែលមានភាពរឹងមាំជាងមុន។",
+   "keyPoints": [
+    "ការរៀនពង្រឹងកម្រិតមធ្យមគាំទ្រដល់ការរៀនដែលអាចពង្រីកបាននៅក្នុងប្រព័ន្ធភ្នាក់ងារជាច្រើន។",
+    "វិធីសាស្ត្រនេះសន្មត់ថាមានភាពដូចគ្នាក្នុងចំណេះដឹងរបស់ភ្នាក់ងារនៃលំហអាកប្បកិរិយារួម។",
+    "វាគ្មិនក៏សន្មត់ផងដែរថាភ្នាក់ងារអាចសង្កេតមើលកម្រិតមធ្យមបាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "多智能体系统中的价值锚定强化学习",
+   "summary": "平均场强化学习及其变体为多智能体系统中的可扩展学习奠定了基础。我们注意到，这种方法内置了同质性假设，即智能体对联合动作空间具备同质的知识，并且智能体能够观察到平均场。",
+   "impact": "从事多智能体系统开发的开发者和研究人员可能需要考虑这些同质性和平均场可观测性假设如何影响实际部署。认识到这些局限性可能有助于设计更具鲁棒性的强化学习架构。",
+   "keyPoints": [
+    "平均场强化学习为多智能体系统提供了可扩展的学习基础。",
+    "该方法假设智能体对联合动作空间的知识具有同质性。",
+    "该方法同时假设智能体能够观察平均场。"
+   ]
+  },
+  "ko": {
+   "title": "다중 에이전트 시스템에서 가치 앵커링 강화 학습",
+   "summary": "평균 필드 강화 학습과 그 변형들은 다중 에이전트 시스템에서 확장 가능한 학습의 기초 역할을 해왔습니다. 이 접근 방식에는 에이전트가 공동 행동 공간에 대한 지식의 동질성을 가지며 평균 필드를 관찰할 수 있다는 내재적 가정이 있음을 주목합니다.",
+   "impact": "다중 에이전트 시스템을 다루는 개발자와 연구원들은 동질성 및 평균 필드 관찰 가능성에 대한 이러한 가정이 실제 배포에 어떤 영향을 미치는지 고려해야 할 수 있습니다. 이러한 한계를 인식하는 것은 보다 견고한 강화 학습 아키텍처 설계에 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "평균 필드 강화 학습은 다중 에이전트 시스템에서 확장 가능한 학습을 지원합니다.",
+    "이 접근 방식은 공동 행동 공간에 대한 에이전트 지식의 동질성을 가정합니다.",
+    "또한 에이전트가 평균 필드를 관찰할 수 있다고 가정합니다."
+   ]
+  }
+ }
+}

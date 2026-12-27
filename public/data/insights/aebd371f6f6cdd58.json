@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "aebd371f6f6cdd58",
+ "contentHash": "b96537fec1d4d288",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:41:34.931Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?",
+   "summary": "Weight-space programming allows a large language model to directly read and rewrite the parameters of another network without gradients or training data. This rapidly growing capability is inherently dual-use, serving both for tasks like model repair and other applications.",
+   "impact": "This capability could raise security concerns regarding how models are repaired or manipulated, potentially impacting security teams monitoring weight modifications.",
+   "keyPoints": [
+    "Weight-space programming enables direct reading and rewriting of network parameters.",
+    "The process operates without gradients or training data.",
+    "The capability is inherently dual-use."
+   ]
+  },
+  "km": {
+   "title": "ការបដិសេធក្បួនដោះស្រាយការការពារទ្វារក្រោយ៖ តើ LLM អាចបង្កើតទ្វារក្រោយទំហំទម្ងន់ដែលមិនអាចយកចេញបានដែរឬទេ?",
+   "summary": "ការសរសេរកម្មវិធីទំហំទម្ងន់អនុញ្ញាតឱ្យ LLM អាន និងសរសេរឡើងវិញនូវប៉ារ៉ាម៉ែត្ររបស់បណ្តាញផ្សេងទៀតដោយផ្ទាល់ដោយមិនប្រើ gradients ឬទិន្នន័យបណ្តុះបណ្តាល។ លទ្ធភាពនេះកំពុងរីកចម្រើនយ៉ាងឆាប់រហ័សនិងមានការប្រើប្រាស់ពីរយ៉ាង។",
+   "impact": "វាអាចបង្កើនក្តីបារម្ភផ្នែកសុវត្ថិភាពទាក់ទងនឹងការជួសជុល ឬការគ្រប់គ្រងម៉ូដែល ដែលអាចប៉ះពាល់ដល់ក្រុមសុវត្ថិភាព។",
+   "keyPoints": [
+    "ការសរសេរកម្មវិធីទំហំទម្ងន់អនុញ្ញាតឱ្យអាន និងសរសេរប៉ារ៉ាម៉ែត្រឡើងវិញដោយផ្ទាល់។",
+    "ដំណើរការនេះធ្វើឡើងដោយគ្មាន gradients ឬទិន្នន័យបណ្តុះបណ្តាល។",
+    "សមត្ថភាពនេះមានការប្រើប្រាស់ពីរយ៉ាងដោយធម្មជាតិ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "击败后门防御手册：LLM能否编织一个无法移除的权重空间后门？",
+   "summary": "权重空间编程允许大语言模型在没有梯度或训练数据的情况下，直接读取和重写另一个网络的参数。这种快速增长的能力本质上具有两重性，既可用于模型修复，也可用于其他方面。",
+   "impact": "这可能会对模型的修复和监管带来安全考量，并可能对负责监控权重修改的安全团队产生影响。",
+   "keyPoints": [
+    "权重空间编程能够直接读取和重写网络参数。",
+    "该过程无需梯度或训练数据。",
+    "该功能本质上具有双重用途。"
+   ]
+  },
+  "ko": {
+   "title": "백도어 방어 플레이북 무력화: LLM이 제거할 수 없는 가중치 공간 백도어를 만들 수 있는가?",
+   "summary": "가중치 공간 프로그래밍을 통해 LLM은 그래디언트나 학습 데이터 없이 다른 네트워크의 매개변수를 직접 읽고 다시 쓸 수 있다. 이러한 빠르게 성장하는 기능은 모델 수리와 같은 작업에 사용되는 등 본질적으로 이중 용도를 갖는다.",
+   "impact": "이러한 기능은 모델 수리 및 조작과 관련된 보안 우려를 제기할 수 있으며, 가중치 변경을 모니터링하는 보안 팀에 영향을 미칠 수 있다.",
+   "keyPoints": [
+    "가중치 공간 프로그래밍을 통해 네트워크 매개변수를 직접 읽고 다시 쓸 수 있다.",
+    "이 과정은 그래디언트나 학습 데이터 없이 작동한다.",
+    "이 기능은 본질적으로 이중 용도를 지닌다."
+   ]
+  }
+ }
+}

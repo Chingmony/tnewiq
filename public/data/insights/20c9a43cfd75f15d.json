@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "20c9a43cfd75f15d",
+ "contentHash": "60c7516db3598793",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:37:54.626Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping",
+   "summary": "World-model planners typically choose robot actions by refining candidate sequences over a fixed number of search rounds. Each round evaluates every candidate using the world model. However, additional rounds can sometimes continue lowering the predicted goal cost even when the executed plan is affected.",
+   "impact": "This research could help developers improve robotic planning efficiency by avoiding unnecessary search rounds. Security teams and developers may find that error-guided early stopping strategies optimize computational resources in autonomous systems.",
+   "keyPoints": [
+    "World-model planners refine candidate action sequences over a fixed number of search rounds.",
+    "Every candidate is evaluated with the world model in each round.",
+    "Additional rounds can lower the predicted goal cost while the executed plan may change."
+   ]
+  },
+  "km": {
+   "title": "RAP: ការរៀបចំផែនការម៉ូដែលពិភពលោកដែលដឹងពីកម្រិតច្បាស់តាមរយៈការបញ្ឈប់មុនពេលកំណត់ដែលណែនាំដោយកំហុស",
+   "summary": "អ្នករៀបចំផែនការម៉ូដែលពិភពលោកជ្រើសរើសសកម្មភាពរបស់រ៉ូបូតដោយកែលម្អបណ្តុំសកម្មភាពបេក្ខជនក្នុងចំនួនជុំស្វែងរកជាក់លាក់មួយ។ ជុំនីមួយៗវាយតម្លៃបេក្ខជននីមួយៗដោយប្រើម៉ូដែលពិភពលោក។ ទោះជាយ៉ាងណាក៏ដោយ ជុំបន្ថែមអាចបន្តកាត់បន្ថយការចំណាយគោលដៅដែលបានព្យាករណ៍ ខណៈពេលដែលផែនការដែលបានអនុវត្តប្រឈមមុខនឹងបញ្ហា។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍កែលម្អប្រសិទ្ធភាពនៃការរៀបចំផែនការរ៉ូបូតដោយជៀសវាងការស្វែងរកដែលមិនចាំបាច់។ ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចនឹងរកឃើញថាការបញ្ឈប់មុនពេលកំណត់ដែលណែនាំដោយកំហុសជួយបង្កើនប្រសិទ្ធភាពធនធានគណនា។",
+   "keyPoints": [
+    "អ្នករៀបចំផែនការម៉ូដែលពិភពលោកកែលម្អបណ្តុំសកម្មភាពបេក្ខជនក្នុងចំនួនជុំស្វែងរកជាក់លាក់។",
+    "បេក្ខជននីមួយៗត្រូវបានវាយតម្លៃជាមួយម៉ូដែលពិភពលោកក្នុងនីមួយៗនៃជុំទាំងនោះ។",
+    "ជុំបន្ថែមអាចបញ្ចុះតម្លៃគោលដៅដែលបានព្យាករណ៍។"
+   ]
+  },
+  "zh-CN": {
+   "title": "RAP：通过误差引导的早期停止实现分辨率感知世界模型规划",
+   "summary": "世界模型规划器通过在固定数量的搜索轮次中优化候选动作序列来选择机器人的动作。每一轮都会使用世界模型对每个候选动作进行评估。然而，额外的搜索轮次可能会继续降低预测的目标成本，而执行的计划却可能受到影响。",
+   "impact": "这项研究可能有助于开发者通过避免不必要的搜索轮次来提高机器人规划效率。安全团队和开发人员可能会发现，错误引导的早期停止策略能够优化自主系统中的计算资源。",
+   "keyPoints": [
+    "世界模型规划器在固定数量的搜索轮次中优化候选动作序列。",
+    "每一轮都使用世界模型评估所有候选动作。",
+    "额外的轮次可能会降低预测的目标成本。"
+   ]
+  },
+  "ko": {
+   "title": "RAP: 오차 유도 조기 중단을 통한 해상도 인식 월드 모델 계획",
+   "summary": "월드 모델 플래너는 고정된 수의 탐색 라운드 동안 후보 액션 시퀀스를 정제하여 로봇의 액션을 선택합니다. 각 라운드는 월드 모델을 사용하여 모든 후보를 평가합니다. 그러나 추가 라운드는 실행된 계획에 영향을 미치는 동안에도 예측된 목표 비용을 계속 낮출 수 있습니다.",
+   "impact": "이번 연구는 개발자들이 불필요한 탐색 라운드를 피하여 로봇 계획 효율성을 개선하는 데 도움을 줄 수 있습니다. 보안 팀과 개발자는 오차 유도 조기 중단 전략이 자율 시스템의 연산 리소스를 최적화할 수 있음을 확인할 수 있습니다.",
+   "keyPoints": [
+    "월드 모델 플래너는 고정된 수의 탐색 라운드에 걸쳐 후보 액션 시퀀스를 정제합니다.",
+    "각 라운드에서 모든 후보는 월드 모델로 평가됩니다.",
+    "추가 라운드는 예측된 목표 비용을 낮출 수 있습니다."
+   ]
+  }
+ }
+}

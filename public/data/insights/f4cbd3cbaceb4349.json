@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f4cbd3cbaceb4349",
+ "contentHash": "a8b59f8a926999e3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:36:22.380Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+   "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layers. The new approach uses optimal transport for weighted layer alignment.",
+   "impact": "This method could help developers transfer task vectors across architectures with different depths. It may improve how model adaptations are shared between different neural network structures.",
+   "keyPoints": [
+    "Task vectors encode task-specific adaptations as layer-wise differences.",
+    "Existing re-basin methods transfer task vectors between architectures.",
+    "Current methods rely on predefined layers for alignment."
+   ]
+  },
+  "km": {
+   "title": "OTLA៖ ការតម្រឹមស្រទាប់ដែលមានទម្ងន់តាមរយៈ Optimal Transport សម្រាប់ការផ្ទេរម៉ូដែលឆ្លងកាត់ជម្រៅ",
+   "summary": "វ៉ិចទ័រភារកិច្ចអ៊ិនកូដការសម្របខ្លួនជាក់លាក់នៃភារកិច្ចជាភាពខុសគ្នានៃស្រទាប់រវាងទម្ងន់ម៉ូដែលដែលបានលៃតម្រូវល្អនិងបានបណ្តុះបណ្តាលទុកជាមុន។ វិធីសាស្ត្រ re-basin ដែលមានស្រាប់ផ្ទេរវ៉ិចទ័រភារកិច្ចពីប្រភពទៅគោលដៅដោយតម្រឹមតំណាងស្រទាប់ ប៉ុន្តែពឹងផ្អែកលើស្រទាប់ដែលបានកំណត់ទុកជាមុន។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ក្នុងការផ្ទេរវ៉ិចទ័រភារកិច្ចឆ្លងកាត់ស្ថាបត្យកម្មផ្សេងៗគ្នា និងអាចកែលម្អរបៀបដែលការសម្របខ្លួនរបស់ម៉ូដែលត្រូវបានចែករំលែក។",
+   "keyPoints": [
+    "វ៉ិចទ័រភារកិច្ចអ៊ិនកូដការសម្របខ្លួនជាក់លាក់ជាភាពខុសគ្នានៃស្រទាប់។",
+    "វិធីសាស្ត្រ re-basin ដែលមានស្រាប់ផ្ទេរវ៉ិចទ័រភារកិច្ចរវាងស្ថាបត្យកម្ម។",
+    "វិធីសាស្ត្របច្ចុប្បន្នពឹងផ្អែកលើស្រទាប់ដែលបានកំណត់ទុកជាមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OTLA：通过 Optimal Transport 进行加权层对齐以实现跨深度的模型迁移",
+   "summary": "任务向量将特定于任务的自适应编码为微调模型权重和预训练模型权重之间的逐层差异。现有的重盆地方法通过对齐层表示将任务向量从源架构迁移到目标架构，但依赖于预定义的层。",
+   "impact": "这种方法可以帮助开发人员在具有不同深度的架构之间迁移任务向量。它可能会改进模型自适应在不同网络结构之间的共享方式。",
+   "keyPoints": [
+    "任务向量将特定于任务的自适应编码为逐层差异。",
+    "现有的重盆地方法在架构之间迁移任务向量。",
+    "当前方法依赖于预定义的层进行对齐。"
+   ]
+  },
+  "ko": {
+   "title": "OTLA: 깊이에 따른 모델 전송을 위한 Optimal Transport 기반 가중 층 정렬",
+   "summary": "태스크 벡터는 미세 조정된 모델 가중치와 사전 학습된 모델 가중치 간의 층별 차이로 태스크 특정 적응을 인코딩합니다. 기존의 re-basin 방법은 층 표현을 정렬하여 소스 아키텍처에서 타겟 아키텍처로 태스크 벡터를 전송하지만 미리 정의된 층에 의존합니다.",
+   "impact": "이 방법은 개발자가 서로 다른 깊이를 가진 아키텍처 간에 태스크 벡터를 전송하는 데 도움을 줄 수 있습니다. 신경망 구조 간 모델 적응 공유 방식을 개선할 수 있습니다.",
+   "keyPoints": [
+    "태스크 벡터는 태스크 특정 적응을 층별 차이로 인코딩합니다.",
+    "기존 re-basin 방법은 아키텍처 간에 태스크 벡터를 전송합니다.",
+    "현재 방법은 정렬을 위해 미리 정의된 층에 의존합니다."
+   ]
+  }
+ }
+}

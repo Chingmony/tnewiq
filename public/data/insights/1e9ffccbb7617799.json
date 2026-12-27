@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1e9ffccbb7617799",
+ "contentHash": "85a05f968eb109e8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:35:36.251Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+   "summary": "An agent may make and repair a mistake during the same rollout, but a shared rollout advantage currently assigns both actions identical credit. Compressing the rollout into a skill can further obscure the specific circumstances separating the two decisions. To address this, the source introduces VIVID, which preserves fine-grained trajectory memory.",
+   "impact": "This approach could help developers and researchers better evaluate agent decision-making by preventing misattributed credit during self-distillation. Preserving detailed trajectory memory may lead to more accurate skill learning and improved agent performance.",
+   "keyPoints": [
+    "Rollouts where an agent makes and repairs a mistake currently receive identical credit for both actions.",
+    "Compressing rollouts into skills can obscure the context distinguishing different decisions.",
+    "VIVID is introduced to preserve fine-grained trajectory memory."
+   ]
+  },
+  "km": {
+   "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+   "summary": "ភ្នាក់ងារមួយអាចធ្វើខុសហើយកែតម្រូវវាវិញនៅក្នុងការបញ្ចេញតែមួយ ប៉ុន្តែអត្ថប្រយោជន៍នៃការបញ្ចេញរួមគ្នាផ្តល់ឥណទានដូចគ្នាដល់សកម្មភាពទាំងពីរ។ ការបង្ហាប់ការបញ្ចេញទៅជាជំនាញក៏អាចលាក់បាំងស្ថានភាពដែលបែងចែកការសម្រេចចិត្តទាំងពីរផងដែរ។ យើងណែនាំ VIVID ដែលរក្សាទុកការចងចាំគន្លងដែលមានភាពលម្អិតល្អិតល្អន់។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមការងារវាយតម្លៃការសម្រេចចិត្តរបស់ភ្នាក់ងារបានប្រសើរជាងមុនដោយជៀសវាងការផ្តល់ឥណទានខុស។ ការរក្សាទុកការចងចាំគន្លងលម្អិតអាចនាំឱ្យមានការរៀនជំនាញកាន់តែត្រឹមត្រូវ។",
+   "keyPoints": [
+    "ភ្នាក់ងារអាចធ្វើខុស និងកែតម្រូវវានៅក្នុងសកម្មភាពតែមួយ។",
+    "ការបង្ហាប់សកម្មភាពទៅជាជំនាញអាចលាក់បាំងបរិបទនៃការសម្រេចចិត្ត។",
+    "VIVID ត្រូវបានណែនាំដើម្បីរក្សាទុកការចងចាំគន្លងដែលមានភាពលម្អិតល្អិតល្អន់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+   "summary": "智能体可能会在同一运行中犯错并进行修复，但共享的运行优势却赋予两个动作相同的信用。将运行压缩成技能也可能会模糊区分这两个决定的具体情况。为此，研究人员引入了VIVID，它可以保留细粒度的轨迹记忆。",
+   "impact": "这种方法可能会帮助开发人员和技术人员更准确地评估智能体的决策过程，避免在自蒸馏过程中产生错误信用分配。保留详细的轨迹记忆可能会带来更精确的技能学习效果。",
+   "keyPoints": [
+    "智能体在同一运行中犯错并修复时，两项动作会获得相同的信用。",
+    "将运行压缩为技能会掩盖区分不同决定的环境因素。",
+    "VIVID被引入以保留细粒度的轨迹记忆。"
+   ]
+  },
+  "ko": {
+   "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+   "summary": "에이전트는 동일한 롤아웃 내에서 실수를 저지르고 이를 수정할 수 있지만, 공유된 롤아웃 이점은 두 행동 모두에 동일한 크레딧을 부여한다. 또한 롤아웃을 기술로 압축하면 두 결정을 구별하는 상황이 모호해질 수 있다. 이에 따라 세밀한 궤적 기억을 보존하는 VIVID가 소개된다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀이 자체 증류 과정에서 잘못된 크레딧 할당을 방지하여 에이전트의 의사결정을 더 잘 평가하는 데 도움을 줄 수 있다. 상세한 궤적 기억 보존은 더 정확한 기술 학습으로 이어질 수 있다.",
+   "keyPoints": [
+    "에이전트가 실수를 하고 수정하는 동일한 롤아웃에서 두 행동이 동일한 크레딧을 받는다.",
+    "롤아웃을 기술로 압축하면 결정을 구분하는 상황이 모호해질 수 있다.",
+    "VIVID는 세밀한 궤적 기억을 보존하기 위해 도입된다."
+   ]
+  }
+ }
+}

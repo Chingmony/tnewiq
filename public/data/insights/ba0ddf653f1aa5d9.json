@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ba0ddf653f1aa5d9",
+ "contentHash": "7c60f7a31b6ccde9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:39:48.961Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+   "summary": "Training long-horizon large language model agents using outcome-based reinforcement learning creates a credit-assignment challenge. Specifically, GRPO assigns the exact same trajectory-level advantage to all actions regardless of their varying contributions to task success.",
+   "impact": "This research addresses credit-assignment issues in reinforcement learning, which could help developers improve the training efficiency and performance of long-horizon large language model agents.",
+   "keyPoints": [
+    "Training long-horizon LLM agents with outcome-based reinforcement learning creates credit-assignment challenges.",
+    "GRPO assigns identical trajectory-level advantages to all actions regardless of their actual contributions."
+   ]
+  },
+  "km": {
+   "title": "ការកំណត់ឥណទានបែប Focal សម្រាប់ការរៀនពង្រឹងភ្នាក់ងាររយៈពេលវែងខ្លាំង",
+   "summary": "ការបណ្តុះបណ្តាលភ្នាក់ងារគំរូភាសាខ្នាតធំរយៈពេលវែងដោយប្រើការរៀនពង្រឹងផ្អែកលើលទ្ធផលបង្កឱ្យមានបញ្ហាប្រឈមក្នុងការកំណត់ឥណទាន។ ជាពិសេស GRPO កំណត់អត្ថប្រយោជន៍កម្រិតគន្លងដូចគ្នាទៅនឹងសកម្មភាពទាំងអស់ដោយមិនគិតពីការរួមចំណែកខុសៗគ្នារបស់ពួកវាចំពោះភាពជោគជ័យនៃកិច្ចការនោះឡើយ។",
+   "impact": "ការស្រាវជ្រាវនេះដោះស្រាយបញ្ហាកំណត់ឥណទានក្នុងការរៀនពង្រឹង ដែលអាចជួយអ្នកអភិវឌ្ឍន៍ក្នុងការកែលម្អប្រសិទ្ធភាពបណ្តុះបណ្តាល និងដំណើរការរបស់ភ្នាក់ងារគំរូភាសាខ្នាតធំរយៈពេលវែង។",
+   "keyPoints": [
+    "ការបណ្តុះបណ្តាលភ្នាក់ងារ LLM រយៈពេលវែងជាមួយនឹងការរៀនពង្រឹងផ្អែកលើលទ្ធផលបង្កជាបញ្ហាប្រឈមក្នុងការកំណត់ឥណទាន។",
+    "GRPO កំណត់អត្ថប្រយោជន៍កម្រិតគន្លងដូចគ្នាទៅនឹងសកម្មភាពទាំងអស់ដោយមិនគិតពីការរួមចំណែកពិតប្រាកដរបស់ពួកវាឡើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于超长视 觉智能体强化学习的聚焦信用分配",
+   "summary": "使用基于结果的强化学习训练超长视距大语言模型智能体会带来信用分配的挑战。具体而言，GRPO会为所有动作分配相同的轨迹级优势，而忽略它们对任务成功的不同贡献。",
+   "impact": "这项研究解决了强化学习中的信用分配问题，可能有助于开发者提高超长视距大语言模型智能体的训练效率和性能。",
+   "keyPoints": [
+    "使用基于结果的强化学习训练长视距LLM智能体会带来信用分配挑战。",
+    "GRPO为所有动作分配相同的轨迹级优势，而不管它们的实际贡献如何。"
+   ]
+  },
+  "ko": {
+   "title": "초장기 에이전트 강화 학습을 위한 초점 신용 할당",
+   "summary": "결과 기반 강화 학습을 사용하여 장기 대형 언어 모델 에이전트를 훈련하는 것은 신용 할당 문제를 야기합니다. 특히 GRPO는 작업 성공에 대한 각기 다른 기여도와 상관없이 모든 행동에 동일한 궤적 수준의 이점을 할당합니다.",
+   "impact": "이 연구는 강화 학습의 신용 할당 문제를 다루며, 개발자가 장기 대형 언어 모델 에이전트의 훈련 효율성과 성능을 향상시키는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "결과 기반 강화 학습으로 장기 LLM 에이전트를 훈련하면 신용 할당 문제가 발생합니다.",
+    "GRPO는 실제 기여도와 상관없이 모든 행동에 동일한 궤적 수준의 이점을 할당합니다."
+   ]
+  }
+ }
+}

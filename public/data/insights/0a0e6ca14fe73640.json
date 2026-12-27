@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0a0e6ca14fe73640",
+ "contentHash": "750354358fd8050e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-27T01:41:07.696Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing",
+   "summary": "DeepSeek Sparse Attention (DSA) relies on an indexer that scans the entire prefix for every query, which can dominate long-context prefill. To address this, approaches like reusing selections across layers or activating fewer indexer heads are being explored to provide speedups.",
+   "impact": "These improvements could help developers and technology users by reducing the time spent on long-context prefill operations in sparse attention mechanisms.",
+   "keyPoints": [
+    "DeepSeek Sparse Attention attends to only a few keys per query.",
+    "The indexer currently scans the entire prefix for every query.",
+    "Reusing selections or activating fewer heads can offer speedups."
+   ]
+  },
+  "km": {
+   "title": "GroupIndex៖ ការបង្កើនល្បឿន Sparse Attention តាមរយៈ Learned Cross-Query Indexing",
+   "summary": "DeepSeek Sparse Attention (DSA) យកចិត្តទុកដាក់លើគន្លឹះចំនួនតិចតួចក្នុងមួយសំណួរ ប៉ុន្តែឧបករណ៍លិបិក្រមរបស់វានៅតែស្កេនបឋមកថាទាំងមូលសម្រាប់សំណួរនីមួយៗ។ ការស្កេននេះអាចគ្រប់គ្រងការបំពេញបរិបទវែង។ ការប្រើប្រាស់ការជ្រើសរើសឡើងវិញឆ្លងកាត់ស្រទាប់ ឬការធ្វើឱ្យក្បាលលិបិក្រមសកម្មតិចជាងមុនផ្តល់នូវការបង្កើនល្បឿន។",
+   "impact": "ការផ្លាស់ប្តូរទាំងនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការកាត់បន្ថយពេលវេលាដំណើរការបំពេញបរិបទវែង។",
+   "keyPoints": [
+    "DeepSeek Sparse Attention យកចិត្តទុកដាក់លើគន្លឹះតិចតួចក្នុងមួយសំណួរ។",
+    "ឧបករណ៍លិបិក្រមស្កេនបឋមកថាទាំងមូលសម្រាប់សំណួរនីមួយៗ។",
+    "ការប្រើប្រាស់ការជ្រើសរើសឡើងវិញអាចជួយបង្កើនល្បឿន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GroupIndex：通过学习型跨查询索引加速稀疏注意力",
+   "summary": "DeepSeek Sparse Attention (DSA) 每个查询只关注几个键，但其索引器仍然为每个查询扫描整个前缀。这种扫描可能会主导长上下文预填充。跨层重复使用选择或激活更少的索引器头可以提供速度提升。",
+   "impact": "这些改进可能有助于开发人员和技术用户减少稀疏注意力机制中长上下文预填充操作所需的时间。",
+   "keyPoints": [
+    "DeepSeek Sparse Attention 每个查询只关注几个键。",
+    "索引器会为每个查询扫描整个前缀。",
+    "跨层重复使用选择或激活更少的头可以带来速度提升。"
+   ]
+  },
+  "ko": {
+   "title": "GroupIndex: 학습된 교차 쿼리 인덱싱을 통한 Sparse Attention 가속화",
+   "summary": "DeepSeek Sparse Attention(DSA)은 쿼리당 몇 개의 키만 참조하지만, 인덱서는 여전히 모든 쿼리에 대해 전체 접두사를 스캔합니다. 이 스캔 작업은 긴 컨텍스트 사전 채우기에서 주를 이룰 수 있습니다. 레이어 간에 선택을 재사용하거나 더 적은 수의 인덱서 헤드를 활성화하면 속도가 향상될 수 있습니다.",
+   "impact": "이러한 개선 사항은 개발자와 기술 사용자에게 스sparse attention 메커니즘에서 긴 컨텍스트 사전 채우기 작업에 소요되는 시간을 줄이는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "DeepSeek Sparse Attention은 쿼리당 소수의 키만 참조합니다.",
+    "인덱서는 모든 쿼리에 대해 전체 접두사를 스캔합니다.",
+    "선택 재사용 또는 헤드 수 감소를 통해 속도를 높일 수 있습니다."
+   ]
+  }
+ }
+}
