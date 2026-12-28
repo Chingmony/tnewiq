@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5670b6d5d3fe1938",
+ "contentHash": "47931d8798390fa8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T01:22:16.481Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+   "summary": "Voice agents increasingly answer phone lines, handle bookings, issue refunds, and read account details. A new testing method called CK-Red attacks these voice agents using spoken, turn-by-turn interactions. The attacker adapts its tactics after each refusal from the agent and has been tested across twelve different voice agents.",
+   "impact": "This research could help security teams and developers identify vulnerabilities in voice-controlled systems. Understanding how multi-turn spoken attacks work may assist in improving the resilience of voice agents against unauthorized actions.",
+   "keyPoints": [
+    "Voice agents handle tasks like cancellations, refunds, and reading account details.",
+    "CK-Red attacks voice agents in speech using multi-turn interactions.",
+    "The attacking method changes its tactics after every refusal.",
+    "Researchers tested twelve voice agents using this approach."
+   ]
+  },
+  "km": {
+   "title": "CK-Red៖ ការសាកល្បងសុវត្ថិភាពភ្នាក់ងារសំឡេងជាមួយនឹងការវាយប្រហារពហុវេនតាមរយៈសំឡេង",
+   "summary": "ភ្នាក់ងារសំឡេងបច្ចុប្បន្នឆ្លើយតបការហៅទូរស័ព្ទរបស់អតិថិជន ដោះស្រាយការកក់ប្រាក់ ការបង្វិលសងប្រាក់ និងអានព័ត៌មានលម្អិតគណនី។ CK-Red វាយប្រហារភ្នាក់ងារទាំងនេះតាមរយៈការនិយាយជាវេនៗ ដោយប្រើឧបករណ៍វាយប្រហារដែលប្តូរយុទ្ធសាស្ត្របន្ទាប់ពីការបដិសេធនីមួយៗ។ ការសិក្សានេះបានធ្វើតេស្តលើភ្នាក់ងារសំឡេងចំនួនដប់ពីរ។",
+   "impact": "នេះអាចជួយដល់ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ក្នុងការស្វែងរកចំណុចខ្សោយនៅក្នុងប្រព័ន្ធភ្នាក់ងារសំឡេង។ ការយល់ដឹងអំពីការវាយប្រហារតាមរយៈការនិយាយអាចជួយកែលម្អភាពរឹងមាំរបស់ភ្នាក់ងារសំឡេង។",
+   "keyPoints": [
+    "ភ្នាក់ងារសំឡេងគ្រប់គ្រងការកក់ ការបង្វិលសង និងព័ត៌មានគណនី។",
+    "CK-Red វាយប្រហារភ្នាក់ងារសំឡេងតាមរយៈការនិយាយជាពហុវេន។",
+    "ឧបករណ៍វាយប្រហារប្តូរយុទ្ធសាស្ត្របន្ទាប់ពីការបដិសេធនីមួយៗ។",
+    "ការធ្វើតេស្តត្រូវបានធ្វើឡើងលើភ្នាក់ងារសំឡេងចំនួនដប់ពីរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CK-Red：通过语音多轮攻击对语音智能体进行红队测试",
+   "summary": "语音智能体现在可以接听客户电话并根据来电者的指令采取行动，例如取消预订、退款以及宣读账户详情。CK-Red通过语音以逐轮交互的方式攻击此类智能体，攻击者会在每次遭遇拒绝后改变战术。研究人员测试了十二个语音智能体。",
+   "impact": "安全团队和开发人员可以利用这项研究来识别语音控制系统中的漏洞。了解多轮语音攻击的工作原理可能有助于提高语音智能体抵御未授权操作的能力。",
+   "keyPoints": [
+    "语音智能体可处理取消预订、退款和读取账户详情等任务。",
+    "CK-Red通过语音以多轮交互方式攻击语音智能体。",
+    "攻击者在每次被拒绝后会改变战术。",
+    "测试中共涉及十二个语音智能体。"
+   ]
+  },
+  "ko": {
+   "title": "CK-Red: 음성 기반 멀티턴 공격을 통한 음성 에이전트 레드티밍",
+   "summary": "음성 에이전트는 이제 고객 전화에 응답하고 예약 취소, 환불 처리, 계정 세부 정보 읽기 등의 작업을 수행합니다. CK-Red는 에이전트의 거절이 있을 때마다 전술을 바꾸는 공격자를 사용하여 음성을 통해 턴 바이 턴 방식으로 이러한 에이전트를 공격합니다. 열두 개의 음성 에이전트를 대상으로 테스트를 진행했습니다.",
+   "impact": "보안 팀과 개발자는 이 연구를 통해 음성 제어 시스템의 취약점을 파악할 수 있습니다. 멀티턴 음성 공격의 작동 방식을 이해하면 무단 작업에 대응하는 음성 에이전트의 회복력을 향상시키는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "음성 에이전트는 예약, 환불, 계정 정보 확인 등의 작업을 처리합니다.",
+    "CK-Red는 음성을 통해 멀티턴 방식으로 에이전트를 공격합니다.",
+    "공격자는 거절을 받을 때마다 전술을 변경합니다.",
+    "연구에서는 열두 개의 음성 에이전트를 테스트했습니다."
+   ]
+  }
+ }
+}

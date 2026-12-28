@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5e89488a50555569",
+ "contentHash": "41ddf70f7112f038",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T01:21:29.468Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Bayesian Active Ranking from Pairwise Comparisons: A Unified Framework for LLM Leaderboards",
+   "summary": "Chatbot Arena ranks large language models (LLMs) using human judgments of paired responses. Because these human judgments are costly and noisy, the platform must use them efficiently. It also needs to reassess the reliability of its leaderboard as votes continue to arrive.",
+   "impact": "This research could help platform developers and researchers handle noisy and costly evaluation data more efficiently. It may improve how reliability is assessed for LLM leaderboards.",
+   "keyPoints": [
+    "Chatbot Arena uses human judgments of paired responses to rank LLMs",
+    "Human judgments are costly and noisy",
+    "Platforms must use votes efficiently and reassess leaderboard reliability"
+   ]
+  },
+  "km": {
+   "title": "ការតម្រៀបសកម្មបេយេនពីការប្រៀបធៀបគូ៖ ក្របខ័ណ្ឌបង្រួបបង្រួមសម្រាប់តារាងចំណាត់ថ្នាក់ LLM",
+   "summary": "Chatbot Arena គឺជាវេដិកាផ្ទាល់ដែលដាក់ចំណាត់ថ្នាក់គំរូភាសាខ្នាតធំ (LLMs) ដោយប្រើការវិនិច្ឆ័យរបស់មនុស្សលើចម្លើយដែលបានផ្គូផ្គង។ ការវិនិច្ឆ័យរបស់មនុស្សមានតម្លៃថ្លៃនិងមានភាពរំខាន ដូច្នេះវេទិកានេះត្រូវតែប្រើប្រាស់ពួកវាប្រកបដោយប្រសិទ្ធភាព។ វាក៏ត្រូវវាយតម្លៃឡើងវិញនូវភាពជឿជាក់នៃតារាងចំណាត់ថ្នាក់របស់ខ្លួនផងដែរ នៅពេលដែលសន្លឹកឆ្នោតមកដល់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍វេទិកាគ្រប់គ្រងទិន្នន័យវាយតម្លៃប្រកបដោយប្រសិទ្ធភាពជាងមុន។ វាអាចកែលម្អរបៀបដែលភាពជឿជាក់ត្រូវបានវាយតម្លៃសម្រាប់តារាងចំណាត់ថ្នាក់ LLM។",
+   "keyPoints": [
+    "Chatbot Arena ដាក់ចំណាត់ថ្នាក់ LLMs ដោយប្រើការវិនិច្ឆ័យរបស់មនុស្សលើចម្លើយដែលបានផ្គូផ្គង",
+    "ការវិនិច្ឆ័យរបស់មនុស្សមានតម្លៃថ្លៃនិងមានភាពរំខាន",
+    "វេទិកាត្រូវតែប្រើប្រាស់សំឡេងឆ្នោតប្រកបដោយប្រសិទ្ធភាពនិងវាយតម្លៃឡើងវិញនូវភាពជឿជាក់នៃតារាងចំណាត់ថ្នាក់"
+   ]
+  },
+  "zh-CN": {
+   "title": "基于成对比较的贝叶斯主动排序：LLM排行榜的统一框架",
+   "summary": "Chatbot Arena是一个使用人类对成对回答的判断来对大型语言模型（LLMs）进行排序的实时平台。由于人类判断既昂贵又嘈杂，该平台必须有效利用这些判断。随着投票的不断到达，它还需要重新评估排行榜的可靠性。",
+   "impact": "这项研究可能帮助平台开发者和研究人员更有效地处理嘈杂且昂贵的评估数据。它或许能够改善评估LLM排行榜可靠性的方式。",
+   "keyPoints": [
+    "Chatbot Arena使用对成对回答的人类判断来对LLM进行排序",
+    "人类判断成本高且存在噪声",
+    "平台必须高效利用投票并在投票到达时重新评估排行榜可靠性"
+   ]
+  },
+  "ko": {
+   "title": "쌍별 비교를 통한 베이즈 능동 순위 산정: LLM 리더보드를 위한 통합 프레임워크",
+   "summary": "Chatbot Arena는 쌍을 이룬 응답에 대한 인간의 판단을 사용하여 거대 언어 모델(LLMs)의 순위를 매기는 실시간 플랫폼입니다. 인간의 판단은 비용이 많이 들고 노이가 있으므로 플랫폼은 이를 효율적으로 사용해야 합니다. 또한 투표가 들어옴에 따라 리더보드의 신뢰성을 재평가해야 합니다.",
+   "impact": "이 연구는 플랫폼 개발자와 연구자들이 비용이 많이 들고 노이가 있는 평가 데이터를 더 효율적으로 다루는 데 도움을 줄 수 있습니다. LLM 리더보드의 신뢰성 평가 방식을 개선할 수 있습니다.",
+   "keyPoints": [
+    "Chatbot Arena는 쌍을 이룬 응답에 대한 인간의 판단을 사용하여 LLM 순위를 매깁니다",
+    "인간의 판단은 비용이 많이 들고 노이가 있습니다",
+    "플랫폼은 투표를 효율적으로 사용하고 리더보드 신뢰성을 재평가해야 합니다"
+   ]
+  }
+ }
+}

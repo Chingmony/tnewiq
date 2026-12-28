@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cfc3f539fb3cf7a5",
+ "contentHash": "0615ca08c4dab2bc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T01:21:56.637Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "NILES: A Circuit Language for Foundation Models in Generative Physical Design",
+   "summary": "NILES has been introduced as a language designed to represent an implemented circuit as aligned token sequences. This approach is analogous to SMILES for molecular graphs. Each sequence functions as a traversal utilizing branch delimiters for fan-out and paired markers for reconvergent loops, while aligned tracks carry relative information.",
+   "impact": "This new language representation could provide a structured way for foundation models to handle generative physical design tasks involving circuits. Developers and researchers working with circuit generation may find this useful for processing topological structures similarly to molecular data.",
+   "keyPoints": [
+    "NILES represents an implemented circuit as aligned token sequences.",
+    "It is analogous to SMILES used for molecular graphs.",
+    "Sequences use branch delimiters for fan-out and paired markers for reconvergent loops."
+   ]
+  },
+  "km": {
+   "title": "NILES៖ ភាសាវដ្តសៀគ្វីសម្រាប់គំរូមូលដ្ឋានក្នុងការរចនារូបវន្តបង្កើតថ្មី",
+   "summary": "NILES ត្រូវបានណែនាំជាភាសាដែលតំណាងឱ្យសៀគ្វីដែលបានអនុវត្តជាលំដាប់ថូខឹនដែលបានតម្រៀបស្របគ្នា ដែលមានលក្ខណៈស្រដៀងទៅនឹង SMILES សម្រាប់ក្រាហ្វម៉ូលេគុល។ លំដាប់នីមួយៗគឺជាការរុករកដែលមានសញ្ញាបំបែកសាខាសម្រាប់បែកចេញ និងសញ្ញាសម្គាល់គូសម្រាប់រង្វិលត្រឡប់មកវិញ ខណៈដែលបទដែលបានតម្រៀបដឹកនាំទិន្នន័យទាក់ទង។",
+   "impact": "ការតំណាងភាសាថ្មីនេះអាចផ្ដល់នូវវិធីសាស្រ្តដែលមានរចនាសម្ព័ន្ធសម្រាប់គំរូមូលដ្ឋានក្នុងការដោះស្រាយកិច្ចការរចនារូបវន្តបង្កើតថ្មីដែលពាក់ព័ន្ធនឹងសៀគ្វី។ អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការជាមួយការបង្កើតសៀគ្វីអាចយល់ថាវាមានប្រយោជន៍សម្រាប់ការដំណើរការរចនាសម្ព័ន្ធថបូបូឡូស៊ីស្រដៀងនឹងទិន្នន័យម៉ូលេគុល។",
+   "keyPoints": [
+    "NILES តំណាងឱ្យសៀគ្វីដែលបានអនុវត្តជាលំដាប់ថូខឹនដែលបានតម្រៀបស្របគ្នា។",
+    "វាមានលក្ខណៈស្រដៀងទៅនឹង SMILES ដែលប្រើសម្រាប់ក្រាហ្វម៉ូលេគុល។",
+    "លំដាប់ប្រើប្រាស់សញ្ញាបំបែកសាខាសម្រាប់បែកចេញ និងសញ្ញាសម្គាល់គូសម្រាប់រង្វិលត្រឡប់មកវិញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "NILES：用于生成式物理设计中基础模型的电路语言",
+   "summary": "NILES 是一种新推出的语言，能够将已实现的电路表示为对齐的词元序列，类似于分子图的 SMILES。每个序列都是一次遍历，使用分支定界符处理扇出，并使用成对标记处理收敛循环，同时对齐的磁道携带相对信息。",
+   "impact": "这种新的语言表示法可能为基础模型处理涉及电路的生成式物理设计任务提供一种结构化的方法。从事电路生成的开发人员和研究人员可能会发现这对于像处理分子数据一样处理拓扑结构非常有用。",
+   "keyPoints": [
+    "NILES 将已实现的电路表示为对齐的词元序列。",
+    "它类似于用于分子图的 SMILES。",
+    "序列使用分支定界符处理扇出，并使用成对标记处理收敛循环。"
+   ]
+  },
+  "ko": {
+   "title": "NILES: 생성적 물리 설계를 위한 파운데이션 모델용 회로 언어",
+   "summary": "NILES는 구현된 회로를 정렬된 토큰 시퀀스로 표현하도록 설계된 언어로 소개되었으며, 이는 분자 그래프용 SMILES와 유사합니다. 각 시퀀스는 팬아웃을 위한 분기 구분자와 수렴 루프를 위한 쌍으로 된 마커를 사용하는 순회 방식이며, 정렬된 트랙이 상대적인 정보를 전달합니다.",
+   "impact": "이 새로운 언어 표현은 파운데이션 모델이 회로와 관련된 생성적 물리 설계 작업을 처리할 수 있는 구조화된 방법을 제공할 수 있습니다. 회로 생성을 다루는 개발자와 연구원은 분자 데이터와 유사하게 위상 구조를 처리하는 데 이 방식을 유용하게 활용할 수 있습니다.",
+   "keyPoints": [
+    "NILES는 구현된 회로를 정렬된 토큰 시퀀스로 표현합니다.",
+    "분자 그래프에 사용되는 SMILES와 유사합니다.",
+    "시퀀스는 팬아웃을 위한 분기 구분자와 수렴 루프를 위한 쌍 마커를 사용합니다."
+   ]
+  }
+ }
+}
