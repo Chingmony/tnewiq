@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7554ecbe47e372d1",
+ "contentHash": "9eddfc7017d11206",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T08:26:04.896Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "summary": "A critical vulnerability in Apache ActiveMQ Classic allows attackers to execute code without authentication on installations with reachable WebSocket connectors enabled. Apache disclosed the flaw over the weekend and released fixed versions 5.19.13 and 6.4.1. Additionally, 11 advisories were published for Apache Airflow provider packages.",
+   "impact": "Security teams and administrators managing Apache ActiveMQ should immediately upgrade to the fixed releases to prevent unauthenticated remote code execution. This flaw could pose significant risks if WebSocket connectors remain accessible.",
+   "keyPoints": [
+    "A critical flaw affects Apache ActiveMQ Classic message brokers.",
+    "It allows unauthenticated remote code execution when WebSockets are enabled and reachable.",
+    "Fixed releases 5.19.13 and 6.4.1 are available.",
+    "Eleven advisories for Apache Airflow provider packages were also disclosed."
+   ]
+  },
+  "km": {
+   "title": "ពិការភាពដ៏គ្រោះថ្នាក់នៅក្នុង Apache ActiveMQ អនុញ្ញាតឱ្យមានការប្រតិបត្តិការកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៅលើ WebSocket",
+   "summary": "ពិការភាពដ៏ធ្ងន់ធ្ងរមួយនៅក្នុងកម្មវិធីគ្រប់គ្រងសារ Apache ActiveMQ Classic អនុញ្ញាតឱ្យអ្នកវាយប្រហារដំណើរការកូដដោយមិនចាំបាច់ចូលគណនីនៅលើការដំឡើងណាដែលបើកឧបករណ៍ភ្ជាប់ WebSocket ។ ជំនាន់ដែលបានជួសជុល គឺ 5.19.13 និង 6.4.1 ត្រូវបានចេញផ្សាយរួចហើយ ព្រមទាំងមានការជូនដំណឹងចំនួន ១១ សម្រាប់កញ្ចប់ Apache Airflow ផងដែរ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកគ្រប់គ្រងប្រព័ន្ធគួរតែធ្វើបច្ចុប្បន្នភាពទៅកាន់ជំនាន់ដែលបានជួសជុលជាបន្ទាន់ ដើម្បីការពារហានិភ័យនៃការប្រតិបត្តិការកូដពីចម្ងាយ។ ពិការភាពនេះអាចបង្កជាការគំរាមកំហែងប្រសិនបើឧបករណ៍ភ្ជាប់ WebSocket នៅតែអាចចូលប្រើបាន។",
+   "keyPoints": [
+    "ពិការភាពធ្ងន់ធ្ងរប៉ះពាល់ដល់ Apache ActiveMQ Classic។",
+    "វាអនុញ្ញាតឱ្យមានការប្រតិបត្តិការកូដពីចម្ងាយដោយគ្មានការផ្ទៀងផ្ទាត់ នៅពេលដែល WebSocket ត្រូវបានបើក។",
+    "ជំនាន់ 5.19.13 និង 6.4.1 គឺជាជំនាន់ដែលបានជួសជុល។",
+    "ការជូនដំណឹងចំនួន ១១ សម្រាប់ Apache Airflow ត្រូវបានចេញផ្សាយផងដែរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Apache ActiveMQ 严重漏洞允许在启用 WebSocket 的代理上进行未经身份验证的远程代码执行",
+   "summary": "Apache ActiveMQ Classic 消息代理中存在一个严重漏洞，攻击者可以在启用了 WebSocket 且可访问的安装上，在无需登录的情况下运行代码。Apache 在周末披露该漏洞的同时，已发布了修复版本 5.19.13 和 6.4.1，并发布了针对 Apache Airflow 提供程序包的 11 个安全公告。",
+   "impact": "安全团队和管理员应立即升级到修复版本，以防止遭受未经身份验证的远程代码执行攻击。如果 WebSocket 连接器保持可达状态，此漏洞可能会带来重大安全风险。",
+   "keyPoints": [
+    "严重漏洞影响 Apache ActiveMQ Classic 消息代理。",
+    "当启用且可达 WebSocket 连接器时，允许未经身份验证的远程代码执行。",
+    "已发布修复版本 5.19.13 和 6.4.1。",
+    "同时公布了针对 Apache Airflow 提供程序包的 11 个安全公告。"
+   ]
+  },
+  "ko": {
+   "title": "치명적인 Apache ActiveMQ 취약점으로 웹소켓이 활성화된 브로커에서 인증 없는 원격 코드 실행 가능",
+   "summary": "Apache ActiveMQ Classic 메시지 브로커의 치명적인 취약점으로 인해 공격자는 웹소켓 커넥터가 활성화되고 접근 가능한 모든 설치 환경에서 로그인 없이 코드를 실행할 수 있다. Apache는 주말에 이 취약점을 공개하면서 수정된 버전인 5.19.13 및 6.4.1을 발표했으며, Apache Airflow 공급자 패키지에 대한 11개의 권고 사항도 함께 공개했다.",
+   "impact": "보안 팀과 관리자는 인증되지 않은 원격 코드 실행을 방지하기 위해 즉시 수정된 버전으로 업그레이드해야 한다. 웹소켓 커넥터가 계속 접근 가능한 상태로 유지될 경우 상당한 보안 위험이 발생할 수 있다.",
+   "keyPoints": [
+    "Apache ActiveMQ Classic 메시지 브로커에 치명적인 결함이 존재함.",
+    "웹소켓이 활성화되고 접근 가능한 경우 인증 없는 원격 코드 실행을 허용함.",
+    "수정된 버전으로 5.19.13 및 6.4.1이 출시됨.",
+    "Apache Airflow 공급자 패키지에 대한 11개의 권고 사항도 함께 공개됨."
+   ]
+  }
+ }
+}

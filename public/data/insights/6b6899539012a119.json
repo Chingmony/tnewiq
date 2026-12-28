@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6b6899539012a119",
+ "contentHash": "60c05eafa3dd7706",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T08:26:34.562Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "summary": "Halo took its entire hosted PSA platform offline after a no-login exploit for HaloPSA became public. Attackers can run code on HaloPSA servers without signing in by using an exploit chain that includes working proof-of-concept code. HaloPSA is used by managed service providers and IT teams to manage support tickets, billing, and client work.",
+   "impact": "This issue could allow attackers to execute code remotely on affected servers without authentication, posing a severe risk to managed service providers and IT teams using the platform. Taking the platform offline may disrupt operations for users relying on the software for billing and support tickets.",
+   "keyPoints": [
+    "Halo took its hosted PSA platform offline following a public exploit.",
+    "An exploit chain with working proof-of-concept code allows unauthenticated code execution.",
+    "HaloPSA is utilized for managing client work, billing, and support tickets."
+   ]
+  },
+  "km": {
+   "title": "Halo យកវេទិកា HaloPSA ដែលបង្ហោះទាំងអស់របស់ខ្លួនចេញពីបណ្តាញ បន្ទាប់ពីការវាយប្រហារដែលមិនបាច់ចូលគណនីត្រូវបានផ្សព្វផ្សាយជាសាធារណៈ",
+   "summary": "ក្រុមហ៊ុន Halo បានយកវេទិកា PSA ដែលបង្ហោះរបស់ខ្លួនទាំងស្រុងចេញពីបណ្តាញ បន្ទាប់ពីកូដស្វែងរកចំណុចខ្សោយដែលមិនបាច់ចូលគណនីសម្រាប់ HaloPSA ត្រូវបានផ្សព្វផ្សាយជាសាធារណៈ។ ពួកអ្នកវាយប្រហារអាចដំណើរការកូដនៅលើម៉ាស៊ីនបម្រើ HaloPSA ដោយមិនចាំបាច់ចុះឈ្មោះចូលប្រើប្រាស់។ វេទិកា HaloPSA ត្រូវបានប្រើប្រាស់ដោយអ្នកផ្តល់សេវាគ្រប់គ្រង និងក្រុម IT ដើម្បីគ្រប់គ្រង ടិកsupport ការចេញវិក្កយបត្រ និងការងាររបស់អតិថិជន។",
+   "impact": "បញ្ហានេះអាចអនុញ្ញាតឱ្យពួកអ្នកវាយប្រហារដំណើរការកូដនៅលើម៉ាស៊ីនបម្រើដោយគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ ដែលបង្កហានិភ័យធ្ងន់ធ្ងរដល់អ្នកប្រើប្រាស់។ ការបិទវេទិកានេះអាចរំខានដល់ប្រតិបត្តិការរបស់អ្នកប្រើប្រាស់ដែលពឹងផ្អែកលើកម្មវិធីនេះ។",
+   "keyPoints": [
+    "Halo បានបិទវេទិកា PSA របស់ខ្លួនបន្ទាប់ពីមានការវាយប្រហារជាសាធារណៈ។",
+    "កូដស្វែងរកចំណុចខ្សោយអនុញ្ញាតឱ្យដំណើរការកូដដោយមិនបាច់ចូលគណនី។",
+    "HaloPSA ត្រូវបានប្រើប្រាស់សម្រាប់គ្រប់គ្រងវិក្កយបត្រ និងសេវាកម្មអតិថិជន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "HaloPSA 的免登录漏洞公开后，Halo 将其整个托管的 PSA 平台下线",
+   "summary": "在针对 HaloPSA 的免登录漏洞公开后，Halo 将其整个托管的 PSA 平台下线。根据研究人员和安全公司的说法，攻击者可以通过包含可用概念验证代码的漏洞利用链，在无需登录的情况下在 HaloPSA 服务器上运行代码。HaloPSA 是一个供托管服务提供商和 IT 团队用于管理支持工单、账单和客户工作的平台。",
+   "impact": "此问题可能会使攻击者在未经身份验证的情况下在受影响的服务器上远程执行代码，对使用该平台的 IT 团队和托管服务提供商构成严重风险。将平台下线可能会中断依赖该软件进行账单和工单管理的用户业务运营。",
+   "keyPoints": [
+    "Halo 在公开漏洞后将托管的 PSA 平台下线。",
+    "攻击者利用包含概念验证代码的漏洞链无需登录即可运行代码。",
+    "HaloPSA 用于管理支持工单、账单和客户工作。"
+   ]
+  },
+  "ko": {
+   "title": "HaloPSA 로그인 우회 취약점 공개 후 Halo, 호스팅된 전체 PSA 플랫폼 오프라인 전환",
+   "summary": "HaloPSA에 대한 로그인 없는 익스플로잇이 공개된 후 Halo는 호스팅된 전체 PSA 플랫폼을 오프라인으로 전환했습니다. 연구원과 보안 회사들에 따르면 공격자는 작동하는 개념 증명 코드가 포함된 익스플로잇 체인을 사용하여 로그인 없이 HaloPSA 서버에서 코드를 실행할 수 있습니다. HaloPSA는 관리형 서비스 제공업체와 IT 팀이 지원 티켓, 청구 및 클라이언트 작업을 관리하는 데 사용하는 플랫폼입니다.",
+   "impact": "이 문제는 공격자가 인증 없이 영향받는 서버에서 코드를 원격으로 실행할 수 있게 하여 플랫폼을 사용하는 IT 팀과 관리형 서비스 제공업체에 심각한 위험을 초래할 수 있습니다. 플랫폼 오프라인 전환은 소프트웨어를 사용하는 사용자의 운영에 차질을 빚을 수 있습니다.",
+   "keyPoints": [
+    "Halo는 공개된 익스플로잇 이후 PSA 플랫폼을 오프라인으로 전환했습니다.",
+    "개념 증명 코드가 포함된 익스플로잇 체인으로 인증 없는 코드 실행이 가능합니다.",
+    "HaloPSA는 지원 티켓, 청구 및 클라이언트 작업 관리용으로 사용됩니다."
+   ]
+  }
+ }
+}

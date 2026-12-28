@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c3adca2e4cc7ef2d",
+ "contentHash": "1cd8d980f1e979e3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T08:20:56.621Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "AtomUI OSS Semantic Versioning and Public API Compatibility Specification",
+   "summary": "AtomUI OSS strictly follows the Semantic Versioning 2.0.0 specification for its version releases and public API changes. Semantic versioning is a set of rules used to explain the nature of software changes through version numbers. The project first defines its external API and then determines the version number based on how changes affect those API. This allows development teams to determine whether migration for existing code is necessary prior to upgrading.",
+   "impact": "Developers and technology users could use these version numbers to judge whether updates require migration for existing code. This specification may help teams understand public API compatibility before upgrading.",
+   "keyPoints": [
+    "AtomUI OSS follows Semantic Versioning 2.0.0 for releases and public API changes.",
+    "Version numbers are determined based on how changes affect the defined external API.",
+    "Teams can evaluate migration needs before upgrading."
+   ]
+  },
+  "km": {
+   "title": "ការបញ្ជាក់អំពីកំណែ SemVer និងភាពឆបគ្នានៃ API ជាសាធារណៈរបស់ AtomUI OSS",
+   "summary": "ការបញ្ចេញកំណែនិងការផ្លាស់ប្តូរ API ជាសាធារណៈរបស់ AtomUI OSS គឺអនុវត្តយ៉ាងតឹងរ៉ឹងតាមបទដ្ឋានកំណែ SemVer 2.0.0។ SemVer គឺជាសំណុំនៃច្បាប់ដែលប្រើលេខកំណែដើម្បីពន្យល់ពីធម្មជាតិនៃការផ្លាស់ប្តូរកូដ។ គម្រោងនេះកំណត់ API ដែលផ្តល់ជូនខាងក្រៅជាមុន ហើយកំណត់លេខកំណែដោយផ្អែកលើផលប៉ះពាល់នៃការផ្លាស់ប្តូរទាំងនោះ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍អាចប្រើប្រាស់ព័ត៌មានទាំងនេះដើម្បីវាយតម្លៃថាតើចាំបាច់ត្រូវរៀបចំការផ្ទេរកូដដែលមានស្រាប់មុនពេលធ្វើបច្ចុប្បន្នភាពដែរឬទេ។",
+   "keyPoints": [
+    "AtomUI OSS អនុវត្តតាមបទដ្ឋាន SemVer 2.0.0 ។",
+    "លេខកំណែត្រូវបានកំណត់ដោយផ្អែកលើផលប៉ះពាល់នៃការផ្លាស់ប្តូរ API ។",
+    "ក្រុមអភិវឌ្ឍន៍អាចផ្ទៀងផ្ទាត់ភាពឆបគ្នាមុនពេលធ្វើបច្ចុប្បន្នភាព។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AtomUI OSS 语义化版本与公开 API 兼容性规范",
+   "summary": "AtomUI OSS 的版本发布与公开 API 变更严格遵循语义化版本规范 2.0.0。语义化版本是一套用版本号说明软件变更性质 规则。项目先明确对外提供的 API，再根据变更对这些 API 的影响确定版本号，开发团队由此可以在升级前判断是否需要迁移现有代码。",
+   "impact": "开发人员可以根据版本号在升级前判断是否需要为现有代码安排迁移，这可能有助于更好地管理 API 兼容性。",
+   "keyPoints": [
+    "版本发布与公开 API 变更严格遵循 SemVer 2.0.0。",
+    "根据变更对对外 API 的影响来确定版本号。",
+    "开发团队可在升级前判断是否需要迁移现有代码。"
+   ]
+  },
+  "ko": {
+   "title": "AtomUI OSS 시멘틱 버저닝 및 공개 API 호환성 사양",
+   "summary": "AtomUI OSS의 버전 릴리스 및 공개 API 변경 사항은 시멘틱 버저닝 2.0.0 사양을 엄격히 준수합니다. 시멘틱 버저닝은 버전 번호를 통해 소프트웨어 변경 성격을 설명하는 일련의 규칙입니다. 프로젝트는 외부에 제공되는 API를 먼저 정의한 후 변경 사항이 이러한 API에 미치는 영향에 따라 버전 번호를 결정합니다.",
+   "impact": "개발 팀은 업그레이드 전에 기존 코드를 마이그레이션해야 하는지 여부를 판단할 수 있으며, 이는 공개 API 호환성을 관리하는 데 도움될 수 있습니다.",
+   "keyPoints": [
+    "버전 릴리스 및 API 변경은 SemVer 2.0.0을 준수합니다.",
+    "변경 사항이 API에 미치는 영향에 따라 버전 번호가 결정됩니다.",
+    "개발 팀은 업그레이드 전 코드 마이그레이션 필요성을 판단할 수 있습니다."
+   ]
+  }
+ }
+}

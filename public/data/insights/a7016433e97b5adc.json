@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a7016433e97b5adc",
+ "contentHash": "0df6171b1ff10782",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T08:27:14.889Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "summary": "A vulnerability in terminal Vim allows opening a specially crafted text file to run operating system commands with the user privileges. The issue occurs despite the editor's strict modeline setting, which is supposed to limit what a file can change. The Vim project warned about the flaw and released Patch 9.2.1608 to address it.",
+   "impact": "Security teams and users may need to apply Patch 9.2.1608 promptly, as opening untrusted text files could lead to arbitrary command execution with user privileges. Developers and system administrators should be aware that strict modeline settings do not mitigate this specific issue.",
+   "keyPoints": [
+    "Vulnerability tracked as CVE-2026-160591 with a high severity rating of 8.5.",
+    "Allows operating system commands to run when opening a crafted text file.",
+    "Strict modeline checks fail to prevent the execution.",
+    "Patch 9.2.1608 has been released to fix the flaw."
+   ]
+  },
+  "km": {
+   "title": "ពិការភាព Vim អាចដំណើរការបញ្ជាពេលអ្នកប្រើប្រាស់បើកឯកសារអត្ថបទទោះបីជាมีการពិនិត្យ modeline យ៉ាងតឹងរ៉ឹងក៏ដោយ",
+   "summary": "គម្រោង Vim បានព្រមានថាការបើកឯកសារអត្ថបទដែលបានរៀបចំជាពិសេសនៅក្នុងកំណែ Vim ដែលមានភាពងាយរងគ្រោះ អាចដំណើរការបញ្ជារបស់ប្រព័ន្ធប្រតិបត្តិការក្រោមសិទ្ធិរបស់អ្នកប្រើប្រាស់។ ការកំណត់ modeline ដ៏តឹងរ៉ឹងរបស់កម្មវិធីកែសម្រួលនេះ មិនអាចការពារវាបានទេ។ កំណែ תיקון Patch 9.2.1608 ដោះស្រាយបញ្ហានេះ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់អាចចាំបាច់ត្រូវអនុវត្ត Patch 9.2.1608 ឱ្យបានរហ័ស ព្រោះការបើកឯកសារអត្ថបទដែលមិនទុកចិត្តអាចនាំឱ្យមានការប្រតិបត្តិបញ្ជាតាមអំពើចិត្ត។",
+   "keyPoints": [
+    "ពិការភាពត្រូវបានតាមដានក្រោមលេខ CVE-2026-160591 និងមានកម្រិតភាពធ្ងន់ធ្ងរ ៨.៥។",
+    "អនុញ្ញាតឱ្យបញ្ហាប្រព័ន្ធប្រតិបត្តិការដំណើរការពេលបើកឯកសារ។",
+    "ការពិនិត្យ modeline មិនអាចការពារពិការភាពនេះបានទេ។",
+    "Patch 9.2.1608 ដោះស្រាយបញ្ហាខ្វះខាតនេះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "尽管有严格的 modeline 检查，Vim 漏洞仍可在用户打开文本文档时运行命令",
+   "summary": "Vim 项目昨日发出警告，在漏洞版本的终端 Vim 中打开特制的文本文档，可以利用打开者的权限运行操作系统命令。编辑器的严格 modeline 设置无法阻止该行为。补丁 Patch 9.2.1608 修复了此漏洞。",
+   "impact": "安全团队和技术用户可能需要及时应用 Patch 9.2.1608，因为打开不可信的文本文档可能会导致以用户权限执行任意命令。开发人员应注意严格的 modeline 设置无法防范此问题。",
+   "keyPoints": [
+    "漏洞被追踪为 CVE-2026-160591，严重性评分为 8.5分。",
+    "打开精心构造的文本文档时可执行操作系统命令。",
+    "严格的 modeline 设置无法阻止该漏洞。",
+    "发布了 Patch 9.2.1608 以修复该漏洞。"
+   ]
+  },
+  "ko": {
+   "title": "엄격한 modeline 검사에도 불구하고 사용자가 텍스트 파일을 열 때 Vim 취약점이 명령을 실행할 수 있음",
+   "summary": "취약한 버전의 터미널 Vim에서 특수하게 조작된 텍스트 파일을 열면 파일을 연 사람의 권한으로 운영체제 명령을 실행할 수 있다고 Vim 프로젝트가 경고했습니다. 파일의 변경 제한을 위한 편집기의 엄격한 modeline 설정은 이를 막지 못합니다. 패치 Patch 9.2.1608이 이 결함을 해결합니다.",
+   "impact": "보안 팀과 사용자는 신뢰할 수 없는 텍스트 파일을 열 경우 사용자 권한으로 임의 명령이 실행될 수 있으므로 Patch 9.2.1608을 신속하게 적용해야 할 수 있습니다. 개발자와 시스템 관리자는 엄격한 modeline 설정이 이 문제를 완화하지 못한다는 점을 인지해야 합니다.",
+   "keyPoints": [
+    "CVE-2026-160591로 추적되는 취약점이며 심각도 8.5(높음)로 평가됨.",
+    "조작된 텍스트 파일을 열 때 운영체제 명령이 실행될 수 있음.",
+    "엄격한 modeline 설정이 실행을 방지하지 못함.",
+    "결함을 수정하기 위해 Patch 9.2.1608이 배포됨."
+   ]
+  }
+ }
+}

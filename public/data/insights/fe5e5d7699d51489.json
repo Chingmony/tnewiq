@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "fe5e5d7699d51489",
+ "contentHash": "804800568376cdd1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T08:24:19.387Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "summary": "A critical vulnerability discovered in the Cacti network monitoring tool allows unauthenticated individuals to create permanent administrator accounts. The security bypass specifically impacts configurations where nginx passes requests to PHP-FPM without verifying if the requested file exists first. According to the Cacti project's GitHub advisory, versions 1.2.0 through 1.2.31 are affected.",
+   "impact": "This flaw could allow unauthorized actors to gain full administrative control over vulnerable Cacti installations. Security teams and administrators managing affected environments may need to review their nginx and PHP-FPM configurations or apply available patches.",
+   "keyPoints": [
+    "A critical flaw affects Cacti versions 1.2.0 through 1.2.31.",
+    "The vulnerability allows unauthenticated users to create permanent administrator accounts.",
+    "The issue occurs specifically on nginx setups that pass requests to PHP-FPM without checking file existence."
+   ]
+  },
+  "km": {
+   "title": "प्लកខ្សោយ Cacti ដ៏គ្រោះថ្នាក់អនុញ្ញាតឱ្យអ្នកវាយប្រហារបង្កើតគណនីអដ្ដមីនដោយមិនបាច់ចូលគណនីនៅលើការកំណត់រចនាសម្ព័ន្ធ Nginx មួយចំនួន",
+   "summary": "ការរកឃើញនូវចំណុចខ្សោយដ៏គ្រោះថ្នាក់មួយនៅក្នុងឧបករណ៍តាមដានបណ្តាញ Cacti បានអនុញ្ញាតឱ្យអ្នកដែលគ្មានការចូលគណនីអាចបង្កើតគណនីអដ្ដមីនអចិន្រ្តៃយ៍បាន។ ការឆ្លងកាត់នេះដំណើរការបានលុះត្រាតែនៅលើការកំណត់ដែល nginx បញ្ជូនសំណើទៅកាន់ PHP-FPM ដោយមិនបានពិនិត្យមើលជាមុនថាឯកសារដែលបានស្នើសុំនោះមានឬអត់។ សេចក្តីជូនដំណឹងដែលបានបោះពុម្ពផ្សាយនៅលើទំព័រ GitHub របស់គម្រោង Cacti បានបញ្ជាក់ថា កំណែ 1.2.0 ដល់ 1.2.31 គឺរងផលប៉ះពាល់។",
+   "impact": "បញ្ហានេះអាចអនុញ្ញាតឱ្យបុគ្គលដែលគ្មានការអនុញ្ញាតទទួលបានការគ្រប់គ្រងរដ្ឋបាលពេញលេញលើការដំឡើង Cacti ដែលរងផលប៉ះពាល់។ ក្រុមសន្តិសុខនិងអ្នកគ្រប់គ្រងប្រព័ន្ធអាចចាំបាច់ត្រូវពិនិត្យឡើងវិញនូវការកំណត់រចនាសម្ព័ន្ធ nginx និង PHP-FPM របស់ពួកគេ។",
+   "keyPoints": [
+    "ចំណុចខ្សោយគ្រោះថ្នាក់ប៉ះពាល់ដល់ Cacti កំណែ 1.2.0 ដល់ 1.2.31។",
+    "ភាពងាយរងគ្រោះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់ដែលគ្មានការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវបង្កើតគណនីអដ្ដមីនអចិន្រ្តៃយ៍។",
+    "បញ្ហានេះកើតឡើងជាពិសេសនៅលើការកំណត់រចនាសម្ព័ន្ធ nginx ដែលបញ្ជូនសំណើទៅ PHP-FPM។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Cacti 存在严重漏洞，允许攻击者在特定 nginx 配置下无需登录即可创建管理员账户",
+   "summary": "研究人员发现 Cacti 网络监控工具中存在一个严重漏洞，允许未登录的用户创建永久管理员账户。该绕过漏洞仅在使用 nginx 将请求传递给 PHP-FPM 且未预先检查所请求文件是否存在的情况下生效。Cacti 项目 GitHub 页面上发布的安全公告显示，版本 1.2.0 至 1.2.31 受到影响。",
+   "impact": "该漏洞可能会让未授权的攻击者对受影响的 Cacti 安装获得完全的管理员控制权限。负责管理受影响环境的安全团队和技术人员可能需要检查其 nginx 和 PHP-FPM 配置。",
+   "keyPoints": [
+    "Cacti 1.2.0 至 1.2.31 版本受到该严重漏洞的影响。",
+    "该漏洞允许未经身份验证的用户创建永久管理员账户。",
+    "该问题仅在使用 nginx 将请求传递给 PHP-FPM 且未检查文件存在性的设置中触发。"
+   ]
+  },
+  "ko": {
+   "title": "일부 Nginx 설정에서 Cacti의 치명적인 취약점으로 인해 공격자가 로그인 없이 관리자 계정 생성 가능",
+   "summary": "Cacti 네트워크 모니터링 도구에서 로그인 권한이 없는 사람이 영구적인 관리자 계정을 만들 수 있는 치명적인 취약점이 발견되었습니다. 이 우회 방식은 nginx가 요청된 파일의 존재 여부를 먼저 확인하지 않고 요청을 PHP-FPM으로 전달하는 설정에서만 작동합니다. Cacti 프로젝트의 GitHub 페이지에 게시된 공지에 따르면 버전 1.2.0부터 1.2.31까지가 영향을 받습니다.",
+   "impact": "이 취약점으로 인해 권한이 없는 공격자가 취약한 Cacti 설치에 대한 완전한 관리자 제어 권한을 획득할 수 있습니다. 영향을 받는 환경을 관리하는 보안 팀과 기술 사용자는 nginx 및 PHP-FPM 설정을 검토해야 할 수 있습니다.",
+   "keyPoints": [
+    "Cacti 버전 1.2.0부터 1.2.31까지가 치명적인 취약점의 영향을 받습니다.",
+    "이 취약점을 통해 인증되지 않은 사용자가 영구적인 관리자 계정을 만들 수 있습니다.",
+    "이 문제는 nginx가 파일 존재 여부를 확인하지 않고 요청을 PHP-FPM으로 전달하는 설정에서 발생합니다."
+   ]
+  }
+ }
+}
