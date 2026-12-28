@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "574c930342af3379",
+ "contentHash": "1c455397031c8897",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T20:12:40.951Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "summary": "Cybersecurity researchers have disclosed details of a malware campaign called CryRaster that uses three npm packages to distribute a Windows remote access trojan. According to SafeDep, the malware kit is split across these packages to prevent any single package from triggering the attack. The packages involved have since been removed from npm.",
+   "impact": "Developers and security teams could face supply chain risks from malicious packages split across multiple dependencies to evade detection. Monitoring third-party package integrity may help mitigate similar threats.",
+   "keyPoints": [
+    "CryRaster malware campaign distributes a Windows remote access trojan.",
+    "The attack is split across three npm packages to avoid triggering detection.",
+    "The malicious packages have been taken down from npm."
+   ]
+  },
+  "km": {
+   "title": "CryRaster លាក់កម្មវិធីដំឡើង Windows ទំហំ 64 MB សម្រាប់ CryBound RAT ក្នុងរូបសញ្ញា SVG របស់កញ្ចប់ npm",
+   "summary": "អ្នកស្រាវជ្រាវផ្នែកសន្តិសុខាយបឺរបានបង្ហាញព័ត៌មានលម្អិតអំពីយុទ្ធនាការមេរោគមួយឈ្មោះថា CryRaster ដែលប្រើប្រាស់កញ្ចប់ npm ចំនួនបីដើម្បីចែកចាយមេរោគ remote access trojan លើប្រព័ន្ធ Windows។ យោងតាមក្រុមហ៊ុន SafeDep មេរោគនេះត្រូវបានបែងចែកជាផ្នែកៗនៅលើកញ្ចប់ទាំងបី ដើម្បីកុំឱ្យកញ្ចប់ណាមួយបង្ហាញការវាយប្រហារដោយឯកោ។ កញ្ចប់ដែលពាក់ព័ន្ធត្រូវបានលុបចេញពី npm ហើយ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍និងក្រុមសន្តិសុខអាចប្រឈមមុខនឹងហានិភ័យខ្សែសង្វាក់ផ្គត់ផ្គង់ពីកញ្ចប់ដែលមានលក្ខណៈទុច្ចរិត។ ការត្រួតពិនិត្យភាពសុចរិតនៃកញ្ចប់ភាគីទីបីអាចជួយកាត់បន្ថយការគំរាមកំហែងស្រដៀងគ្នា។",
+   "keyPoints": [
+    "យុទ្ធនាការមេរោគ CryRaster ចែកចាយ remote access trojan សម្រាប់ Windows។",
+    "ការវាយប្រហារត្រូវបានបែងចែកលើកញ្ចប់ npm ចំនួនបីដើម្បីចៀសវាងការរកឃើញ។",
+    "កញ្ចប់ដែលពាក់ព័ន្ធត្រូវបានលុបចេញពី npm ហើយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CryRaster 将用于 CryBound RAT 的 64 MB Windows 安装程序隐藏在 npm 包的 SVG 徽标中",
+   "summary": "网络安全研究人员披露了一项名为 CryRaster 的复杂恶意软件活动的细节，该活动利用三个看似无害的 npm 包来分发 Windows 远程访问木马 (RAT)。根据 SafeDep 的说法，该恶意软件工具包被拆分到这三个包中，以便没有任何一个单独的包会触发攻击。涉事的包目前已从 npm 下架。",
+   "impact": "开发人员和安全团队可能会面临来自跨多个依赖项拆分的恶意包的供应链风险。监控第三方包的完整性可能有助于降低类似的威胁。",
+   "keyPoints": [
+    "CryRaster 恶意软件活动分发 Windows 远程访问木马。",
+    "攻击被拆分到三个 npm 包中以逃避检测。",
+    "相关的恶意包已从 npm 中移除。"
+   ]
+  },
+  "ko": {
+   "title": "CryRaster가 CryBound RAT용 64 MB Windows 설치 프로그램을 npm 패키지의 SVG 로고에 숨겼습니다",
+   "summary": "사이버 보안 연구원들은 Windows 원격 접근 트로이 목마를 배포하기 위해 세 개의 npm 패키지를 사용하는 CryRaster라는 멀웨어 캠페인의 세부 정보를 공개했습니다. SafeDep에 따르면 이 멀웨어 킷은 단일 패키지가 공격을 유발하지 않도록 세 개의 패키지로 분산되어 있습니다. 문제가 된 패키지들은 npm에서 삭제되었습니다.",
+   "impact": "개발자와 보안 팀은 탐지를 우회하기 위해 여러 의존성으로 분산된 악성 패키지로 인해 공급망 위험에 직면할 수 있습니다. 서드파티 패키지 무결성을 모니터링하면 유사한 위협을 완화하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "CryRaster 멀웨어 캠페인은 Windows 원격 접근 트로이 목마를 배포합니다.",
+    "공격은 탐지를 피하기 위해 세 개의 npm 패키지에 분산되어 있습니다.",
+    "문제의 패키지들은 npm에서 제거되었습니다."
+   ]
+  }
+ }
+}

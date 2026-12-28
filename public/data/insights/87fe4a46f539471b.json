@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "87fe4a46f539471b",
+ "contentHash": "332b75313ab29e2d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T20:17:35.466Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "MongoPlus 2.2.0 Update Announcement",
+   "summary": "MongoPlus 2.2.0 has been released, introducing MongoDB Search and vector index annotations. Developers can now define search indexes directly on entities, perform distinct queries on deduplicated field values, and find and remove or replace documents in a single atomic operation. The update also fixes an issue where removeOne() might affect multiple records.",
+   "impact": "Projects utilizing logical deletion, multi-tenancy, optimistic locking, or Spring transactions are recommended to prioritize upgrading. Developers should review their removeOne() implementations to ensure correct record handling following the bug fix.",
+   "keyPoints": [
+    "MongoPlus 2.2.0 release includes MongoDB Search and vector index annotations.",
+    "Added support for distinct queries on deduplicated field values.",
+    "Introduced atomic operations to find and remove or replace a document.",
+    "Fixed a bug in removeOne() that could potentially affect multiple records."
+   ]
+  },
+  "km": {
+   "title": "សេចក្តីប្រកាសអាប់ដេត MongoPlus 2.2.0",
+   "summary": "MongoPlus 2.2.0 ត្រូវបានដាក់ឱ្យដំណើរការ ដោយនាំមកនូវ MongoDB Search និងចំណាំសន្ទស្សន៍វ៉ិចទ័រ។ អ្នកអភិវឌ្ឍន៍អាចកំណត់សន្ទស្សន៍ស្វែងរកដោយផ្ទាល់នៅលើអភិជន ធ្វើការសំណួរ distinct និងស្វែងរកព្រមទាំងលុប ឬជំនួសឯកសារក្នុងប្រតិបត្តិការអាតូមិកតែមួយ។ ការអាប់ដេតនេះក៏បានជួសជុលបញ្ហាដែល removeOne() អាចប៉ះពាល់ដល់កំណត់ត្រាច្រើនផងដែរ។",
+   "impact": "គម្រោងដែលប្រើប្រាស់ការលុបតាមបែបឡូជីខល ពហុភ្នាក់ងារ ការចាក់សោសុទិដ្ឋិនិយម ឬប្រតិបត្តិការ Spring ត្រូវបានណែនាំឱ្យផ្តល់អាទិភាពដល់ការអាប់ដេត។",
+   "keyPoints": [
+    "ការចេញផ្សាយ MongoPlus 2.2.0 រួមមាន MongoDB Search និងចំណាំសន្ទស្សន៍វ៉ិចទ័រ។",
+    "បានបន្ថែមការគាំទ្រសម្រាប់ការស្វែងរក distinct លើតម្លៃវាលដែលបានដកស្ទួន។",
+    "បានណែនាំប្រតិបត្តិការអាតូមិកដើម្បីស្វែងរក និងលុប ឬជំនួសឯកសារ។",
+    "បានជួសជុលកំហុសនៅក្នុង removeOne() ដែលអាចប៉ះពាល់ដល់កំណត់ត្រាច្រើន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "MongoPlus 2.2.0 更新公告",
+   "summary": "MongoPlus 2.2.0 现已发布，带来了 MongoDB Search 和向量索引注解。开发者可以直接在实体上定义搜索索引，使用 distinct 查询去重后的字段值，或者在一次原子操作中查找并删除或替换一条文档。本次更新还修复了 removeOne() 可能影响多条记录的问题。",
+   "impact": "使用逻辑删除、多租户、乐观锁或 Spring 事务的项目建议优先升级。开发团队应当注意修复后 removeOne() 的行为变化以确保数据操作准确。",
+   "keyPoints": [
+    "推出了 MongoDB Search 和向量索引注解。",
+    "支持直接在实体上定义搜索索引并使用 distinct 查询去重字段值。",
+    "支持在一次原子操作中查找并删除或替换文档。",
+    "修复了 removeOne() 可能影响多条记录的缺陷。"
+   ]
+  },
+  "ko": {
+   "title": "MongoPlus 2.2.0 업데이트 공지",
+   "summary": "MongoPlus 2.2.0이 출시되어 MongoDB Search 및 벡터 인덱스 어노테이션을 제공합니다. 개발자는 엔티티에서 직접 검색 인덱스를 정의하고, distinct 쿼리를 사용하여 중복이 제거된 필드 값을 조회하며, 단일 원자적 연산으로 문서를 찾아 삭제하거나 교체할 수 있습니다. 또한 removeOne()이 여러 레코드에 영향을 미칠 수 있던 문제가 수정되었습니다.",
+   "impact": "논리적 삭제, 멀티 테넌시, 낙관적 잠금 또는 Spring 트랜잭션을 사용하는 프로젝트는 우선적으로 업그레이드하는 것이 권장됩니다. 개발자들은 버그 수정에 따라 removeOne() 동작을 검토해야 할 수 있습니다.",
+   "keyPoints": [
+    "MongoPlus 2.2.0 릴리스에는 MongoDB Search 및 벡터 인덱스 어노테이션이 포함됩니다.",
+    "중복 제거된 필드 값에 대한 distinct 쿼리 지원이 추가되었습니다.",
+    "문서를 찾아서 삭제하거나 교체하는 원자적 연산이 도입되었습니다.",
+    "여러 레코드에 영향을 미칠 수 있는 removeOne() 관련 버그가 수정되었습니다."
+   ]
+  }
+ }
+}

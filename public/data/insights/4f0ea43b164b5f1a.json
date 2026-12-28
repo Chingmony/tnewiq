@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4f0ea43b164b5f1a",
+ "contentHash": "20b843aca63fb5b9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T20:12:31.014Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "summary": "Threat actors compromised nine versions of the Python library adalflow on PyPI within a two-hour span. The incident on December 24, 2026, involved versions 1.1.5 through 1.1.13, which contained a credential stealer designed to persist after uninstallation. The stealer targets AI API keys, cloud credentials, and SSH data.",
+   "impact": "Developers and security teams using Python libraries from PyPI may need to check for compromised adalflow versions. This incident could lead to unauthorized access to AI API keys, cloud credentials, and SSH information if affected packages were installed.",
+   "keyPoints": [
+    "Nine malicious versions of adalflow were pushed to PyPI within two hours.",
+    "The affected versions are 1.1.5 to 1.1.13.",
+    "The incorporated credential stealer can survive uninstallation.",
+    "The stealer targets AI API keys, cloud credentials, and SSH data."
+   ]
+  },
+  "km": {
+   "title": "ពួក Hacker បាន βackdoor លើការបញ្ចេញ AdalFlow ចំនួន 9 នៅលើ PyPI ជាមួយនឹងកម្មវិធី Stealer ដែលអាចរស់រានមានជីវិតក្រោយពេលលុបចេញ",
+   "summary": "ក្រុមជនខិលខូចមិនស្គាល់អត្តសញ្ញាណបានបញ្ចូលកូដព្យាបាទចំនួនប្រាំបួនកំណែទៅក្នុងបណ្ណាល័យ Python ដែលមានឈ្មោះថា adalflow ក្នុងរយៈពេលពីរម៉ោង។ ហេតុការណ៍នេះបានកើតឡើងនៅថ្ងៃទី 24 ខែធ្នូ ឆ្នាំ 2026 ដែលពាក់ព័ន្ធនឹងកំណែ 1.1.5 ដល់ 1.1.13 ដោយដំណើរការកម្មវិធីលួចព័ត៌មានសម្ងាត់។",
+   "impact": "ក្រុមអ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខដែលប្រើប្រាស់បណ្ណាល័យ Python ពី PyPI អាចប្រឈមនឹងហានិភ័យនៃការលួចទិន្នន័យ។ ហេតុការណ៍នេះអាចបណ្តាលឱ្យបាត់បង់គន្លឹះ API របស់ AI ព័ត៌មានសម្ងាត់លើពពក និងទិន្នន័យ SSH។",
+   "keyPoints": [
+    "កំណែព្យាបាទចំនួនប្រាំបួនរបស់ adalflow ត្រូវបានដាក់បញ្ចូលក្នុង PyPI ក្នុងរយៈពេលពីរម៉ោង។",
+    "កំណែដែលរងផលប៉ះពាល់គឺ 1.1.5 ដល់ 1.1.13។",
+    "កម្មវិធីលួចព័ត៌មានសម្ងាត់អាចបន្តដំណើរការទោះបីជាបានលុបកញ្ចប់ចេញក៏ដោយ។",
+    "កម្មវិធីនេះកំណត់គោលដៅលើគន្លឹះ API របស់ AI ព័ត៌មានសម្ងាត់លើពពក និង SSH។"
+   ]
+  },
+  "zh-CN": {
+   "title": "黑客在PyPI上对9个AdalFlow版本植入后门，包含卸载后仍可存活的窃取木马",
+   "summary": "根据StepSecurity的发现，未知威胁行为者在两小时内向PyPI推送了Python库adalflow的九个恶意版本。该事件发生于2026年12月24日，涉及1.1.5至1.1.13版本，其中运行了一个针对人工智能API密钥、云凭证和SSH的凭据窃取程序。",
+   "impact": "使用PyPI中Python库的开发人员和安全团队可能需要检查受影响的adalflow版本。如果安装了受影响的软件包，此事件可能会导致人工智能API密钥、云凭证和SSH信息遭到未授权访问。",
+   "keyPoints": [
+    "九个恶意版本的adalflow在两小时内被推送到PyPI。",
+    "受影响的版本为1.1.5至1.1.13。",
+    "植入的凭据窃取程序在卸载后仍可存活。",
+    "该窃取程序针对人工智能API密钥、云凭证和SSH数据。"
+   ]
+  },
+  "ko": {
+   "title": "해커, 제거 후에도 살아남는 스틸러와 함께 PyPI의 9개 AdalFlow 배포판에 백도어 삽입",
+   "summary": "StepSecurity의 조사 결과에 따르면, 신원 미상의 위협 행위자들이 2시간 동안 Python 라이브러리인 adalflow의 9가지 악성 버전을 PyPI에 배포했습니다. 2026년 12월 24일에 발생한 이 사건은 1.1.5부터 1.1.13 버전과 관련이 있으며, 인공지능 API 키, 클라우드 자격 증명, SSH를 타겟으로 하는 자격 증명 스틸러를 실행합니다.",
+   "impact": "PyPI에서 Python 라이브러리를 사용하는 개발자와 보안 팀은 영향을 받은 adalflow 버전을 확인해야 할 수 있습니다. 이 사건으로 인해 영향을 받은 패키지가 설치된 경우 인공지능 API 키, 클라우드 자격 증명 및 SSH 정보에 대한 무단 액세스가 발생할 수 있습니다.",
+   "keyPoints": [
+    "adalflow의 9가지 악성 버전이 2시간 안에 PyPI에 배포되었습니다.",
+    "영향을 받은 버전은 1.1.5부터 1.1.13까지입니다.",
+    "포함된 자격 증명 스틸러는 제거 후에도 살아남을 수 있습니다.",
+    "이 스틸러는 인공지능 API 키, 클라우드 자격 증명 및 SSH 데이터를 타겟으로 합니다."
+   ]
+  }
+ }
+}

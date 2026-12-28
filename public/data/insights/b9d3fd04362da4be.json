@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b9d3fd04362da4be",
+ "contentHash": "132224baaa1d3bf2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T20:12:06.763Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "summary": "Engineering teams often treat foundation models as fixed dependencies rather than versioned components with lifecycles, leading to unexpected end-of-life (EOL) migrations on Amazon Bedrock. Foundation models on Amazon Bedrock follow a three-state lifecycle consisting of Active, Legacy, and End-of-Life. Because notice periods can be as short as 45 days or 6 months depending on the model, teams must build operational discipline and design workloads to evaluate and switch alternative models as a routine operation.",
+   "impact": "Security and development teams could face application downtime and breaking errors if their code relies on foundation model IDs that reach EOL. Establishing model lifecycle management as an infrastructure discipline can help teams avoid urgent, manual migrations and maintain service continuity across multiple AWS Regions.",
+   "keyPoints": [
+    "Foundation models on Amazon Bedrock feature a published three-state lifecycle: Active, Legacy, and End-of-Life.",
+    "Once a model reaches EOL in a Region, AWS removes it, causing requests and metadata lookups like GetFoundationModel to fail.",
+    "Notice periods can be as short as 45 days or 6 months, which leaves limited time for assessment and re-engineering if not planned in advance."
+   ]
+  },
+  "km": {
+   "title": "ការរចនាសម្រាប់ម៉ូដែលដែលផ្លាស់ប្តូរលឿន៖ ការគ្រប់គ្រងដំណាច់ជីវិតរបស់ម៉ូដែលមូលដ្ឋាននៅលើ Amazon Bedrock",
+   "summary": "ក្រុមវិស្វកម្មมักចាត់ទុកម៉ូដែលមូលដ្ឋានជាការពឹងផ្អែកថេរជាជាងសមាសភាគដែលមានកំណែ និងមានវដ្តជីវិត ដែលនាំឱ្យមានការផ្លាស់ប្តូរដែលមិនបានរំពឹងទុកនៅពេលឈានដល់ដំណាច់ជីវិត (EOL) នៅលើ Amazon Bedrock។ ម៉ូដែលមូលដ្ឋាននៅលើ Amazon Bedrock ដើរតាមវដ្តជីវិតបីស្ថានភាព រួមមាន Active, Legacy និង End-of-Life។ ដោយសាររយៈពេលជូនដំណឹងអាចខ្លីត្រឹម ៤៥ថ្ងៃ ឬ ៦ខែ អាស្រ័យលើម៉ូដែល ក្រុមការងារត្រូវបង្កើតវិន័យប្រតិបត្តិការ និងរចនាបន្ទុកការងារដើម្បីវាយតម្លៃ និងប្តូរទៅម៉ូដែលជំនួសជាប្រតិបត្តិការប្រចាំ.",
+   "impact": "ក្រុមសន្តិសុខ និងអភិវឌ្ឍន៍អាចប្រឈមមុខនឹងការឈប់ដំណើរការកម្មវិធី និងកំហុសខុសឆ្គង ប្រសិនបើកូដរបស់ពួកគេពឹងផ្អែកលើលេខសម្គាល់ម៉ូដែលមូលដ្ឋានដែលឈានដល់ EOL។ ការបង្កើតការគ្រប់គ្រងវដ្តជីវិតម៉ូដែលជាវិន័យហេដ្ឋារចនាសម្ព័ន្ធអាចជួយឱ្យក្រុមការងារជៀសវាងការធ្វើចំណាកស្រុកបន្ទាន់ និងដោយដៃ ព្រមទាំងរក្សាបាននូវភាពជាបន្តបន្ទាប់គ្នានៃសេវាកម្មទូទាំងតំបន់ AWS ច្រើន។",
+   "keyPoints": [
+    "ម៉ូដែលមូលដ្ឋាននៅលើ Amazon Bedrock មានវដ្តជីវិតបីស្ថានភាពដែលបានបោះពុម្ពផ្សាយគឺ Active, Legacy និង End-of-Life ។",
+    "ពេលដែលម៉ូដែលមួយឈានដល់ EOL ក្នុងតំបន់ណាមួយ AWS នឹងលុបម៉ូដែលនោះចេញ ដែលធ្វើឱ្យសំណើ និងការស្វែងរកទិន្នន័យមេតាក្លាយជាបរាជ័យ។",
+    "រយៈពេលជូនដំណឹងអាចមានរយៈពេលខ្លីត្រឹម ៤៥ថ្ងៃ ឬ ៦ខែ ដែលធ្វើឱ្យមានពេលតិចតួចសម្រាប់ការវាយតម្លៃ ប្រសិនបើមិនបានរៀបចំផែនការជាមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "设计适应快速变化的模型：在 Amazon Bedrock 上管理基础模型生命周期结束",
+   "summary": "工程团队通常将基础模型视为固定依赖项，而不是具有生命周期的版本化组件，这导致在 Amazon Bedrock 上出现意料之外的模型生命周期结束 (EOL) 迁移。Amazon Bedrock 上的基础模型遵循包含 Active、Legacy 和 End-of-Life 的三状态生命周期。由于根据模型的不同，通知期限可能仅为 45 天或 6 个月，因此团队必须建立运维纪律，将工作负载设计为能够将评估和切换替代模型作为例行操作。",
+   "impact": "如果代码依赖于达到 EOL 的基础模型 ID，安全和开发团队可能会面临应用程序停机和破坏性错误。将模型生命周期管理建立为一项基础设施纪律，有助于团队避免紧急且手动的迁移，并在多个 AWS 区域保持服务连续性。",
+   "keyPoints": [
+    "Amazon Bedrock 上的基础模型具有公开的三状态生命周期：Active、Legacy 和 End-of-Life。",
+    "当模型在某个区域达到 EOL 后，AWS 会将其从该区域移除，从而导致对该模型的请求和元数据查找失败。",
+    "通知期限可能短至 45 天或 6 个月，如果不提前计划，留给评估和重新设计的时间将非常有限。"
+   ]
+  },
+  "ko": {
+   "title": "빠르게 변화하는 모델을 위한 설계: Amazon Bedrock에서 파운데이션 모델 수명 종료 관리",
+   "summary": "엔지니어링 팀은 종종 파운데이션 모델을 수명 주기가 있는 버전 관리 컴포넌트가 아닌 고정된 의존성으로 취급하여, Amazon Bedrock에서 예상치 못한 수명 종료(EOL) 마이그레이션을 겪게 됩니다. Amazon Bedrock의 파운데이션 모델은 Active, Legacy, End-of-Life의 3가지 상태로 구성된 수명 주기를 따릅니다. 모델에 따라 통지 기간이 45일 또는 6개월로 짧을 수 있으므로, 팀은 운영 규율을 확립하고 대체 모델 평가 및 전환을 일상적인 작업으로 수행할 수 있도록 워크로드를 설계해야 합니다.",
+   "impact": "코드가 EOL에 도달한 파운데이션 모델 ID에 의존하는 경우 보안 및 개발 팀은 애플리케이션 중단 및 오류에 직면할 수 있습니다. 모델 수명 주기를 인프라 규율로 관리하면 팀이 긴급하고 수동적인 마이그레이션을 피하고 여러 AWS 리전에서 서비스 연속성을 유지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "Amazon Bedrock의 파운데이션 모델은 Active, Legacy, End-of-Life라는 공개된 3가지 상태의 수명 주기를 갖습니다.",
+    "모델이 특정 리전에서 EOL에 도달하면 AWS는 해당 리전에서 모델을 제거하므로 요청 및 메타데이터 조회가 실패하게 됩니다.",
+    "통지 기간이 45일 또는 6개월로 짧을 수 있어 사전에 계획하지 않으면 평가 및 재설계할 시간이 부족해집니다."
+   ]
+  }
+ }
+}

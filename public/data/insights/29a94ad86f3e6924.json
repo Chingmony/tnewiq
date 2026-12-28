@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "29a94ad86f3e6924",
+ "contentHash": "e05d1f4503854b51",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T20:11:15.913Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "summary": "WEX partnered with AWS Professional Services to build a shared Model Context Protocol service called the WEX MCP Gateway using Amazon Bedrock AgentCore and AgentCore identity. The gateway serves nearly 6,500 team members and AI agents, allowing requests to carry an identity issued by Okta so calls acting on a person's behalf run with their own permissions. The initiative addresses challenges such as duplicated integration work, multiple types of callers, and the need to govern agents that WEX does not centrally control.",
+   "impact": "This architecture could help technology teams and security engineers in regulated environments govern AI agents and human users through a single control point. It may provide developers with a reusable way to handle identity propagation and authenticated tool calls without building custom connections for every service.",
+   "keyPoints": [
+    "WEX uses Amazon Bedrock AgentCore to power its shared Model Context Protocol service for people and AI agents.",
+    "Requests carry an Okta-issued identity so that actions taken on behalf of a person run with their own permissions.",
+    "The solution addresses challenges including duplicated integration work, diverse callers, and decentralized agent governance.",
+    "WEX and AWS Professional Services validated patterns including automated alert resolution and multi-agent developer workflows."
+   ]
+  },
+  "km": {
+   "title": "របៀបដែល WEX បានបង្កើត MCP Gateway ដែលដឹងពីអត្តសញ្ញាណរួមគ្នាសម្រាប់មនុស្ស និងភ្នាក់ងារដោយប្រើ Amazon Bedrock AgentCore",
+   "summary": "WEX បានសហការជាមួយ AWS Professional Services ដើម្បីបង្កើតសេវាកម្ម Model Context Protocol រួមគ្នាដែលហៅថា WEX MCP Gateway ដោយប្រើប្រាស់ Amazon Bedrock AgentCore និងអត្តសញ្ញាណ AgentCore។ សេវាកម្មនេះបម្រើឱ្យសមាជិកក្រុមជិត 6,500 នាក់ និងភ្នាក់ងារ AI ដោយអនុញ្ញាតឱ្យសំណើមានអត្តសញ្ញាណដែលចេញដោយ Okta។ វិធីសាស្ត្រនេះជួយដោះស្រាយបញ្ហាប្រឈមដូចជាការងាររួមបញ្ចូលគ្នាស្ទួនគ្នា និងតម្រូវការគ្រប់គ្រងភ្នាក់ងារដែល WEX មិនគ្រប់គ្រងផ្ទាល់។",
+   "impact": "ស្ថាបត្យកម្មនេះអាចជួយដល់ក្រុមបច្ចេកវិទ្យា និងសុវត្ថិភាពក្នុងការគ្រប់គ្រងភ្នាក់ងារ AI និងអ្នកប្រើប្រាស់តាមរយៈចំណុចត្រួតពិនិត្យតែមួយ។ វាអាចផ្តល់នូវមធ្យោបាយដែលអាចប្រើឡើងវិញបានសម្រាប់អ្នកអភិវឌ្ឍន៍ក្នុងការគ្រប់គ្រងការបញ្ជូនអត្តសញ្ញាណ។",
+   "keyPoints": [
+    "WEX ប្រើប្រាស់ Amazon Bedrock AgentCore សម្រាប់សេវាកម្ម Model Context Protocol របស់ខ្លួន។",
+    "សំណើមានអត្តសញ្ញាណដែលចេញដោយ Okta ដើម្បីធានាសិទ្ធិអំណាចរបស់អ្នកប្រើប្រាស់។",
+    "វាដោះស្រាយបញ្ហាការងាររួមបញ្ចូលគ្នាស្ទួនគ្នា និងការគ្រប់គ្រងភ្នាក់ងារ។",
+    "WEX និង AWS បានធ្វើការផ្ទៀងផ្ទាត់លំនាំការដោះស្រាយការជូនដំណឹងស្វ័យប្រវត្តិ និងលំហូរការងាររបស់អ្នកអភិវឌ្ឍន៍។"
+   ]
+  },
+  "zh-CN": {
+   "title": "WEX 如何使用 Amazon Bedrock AgentCore 为人员和代理构建共享的、具身份感知能力的 MCP Gateway",
+   "summary": "WEX 与 AWS Professional Services 合作，使用 Amazon Bedrock AgentCore 及其身份功能构建了一个名为 WEX MCP Gateway 的共享模型上下文协议服务。该服务为近 6,500 名团队成员及不断增加的 AI 代理提供服务，使请求能够携带由 Okta 颁发的身份，以确保代表个人进行的调用具有该人员自身的权限。这一举措解决了集成工作重复、调用者类型多样以及需要集中治理非中心化控制代理等挑战。",
+   "impact": "该架构可以帮助监管环境中的技术团队和安全团队通过单一控制点来治理 AI 代理和人类用户。它可能为开发人员提供一种可重用的方法来处理身份传递和经过身份验证的工具调用，而无需为每个服务构建自定义连接。",
+   "keyPoints": [
+    "WEX 使用 Amazon Bedrock AgentCore 为人员和代理构建共享的 Model Context Protocol 服务。",
+    "请求携带 Okta 颁发的身份，以便代表个人执行的操作使用其自身的权限运行。",
+    "解决了重复集成工作、多种调用者类型以及对不受中央控制的代理进行治理的挑战。",
+    "WEX 与 AWS Professional Services 验证了自动化警报解决和多代理开发人员工作流等模式。"
+   ]
+  },
+  "ko": {
+   "title": "WEX가 Amazon Bedrock AgentCore를 사용하여 사람과 에이전트를 위한 공유 ID 인식 MCP Gateway를 구축한 방법",
+   "summary": "WEX는 AWS Professional Services와 협력하여 Amazon Bedrock AgentCore 및 AgentCore ID를 사용하여 WEX MCP Gateway라는 공유 Model Context Protocol 서비스를 구축했습니다. 이 게이트웨이는 약 6,500명의 팀원과 AI 에이전트를 지원하며, 요청이 Okta가 발급한 ID를 전달하여 개인을 대신하는 호출이 해당 개인의 권한으로 실행되도록 합니다. 이 이니셔티브는 중복된 통합 작업, 다양한 호출자 유형, 중앙 제어되지 않는 에이전트 거버넌스 필요성과 같은 과제를 해결합니다.",
+   "impact": "이 아키텍처는 규제 대상 환경의 기술 팀과 보안 팀이 단일 제어 지점을 통해 AI 에이전트와 사용자를 관리하는 데 도움이 될 수 있습니다. 개발자에게 모든 서비스에 대한 사용자 지정 연결을 구축하지 않고도 ID 전파 및 인증된 도구 호출을 처리할 수 있는 재사용 가능한 방법을 제공할 수 있습니다.",
+   "keyPoints": [
+    "WEX는 사람과 AI 에이전트를 위한 공유 Model Context Protocol 서비스에 Amazon Bedrock AgentCore를 사용합니다.",
+    "요청에는 Okta가 발급한 ID가 포함되어 개인을 대신하여 수행되는 작업이 해당 사용자의 권한으로 실행됩니다.",
+    "중복 통합 작업, 다양한 호출자, 탈중앙화된 에이전트 거버넌스 등의 과제를 해결합니다.",
+    "WEX와 AWS Professional Services는 자동화된 경고 해결 및 다중 에이전트 개발자 워크플로 패턴을 검증했습니다."
+   ]
+  }
+ }
+}

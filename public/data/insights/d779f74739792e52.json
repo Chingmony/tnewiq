@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d779f74739792e52",
+ "contentHash": "ef3259313afbe35c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-28T20:08:10.862Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+   "summary": "AWS IoT Core now supports server certificates using ECDSA P-384 keys for custom domains. This addition provides 192-bit security strength to protect device connections. Previously, custom domains only accepted RSA 2048 and ECDSA P-256 keys.",
+   "impact": "Security teams and developers can utilize P-384 certificates to meet specific security and compliance requirements. However, developers must verify that their device TLS libraries support P-384 before switching.",
+   "keyPoints": [
+    "AWS IoT Core added support for ECDSA P-384 server certificates for custom domains.",
+    "P-384 certificates offer 192-bit security strength.",
+    "Custom domains previously accepted RSA 2048 and ECDSA P-256 keys.",
+    "Available in all AWS Regions where AWS IoT Core is available at no extra cost."
+   ]
+  },
+  "km": {
+   "title": "AWS IoT Core ឥឡូវនេះគាំទ្រវិញ្ញាបនបត្រម៉ាស៊ីនបម្រើ P-384 សម្រាប់ដែនផ្ទាល់ខ្លួន",
+   "summary": "AWS IoT Core ឥឡូវនេះគាំទ្រវិញ្ញាបនបត្រម៉ាស៊ីនបម្រើដែលប្រើសោ ECDSA P-384 សម្រាប់ដែនផ្ទាល់ខ្លួន។ ការបន្ថែមនេះផ្ដល់នូវកម្លាំងសុវត្ថិភាព 192-bit ដើម្បីការពារការតភ្ជាប់ឧបករណ៍។ ពីមុន ដែនផ្ទាល់ខ្លួនទទួលយកតែសោ RSA 2048 និង ECDSA P-256 ប៉ុណ្ណោះ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់វិញ្ញាបនបត្រ P-384 ដើម្បីបំពេញតាមតម្រូវការសុវត្ថិភាព និងការអនុលោមតាមច្បាប់។ ទោះជាយ៉ាងណាក៏ដោយ អ្នកអភិវឌ្ឍន៍ត្រូវតែផ្ទៀងផ្ទាត់ថាបណ្ណាល័យ TLS នៅលើឧបករណ៍របស់ពួកគេគាំទ្រ P-384 មុនពេលប្ដូរ។",
+   "keyPoints": [
+    "AWS IoT Core បានបន្ថែមការគាំទ្រសម្រាប់វិញ្ញាបនបត្រម៉ាស៊ីនបម្រើ ECDSA P-384 សម្រាប់ដែនផ្ទាល់ខ្លួន។",
+    "វិញ្ញាបនបត្រ P-384 ផ្ដល់នូវកម្លាំងសុវត្ថិភាព 192-bit។",
+    "ដែនផ្ទាល់ខ្លួនពីមុនបានទទួលយកសោ RSA 2048 និង ECDSA P-256។",
+    "មាននៅក្នុងតំបន់ AWS ទាំងអស់ដែល AWS IoT Core ដាក់ឱ្យប្រើប្រាស់ដោយមិនគិតថ្លៃបន្ថែម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AWS IoT Core 现已支持为自定义域使用 P-384 服务器证书",
+   "summary": "AWS IoT Core 现已支持为自定义域使用采用 ECDSA P-384 密钥的服务器证书。此新增功能提供 192 位安全强度以保护设备连接。在此之前，自定义域仅接受 RSA 2048 和 ECDSA P-256 密钥。",
+   "impact": "安全团队和开发人员可以利用 P-384 证书来满足特定的安全和合规要求。不过，开发人员在切换之前必须确认其设备上的 TLS 库支持 P-384。",
+   "keyPoints": [
+    "AWS IoT Core 增加了对自定义域使用 ECDSA P-384 服务器证书的支持。",
+    "P-384 证书提供 192 位安全强度。",
+    "自定义域此前接受 RSA 2048 和 ECDSA P-256 密钥。",
+    "在提供 AWS IoT Core 的所有 AWS 区域中可用，且不产生额外费用。"
+   ]
+  },
+  "ko": {
+   "title": "AWS IoT Core, 사용자 지정 도메인에 대한 P-384 서버 인증서 지원 추가",
+   "summary": "AWS IoT Core는 이제 사용자 지정 도메인에 ECDSA P-384 키를 사용하는 서버 인증서를 지원합니다. 이 추가 기능은 장치 연결을 보호하기 위해 192비트 보안 강도를 제공합니다. 이전에 사용자 지정 도메인은 RSA 2048 및 ECDSA P-256 키만 허용했습니다.",
+   "impact": "보안 팀과 개발자는 P-384 인증서를 사용하여 특정 보안 및 규정 준수 요구 사항을 충족할 수 있습니다. 단, 개발자는 전환하기 전에 장치의 TLS 라이브러리가 P-384를 지원하는지 확인해야 합니다.",
+   "keyPoints": [
+    "AWS IoT Core에 사용자 지정 도메인용 ECDSA P-384 서버 인증서 지원이 추가되었습니다.",
+    "P-384 인증서는 192비트 보안 강도를 제공합니다.",
+    "사용자 지정 도메인은 이전에 RSA 2048 및 ECDSA P-256 키를 허용했습니다.",
+    "AWS IoT Core가 제공되는 모든 AWS 리전에서 추가 비용 없이 사용할 수 있습니다."
+   ]
+  }
+ }
+}
