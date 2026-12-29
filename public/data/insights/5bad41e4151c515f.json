@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5bad41e4151c515f",
+ "contentHash": "cc5c54e4c5469314",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-29T11:16:50.750Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "University of Edinburgh Ports OpenMP and OpenACC Programs to Tenstorrent Accelerators",
+   "summary": "Researchers Jake Davies and Nick Brown from the Edinburgh Parallel Computing Centre have developed a compilation workflow to port existing Fortran or C programs to Tenstorrent accelerators. This approach allows programmers to keep their original loops and use just one or two OpenMP or OpenACC directives to indicate which parts should run on the accelerator. The compiler then converts the loops into tensor operations.",
+   "impact": "This workflow could make it easier for developers to run existing Fortran or C programs on Tenstorrent accelerators without rewriting major parts of their code. By using standard directives, developers may save time when migrating applications to new hardware platforms.",
+   "keyPoints": [
+    "Researchers at the Edinburgh Parallel Computing Centre developed the compilation workflow.",
+    "The tool allows developers to port Fortran or C programs to Tenstorrent accelerators.",
+    "Programmers can keep original loops and use OpenMP or OpenACC directives.",
+    "The compiler translates loops into tensor operations."
+   ]
+  },
+  "km": {
+   "title": "សកលវិទ្យាល័យ Edinburgh ផ្ទេរកម្មវិធី OpenMP និង OpenACC ទៅកាន់ឧបករណ៍ពន្លឿន Tenstorrent",
+   "summary": "អ្នកស្រាវជ្រាវ Jake Davies និង Nick Brown មកពីមជ្ឈមណ្ឌលគណនាស្របគ្នានៃសកលវិទ្យាល័យ Edinburgh បានបង្កើតដំណើរការចងក្រងមួយដើម្បីផ្ទេរកម្មវិធី Fortran ឬ C ដែលមានស្រាប់ទៅកាន់ឧបករណ៍ពន្លឿន Tenstorrent ។ មធ្យោបាយនេះអនុញ្ញាតឱ្យអ្នកសរសេរកម្មវិធីរក្សាទុក loops ដើមរបស់ពួកគេ និងប្រើប្រាស់សំណើ OpenMP ឬ OpenACC ១ ឬ ២ បន្ទាត់ដើម្បីបង្ហាញផ្នែកដែលត្រូវដំណើរការលើឧបករណ៍ពន្លឿន ។ កុំព្យូទ័រចងក្រងបម្លែង loops ទៅជាប្រតិបត្តិការតង់ស៊័រជាមុនសិន ។",
+   "impact": "ដំណើរការនេះអាចធ្វើឱ្យវាកាន់តែងាយស្រួលសម្រាប់អ្នកអភិវឌ្ឍន៍ក្នុងការដំណើរការកម្មវិធី Fortran ឬ C ដែលមានស្រាប់នៅលើឧបករណ៍ពន្លឿន Tenstorrent ដោយមិនចាំបាច់សរសេរកូដរបស់ពួកគេឡើងវិញច្រើននោះទេ។ តាមរយៈការប្រើប្រាស់សំណើស្ដង់ដារ អ្នកអភិវឌ្ឍន៍អាចចំណេញពេលវេលាក្នុងការផ្ទេរកម្មវិធីទៅកាន់ハードウェアថ្មី ។",
+   "keyPoints": [
+    "អ្នកស្រាវជ្រាវនៅមជ្ឈមណ្ឌលគណនាស្របគ្នានៃសកលវិទ្យាល័យ Edinburgh បានបង្កើតដំណើរការចងក្រងនេះ ។",
+    "ឧបករណ៍នេះអនុញ្ញាតឱ្យផ្ទេរកម្មវិធី Fortran ឬ C ទៅកាន់ឧបករណ៍ពន្លឿន Tenstorrent ។",
+    "អ្នកសរសេរកម្មវិធីអាចរក្សាទុក loops ដើម និងប្រើប្រាស់សំណើ OpenMP ឬ OpenACC ។",
+    "កម្មវិធីចងក្រងបម្លែង loops ទៅជាប្រតិបត្តិការតង់ស៊័រ ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "爱丁堡大学将 OpenMP 和 OpenACC 程序移植到 Tenstorrent 加速器",
+   "summary": "爱丁堡大学并行计算中心的 Jake Davies 和 Nick Brown 开发了一套编译流程，能够将已有的 Fortran 或 C 程序迁移到 Tenstorrent 加速器。该流程允许程序员保留原有的循环，只需使用一两行 OpenMP 或 OpenACC 指令标明需要交给加速器执行的部分。编译器会先将循环转换成张量运算，再进行后续处理。",
+   "impact": "这套编译流程可能会帮助开发者更轻松地将现有的 Fortran 或 C 代码迁移到 Tenstorrent 加速器上，而无需对代码进行大规模重构。通过保留原有循环并使用标准指令，开发者能够减少硬件适配的工作量。",
+   "keyPoints": [
+    "爱丁堡大学并行计算中心的研究人员开发了该编译流程。",
+    "该技术支持将 Fortran 或 C 程序迁移到 Tenstorrent 加速器。",
+    "程序员可以保留原有循环并使用 OpenMP 或 OpenACC 指令。",
+    "编译器会将循环首先转换为张量运算。"
+   ]
+  },
+  "ko": {
+   "title": "에든버러 대학교, OpenMP 및 OpenACC 프로그램을 Tenstorrent 가속기로 이식",
+   "summary": "에든버러 대학교 병렬 컴퓨팅 센터의 Jake Davies와 Nick Brown은 기존 Fortran 또는 C 프로그램을 Tenstorrent 가속기로 마이그레이션할 수 있는 컴파일 워크플로를 개발했습니다. 이 접근 방식을 통해 프로그래머는 기존 루프를 유지하면서 한두 줄의 OpenMP 또는 OpenACC 지시어만 사용하여 가속기에서 실행할 부분을 지정할 수 있습니다. 컴파일러는 먼저 루프를 텐서 연산으로 변환합니다.",
+   "impact": "이 워크플로는 개발자가 코드를 크게 다시 작성하지 않고도 기존 Fortran 또는 C 프로그램을 Tenstorrent 가속기에서 더 쉽게 실행할 수 있도록 도울 수 있습니다. 표준 지시어를 사용함으로써 개발자는 새로운 하드웨어 플랫폼으로 애플리케이션을 마이그레이션할 때 시간을 절약할 수 있습니다.",
+   "keyPoints": [
+    "에든버러 대학교 병렬 컴퓨팅 센터 연구원들이 컴파일 워크플로를 개발함.",
+    "기존 Fortran 또는 C 프로그램을 Tenstorrent 가속기로 이식할 수 있도록 지원함.",
+    "프로그래머는 기존 루프를 유지하고 OpenMP 또는 OpenACC 지시어를 사용할 수 있음.",
+    "컴파일러는 루프를 텐서 연산으로 변환함."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5a1337cabd3b104b",
+ "contentHash": "fe4a3a99c91db9a4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-29T11:16:38.239Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Ant Open-Sources Full-Duplex Voice Model LLaDA3.0-Live, AI Can Listen to Interruptions Mid-Speech",
+   "summary": "Ant Group has open-sourced the bilingual full-duplex speech model LLaDA3.0-Live, which supports English and Chinese. The model can listen to user input while simultaneously speaking its response. It can detect interruptions and stop talking, or continue speaking when a user simply utters a brief acknowledgement like \"hmm\".",
+   "impact": "This model could improve natural interaction experiences for voice application developers and users by enabling more responsive and fluid conversational agents.",
+   "keyPoints": [
+    "Ant Group open-sourced the LLaDA3.0-Live bilingual full-duplex voice model.",
+    "Supports simultaneous speech output and audio input reception.",
+    "Can handle user interruptions and distinguish brief acknowledgements."
+   ]
+  },
+  "km": {
+   "title": "Ant បើកកូដម៉ូដែលសំឡេង duplex ពេញលេញ LLaDA3.0-Live ដែល AI អាចស្តាប់ការកាត់ផ្តាច់ពាក់កណ្តាលការនិយាយ",
+   "summary": "ក្រុម Ant Group បានដាក់ឱ្យប្រើប្រាស់ជាសាធារណៈនូវម៉ូដែលសំឡេង duplex ពេញលេញពីរភាសា LLaDA3.0-Live។ វាអាចនិយាយខណៈពេលដែលបន្តទទួលសំឡេងរបស់អ្នកប្រើប្រាស់ ដែលអនុញ្ញាតឱ្យវាឈប់នៅពេលអ្នកប្រើប្រាស់កាត់ផ្តាច់ និងដឹងថាមិនត្រូវឈប់នៅពេលអ្នកប្រើប្រាស់បញ្ចេញសំឡេងឆ្លើយតបខ្លី។",
+   "impact": "វាអាចធ្វើឱ្យបទពិសោធន៍អន្តរកម្មសំឡេងកាន់តែប្រសើរឡើងសម្រាប់អ្នកអភិវឌ្ឍន៍កម្មវិធី និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យា។",
+   "keyPoints": [
+    "Ant Group បានបើកកូដម៉ូដែលសំឡេង LLaDA3.0-Live ។",
+    "គាំទ្រភាសាពីរគឺចិននិងអង់គ្លេស។",
+    "អាចស្តាប់និងកែតម្រូវការឆ្លើយតបនៅពេលមានការកាត់ផ្តាច់ពីអ្នកប្រើប្រាស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
+   "summary": "蚂蚁集团开源发布了中英双语全双工语音模型 LLaDA3.0-Live。该模型能够在说话的同时持续接收用户的声音，当用户插话时它会停下，而面对用户的简单应答则知道不该停。其架构包含处理输入声音的流式音频编码器以及名为 Thinker 的判断部分。",
+   "impact": "该技术可能会为开发者和技术用户带来更自然、更具交互性的语音对话体验，提升语音助手的实时响应能力。",
+   "keyPoints": [
+    "蚂蚁集团开源发布 LLaDA3.0-Live 中英双语全双工语音模型。",
+    "支持在语音播放时继续接收和处理新声音。",
+    "能够识别用户插话并判断是否需要停止回复。"
+   ]
+  },
+  "ko": {
+   "title": "앤트, 오픈소스 전이중 음성 모델 LLaDA3.0-Live 공개, AI가 말하던 중 끼어들어도 청취 가능",
+   "summary": "앤트 그룹은 중영 이중 언어 전이중 음성 모델인 LLaDA3.0-Live를 오픈소스로 발표했습니다. 이 모델은 사용자의 음성을 수신하는 동시에 말을 할 수 있으며, 사용자가 끼어들면 멈추고 사용자가 간단히 '응'이라고 대답할 때는 멈추지 않아야 하는 것을 인지할 수 있습니다.",
+   "impact": "이 모델은 더욱 자연스럽고 유연한 대화형 에이전트 구현을 가능하게 하여 음성 애플리케이션 개발자와 사용자에게 향상된 상호작용 경험을 제공할 수 있습니다.",
+   "keyPoints": [
+    "앤트 그룹이 LLaDA3.0-Live 중영 이중 언어 전이중 음성 모델을 오픈소스로 공개함.",
+    "음성 출력과 사용자 음성 입력 수신을 동시에 수행함.",
+    "사용자의 끼어들기와 단순 추임새를 구분하여 대응할 수 있음."
+   ]
+  }
+ }
+}
