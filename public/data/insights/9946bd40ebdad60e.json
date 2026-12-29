@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9946bd40ebdad60e",
+ "contentHash": "668b9b127440c5b7",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-29T18:56:23.688Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "summary": "AWS outlined the architecture for a Reuse Layer, a governed catalog and discovery system designed to preserve and share engineering knowledge across projects. The system ingests software assets, enriches them with trust metadata like security-review status and usage history, and makes them discoverable by intent for both human engineers and AI agents. It aims to prevent teams from repeatedly rebuilding common components such as frontends, authentication, agent runtimes, and observability systems.",
+   "impact": "The architecture could help development and security teams maintain cross-project consistency and accelerate delivery timelines by safely discovering verified, reusable components. Organizations may also track reuse rates and trace influenced revenue while enforcing authorization directly at the API level.",
+   "keyPoints": [
+    "The Reuse Layer enriches ingested assets with trust metadata including security-review status and usage history.",
+    "The architecture employs a four-layer flow including an ingestion pipeline, intelligence enrichment, and hybrid retrieval.",
+    "The catalog covers broad asset types beyond infrastructure, including agent frameworks, prompt libraries, and evaluation datasets."
+   ]
+  },
+  "km": {
+   "title": "Reuse Layer៖ អ្វីដែលកើនឡើងជាបន្តបន្ទាប់នៅពេលវិស្វករ AI ចាកចេញពីបន្ទប់",
+   "summary": "AWS បានបង្ហាញនូវស្ថាបត្យកម្មសម្រាប់ Reuse Layer ដែលជាប្រព័ន្ធកាតាឡុក និងការស្វែងរកដែលមានការគ្រប់គ្រង ដើម្បីរក្សាទុកនិងចែករំលែកចំណេះដឹងវិស្វកម្មនៅទូទាំងគម្រោងផ្សេងៗ។ ប្រព័ន្ធនេះប្រមូលយកទ្រព្យសកម្មកូដ បន្ថែមទិន្នន័យមេតាទំនុកចិត្តដូចជាស្ថានភាពត្រួតពិនិត្យសុវត្ថិភាព និងប្រវត្តិប្រើប្រាស់ ព្រមទាំងអនុញ្ញាតឱ្យស្វែងរកតាមបំណងសម្រាប់វិស្វករ និង AI agents។ គោលបំណងគឺដើម្បីទប់ស្កាត់កុំឱ្យក្រុមការងារបង្កើតសមាសភាគទូទៅឡើងវិញដដែលៗ ដូចជា frontend, ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ និង agent runtimes។",
+   "impact": "ស្ថាបត្យកម្មនេះអាចជួយក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខបង្កើនភាពស៊ីសង្វាក់គ្នានៅទូទាំងគម្រោង និងពន្លឿនពេលវេលាបញ្ចេញប្រព័ន្ធតាមរយៈការប្រើប្រាស់សមាសភាគដែលបានផ្ទៀងផ្ទាត់ឡើងវិញ។ ស្ថាប័ននានាក៏អាចតាមដានអត្រានៃការប្រើប្រាស់ឡើងវិញ និងគ្រប់គ្រងសិទ្ធិប្រើប្រាស់នៅកម្រិត API ផងដែរ។",
+   "keyPoints": [
+    "Reuse Layer បន្ថែមទិន្នន័យមេតាទំនុកចិត្តលើទ្រព្យសកម្ម រួមមានស្ថានភាពត្រួតពិនិត្យសុវត្ថិភាព និងប្រវត្តិប្រើប្រាស់។",
+    "ស្ថាបត្យកម្មដំណើរការតាមបួនស្រទាប់ រួមមានការនាំចូលទិន្នន័យ បញ្ញាសិប្បនិម្មិត និងការទាញយករួមបញ្ចូលគ្នា។",
+    "ប្រព័ន្ធនេះគាំទ្រទ្រព្យសកម្មជាច្រើនក្រៅពីហេដ្ឋារចនាសម្ព័ន្ធ រួមមាន agent frameworks, បណ្ណាល័យ prompt និងសំណុំទិន្នន័យវាយតម្លៃ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "复用层：当 AI 工程师离场后留下了什么",
+   "summary": "AWS 介绍了 Reuse Layer 的架构，这是一个受治理的目录与发现系统，旨在跨项目沉淀和共享工程知识。该系统摄取各类软件资产，并为其注入安全审查状态和使用历史等信任元数据，支持人类工程师与 AI agent 基于意图进行检索。该方案旨在避免后续团队重复构建前端、身份验证、agent 运行时和可观测性系统等基础组件。",
+   "impact": "该架构可帮助开发和安全团队提高跨项目一致性，并通过发现经过验证的复用组件来加快交付周期。企业还可以跟踪资产复用率及其对业务成果的影响，同时在 API 层面直接实施权限控制。",
+   "keyPoints": [
+    "Reuse Layer 摄取资产并补充包含安全审查状态与使用历史在内的信任元数据。",
+    "系统采用四层架构流程，涵盖摄取管线、智能处理层以及混合检索层。",
+    "目录涵盖了除基础设施以外的更广泛资产类型，包括 agent 框架、提示词库和评估数据集。"
+   ]
+  },
+  "ko": {
+   "title": "Reuse Layer: AI 엔지니어가 떠난 뒤 축적되는 것",
+   "summary": "AWS는 프로젝트 전반에 걸쳐 엔지니어링 지식을 보존하고 공유하도록 설계된 거버넌스 카탈로그 및 검색 시스템인 Reuse Layer의 아키텍처를 소개했습니다. 이 시스템은 소프트웨어 자산을 수집하고 보안 검토 상태 및 사용 이력과 같은 신뢰 메타데이터를 보강하여 엔지니어와 AI agent가 의도 기반으로 검색할 수 있도록 지원합니다. 이를 통해 팀이 프론트엔드, 인증, agent 런타임, 관찰 가능성 등의 공통 구성 요소를 반복적으로 재구축하는 문제를 방지합니다.",
+   "impact": "이 아키텍처는 개발 및 보안 팀이 프로젝트 전반의 일관성을 유지하고 검증된 재사용 가능 구성 요소를 활용해 납기를 단축하는 데 기여할 수 있습니다. 조직은 API 수준에서 권한 부여를 제어하면서 자산 재사용률과 연계된 성과를 추적할 수도 있습니다.",
+   "keyPoints": [
+    "Reuse Layer는 보안 검토 상태와 사용 이력을 포함한 신뢰 메타데이터로 자산을 보강합니다.",
+    "이 아키텍처는 수집 파이프라인, 인텔리전스 레이어, 하이브리드 검색 레이어를 포함한 4개 계층으로 작동합니다.",
+    "인프라 외에도 agent 프레임워크, 프롬프트 라이브러리, 평가 데이터셋 등 광범위한 자산을 지원합니다."
+   ]
+  }
+ }
+}

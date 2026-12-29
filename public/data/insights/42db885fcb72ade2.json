@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "42db885fcb72ade2",
+ "contentHash": "b92381829e3001de",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-29T18:56:37.289Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "summary": "Amazon Bedrock AgentCore introduces a governed model access approach for unattended coding agents operating in remote environments like CI pipelines or software factories. Because these agents run without human interaction, they utilize machine-to-machine authentication via the OAuth 2.0 client credentials grant to obtain short-lived JSON Web Tokens from an enterprise identity provider. This mechanism routes model traffic through a central gateway while keeping identity management centralized and removing direct AWS model access credentials from the agent environments.",
+   "impact": "Security teams and developers can manage automated agent access securely without relying on interactive logins or embedding static AWS credentials in remote execution environments. This approach allows organizations to restrict agent permissions, audit usage centrally, and quickly revoke compromised agent identities through their existing identity provider.",
+   "keyPoints": [
+    "Unattended coding agents require machine identities instead of browser-based human sign-ins.",
+    "The OAuth 2.0 client credentials grant allows agents to exchange client IDs and secrets for short-lived JWTs.",
+    "Amazon Bedrock AgentCore gateway inference targets act as a managed LLM gateway to validate tokens and route requests.",
+    "Agents do not possess direct Amazon Bedrock permissions, minimizing exposure if an environment is compromised."
+   ]
+  },
+  "km": {
+   "title": "គ្មានមនុស្ស គ្មានប្របស័រ គ្មានបញ្ហា៖ ការគ្រប់គ្រងការចូលប្រើម៉ូដែលជាមួយ Amazon Bedrock AgentCore",
+   "summary": "អត្ថបទនេះពិភាក្សាអំពីរបៀបដែលកូដភ្នាក់ងារដែលដំណើរការដោយស្វ័យប្រវត្តិក្នុងបរិយាកាសចម្ងាយឆ្ងាយទទួលបានការចូលប្រើម៉ូដែលដែលមានការគ្រប់គ្រងតាមរយៈ Amazon Bedrock AgentCore gateway inference targets។ ដោយសារភ្នាក់ងារទាំងនេះដំណើរការដោយគ្មានអន្តរាគមន៍ពីមនុស្ស ពួកវាប្រើប្រាស់ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវម៉ាស៊ីនទៅម៉ាស៊ីនតាមរយៈ OAuth 2.0 ដើម្បីទទួលបាន JSON Web Token រយៈពេលខ្លីពីអ្នកផ្តល់អត្តសញ្ញាណសហគ្រាស។ វិធីសាស្ត្រនេះអនុញ្ញាតឱ្យផ្លូវចរាចរណ៍ម៉ូដែលឆ្លងកាត់ច្រកទ្វារកណ្តាលដោយមិនចាំបាច់មានលិខិតសម្គាល់ AWS ផ្ទាល់នៅលើភ្នាក់ងារឡើយ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចគ្រប់គ្រងការចូលប្រើរបស់ភ្នាក់ងារស្វ័យប្រវត្តិដោយសុវត្ថិភាពដោយមិនចាំបាច់ពឹងផ្អែកលើការចូលប្រើអន្តរកម្ម។ វិធីសាស្ត្រនេះជួយកាត់បន្ថយហានិភ័យ និងអនុញ្ញាតឱ្យមានការគ្រប់គ្រងកណ្តាលលើសិទ្ធិអំណាច និងការសវនកម្ម។",
+   "keyPoints": [
+    "ភ្នាក់ងារកូដដែលដំណើរការដោយស្វ័យប្រវត្តិត្រូវការអត្តសញ្ញាណម៉ាស៊ីនដាច់ដោយឡែកពីមនុស្ស។",
+    "ការប្រើប្រាស់ OAuth 2.0 client credentials grant ជួយឱ្យភ្នាក់ងារផ្លាស់ប្តូរអត្តសញ្ញាណសម្រាប់ JSON Web Token រយៈពេលខ្លី។",
+    "Amazon Bedrock AgentCore gateway ធ្វើការសុពលភាព JWT និងបញ្ជូនសំណើទៅកាន់ Amazon Bedrock។"
+   ]
+  },
+  "zh-CN": {
+   "title": "无人值守、无浏览器、安全无忧：使用 Amazon Bedrock AgentCore 实现受控模型访问",
+   "summary": "Amazon Bedrock AgentCore 为在远程环境中无人值守运行的编码代理引入了一种受控的模型访问方法。由于这些代理在运行过程中无需人工干预，它们利用 OAuth 2.0 客户端凭证授权进行机器到机器的身份验证，从而从企业身份提供商处获取短期有效的 JSON Web Token。这种机制通过中央网关路由模型流量，同时将身份管理集中化，并去除了代理环境中的直接 AWS 模型访问凭证。",
+   "impact": "安全团队和开发人员可以安全地管理自动化代理访问，而无需依赖交互式登录或在远程执行环境中嵌入静态 AWS 凭证。这种方法使组织能够限制代理权限、集中审核使用情况，并通过现有的身份提供商快速撤销受到威胁的代理身份。",
+   "keyPoints": [
+    "无人值守的编码代理需要机器身份，而不是基于浏览器的有人登录。",
+    "OAuth 2.0 客户端凭证授权允许代理将客户端ID和密钥兑换为短期的 JWT。",
+    "Amazon Bedrock AgentCore 网关推理目标充当托管的 LLM 网关，用于验证令牌并转发请求。",
+    "代理不具备直接的 Amazon Bedrock 权限，从而在环境遭泄露时将暴露风险降至最低。"
+   ]
+  },
+  "ko": {
+   "title": "사람도, 브라우저도 필요 없음: Amazon Bedrock AgentCore를 통한 제어된 모델 액세스",
+   "summary": "Amazon Bedrock AgentCore는 원격 환경에서 무인으로 실행되는 코딩 에이전트를 위한 제어된 모델 액세스 방식을 소개합니다. 이러한 에이전트는 사람의 개입 없이 실행되므로 OAuth 2.0 클라이언트 자격 증명 부여를 통한 머신 대 머신 인증을 사용하여 기업 신원 공급자로부터 수명이 짧은 JSON Web Token을 획득합니다. 이 메커니즘은 중앙 게이트웨이를 통해 모델 트래픽을 라우팅하는 동시에 신원 관리를 중앙 집중화하고 에이전트 환경에서 직접적인 AWS 모델 액세스 자격 증명을 제거합니다.",
+   "impact": "보안 팀과 개발자는 대화형 로그인이나 원격 실행 환경에 정적 AWS 자격 증명을 포함하는 방식에 의존하지 않고도 자동화된 에이전트 액세스를 안전하게 관리할 수 있습니다. 이 접근 방식을 통해 조직은 에이전트 권한을 제한하고, 사용량을 중앙에서 감사하며, 기존 신원 공급자를 통해 손상된 에이전트 신원을 신속하게 취소할 수 있습니다.",
+   "keyPoints": [
+    "무인 코딩 에이전트는 브라우저 기반의 대화형 로그인 대신 머신 신원이 필요합니다.",
+    "OAuth 2.0 클라이언트 자격 증명 부여를 통해 에이전트는 클라이언트 ID와 비밀을 수명이 짧은 JWT로 교환할 수 있습니다.",
+    "Amazon Bedrock AgentCore 게이트웨이 추론 대상은 토큰을 검증하고 요청을 라우팅하는 관리형 LLM 게이트웨이 역할을 합니다.",
+    "에이전트는 직접적인 Amazon Bedrock 권한을 가지지 않으므로 환경이 손상되었을 때의 노출을 최소화합니다."
+   ]
+  }
+ }
+}

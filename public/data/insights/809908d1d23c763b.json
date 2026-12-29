@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "809908d1d23c763b",
+ "contentHash": "0f41a5d15a0d6be4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-29T18:58:17.359Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "summary": "Customers of the German hosting provider netcup are required to switch their virtual servers off and back on to apply a fix for a high-severity vulnerability in QEMU. The flaw enables an attacker with admin rights inside a virtual machine to execute code on the host machine. The hosting provider warned that a standard reboot from inside the server is insufficient.",
+   "impact": "This flaw could allow attackers with administrative privileges inside a VM to compromise the underlying host system. Security teams and users may need to perform complete power cycles rather than internal reboots to ensure fixes are properly applied.",
+   "keyPoints": [
+    "A high-severity QEMU virtualization flaw affects netcup customers.",
+    "The vulnerability allows an attacker with VM admin rights to run code on the host machine.",
+    "Customers must turn their virtual servers completely off and back on.",
+    "A reboot performed from inside the server does not suffice."
+   ]
+  },
+  "km": {
+   "title": "ចំណុចខ្សោយនៃការគេចចេញពី VM របស់ QEMU បង្ខំឱ្យបិទបើកថាមពល VPS ខណៈអ្នកផ្តល់សេវាហូស្ទីងព្រមានថាការ ރីប៊ូត មិនទាន់គ្រប់គ្រាន់ទេ",
+   "summary": "អតិថិជនរបស់ក្រុមហ៊ុនផ្តល់សេវាហូស្ទីងអាល្លឺម៉ង់ netcup ត្រូវបិទនិងបើកម៉ាស៊ីនមេនិម្មិតរបស់ពួកគេឡើងវិញ ដើម្បីអនុវត្តការជួសជុលចំណុចខ្សោយដែលមានកម្រិតធ្ងន់ធ្ងរខ្ពស់នៅក្នុង QEMU ដែលជាកម្មវិធីនិម្មិតដែលដំណើរការនៅពីក្រោម។ ចំណុចខ្សោយនេះអាចអនុញ្ញាតឱ្យពួកហែកឃ័រដែលមានសិទ្ធិជាអ្នកគ្រប់គ្រងនៅខាងក្នុងម៉ាស៊ីននិម្មិតអាចដំណើរការកូដនៅលើម៉ាស៊ីនមេផ្ទាល់។ អ្នកផ្តល់សេវាបានព្រមានថាការរីប៊ូតពីខាងក្នុងម៉ាស៊ីនមេគឺមិនគ្រប់គ្រាន់ទេ។",
+   "impact": "បញ្ហានេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារដែលមានសិទ្ធិគ្រប់គ្រងក្នុង VM ចូលឆ្នាំម៉ាស៊ីនមេគោលបាន។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់ប្រហែលជាត្រូវបិទនិងបើកថាមពលទាំងស្រុងជំនួសឱ្យការរីប៊ូតខាងក្នុង។",
+   "keyPoints": [
+    "ចំណុចខ្សោយ QEMU ដ៏ធ្ងន់ធ្ងរប៉ះពាល់ដល់អតិថិជន netcup។",
+    "កំហុសនេះអនុញ្ញាតឱ្យអ្នកវាយប្រហារដែលមានសិទ្ធិ VM admin ដំណើរការកូដនៅលើម៉ាស៊ីនហូស។",
+    "អតិថិជនត្រូវតែបិទនិងបើកម៉ាស៊ីនមេនិម្មិតរបស់ពួកគេទាំងស្រុង។",
+    "ការរីប៊ូតពីខាងក្នុងម៉ាស៊ីនមេមិនរាប់បញ្ចូលនោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "QEMU VM 逃逸漏洞迫使 VPS 进行电源循环，托管服务商警告仅靠重启是不够的",
+   "summary": "德国托管服务商 netcup 的客户必须关闭并重新打开其虚拟服务器，以应用针对 QEMU 中一个高危漏洞的修复程序。该漏洞可能允许虚拟机内部具有管理员权限的攻击者在宿主机上运行代码。托管服务商表示，从服务器内部进行重启是不够的。",
+   "impact": "此漏洞可能使具有虚拟机内部管理权限的攻击者破坏底层宿主机。安全团队和用户可能需要执行完全的电源循环，而不是内部重启，以确保修复程序正确生效。",
+   "keyPoints": [
+    "一个高危的 QEMU 虚拟化漏洞影响了 netcup 客户。",
+    "该漏洞允许具有虚拟机管理员权限的攻击者在宿主机上运行代码。",
+    "客户必须将虚拟服务器完全关闭并重新开启。",
+    "从服务器内部进行重启并不能解决问题。"
+   ]
+  },
+  "ko": {
+   "title": "QEMU VM 탈출 취약점으로 인해 VPS 전원 주기가 강제되며 호스팅 제공업체는 재부팅만으로는 충분하지 않다고 경고",
+   "summary": "독일 호스팅 제공업체인 netcup의 고객들은 가상 서버 밑에서 실행되는 가상화 소프트웨어 QEMU의 심각한 취약점에 대한 수정 사항을 적용하기 위해 가상 서버를 껐다가 다시 켜야 합니다. 이 취약점은 가상 머신 내부의 관리자 권한을 가진 공격자가 호스트 기기에서 코드를 실행할 수 있도록 허용할 수 있습니다. 제공업체는 서버 내부에서 수행하는 재부팅으로는 충분하지 않다고 밝혔습니다.",
+   "impact": "이 취약점으로 인해 VM 내부의 관리 권한을 가진 공격자가 기본 호스트 시스템을 손상시킬 수 있습니다. 보안 팀과 사용자는 수정 사항이 올바르게 적용되도록 내부 재부팅 대신 완전한 전원 주기를 수행해야 할 수 있습니다.",
+   "keyPoints": [
+    "심각한 QEMU 가상화 취약점이 netcup 고객들에게 영향을 미침.",
+    "이 취약점은 VM 관리자 권한을 가진 공격자가 호스트 기기에서 코드를 실행하게 함.",
+    "고객들은 가상 서버를 완전히 껐다가 다시 켜야 함.",
+    "서버 내부에서 수행하는 재부팅은 효과가 없음."
+   ]
+  }
+ }
+}
