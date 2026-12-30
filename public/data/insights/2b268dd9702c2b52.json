@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2b268dd9702c2b52",
+ "contentHash": "c79d295165634a66",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T08:06:54.172Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "GFlow v1.6.0 Released: Chinese-Style Approval Workflow Platform for the Go Ecosystem",
+   "summary": "GFlow v1.6.0 has been released as a lightweight, highly extensible Chinese-style approval workflow platform built for the Go ecosystem with out-of-the-box support for domestic databases. The platform integrates approval workflows, intelligent agents, and automation into a single system. Its underlying architecture utilizes GFlow Engine and RuleGo under the Apache-2.0 open-source license, reusing the RuleGo rule chain DSL for process definitions.",
+   "impact": "Developers and technology users working within the Go ecosystem may find this platform useful for implementing complex Chinese-style approval processes with integrated automation and rule definitions. The open-source foundation could allow teams to customize workflow engines for domestic database environments.",
+   "keyPoints": [
+    "GFlow v1.6.0 integrates approval workflows, intelligent agents, and automation into one platform.",
+    "It is built for the Go ecosystem, is lightweight and extensible, and supports domestic databases out of the box.",
+    "The underlying architecture uses GFlow Engine and RuleGo under the Apache-2.0 license.",
+    "It natively supports various Chinese-style approval features such as joint signing, sequential approval, adding or removing signers, and returning to any node."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់ឱ្យដំណើរការ GFlow v1.6.0៖ វេទិកាដំណើរការការងារអនុម័តតាមបែបចិនសម្រាប់ប្រព័ន្ធអេកូឡូស៊ី Go",
+   "summary": "វេទិកាដំណើរការការងារ GFlow ត្រូវបានដាក់ឱ្យដំណើរការជាកំណែ v1.6.0 ដែលជាវេទិកាអនុម័តទម្ងន់ស្រាល ងាយស្រួលពង្រីក និងគាំទ្រមូលដ្ឋានទិន្នន័យក្នុងស្រុក។ វាសមាហរណកម្មដំណើរការការងារអនុម័ត ភ្នាក់ងារឆ្លាតវៃ និងស្វ័យប្រវត្តិកម្មចូលទៅក្នុងវេទិកាតែមួយ។ មូលដ្ឋានគ្រឹះរបស់វាប្រើប្រាស់ GFlow Engine និង RuleGo ក្រោមអាជ្ញាប័ណ្ណប្រភពបើកចំហ Apache-2.0។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យា និងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់វេទិកានេះដើម្បីអនុវត្តដំណើរការអនុម័តស្មុគស្មាញដោយផ្អែកលើប្រព័ន្ធអេកូឡូស៊ី Go។ ការគាំទ្រដើមសម្រាប់មុខងារអនុម័តបែបចិនអាចជួយសម្រួលដល់តម្រូវការអាជីវកម្មជាក់លាក់។",
+   "keyPoints": [
+    "GFlow v1.6.0 រួមបញ្ចូលគ្នានូវដំណើរការការងារអនុម័ត ភ្នាក់ងារឆ្លាតវៃ និងស្វ័យប្រវត្តិកម្ម។",
+    "វាគាំទ្រការអនុម័តបែបចិនដូចជាការចុះហត្ថលេខារួមគ្នា ការអនុម័តតាមលំដាប់ និងការបញ្ជូនត្រឡប់ទៅចំណុចណាមួយ។",
+    "ប្រើប្រាស់មូលដ្ឋាន GFlow Engine និង RuleGo ក្រោមអាជ្ញាប័ណ្ណ Apache-2.0។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
+   "summary": "GFlow v1.6.0 已正式发布，这是一个专为 Go 生态打造的轻量级、极易扩展且对国产数据库开箱即用的中国式审批工作流平台。该平台将审批工作流、智能体和自动化融为一体。其底层采用 GFlow Engine 和 RuleGo（遵循 Apache-2.0 开源协议），并复用了 RuleGo 规则链 DSL 进行流程定义。",
+   "impact": "对于开发者和技术团队而言，该平台提供了开箱即用的中国式审批工作流解决方案，能够简化复杂审批逻辑的实现。开源的底层架构和对国产数据库的支持可能为企业级应用和定制化开发带来便利。",
+   "keyPoints": [
+    "GFlow v1.6.0 将审批工作流、智能体和自动化融为一套平台。",
+    "底层基于 GFlow Engine 和 RuleGo，采用 Apache-2.0 开源协议并复用 RuleGo 规则链 DSL。",
+    "原生支持会签、或签、顺序审批、加签减签、转办、退回任意节点等中国式审批特性。"
+   ]
+  },
+  "ko": {
+   "title": "GFlow v1.6.0 출시: Go 생태계를 위한 경량화 및 확장성이 뛰어난 중국식 결재 워크플로 플랫폼",
+   "summary": "GFlow v1.6.0이 출시되었으며, 이는 Go 생태계를 기반으로 하며 가볍고 확장성이 뛰어나며 국산 데이터베이스를 즉시 지원하는 중국식 결재 워크플로 플랫폼이다. 이 플랫폼은 결재 워크플로, 에이전트, 자동화를 하나의 시스템으로 결합한다. 기본 아키텍처는 Apache-2.0 오픈소스 라이선스의 GFlow Engine과 RuleGo를 사용하며 프로세스 정의에 RuleGo 규칙 체인 DSL을 재사용한다.",
+   "impact": "개발자와 기술 사용자들은 이 플랫폼을 통해 복잡한 중국식 결재 프로세스와 자동화 기능을 구현할 수 있다. 오픈소스 기반과 국산 데이터베이스 지원은 관련 환경에서 워크플로 시스템을 구축하는 팀에게 유용할 수 있다.",
+   "keyPoints": [
+    "GFlow v1.6.0은 결재 워크플로, 지능형 에이전트, 자동화를 하나의 플랫폼에 통합한다.",
+    "Go 생태계를 위해 제작되었으며 가볍고 확장 가능하며 국산 데이터베이스를 지원한다.",
+    "Apache-2.0 오픈소스 라이선스 기반의 GFlow Engine과 RuleGo를 기본 엔진으로 사용한다.",
+    "회신, 순차 결재, 반려, 임의 노드 반환 등 다양한 중국식 결재 기능을 기본 지원한다."
+   ]
+  }
+ }
+}

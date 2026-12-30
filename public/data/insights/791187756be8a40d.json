@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "791187756be8a40d",
+ "contentHash": "d6628b8395b12b9e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T08:05:30.617Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Lablup Unveils 'Mir', an Independently Developed Diffusion Language Model",
+   "summary": "Lablup has released 'mir', a diffusion language model (dLLM) developed from scratch using its own proprietary technology. The model features approximately 11.9 billion parameters and was pre-trained on around 288 billion tokens using 64 NVIDIA B200 GPUs. Unlike traditional models that generate tokens one by one, diffusion language models apply image generation principles to simultaneously generate and refine multiple tokens, increasing generation speed.",
+   "impact": "This new diffusion language model approach could offer developers faster generation speeds while maintaining the same results compared to traditional token-by-token execution methods. Technology users may benefit from improved efficiency in AI text generation workloads.",
+   "keyPoints": [
+    "Lablup released the diffusion language model 'mir' developed from scratch.",
+    "The model has about 11.9 billion parameters.",
+    "It was pre-trained on roughly 288 billion tokens using 64 NVIDIA B200 GPUs.",
+    "It generates and refines multiple tokens simultaneously to increase speed."
+   ]
+  },
+  "km": {
+   "title": "Lablup បានដាក់បង្ហាញ 'mir' ដែលជាម៉ូเดែលភាសា diffusion ដែលខ្លួនបានអភិវឌ្ឍដោយខ្លួនឯង",
+   "summary": "Lablup បានប្រកាសចេញនូវម៉ូដេលភាសា diffusion (dLLM) ដែលមានឈ្មោះថា 'mir' ដែលត្រូវបានអភិវឌ្ឍឡើងដោយប្រើប្រាស់បច្ចេកវិទ្យាផ្ទាល់ខ្លួន។ ម៉ូដេលនេះមានប៉ារ៉ាម៉ែត្រប្រហែល ១១,៩ ពាន់លាន និងត្រូវបានសិក្សាមុនលើតូខេនប្រហែល ២៨៨ ពាន់លាន ដោយប្រើប្រាស់បរិស្ថានកាតក្រាហ្វិក NVIDIA B200 ចំនួន ៦៤។ ម៉ូដេលភាសា diffusion អនុវត្តគោលការណ៍បង្កើតរូបភាពដោយបង្កើតនិងកែលម្អតូខេនច្រើនក្នុងពេលតែមួយ ដើម្បីបង្កើនល្បឿន។",
+   "impact": "វិធីសាស្ត្រម៉ូដេលភាសា diffusion ថ្មីនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវល្បឿនលឿនជាងមុន ខណៈពេលដែលរក្សាបាននូវលទ្ធផលដូចគ្នាធៀបនឹងវិធីសាស្ត្របុរាណ។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានប្រយោជន៍ពីប្រសិទ្ធភាពដែលបានកሻ្ដបឡើង។",
+   "keyPoints": [
+    "Lablup បានបញ្ចេញម៉ូដេលភាសា diffusion ដែលមានឈ្មោះថា 'mir'។",
+    "ម៉ូដេលនេះមានប៉ារ៉ាម៉ែត្រប្រហែល ១១,៩ ពាន់លាន។",
+    "វាត្រូវបានបណ្តុះបណ្តាលលើតូខេនប្រហែល ២៨៨ ពាន់លានដោយប្រើប្រាស់ NVIDIA B200 ចំនួន ៦៤។",
+    "វាបង្កើតនិងកែលម្អតូខេនច្រើនក្នុងពេលតែមួយដើម្បីបង្កើនល្បឿន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Lablup发布自主开发的扩散语言模型'mir'",
+   "summary": "Lablup于30日宣布推出了从零开始开发的扩散语言模型（dLLM）'mir'。这是Lablup利用独家技术开发的第一个语言模型，拥有约119亿个参数，并在64张NVIDIA B200环境中预训练了约2880亿个token。扩散语言模型应用了图像生成AI的扩散原理，能够同时生成并精炼多个token，在保持相同结果的同时提高了生成速度。",
+   "impact": "这种新的扩散语言模型方法可能会为开发者带来更高的生成速度，同时保持与传统逐个生成token方式相同的结果。技术用户可能会受益于AI文本生成工作负载效率的提升。",
+   "keyPoints": [
+    "Lablup发布了从零开始开发的扩散语言模型'mir'。",
+    "该模型拥有约119亿个参数。",
+    "在64张NVIDIA B200环境下预训练了约2880亿个token。",
+    "通过同时生成和精炼多个token来提高速度。"
+   ]
+  },
+  "ko": {
+   "title": "래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개",
+   "summary": "래블업은 프롬 스크래치 방식으로 개발한 디퓨전 언어 모델(dLLM) 'mir'를 30일 공개했다. 미르는 약 119억 개의 매개변수를 가지며 엔비디아 B200 64장 환경에서 약 2880억 토큰을 사전 학습했다. 디퓨전 언어 모델은 이미지 생성 AI의 확산 원리를 적용해 복수의 토큰을 동시에 생성하고 정제하며, 기존의 순차 생성 방식 대비 속도를 높였다.",
+   "impact": "새로운 디퓨전 언어 모델 방식은 기존의 토큰 단일 생성 방식과 동일한 결과를 유지하면서도 더 빠른 속도를 제공할 수 있어 개발자들에게 유용할 수 있다. 기술 사용자들은 AI 텍스트 생성 작업에서의 향상된 효율성의 혜택을 누릴 수 있다.",
+   "keyPoints": [
+    "래블업이 프롬 스크래치 방식으로 디퓨전 언어 모델 'mir'를 공개함.",
+    "모델의 매개변수는 약 119억 개 규모임.",
+    "엔비디아 B200 64장 환경에서 약 2880억 토큰을 사전 학습함.",
+    "복수의 토큰을 동시에 생성 및 정제하여 속도를 높임."
+   ]
+  }
+ }
+}

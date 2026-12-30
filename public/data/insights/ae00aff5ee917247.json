@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ae00aff5ee917247",
+ "contentHash": "2a1002a6b853fb7d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T07:58:08.035Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Modifying only about 1000 parameters, Zhejiang University and others reduced the Qwen3.5 repeated answering rate from 86.6% to 2.1%",
+   "summary": "Models sometimes calculate the correct answer only to restart solving at the end, a phenomenon that reverting to a previous checkpoint can eliminate but at the cost of losing newly learned solutions. Researchers from Zhejiang University, ShanghaiTech University, MaxLoop AI, and other institutions examined an alternative fix where an agent analyzes model behavior and writes programs to modify weights directly. The team conducted 48 condition-matched editing experiments on the Qwen3.5 series models to compare four strategies.",
+   "impact": "This approach could offer developers a more targeted way to fix model behaviors without discarding newly acquired problem-solving methods. It may provide security and technology teams with new techniques for directly adjusting model weights to correct repetitive output loops.",
+   "keyPoints": [
+    "Models can restart solving after finding the correct answer, which reverting checkpoints might fix but at the cost of losing new solutions.",
+    "Researchers from Zhejiang University, ShanghaiTech University, and MaxLoop AI explored letting an agent analyze behavior and modify weights.",
+    "The team ran 48 condition-matched editing experiments across Qwen3.5 models to compare four editing methods."
+   ]
+  },
+  "km": {
+   "title": "កែប្រែប៉ារ៉ាម៉ែត្រត្រឹមតែប្រមាណ ១០០០ សាកលវិទ្យាល័យ Zhejiang និងស្ថាប័នផ្សេងទៀតបានកាត់បន្ថយអត្រាការឆ្លើយដដែលៗរបស់ Qwen3.5 ពី ៨៦,៦% មកត្រឹម ២,១%",
+   "summary": "ម៉ូដែលជួនកាលគណនាចម្លើយបានត្រឹមត្រូវ ប៉ុន្តែបែរជាចាប់ផ្តើមដោះស្រាយសារជាថ្មីនៅចុងបញ្ចប់ ដែលការត្រឡប់ទៅចំណុចត្រួតពិនិត្យមុនអាចលុបបំបាត់បាតុភូតនេះ ប៉ុន្តែបាត់បង់ដំណោះស្រាយដែលទើបតែរៀន។ អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យ Zhejiang សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យា Shanghai និង MaxLoop AI បានពិនិត្យមើលវិធីសាស្ត្រជួសជុលជំនួសដោយឱ្យភ្នាក់ងារវិភាគឥរិយាបថម៉ូដែល និងសរសេរកម្មវិធីដើម្បីកែប្រែទម្ងន់ដោយផ្ទាល់។ ក្រុមការងារបានរៀបចំការពិសោធន៍កែសម្រួលការផ្គូផ្គងលក្ខខណ្ឌចំនួន ៤៨ លើម៉ូដែលស៊េរី Qwen3.5។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយដែលមានគោលដៅជាងមុនដើម្បីកែតម្រូវឥរិយាបថម៉ូដែលដោយមិនបោះបង់ចោលវិធីសាស្ត្រដោះស្រាយបញ្ហាដែលទើបទទួលបានថ្មី។ វាអាចផ្តល់ឱ្យក្រុមសន្តិបាត និងបច្ចេកវិទ្យាជាមួយនឹងបច្ចេកទេសថ្មីៗសម្រាប់ការលៃតម្រូវទម្ងន់ម៉ូដែលដោយផ្ទាល់។",
+   "keyPoints": [
+    "ម៉ូដែលអាចចាប់ផ្តើមដោះស្រាយសារជាថ្មីបន្ទាប់ពីរកឃើញចម្លើយត្រឹមត្រូវ ដែលការត្រឡប់ចំណុចត្រួតពិនិត្យអាចកែតម្រូវបាន ប៉ុន្តែបាត់បង់ចម្លើយថ្មី។",
+    "អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យ Zhejiang សាកលវិទ្យាល័យវិទ្យាសាស្ត្រ និងបច្ចេកវិទ្យា Shanghai និង MaxLoop AI បានស្វែងយល់ពីការឱ្យភ្នាក់ងារវិភាគឥរិយាបថនិងកែប្រែទម្ងន់។",
+    "ក្រុមការងារបានធ្វើការពិសោធន៍កែសម្រួលចំនួន ៤៨ លើម៉ូដែល Qwen3.5 ដើម្បីប្រៀបធៀបយុទ្ធសាស្ត្រចំនួនបួន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
+   "summary": "模型已经算出了正确答案，却在结尾重新开始解题，直接回退到上一个训练检查点可以消除这种现象但也会丢掉刚学会的解法。浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者考察了另一种修复方法，让智能体分析模型行为，编写程序直接修改权重。团队在 Qwen3.5 系列模型上安排了 48 次条件匹配的编辑实验，比较四种方法。",
+   "impact": "这种方法可以为开发人员提供一种更有针对性的方式来修复模型行为，而不会丢弃新获得的解题方法。它可能为安全和技术团队提供新技术，直接调整模型权重以纠正重复输出循环。",
+   "keyPoints": [
+    "模型可能在找到正确答案后重新开始解题，回退检查点能消除该现象但会丢失新解法。",
+    "浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者让智能体分析行为并修改权重。",
+    "团队在 Qwen3.5 系列模型上进行了 48 次条件匹配的编辑实验以比较四种策略。"
+   ]
+  },
+  "ko": {
+   "title": "약 1000개의 매개변수만 수정하여, 절강대 등 Qwen3.5 반복 답변율을 86.6%에서 2.1%로 낮춰",
+   "summary": "모델이 정답을 계산해 놓고도 마지막에 다시 문제 풀이를 시작하는 현상이 발생하며, 이전 학습 체크포인트로 돌아가면 이를 없앨 수 있지만 새로 배운 해법도 잃게 된다. 저장대(절강대), 상하이과기대, MaxLoop AI 등의 연구진은 에이전트가 모델의 행동을 분석하고 프로그램을 작성해 가중치를 직접 수정하는 다른 수정 방법을 검토했다. 연구팀은 Qwen3.5 시리즈 모델에서 48회의 조건 매칭 편집 실험을 진행하여 네 가지 전략을 비교했다.",
+   "impact": "이 접근 방식은 개발자에게 새로 획득한 문제 해결 방법을 버리지 않고도 모델의 행동을 수정할 수 있는 보다 표적화된 방법을 제공할 수 있다. 보안 및 기술 팀에 반복적인 출력 루프를 바로잡기 위해 모델 가중치를 직접 조정하는 새로운 기술을 제공할 수 있다.",
+   "keyPoints": [
+    "모델은 정답을 찾은 후 다시 풀이를 시작할 수 있으며, 체크포인트 되돌리기는 이를 해결할 수 있으나 새 해법을 잃게 된다.",
+    "저장대, 상하이과기대 및 MaxLoop AI의 연구원들은 에이전트가 행동을 분석하고 가중치를 수정하도록 하는 방안을 탐구했다.",
+    "연구팀은 Qwen3.5 모델에서 48회의 조건 매칭 편집 실험을 수행하여 네 가지 전략을 비교했다."
+   ]
+  }
+ }
+}
