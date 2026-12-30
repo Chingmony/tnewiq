@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c3b7e8c044bfb02a",
+ "contentHash": "4e24a71e7242f88d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T00:51:33.726Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+   "summary": "Amazon Connect Customer now allows contact center administrators to disable After Contact Work (ACW) for individual agents, enabling them to move straight to the next contact immediately. Previously, ACW applied globally to all contacts without options to skip it or use it selectively. Administrators can also allow agents to manually request ACW with a configurable timeout when follow-up tasks are necessary.",
+   "impact": "This update could help contact centers run leaner operations by routing routine callers directly to the next agent while allowing complex case handlers to request ACW as needed. Administrators may tailor these settings per channel based on specific agent roles.",
+   "keyPoints": [
+    "Administrators can disable After Contact Work for individual agents.",
+    "Agents can be configured to manually request ACW with a configurable timeout.",
+    "Settings can be applied per channel to match agent roles.",
+    "Available in all AWS commercial and AWS GovCloud (US-West) regions where Amazon Connect Customer is offered."
+   ]
+  },
+  "km": {
+   "title": "Amazon Connect Customer ឥឡូវនេះអនុញ្ញាតឱ្យអ្នកបិទការងារបន្ទាប់ពីទំនាក់ទំនងសម្រាប់ភ្នាក់ងារនីមួយៗ",
+   "summary": "Amazon Connect Customer ឥឡូវនេះអនុញ្ញាតឱ្យអ្នកគ្រប់គ្រងមជ្ឈមណ្ឌលទំនាក់ទំនងបិទការងារបន្ទាប់ពីទំនាក់ទំនងសម្រាប់ភ្នាក់ងារនីមួយៗ ដូច្នេះភ្នាក់ងារអាចបន្តទៅទំនាក់ទំនងបន្ទាប់ភ្លាមៗ។ កាលពីមុន ការងារបន្ទាប់ពីទំនាក់ទំនងត្រូវបានអនុវត្តចំពោះរាល់ទំនាក់ទំនងទាំងអស់ដោយគ្មានជម្រើសរំលងនោះទេ។ អ្នកគ្រប់គ្រងក៏អាចអនុញ្ញាតឱ្យភ្នាក់ងារស្នើសុំការងារបន្ទាប់ពីទំនាក់ទំនងដោយដៃជាមួយនឹងពេលកំណត់ដែលអាចកំណត់រចនាសម្ព័ន្ធបានផងដែរ។",
+   "impact": "ការអាប់ដេតនេះអាចជួយឱ្យមជ្ឈមណ្ឌលទំនាក់ទំនងដំណើរការបានស្រួលជាងមុន និងអនុញ្ញាតឱ្យអ្នកគ្រប់គ្រងកំណត់រចនាសម្ព័ន្ធការកំណត់ទាំងនេះតាមរយៈឆានែលដោយផ្អែកលើតួនាទីរបស់ភ្នាក់ងារ។",
+   "keyPoints": [
+    "អ្នកគ្រប់គ្រងអាចបិទការងារបន្ទាប់ពីទំនាក់ទំនងសម្រាប់ភ្នាក់ងារនីមួយៗ។",
+    "ភ្នាក់ងារអាចស្នើសុំការងារបន្ទាប់ពីទំនាក់ទំនងដោយដៃ។",
+    "ការកំណត់អាចត្រូវបានអនុវត្តក្នុងមួយឆានែល។",
+    "មាននៅក្នុងតំបន់ AWS ពាណិជ្ជកម្ម និង AWS GovCloud ទាំងអស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon Connect Customer 现在允许您为单个代理禁用接触后工作",
+   "summary": "Amazon Connect Customer 现在允许联络中心管理员为单个代理禁用接触后工作（ACW），使代理在通话结束后能够立即转入下一个联络。以前，ACW 适用于所有联络，无法跳过或按需使用。管理员现在还可以允许代理在需要后续工作时，通过可配置的超时时间手动请求 ACW。",
+   "impact": "此更新可以帮助联络中心精简运营，使处理常规高容量呼叫的代理直接转入下一个联络，而处理复杂联络的代理可以请求 ACW。管理员可以根据代理的角色按渠道应用这些设置。",
+   "keyPoints": [
+    "管理员可以为个别代理禁用接触后工作。",
+    "可以允许代理通过可配置的超时时间手动请求 ACW。",
+    "管理员可以按渠道应用这些设置以适应代理的角色。",
+    "适用于提供 Amazon Connect Customer 的所有 AWS 商业和 AWS GovCloud 区域。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon Connect Customer, 이제 개별 상담원에 대해 상담 후 작업 비활성화 허용",
+   "summary": "Amazon Connect Customer는 이제 콜센터 관리자가 개별 상담원에 대해 상담 후 작업(ACW)을 비활성화하여 상담이 종료되는 즉시 다음 상담으로 바로 이동할 수 있도록 지원합니다. 이전에는 ACW가 모든 상담에 일괄 적용되었으며 건너뛸 방법이 없었습니다. 관리자는 이제 후속 작업이 필요할 때 설정 가능한 시간 초과와 함께 상담원이 수동으로 ACW를 요청할 수 있도록 허용할 수도 있습니다.",
+   "impact": "이 업데이트를 통해 콜센터는 반복적인 대량 통화를 처리하는 상담원을 다음 연락으로 즉시 이동시켜 보다 효율적인 운영을 할 수 있으며, 복잡한 사례를 처리하는 상담원은 ACW를 요청할 수 있습니다. 관리자는 상담원의 역할에 따라 채널별로 이러한 설정을 적용할 수 있습니다.",
+   "keyPoints": [
+    "관리자는 개별 상담원에 대한 상담 후 작업을 비활성화할 수 있습니다.",
+    "상담원은 설정 가능한 시간 초과와 함께 수동으로 ACW를 요청할 수 있습니다.",
+    "관리자는 상담원 역할에 따라 채널별로 설정을 적용할 수 있습니다.",
+    "Amazon Connect Customer가 제공되는 모든 AWS 상용 및 AWS GovCloud 리전에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

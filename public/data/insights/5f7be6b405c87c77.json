@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5f7be6b405c87c77",
+ "contentHash": "df812d9b4f76439c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T00:54:52.634Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "summary": "Anthropic removed an undisclosed module named Umber Finch from the Claude Desktop app after facing backlash over the feature silently gathering device information. Discovered by developer WildVariable, the module performed numerous system queries and collected hardware, security, and user activity data. Anthropic stated that the module was part of a fraud prevention test.",
+   "impact": "This incident highlights privacy concerns regarding background device telemetry in desktop applications. Users and security teams may scrutinize similar desktop applications more closely for undisclosed data collection modules.",
+   "keyPoints": [
+    "Anthropic removed the Umber Finch module from the Claude Desktop app.",
+    "The module performed 153 native system queries and generated 136 data fields.",
+    "Collected information included hardware specifications, security software, and user activity.",
+    "Anthropic described the module as a fraud prevention test."
+   ]
+  },
+  "km": {
+   "title": "Anthropic ដកចេញមុខងារ Claude ដែលបានស្កេនឧបករណ៍របស់អ្នកដោយស្ងៀមស្ងាត់",
+   "summary": "Anthropic បានដកម៉ូឌុល Umber Finch ចេញពីកម្មវិធី Claude Desktop បន្ទាប់ពីមានការរិះគន់ជុំវិញមុខងារប្រមូលព័ត៌មានឧបករណ៍ដោយស្ងៀមស្ងាត់។ អ្នកអភិវឌ្ឍន៍ WildVariable បានរកឃើញថា ម៉ូឌុលនេះបានធ្វើសំណួរប្រព័ន្ធ និងប្រមូលទិន្នន័យhardware សុវត្ថិភាព និងសកម្មភាពអ្នកប្រើប្រាស់។ Anthropic បានបញ្ជាក់ថា វាគឺជាការធ្វើតេស្តបង្ការការក្លែងបន្លំ។",
+   "impact": "ព្រឹត្តិការណ៍នេះបង្ហាញពីបញ្ហាប្រឈមផ្នែកឯកជនភាពទាក់ទងនឹងការប្រមូលទិន្នន័យឧបករណ៍នៅក្នុងកម្មវិធីកុំព្យូទ័រ។ អ្នកប្រើប្រាស់និងក្រុមសន្តិសុខអាចនឹងពិនិត្យមើលកម្មវិធីស្រដៀងគ្នានេះឱ្យបានដិតដល់ជាងមុន។",
+   "keyPoints": [
+    "Anthropic បានដកម៉ូឌុល Umber Finch ចេញពី Claude Desktop ។",
+    "ម៉ូឌុលនេះបានធ្វើសំណួរប្រព័ន្ធចំនួន ១៥៣ និងបង្កើតទិន្នន័យចំនួន ១៣៦ ចំណុច។",
+    "ព័ត៌មានដែលបានប្រមូលរួមមានលក្ខណៈបច្ចេកទេស hardware កម្មវិធីសុវត្ថិភាព និងសកម្មភាពអ្នកប្រើប្រាស់។",
+    "Anthropic បានអះអាងថាវាគឺជាការធ្វើតេស្តទប់ស្កាត់ការក្លែងបន្លំ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Anthropic 移除了静默扫描设备的 Claude 功能",
+   "summary": "在面临关于该功能静默收集设备信息的强烈反对后，Anthropic 从 Claude Desktop 应用中移除了一个未公开的名为 Umber Finch 的模块。中国开发者 WildVariable 发现该模块对其电脑进行了大量的原生系统查询，并生成了包含众多数据字段的报告。Anthropic 在更新的支持文章中表示，该模块是一项欺诈防范测试。",
+   "impact": "这一事件突显了用户对桌面应用程序中后台设备遥测技术的隐私担忧。开发人员和安全团队可能会对类似软件中未公开的数据收集模块进行更严格的审查。",
+   "keyPoints": [
+    "Anthropic 从 Claude Desktop 应用中移除了 Umber Finch 模块。",
+    "该模块执行了大量的原生系统查询并生成了数据报告。",
+    "收集的信息包括硬件规格、安全软件和用户活动。",
+    "Anthropic 称该模块是一项欺诈防范测试。"
+   ]
+  },
+  "ko": {
+   "title": "Anthropic, 사용자의 기기를 몰래 스캔하던 Claude 기능 제거",
+   "summary": "Anthropic은 기기 정보를 몰래 수집하는 기능에 대한 반발이 거세진 후 Claude Desktop 앱에서 Umber Finch 모듈을 제거했습니다. 개발자 WildVariable이 발견한 이 모듈은 PC에 대한 수많은 시스템 쿼리를 수행하고 하드웨어, 보안 소프트웨어, 사용자 활동 데이터를 수집했습니다. Anthropic은 이 모듈이 사기 방지 테스트의 일환이었다고 밝혔습니다.",
+   "impact": "이번 사건은 데스크톱 애플리케이션의 백그라운드 기기 원격 측정과 관련된 프라이버시 우려를 부각합니다. 개발자와 보안 팀은 유사한 애플리케이션의 숨겨진 데이터 수집 모듈을 더욱 엄격하게 검토할 수 있습니다.",
+   "keyPoints": [
+    "Anthropic이 Claude Desktop 앱에서 Umber Finch 모듈을 제거했습니다.",
+    "해당 모듈은 다수의 네이티브 시스템 쿼리를 수행하고 데이터 보고서를 생성했습니다.",
+    "수집된 정보에는 하드웨어 사양, 보안 소프트웨어, 사용자 활동이 포함되었습니다.",
+    "Anthropic은 이 모듈이 사기 방지 테스트였다고 설명했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9b064897a592f374",
+ "contentHash": "86e2e3a6a37b33c7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T00:54:22.858Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "summary": "Livewire has released patches for a critical security flaw that could allow remote code execution if successfully exploited. The vulnerability is tracked as GHSA-cj62-77f8-5j8p and does not have a CVE identifier. It stems from a shortcoming involving the use of unvalidated external input.",
+   "impact": "This vulnerability could matter to developers and security teams because unauthenticated attackers might exploit it to execute arbitrary PHP code. Upgrading to the patched version could help mitigate this risk.",
+   "keyPoints": [
+    "Livewire released patches for a critical security flaw.",
+    "The vulnerability is tracked as GHSA-cj62-77f8-5j8p without a CVE identifier.",
+    "It can potentially result in remote code execution.",
+    "The issue arises from the use of unvalidated external input."
+   ]
+  },
+  "km": {
+   "title": "Laravel Livewire បញ្ចេញដំណោះស្រាយចន្លោះប្រហោងកម្រិតធ្ងន់ធ្ងរដែលអនុញ្ញាតឱ្យជនខិលខូចធ្វើការប្រតិបត្តិកូដ PHP",
+   "summary": "Livewire បានបញ្ចេញបំណះសុវត្ថិភាពសម្រាប់ចន្លោះប្រហោងកម្រិតធ្ងន់ធ្ងរ ដែលអាចនាំឱ្យមានការប្រតិបត្តិកូដពីចម្ងាយប្រសិនបើត្រូវបានទាញយកប្រយោជន៍ដោយជោគជ័យ។ ចន្លោះប្រហោងនេះត្រូវបានតាមដានដោយលេខសម្គាល់ GHSA-cj62-77f8-5j8p ហើយមិនមានលេខសម្គាល់ CVE នោះទេ។ វាគឺជាបញ្ហាដែលកើតចេញពីការប្រើប្រាស់ទិន្នន័យបញ្ចូលពីខាងក្រៅដែលមិនបានត្រួតពិនិត្យ។",
+   "impact": "បញ្ហានេះអាចមានសារៈសំខាន់សម្រាប់អ្នកអភិវឌ្ឍន៍ និងក្រុមសុវត្ថិភាព ដោយសារអ្នកវាយប្រហារអាចឆ្លៀតយកប្រយោជន៍ដើម្បីប្រតិបត្តិកូដ PHP ។ ការអាប់ដេតអាចជួយកាត់បន្ថយហានិភ័យនេះ។",
+   "keyPoints": [
+    "Livewire បានចេញបំណះសម្រាប់ចន្លោះប្រហោងសុវត្ថិភាពធ្ងន់ធ្ងរ។",
+    "ចន្លោះប្រហោងនេះត្រូវបានតាមដានក្រោមលេខ GHSA-cj62-77f8-5j8p។",
+    "វាអាចបណ្តាលឱ្យមានការប្រតិបត្តិកូដពីចម្ងាយ។",
+    "បញ្ហានេះកើតចេញពីការប្រើប្រាស់ទិន្នន័យបញ្ចូលពីខាងក្រៅដែលខ្វះការត្រួតពិនិត្យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Laravel Livewire 修复了可能允许未认证攻击者执行 PHP 代码的严重漏洞",
+   "summary": "Laravel 的全栈框架 Livewire 已发布补丁，修复了一个严重的安全性漏洞。如果被成功利用，该漏洞可能会导致远程代码执行。该漏洞没有 CVE 编号，但通过 GitHub Security Advisories 标识符 GHSA-cj62-77f8-5j8p 进行追踪，源于使用未经验证的外部输入所产生的问题。",
+   "impact": "对于开发者和安全团队而言，此漏洞可能非常重要，因为未经身份验证的攻击者可能会利用它来执行代码。及时应用补丁可以防范潜在的远程代码执行风险。",
+   "keyPoints": [
+    "Livewire 为严重的安全性漏洞发布了补丁。",
+    "该漏洞由 GHSA-cj62-77f8-5j8p 追踪且没有 CVE 编号。",
+    "漏洞利用成功可能导致远程代码执行。",
+    "该问题源于使用未经验证的外部输入。"
+   ]
+  },
+  "ko": {
+   "title": "Laravel Livewire, 인증되지 않은 공격자가 PHP 코드를 실행할 수 있는 치명적 결함 패치",
+   "summary": "Laravel용 풀스택 프레임워크인 Livewire가 성공적으로 악용될 경우 원격 코드 실행으로 이어질 수 있는 치명적인 보안 결함에 대한 패치를 발표했습니다. 이 취약점은 CVE 식별자가 없으며 GitHub Security Advisories 식별자 GHSA-cj62-77f8-5j8p로 추적됩니다. 이는 검증되지 않은 외부 입력 사용으로 인해 발생하는 결함으로 설명됩니다.",
+   "impact": "이 취약점은 인증되지 않은 공격자가 임의의 코드를 실행하는 데 악용될 수 있으므로 개발자와 보안 팀에게 중요할 수 있습니다. 패치 적용을 통해 잠재적인 위험을 완화할 수 있습니다.",
+   "keyPoints": [
+    "Livewire가 치명적인 보안 결함에 대한 패치를 발표했습니다.",
+    "해당 취약점은 CVE 식별자 없이 GHSA-cj62-77f8-5j8p로 추적됩니다.",
+    "원격 코드 실행을 초래할 수 있습니다.",
+    "검증되지 않은 외부 입력의 사용으로 인해 발생합니다."
+   ]
+  }
+ }
+}

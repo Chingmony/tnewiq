@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8f95ec3f833552e8",
+ "contentHash": "f04c1d416a7b2aca",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T00:51:23.832Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "summary": "Kubernetes v1.38 introduces major performance improvements aimed at reducing memory allocations within the kube-apiserver. By cutting overall per-request bytes allocated by 30% and update and patch allocations by 40%, the update scales write throughput without modifying etcd. These optimizations lifted the healthy write ceiling for Pod objects from 1,800 QPS to 4,800 QPS and reduced API server CPU usage at 1,000 QPS by 54%.",
+   "impact": "Administrators and developers managing large clusters could experience significantly better control plane stability and higher write throughput during traffic bursts. The reduction in memory allocations may alleviate Go garbage collection bottlenecks and allow clusters to handle larger resource footprints more efficiently.",
+   "keyPoints": [
+    "Per-request bytes allocated were reduced by 30% in Kubernetes v1.38.",
+    "Update and patch allocations dropped by 40%, while watch allocations fell by 73%.",
+    "Pod object write ceilings increased 2.7 times from 1,800 QPS to 4,800 QPS.",
+    "API server CPU usage at 1,000 QPS was cut by 54%."
+   ]
+  },
+  "km": {
+   "title": "Kubernetes v1.38៖ ការពង្រីកល្បឿនសរសេររបស់ API Server តាមរយៈការកាត់បន្ថយការបែងចែកអង្គចងចាំ",
+   "summary": "Kubernetes v1.38 ណែនាំពីការកែលម្អដំណើរការដ៏សំខាន់ក្នុងគោលបំណងកាត់បន្ថយការបែងចែកអង្គចងចាំនៅក្នុង kube-apiserver។ តាមរយៈការកាត់បន្ថយចំនួនបាយត៍ដែលបានបែងចែកក្នុងមួយសំណើចំនួន 30% និងការកាត់បន្ថយការបែងចែកសម្រាប់ការអាប់ដេតនិងការបិទបាំងចំនួន 40% ការធ្វើបច្ចុប្បន្នភាពនេះបានពង្រីកល្បឿនសរសេរដោយមិនចាំបាច់កែប្រែ etcd នោះទេ។ ការធ្វើឱ្យប្រសើរឡើងទាំងនេះបានជំរុញកម្រិតសរសេរអតិបរមាសម្រាប់ Pod ពី 1,800 QPS ដល់ 4,800 QPS និងបានកាត់បន្ថយការប្រើប្រាស់ស៊ីភីយូរបស់ API server ក្នុងអត្រា 1,000 QPS ចំនួន 54%។",
+   "impact": "អ្នកគ្រប់គ្រងនិងអ្នកអភិវឌ្ឍន៍ដែលគ្រប់គ្រង Server ឬ Cluster ទំហំធំ អាចទទួលបានស្ថិរភាពផ្នែកគ្រប់គ្រងកាន់តែប្រសើរ និងល្បឿនសរសេរខ្ពស់ជាងមុនក្នុងអំឡុងពេលមានចរាចរណ៍មមាញឹកខ្លាំង។ ការកាត់បន្ថយការបែងចែកអង្គចងចាំអាចជួយសម្រាលបញ្ហាប្រឈមរបស់ Go garbage collector និងអនុញ្ញាតឱ្យ Cluster ដោះស្រាយទំហំធនធានធំជាងមុនដោយមានប្រសិទ្ធភាព។",
+   "keyPoints": [
+    "ចំនួនបាយត៍ដែលបានបែងចែកក្នុងមួយសំណើត្រូវបានកាត់បន្ថយ 30% នៅក្នុង Kubernetes v1.38។",
+    "ការបែងចែកសម្រាប់ការអាប់ដេតនិងការបិទបាំងបានធ្លាក់ចុះ 40% ចំណែកឯការបែងចែកការតាមដានធ្លាក់ចុះ 73%。",
+    "ដែនកំណត់សរសេរសម្រាប់វត្ថុ Pod បានកើនឡើង 2.7 ដងពី 1,800 QPS ដល់ 4,800 QPS។",
+    "ការប្រើប្រាស់ស៊ីភីយូរបស់ API server នៅអត្រា 1,000 QPS ត្រូវបានកាត់បន្ថយ 54%。"
+   ]
+  },
+  "zh-CN": {
+   "title": "Kubernetes v1.38：通过减少内存分配提升 API Server 写入吞吐量",
+   "summary": "Kubernetes v1.38 引入了重大的性能改进，旨在减少 kube-apiserver 中的内存分配。通过将每个请求的总分配字节数降低 30%，并将更新和修补分配降低 40%，该版本在不更改 etcd 的情况下扩展了写入吞吐量。这些优化将 Pod 对象的健康写入上限从 1,800 QPS 提升至 4,800 QPS，并在 1,000 QPS 下将 API 服务器的 CPU 消耗减少了 54%。",
+   "impact": "管理大型集群的管理员和开发人员可能会体验到更好的控制平面稳定性和更高的写入吞吐量。内存分配的减少可能会缓解 Go 垃圾回收的瓶颈，并使集群能够更高效地处理更大的资源规模。",
+   "keyPoints": [
+    "在 Kubernetes v1.38 中，每个请求分配的字节数减少了 30%。",
+    "更新和修补分配减少了 40%，监听分配减少了 73%。",
+    "Pod 对象的写入上限提升了 2.7 倍，从 1,800 QPS 增至 4,800 QPS。",
+    "在 1,000 QPS 下，API 服务器的 CPU 消耗降低了 54%。"
+   ]
+  },
+  "ko": {
+   "title": "Kubernetes v1.38: 메모리 할당 절감을 통한 API Server 쓰기 처리량 확장",
+   "summary": "Kubernetes v1.38은 kube-apiserver 내의 메모리 allocation을 줄이는 데 초점을 맞춘 주요 성능 개선 사항을 도입했습니다. 요청당 할당되는 전체 바이트를 30% 줄이고 업데이트 및 패치 allocation을 40% 줄임으로써, 이 릴리스는 etcd를 변경하지 않고도 쓰기 처리량을 확장했습니다. 이러한 최적화로 Pod 객체의 정상 쓰기 상한선이 1,800 QPS에서 4,800 QPS로 2.7배 증가했으며, 1,000 QPS에서의 API 서버 CPU 사용량은 54% 감소했습니다.",
+   "impact": "대규모 클러스터를 관리하는 관리자와 개발자는 트래픽 폭증 시 더 나은 제어 플레인 안정성과 향상된 쓰기 처리량을 경험할 수 있습니다. 메모리 allocation 감소는 Go 가비지 컬렉션 병목 현상을 완화하고 클러스터가 더 큰 리소스 규모를 효율적으로 처리할 수 있도록 도울 수 있습니다.",
+   "keyPoints": [
+    "Kubernetes v1.38에서는 요청당 할당된 바이트가 30% 감소했습니다.",
+    "업데이트 및 패치 allocation은 40%, 감시 allocation은 73% 감소했습니다.",
+    "Pod 객체 쓰기 상한선이 1,800 QPS에서 4,800 QPS로 2.7배 증가했습니다.",
+    "1,000 QPS에서의 API 서버 CPU 사용량이 54% 감소했습니다."
+   ]
+  }
+ }
+}

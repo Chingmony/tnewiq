@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "de7af41a0586752a",
+ "contentHash": "1a1bc85871a05a10",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T00:54:12.997Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "summary": "Researchers at Ikotas Labs demonstrated a Linux kernel flaw that allows public IPv6 internet traffic to reach an SSH service blocked by the server's own firewall. The vulnerability is called BunkerBuster and is tracked as CVE-2026-157642. It requires a separate fix from an earlier IPv6 firewall bypass patched earlier this month.",
+   "impact": "Security teams and administrators managing Linux servers with IPv6 firewalls could be affected by this bypass vulnerability. A dedicated fix may be necessary to properly secure blocked services from public internet access.",
+   "keyPoints": [
+    "A Linux kernel flaw called BunkerBuster was demonstrated by researchers at Ikotas Labs.",
+    "The vulnerability is tracked as CVE-2026-157642.",
+    "It allows public IPv6 internet traffic to bypass firewall rules and reach SSH services."
+   ]
+  },
+  "km": {
+   "title": "កំហុសខឺណែល Linux ថ្មី «BunkerBuster» អនុញ្ញាតឱ្យអ្នកវាយប្រហារចូលទៅដល់សេវាកម្មដែលត្រូវបានបិទខ្ទប់ដោយច្បាប់ ፋយាវ៉อล IPv6",
+   "summary": "អ្នកស្រាវជ្រាវនៅក្រុមហ៊ុនសន្តិសុខ Ikotas Labs បានបង្ហាញពីកំហុសខឺណែល Linux មួយដែលអនុញ្ញាតឱ្យចរាចរណ៍ពីអ៊ីនធឺណិតសាធារណៈ IPv6 អាចចូលទៅដល់សេវាកម្ម SSH ដែលត្រូវបានបិទខ្ទប់ដោយ ፋយាវ៉ុលរបស់ម៉ាស៊ីនបម្រើផ្ទាល់។ កំហុសនេះត្រូវបានគេហៅថា BunkerBuster និងមានលេខសម្គាល់ CVE-2026-157642។ វាត្រូវការដំណោះស្រាយដាច់ដោយឡែកពីការរំលង ፋយាវ៉ុល IPv6 មុននេះ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកគ្រប់គ្រងម៉ាស៊ីនបម្រើ Linux ដែលប្រើប្រាស់ ፋយាវ៉ុល IPv6 អាចនឹងរងផលប៉ះពាល់ដោយសារភាពខ្សោយនៃការរំលងនេះ។ ដំណោះស្រាយដាច់ដោយឡែកមួយអាចជាការចាំបាច់ដើម្បីការពារសេវាកម្មដែលត្រូវបានបិទខ្ទប់ពីការចូលប្រើប្រាស់តាមអ៊ីនធឺណិតសាធារណៈ។",
+   "keyPoints": [
+    "កំហុសខឺណែល Linux ហៅថា BunkerBuster ត្រូវបានបង្ហាញដោយអ្នកស្រាវជ្រាវនៅ Ikotas Labs។",
+    "ភាពខ្សោយនេះត្រូវបានតាមដានក្រោមលេខសម្គាល់ CVE-2026-157642។",
+    "វាអនុញ្ញាតឱ្យចរាចរណ៍អ៊ីនធឺណិតសាធារណៈ IPv6 ឆ្លងកាត់ច្បាប់ ፋយាវ៉ុលដើម្បីទៅដល់សេវាកម្ម SSH។"
+   ]
+  },
+  "zh-CN": {
+   "title": "新的“BunkerBuster”Linux内核漏洞允许攻击者访问被IPv6防火墙规则阻止的服务",
+   "summary": "安全研究公司Ikotas Labs的研究人员昨天演示了一个Linux内核漏洞，该漏洞可使来自公共IPv6互联网的流量到达被服务器自身防火墙阻止的SSH服务。该漏洞被称为BunkerBuster，编号为CVE-2026-157642。它需要一个独立于本月早些时候修补的早期IPv6防火墙绕过漏洞的修复程序。",
+   "impact": "管理带有IPv6防火墙的Linux服务器的安全团队和管理员可能会受到该漏洞的影响。可能需要专门的修复程序来妥善保护被阻止的服务免受公共互联网访问。",
+   "keyPoints": [
+    "Ikotas Labs的研究人员演示了一个名为BunkerBuster的Linux内核漏洞。",
+    "该漏洞被跟踪为CVE-2026-157642。",
+    "它允许公共IPv6互联网流量绕过防火墙规则并到达SSH服务。"
+   ]
+  },
+  "ko": {
+   "title": "IPv6 방화벽 규칙에 의해 차단된 서비스에 공격자가 접근할 수 있게 하는 새로운 \"BunkerBuster\" Linux 커널 취약점",
+   "summary": "보안 연구 회사인 Ikotas Labs의 연구원들은 공용 IPv6 인터넷의 트래픽이 서버 자체 방화벽에 의해 차단된 SSH 서비스에 도달할 수 있게 하는 Linux 커널 결함을 시연했습니다. BunkerBuster라고 불리는 이 결함은 CVE-2026-157642로 추적됩니다. 이는 이달 초에 패치된 이전의 IPv6 방화벽 우회 문제와는 별개의 수정이 필요합니다.",
+   "impact": "IPv6 방화벽을 사용하는 Linux 서버를 관리하는 보안 팀과 관리자는 이 우회 취약점의 영향을 받을 수 있습니다. 차단된 서비스를 공용 인터넷 액세스로부터 적절하게 보호하기 위해 별도의 수정 사항이 필요할 수 있습니다.",
+   "keyPoints": [
+    "Ikotas Labs의 연구원들이 BunkerBuster라는 Linux 커널 결함을 시연했습니다.",
+    "이 취약점은 CVE-2026-157642로 추적됩니다.",
+    "공용 IPv6 인터넷 트래픽이 방화벽 규칙을 우회하여 SSH 서비스에 도달할 수 있게 합니다."
+   ]
+  }
+ }
+}

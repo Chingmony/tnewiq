@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3253d75357bb7014",
+ "contentHash": "637656d735c76841",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T00:51:44.279Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+   "summary": "Amazon RDS Blue/Green Deployments now allow users to encrypt the green environment using a different AWS KMS key than the blue environment. This enables encrypting previously unencrypted databases or changing KMS keys for encrypted databases. The green environment stays in sync through replication, allowing switchover with minimal downtime compared to traditional snapshot and restore methods.",
+   "impact": "This feature could help database administrators and developers update encryption configurations and meet compliance requirements without experiencing extended production downtime. Teams may save time and effort by avoiding manual snapshot and restore coordination.",
+   "keyPoints": [
+    "Supports encrypting the green environment with a different AWS KMS key than the blue environment.",
+    "Allows changing encryption for Amazon Aurora and Amazon RDS engines across all AWS Regions.",
+    "Replication keeps the green environment in sync for a minimal downtime switchover.",
+    "Accessible via the AWS Management Console, AWS CLI, and AWS SDKs."
+   ]
+  },
+  "km": {
+   "title": "Amazon RDS Blue/Green Deployments ឥឡូវនេះគាំទ្រការផ្លាស់ប្តូរការអ៊ិនគ្រីបមូលដ្ឋានទិន្នន័យដោយមានការរអាក់រអួលតិចតួច",
+   "summary": "Amazon RDS Blue/Green Deployments ឥឡូវនេះអនុញ្ញាតឱ្យអ្នកប្រើប្រាស់អ៊ិនគ្រីបបរិយាកាសពណ៌បៃតងដោយប្រើសោ AWS KMS ផ្សេងពីបរិយាកាសពណ៌ខៀវ។ មុខងារនេះអាចឱ្យអ្នកអ៊ិនគ្រីបមូលដ្ឋានទិន្នន័យដែលមិនទាន់បានអ៊ិនគ្រីប ឬផ្លាស់ប្តូរសោ KMS សម្រាប់មូលដ្ឋានទិន្នន័យដែលបានអ៊ិនគ្រីបស្រាប់។ បរិយាកាសពណ៌បៃតងរក្សាភាពស៊ីសង្វាក់គ្នាជាមួយបរិយាកាសពណ៌ខៀវតាមរយៈការចម្លងទិន្នន័យ ដែលអនុញ្ញាតឱ្យប្តូរការប្រើប្រាស់ដោយមានការរអាក់រអួលតិចតួច។",
+   "impact": "លក្ខណៈពិសេសនេះអាចជួយអ្នកគ្រប់គ្រងមូលដ្ឋានទិន្នន័យ និងអ្នកអភិវឌ្ឍន៍ក្នុងការអាប់ដេតការកំណត់រចនាសម្ព័ន្ធអ៊ិនគ្រីបដោយមិនចាំបាច់មានពេលឈប់ដំណើរការយូរ។ ក្រុមការងារអាចសន្សំសំចៃពេលវេលាដោយជៀសវាងការសម្របសម្រួលការថតរូបភាពសតិ និងការស្តារឡើងវិញដោយដៃ។",
+   "keyPoints": [
+    "គាំទ្រការអ៊ិនគ្រីបបរិយាកាសពណ៌បៃតងជាមួយនឹងសោ AWS KMS ផ្សេងពីបរិយាកាសពណ៌ខៀវ។",
+    "អនុញ្ញាតឱ្យផ្លាស់ប្តូរការអ៊ិនគ្រីបសម្រាប់ម៉ាស៊ីន Amazon Aurora និង Amazon RDS គ្រប់តំបន់ AWS ។",
+    "ការចម្លងទិន្នន័យជួយឱ្យបរិយាកាសពណ៌បៃតងមានភាពស៊ីសង្វាក់គ្នាសម្រាប់ការប្តូរដែលមានការរអាក់រអួលតិចតួច។",
+    "អាចប្រើប្រាស់បានតាមរយៈ AWS Management Console, AWS CLI និង AWS SDKs ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon RDS 蓝绿部署现已支持以最短停机时间更改数据库加密",
+   "summary": "Amazon RDS 蓝绿部署现在支持使用与蓝色环境不同的 AWS KMS 密钥来加密绿色环境。您可以使用此功能将未加密的数据库加密，或者将已加密数据库的 KMS 密钥更改为另一个密钥。绿色环境通过复制与蓝色环境保持同步，从而能够以最短的停机时间进行切换。",
+   "impact": "此功能可以帮助开发人员和数据库管理员在满足合规要求的同时更新加密配置，而不会遭遇长时间的生产停机。团队可以通过避免手动快照和还原操作来节省时间和精力。",
+   "keyPoints": [
+    "支持使用与蓝色环境不同的 AWS KMS 密钥加密绿色环境。",
+    "适用于所有 AWS 区域中的 Amazon Aurora 和 Amazon RDS 数据库引擎。",
+    "通过复制保持绿色环境同步，实现极少停机时间的切换。",
+    "可通过 AWS Management Console、AWS CLI 或 AWS SDKs 进行使用。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon RDS 블루/그린 배포, 최소한의 가동 중단 시간으로 데이터베이스 암호화 변경 지원",
+   "summary": "Amazon RDS 블루/그린 배포는 이제 블루 환경과 다른 AWS KMS 키를 사용하여 그린 환경을 암호화하는 기능을 지원합니다. 이를 통해 암호화되지 않은 데이터베이스를 암호화하거나 암호화된 데이터베이스의 KMS 키를 변경할 수 있습니다. 그린 환경은 복제를 통해 블루 환경과 동기화된 상태를 유지하며 최소한의 가동 중단 시간으로 전환할 수 있습니다.",
+   "impact": "이 기능은 개발자와 데이터베이스 관리자가 장기적인 프로덕션 가동 중단 없이 암호화 구성을 업데이트할 수 있도록 도와줍니다. 팀은 수동 스냅샷 및 복원 조율을 피하여 시간과 노력을 절약할 수 있습니다.",
+   "keyPoints": [
+    "블루 환경과 다른 AWS KMS 키로 그린 환경을 암호화하는 기능 지원",
+    "모든 AWS 리전의 Amazon Aurora 및 Amazon RDS 엔진에서 사용 가능",
+    "복제를 통해 그린 환경을 동기화하여 최소한의 가동 중단 시간으로 전환 수행",
+    "AWS Management Console, AWS CLI 또는 AWS SDK를 통해 이용 가능"
+   ]
+  }
+ }
+}
