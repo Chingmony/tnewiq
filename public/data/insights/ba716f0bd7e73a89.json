@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ba716f0bd7e73a89",
+ "contentHash": "05415ce756ffe30a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T16:15:51.281Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "summary": "UniFi released security updates to address 10 security flaws in UniFi OS. These include critical bugs that could be exploited to expose sensitive information and bypass authentication. Among them is CVE-2026-162355, an external control of file name or path vulnerability with a CVSS score of 9.6.",
+   "impact": "Security teams and administrators using UniFi OS could face risks if systems are left unpatched, as these critical and high-severity flaws may allow attackers to bypass authentication or expose sensitive information. Applying the provided security updates may help mitigate these vulnerabilities.",
+   "keyPoints": [
+    "UniFi released security updates fixing 10 security flaws in UniFi OS.",
+    "Vulnerabilities include critical bugs allowing authentication bypass and sensitive information exposure.",
+    "CVE-2026-162355 is an external control of file name or path vulnerability with a CVSS score of 9.6."
+   ]
+  },
+  "km": {
+   "title": "Ubiquiti ធ្វើបច្ចុប្បន្នភាពកំហុសខ្សោយផ្ទៀងផ្ទាត់សិទ្ធិដ៏សំខាន់នៅក្នុង UniFi Routers, Gateways និង Firewalls",
+   "summary": "UniFi បានចេញផ្សាយបច្ចុប្បន្នភាពសុវត្ថិភាពដើម្បីដោះស្រាយកំហុសសុវត្ថិភាពចំនួន ១០ នៅក្នុង UniFi OS ដែលរួមមានកំហុសសំខាន់ៗអាចត្រូវបានប្រើប្រាស់ដើម្បីទម្លាយព័ត៌មានរសើប និងឆ្លងកាត់ការផ្ទៀងផ្ទាត់សិទ្ធិ។ ក្នុងចំណោមនោះមាន CVE-2026-162355 ដែលជាកំហុសគ្រប់គ្រងខាងក្រៅនៃឈ្មោះឯកសារឬផ្លូវដែលមានពិន្ទុ CVSS ៩.៦។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកគ្រប់គ្រងដែលប្រើប្រាស់ UniFi OS អាចប្រឈមមុខនឹងហានិភ័យប្រសិនបើប្រព័ន្ធមិនត្រូវបានធ្វើបច្ចុប្បន្នភាព ដោយសារកំហុសទាំងនេះអាចអនុញ្ញាតឱ្យអ្នកវាយប្រហារឆ្លងកាត់ការផ្ទៀងផ្ទាត់សិទ្ធិ។ ការដាក់ពង្រាយបច្ចុប្បន្នភាពសុវត្ថិភាពអាចជួយកាត់បន្ថយភាពងាយរងគ្រោះទាំងនេះ។",
+   "keyPoints": [
+    "UniFi បានចេញផ្សាយបច្ចុប្បន្នភាពសុវត្ថិភាពដើម្បីកែសម្រួលកំហុសសុវត្ថិភាពចំនួន ១០ នៅក្នុង UniFi OS។",
+    "ចំណុចខ្សោយរួមមានកំហុសសំខាន់ៗដែលអនុញ្ញាតឱ្យឆ្លងកាត់ការផ្ទៀងផ្ទាត់សិទ្ធិ និងទម្លាយព័ត៌មានរសើប។",
+    "CVE-2026-162355 មានពិន្ទុ CVSS ៩.៦ ដែលទាក់ទងនឹងការគ្រប់គ្រងខាងក្រៅនៃឈ្មោះឯកសារឬផ្លូវ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Ubiquiti 修复 UniFi Routers、Gateways 和 Firewalls 中的严重身份验证绕过漏洞",
+   "summary": "UniFi 发布了安全更新，以修复 UniFi OS 中的 10 个安全漏洞，其中包括可能被利用来泄露敏感信息和绕过身份验证的严重漏洞。其中包括 CVE-2026-162355，这是一个文件或路径名称的外部控制漏洞，其 CVSS 评分为 9.6。",
+   "impact": "使用 UniFi OS 的安全团队和管理员可能会面临风险，因为这些严重和高危漏洞可能会被攻击者利用来绕过身份验证或暴露敏感信息。应用提供的安全更新可能有助于缓解这些漏洞。",
+   "keyPoints": [
+    "UniFi 发布安全更新修复了 UniFi OS 中的 10 个安全漏洞。",
+    "漏洞包括允许绕过身份验证和泄露敏感信息的严重错误。",
+    "CVE-2026-162355 是一个文件或路径外部控制漏洞，CVSS 评分为 9.6。"
+   ]
+  },
+  "ko": {
+   "title": "Ubiquiti, UniFi Routers, Gateways 및 Firewalls의 치명적인 인증 우회 취약점 패치",
+   "summary": "UniFi는 UniFi OS의 10가지 보안 결함을 해결하기 위해 보안 업데이트를 발표했으며, 여기에는 민감한 정보를 노출하고 인증을 우회하는 데 악용될 수 있는 치명적인 버그가 포함됩니다. 이 중 CVE-2026-162355는 CVSS 점수 9.6점의 파일 이름 또는 경로 외부 제어 취약점입니다.",
+   "impact": "UniFi OS를 사용하는 보안 팀과 관리자는 시스템이 패치되지 않은 경우 위험에 직면할 수 있으며, 이러한 치명적 및 고위험 결함으로 인해 공격자가 인증을 우회하거나 민감한 정보를 노출할 수 있습니다. 제공된 보안 업데이트를 적용하면 이러한 취약점을 완화하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "UniFi는 UniFi OS의 10가지 보안 결함을 수정하는 보안 업데이트를 발표했습니다.",
+    "취약점에는 인증 우회 및 민감한 정보 노출을 허용하는 치명적인 버그가 포함됩니다.",
+    "CVE-2026-162355는 CVSS 점수 9.6점의 파일 이름 또는 경로 외부 제어 취약점입니다."
+   ]
+  }
+ }
+}

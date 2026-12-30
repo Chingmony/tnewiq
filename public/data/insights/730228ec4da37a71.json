@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "730228ec4da37a71",
+ "contentHash": "53114fc11ae3be0f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T16:15:41.150Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "summary": "A mass exploitation campaign targeted thousands of Citrix NetScaler endpoints on December 24, 2026. The activity utilized a patched authentication bypass vulnerability known as CVE-2026-19490 to scan 9,337 endpoints across 69 countries. SOCRadar discovered the campaign findings.",
+   "impact": "This highlights the severe risk posed by authentication bypass vulnerabilities in enterprise endpoints like Citrix NetScaler. Security teams may need to ensure all systems are promptly patched to prevent unauthorized session access.",
+   "keyPoints": [
+    "A mass exploitation campaign targeted Citrix NetScaler endpoints on December 24, 2026.",
+    "The activity scanned 9,337 endpoints across 69 countries.",
+    "The vulnerability targeted is CVE-2026-19490, a CVSS score 9.3 authentication bypass flaw.",
+    "SOCRadar uncovered the campaign findings."
+   ]
+  },
+  "km": {
+   "title": "ពួក Hacker បានវាយលុកចំណុចខ្សោយដ៏គ្រោះថ្នាក់របស់ Citrix NetScaler ដើម្បីទទួលបានសម័យការតភ្ជាប់គ្មានការអនុញ្ញាតចំនួន 94 ក្នុងរយៈពេល 8 វិនាទី",
+   "summary": "យុទ្ធនាការវាយលុកទ្រង់ទ្រាយធំមួយបានកំណត់គោលដៅលើចំណុចបញ្ចប់ Citrix NetScaler រាប់ពាន់ ដោយប្រើប្រាស់ភាពងាយរងគ្រោះនៃការឆ្លងកាត់ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវដែលត្រូវបានជួសជុលរួចហើយ។ សកម្មភាពនេះបានកើតឡើងនៅថ្ងៃទី 24 ខែធ្នូ ឆ្នាំ 2026 ដោយបានស្កេនចំណុចបញ្ចប់ Citrix NetScaler ចំនួន 9,337 ដែលមានទីតាំងនៅ 69 ប្រទេសសម្រាប់ CVE-2026-19490។ ការរកឃើញនេះត្រូវបានរាយការណ៍ដោយ SOCRadar។",
+   "impact": "បញ្ហានេះបង្ហាញពីហានិភ័យធ្ងន់ធ្ងរដែលបង្កឡើងដោយភាពងាយរងគ្រោះនៃការឆ្លងកាត់ការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវនៅលើចំណុចបញ្ចប់របស់សហគ្រាស។ ក្រុមសន្តិសុខអាចចាំបាច់ត្រូវធានាថាប្រព័ន្ធទាំងអស់ត្រូវបានបិទបាំងរន្ធប្រហោងជាបន្ទាន់។",
+   "keyPoints": [
+    "យុទ្ធនាការវាយលុកទ្រង់ទ្រាយធំមួយបានកំណត់គោលដៅលើចំណុចបញ្ចប់ Citrix NetScaler នៅថ្ងៃទី 24 ខែធ្នូ ឆ្នាំ 2026។",
+    "សកម្មភាពនេះបានស្កេនចំណុចបញ្ចប់ចំនួន 9,337 នៅក្នុង 69 ប្រទេស។",
+    "ភាពងាយរងគ្រោះ CVE-2026-19490 មានពិន្ទុ CVSS 9.3។",
+    "ការរកឃើញនេះគឺមកពីការស្រាវជ្រាវរបស់ SOCRadar។"
+   ]
+  },
+  "zh-CN": {
+   "title": "黑客利用严重的 Citrix NetScaler 漏洞在 8 秒内获取 94 个未授权会话",
+   "summary": "根据 SOCRadar 的最新发现，一场针对数千个 Citrix NetScaler 端点的大规模利用活动于 2026 年 12 月 24 日展开。该活动扫描了位于 69 个国家的 9,337 个 Citrix NetScaler 端点，利用的是现已被修复的身份验证绕过漏洞 CVE-2026-19490。",
+   "impact": "这凸显了企业端点中身份验证绕过漏洞所带来的严重风险。安全团队可能需要确保所有系统都得到及时修补，以防止未经授权的会话访问。",
+   "keyPoints": [
+    "大规模利用活动于 2026 年 12 月 24 日针对 Citrix NetScaler 端点展开。",
+    "活动扫描了 69 个国家的 9,337 个 Citrix NetScaler 端点。",
+    "利用的漏洞为 CVE-2026-19490，其 CVSS 评分为 9.3。",
+    "相关发现由 SOCRadar 提供。"
+   ]
+  },
+  "ko": {
+   "title": "해커가 치명적인 Citrix NetScaler 취약점을 악용하여 8초 만에 94개의 비인가 세션 획득",
+   "summary": "SOCRadar의 새로운 조사 결과에 따르면, 2026년 12월 24일에 수천 개의 Citrix NetScaler 엔드포인트를 겨냥한 대규모 익스플로잇 캠페인이 발생했다. 이 활동은 69개국에 위치한 9,337개의 Citrix NetScaler 엔드포인트를 대상으로 CVE-2026-19490 취약점을 스캔했으며, 해당 취약점은 이미 패치된 인증 우회 취약점이다.",
+   "impact": "이는 엔터프라이즈 엔드포인트의 인증 우회 취약점이 초래할 수 있는 심각한 위험을 보여준다. 보안 팀은 비인가 세션 접근을 막기 위해 모든 시스템이 신속하게 패치되었는지 확인해야 할 수 있다.",
+   "keyPoints": [
+    "2026년 12월 24일 Citrix NetScaler 엔드포인트를 대상으로 한 대규모 익스플로잇 캠페인 발생",
+    "69개국에 위치한 9,337개의 엔드포인트 스캔",
+    "타겟이 된 취약점은 CVSS 점수 9.3의 인증 우회 취약점인 CVE-2026-19490",
+    "SOCRadar가 관련 조사 결과 발표"
+   ]
+  }
+ }
+}
