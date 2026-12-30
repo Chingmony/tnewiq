@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6df6252a1e14e6ce",
+ "contentHash": "109e4a5f03582ae7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-30T22:14:17.989Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "summary": "Senpex, a last-mile delivery platform, built a self-serve logistics agent on Amazon Bedrock AgentCore with the help of New Math Data. The platform allows dispatchers to query live operational data in plain language in under 60 seconds instead of waiting for developers to write SQL queries. This replaces a manual process where data requests took minutes to hours, impacting SLA compliance and driver management. The solution uses a Model Context Protocol server built with FastMCP and Anthropic Claude on Amazon Bedrock, utilizing managed hosting, identity, and observability from AgentCore.",
+   "impact": "Technology users and operations teams could achieve faster data access without requiring SQL knowledge or developer assistance. Development and security teams may benefit from managed hosting, built-in identity integration, and native observability features that reduce custom infrastructure overhead.",
+   "keyPoints": [
+    "Senpex built a self-serve logistics agent on Amazon Bedrock AgentCore to query live operational data in plain language.",
+    "Previously, operations staff had to wait for developers to write SQL queries, resulting in delays during peak windows.",
+    "New Math Data built the Model Context Protocol server using FastMCP and Anthropic Claude on Amazon Bedrock.",
+    "The solution leverages AgentCore capabilities for managed hosting, identity integration with Auth0, and observability via Amazon CloudWatch."
+   ]
+  },
+  "km": {
+   "title": "របៀបដែល Senpex បានបង្កើតម៉ាស៊ីនបម្រើ logistics MCP នៅលើ Amazon Bedrock AgentCore",
+   "summary": "Senpex ដែលជាវេទិកាដឹកជញ្ជូនចុងក្រោយ បានបង្កើតភ្នាក់ងារភស្តុភារដោយខ្លួនឯងនៅលើ Amazon Bedrock AgentCore ជាមួយនឹងជំនួយពី New Math Data។ វេទិកានេះអនុញ្ញាតឱ្យអ្នកបញ្ជូនទទួលបានចម្លើយពីទិន្នន័យប្រតិបត្តិការផ្ទាល់ជាភាសាធម្មតា។ វាជំនួសដំណើរការដោយដៃដែលការស្នើសុំទិន្នន័យធ្លាប់ចំណាយពេលច្រើននាទីទៅច្រើនម៉ោង។ ដំណោះស្រាយនេះប្រើប្រាស់ម៉ាស៊ីនបម្រើ Model Context Protocol ដែលបង្កើតឡើងដោយប្រើ FastMCP និង Anthropic Claude នៅលើ Amazon Bedrock។",
+   "impact": "ក្រុមការងារបច្ចេកវិទ្យា និងប្រតិបត្តិការអាចទទួលបានទិន្នន័យកាន់តែលឿនដោយមិនចាំបាច់មានចំណេះដឹងផ្នែក SQL ឬជំនួយពីអ្នកអភិវឌ្ឍន៍។ មុខងារគ្រប់គ្រងអត្តសញ្ញាណ និងការយល់ដឹងដែលបានបង្កើតស្រាប់អាចជួយកាត់បន្ថយបន្ទុកលើហេដ្ឋារចនាសម្ព័ន្ធផ្ទាល់ខ្លួន។",
+   "keyPoints": [
+    "Senpex បានបង្កើតភ្នាក់ងារភស្តុភារដោយខ្លួនឯងនៅលើ Amazon Bedrock AgentCore ។",
+    "បុគ្គលិកប្រតិបត្តិការធ្លាប់ត្រូវរង់ចាំអ្នកអភិវឌ្ឍន៍សរសេរការសាកសួរ SQL ។",
+    "New Math Data បានបង្កើតម៉ាស៊ីនបម្រើ Model Context Protocol ដោយប្រើ FastMCP និង Anthropic Claude ។",
+    "ដំណោះស្រាយនេះប្រើប្រាស់សមត្ថភាព AgentCore សម្រាប់ការបង្ហោះ ការផ្ទៀងផ្ទាត់អត្តសញ្ញាណ និងការត្រួតពិនិត្យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Senpex 如何在 Amazon Bedrock AgentCore 上构建物流 MCP 服务器",
+   "summary": "最后一英里配送平台 Senpex 在 New Math Data 的帮助下，在 Amazon Bedrock AgentCore 上构建了一个自助式物流代理。调度员现在可以用日常语言在不到 60 秒内查询实时运营数据，而无需等待开发人员编写 SQL 查询。这取代了以往数据请求需要数分钟到数小时的手动流程，从而改善了 SLA 合规性和驱动程序管理。该解决方案使用在 Amazon Bedrock 上结合使用 FastMCP 和 Anthropic Claude 构建的模型上下文协议服务器。",
+   "impact": "技术用户和运营团队可以在不需要 SQL 知识或开发人员支持的情况下实现更快的数据访问。开发和安全团队可能会受益于托管托管、内置身份集成和原生可观测性功能，从而减少自定义基础设施开销。",
+   "keyPoints": [
+    "Senpex 在 Amazon Bedrock AgentCore 上构建了自助式物流代理以查询实时运营数据。",
+    "此前，运营人员必须等待开发人员编写 SQL 查询，导致高峰期出现延迟。",
+    "New Math Data 使用 FastMCP 和 Anthropic Claude 在 Amazon Bedrock 上构建了模型上下文协议服务器。",
+    "该解决方案利用了 AgentCore 的托管托管、Auth0 身份集成以及通过 Amazon CloudWatch 进行的可观测性功能。"
+   ]
+  },
+  "ko": {
+   "title": "Senpex가 Amazon Bedrock AgentCore에서 물류 MCP 서버를 구축한 방법",
+   "summary": "라스트 마일 배송 플랫폼인 Senpex는 New Math Data의 도움을 받아 Amazon Bedrock AgentCore에 셀프 서비스 물류 에이전트를 구축했습니다. 이제 파견 담당자는 개발자가 SQL 쿼리를 작성하기를 기다리는 대신 60초 이내에 평문으로 라이브 운영 데이터에 대한 답변을 얻을 수 있습니다. 이는 데이터 요청에 수 분에서 수 시간이 걸리던 수동 프로세스를 대체합니다. 이 솔루션은 Amazon Bedrock에서 FastMCP 및 Anthropic Claude를 사용하여 구축된 모델 컨텍스트 프로토콜 서버를 활용합니다.",
+   "impact": "기술 사용자 및 운영 팀은 SQL 지식이나 개발자 지원 없이도 더 빠른 데이터 액세스를 달성할 수 있습니다. 개발 및 보안 팀은 관리형 호스팅, 내장된 ID 통합 및 기본 가시성 기능을 통해 사용자 지정 인프라 오버헤드를 줄이는 이점을 얻을 수 있습니다.",
+   "keyPoints": [
+    "Senpex는 라이브 운영 데이터를 쿼리하기 위해 Amazon Bedrock AgentCore에 셀프 서비스 물류 에이전트를 구축했습니다.",
+    "이전에는 운영 직원이 개발자가 SQL 쿼리를 작성할 때까지 기다려야 했습니다.",
+    "New Math Data는 Amazon Bedrock에서 FastMCP 및 Anthropic Claude를 사용하여 모델 컨텍스트 프로토콜 서버를 구축했습니다.",
+    "이 솔루션은 관리형 호스팅, Auth0와의 ID 통합, Amazon CloudWatch를 통한 관찰 가능성을 위해 AgentCore 기능을 활용합니다."
+   ]
+  }
+ }
+}
