@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "15d26276a3b5b265",
+ "contentHash": "ebc2c38c9c618878",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T02:56:55.722Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+   "summary": "LLM agents can recover from silent tool failures by finding another route or by relying on memorized parametric knowledge. Researchers used fault injection in ToolHop and a fictional copy with invented names to test recovery when tools return wrong values. Results showed models succeeded far more often on real tasks than fictional tasks due to memory, but performance improved when agents were given a short message or flag identifying the error.",
+   "impact": "Developers and security teams should note that error recovery in tool use may be overestimated if models rely on memorized knowledge. Testing should utilize tasks that models cannot answer from memory, such as tools serving private or recent data.",
+   "keyPoints": [
+    "Silent tool failures happen when a tool returns a wrong value in its normal format.",
+    "Models succeeded in 45% of real runs versus 6% of fictional runs with a named backup tool and no message.",
+    "Providing a short flag message helps agents recover lost success on fictional tasks, ALFWorld, and HotpotQA.",
+    "The researchers released the fictional tasks, building code, and all ToolHop runs."
+   ]
+  },
+  "km": {
+   "title": "ភ្នាក់ងារ LLM ជាសះស្បើយពីការបរាជ័យឧបករណ៍ដោយស្ងៀមស្ងាត់ នៅពេលដែលត្រូវបានប្រាប់ ឬនៅពេលដែលពួកគេដឹងច្បាស់ជាងនេះ",
+   "summary": "ភ្នាក់ងារ LLM អាចសង្គ្រោះពីការបរាជ័យឧបករណ៍ដោយស្ងៀមស្ងាត់ដោយស្វែងរកផ្លូវផ្សេង ឬពឹងផ្អែកលើចំណេះដឹងដែលបានទន្ទេញ។ អ្នកស្រាវជ្រាវបានប្រើប្រាស់ការចាក់បញ្ចូលកំហុសនៅក្នុង ToolHop និងច្បាប់ចម្លងប្រឌិតដែលមានឈ្មោះប្រឌិត ដើម្បីសាកល្បងការសង្គ្រោះនៅពេលឧបករណ៍ត្រឡប់តម្លៃខុស។ លទ្ធផលបង្ហាញថាម៉ូដែលទទួលបានជោគជ័យលើភារកិច្ចពិតប្រាកដច្រើនជាងភារកិច្ចប្រឌិតដោយសារការចងចាំ ប៉ុន្តែដំណើរការបានប្រសើរឡើងនៅពេលដែលភ្នាក់ងារទទួលបានសារខ្លីឬទង់សម្គាល់កំហុស។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខគួរកត់សម្គាល់ថា ការសង្គ្រោះកំហុសក្នុងការប្រើប្រាស់ឧបករណ៍អាចត្រូវបានប៉ាន់ស្មានខ្ពស់ពេក ប្រសិនបើម៉ូដែលពឹងផ្អែកលើចំណេះដឹងដែលបានទន្ទេញ។ ការធ្វើតេស្តគួរតែប្រើប្រាស់ភារកិច្ចដែលម៉ូដែលមិនអាចឆ្លើយពីអង្គចងចាំបាន ដូចជាឧបករណ៍ដែលផ្តល់ទិន្នន័យឯកជន ឬទិន្នន័យថ្មីៗ។",
+   "keyPoints": [
+    "ការបរាជ័យឧបករណ៍ដោយស្ងៀមស្ងាត់កើតឡើងនៅពេលឧបករណ៍ត្រឡប់តម្លៃខុសក្នុងទម្រង់ធម្មតារបស់វា។",
+    "ម៉ូដែលទទួលបានជោគជ័យ ៤៥% ក្នុងការរត់ពិតប្រាកដធៀបនឹង ៦% ក្នុងការរត់ប្រឌិតជាមួយនឹងឧបករណ៍បម្រុងដែលមានឈ្មោះ និងគ្មានសារ។",
+    "ការផ្តល់សារទង់ខ្លីជួយឱ្យភ្នាក់ងារសង្គ្រោះភាពជោគជ័យដែលបានបាត់បង់នៅលើភារកិច្ចប្រឌិត ALFWorld និង HotpotQA។",
+    "អ្នកស្រាវជ្រាវបានចេញផ្សាយភារកិច្ចប្រឌិត កូដសាងសង់ និងការរត់ ToolHop ទាំងអស់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LLM 智能体在被告知或更了解情况时能够从静默工具故障中恢复",
+   "summary": "LLM 智能体可以从静默工具故障中恢复，方法是找到另一条路径或依靠记忆中的参数知识。研究人员在 ToolHop 及其所有名称均属虚构的副本中使用了故障注入，以测试工具返回错误值时的恢复情况。结果表明，由于依赖记忆，模型在真实任务上的成功率远高于虚构任务，但当给予提示错误信息的短消息或标志时，智能体的表现有所改善。",
+   "impact": "开发者和安全团队应注意，如果模型依赖于记忆知识，那么工具使用中的错误恢复能力可能会被高估。测试应当使用模型无法从记忆中回答的任务，例如提供私有或最新数据的工具。",
+   "keyPoints": [
+    "静默工具故障发生时，工具会以正常格式返回错误的值。",
+    "在使用具名备份工具且无消息的情况下，三个模型在真实运行中取得了 45% 的成功率，而虚构运行中仅为 6%。",
+    "提供简短的标志消息可以帮助智能体在虚构任务、ALFWorld 和 HotpotQA 中恢复大部分损失的成功率。",
+    "研究人员发布了虚构任务、构建代码以及所有 ToolHop 运行数据。"
+   ]
+  },
+  "ko": {
+   "title": "LLM 에이전트는 안내를 받거나 더 잘 알 때 조용한 도구 실패로부터 복구합니다",
+   "summary": "LLM 에이전트는 다른 경로를 찾거나 암기된 모수적 지식에 의존하여 조용한 도구 실패로부터 복구할 수 있습니다. 연구원들은 ToolHop과 모든 이름이 가공된 가상 복사본에서 결함 주입을 사용하여 도구가 잘못된 값을 반환할 때의 복구를 테스트했습니다. 결과에 따르면 모델은 기억력 덕분에 가상 작업보다 실제 작업에서 훨씬 더 성공적이었지만, 에이전트에게 오류를 식별하는 짧은 메시나 플래그가 주어졌을 때 성능이 향상되었습니다.",
+   "impact": "개발자와 보안 팀은 모델이 암기된 지식에 의존하는 경우 도구 사용 시 오류 복구가 과대평가될 수 있음을 유의해야 합니다. 테스트는 비공개 또는 최신 데이터를 제공하는 도구와 같이 모델이 기억으로 답변할 수 없는 작업을 사용하여 수행되어야 합니다.",
+   "keyPoints": [
+    "조용한 도구 실패는 도구가 일반적인 형식으로 잘못된 값을 반환할 때 발생합니다.",
+    "이름이 지정된 백업 도구가 있고 메시지가 없는 경우, 세 모델은 실제 실행에서 45%, 가상 실행에서 6%의 성공률을 보였습니다.",
+    "짧은 플래그 메시지는 에이전트가 가상 작업, ALFWorld 및 HotpotQA에서 잃어버린 성공률의 대부분을 되찾도록 돕습니다.",
+    "연구진은 가상 작업, 이를 빌드하는 코드, 그리고 모든 ToolHop 실행을 공개했습니다."
+   ]
+  }
+ }
+}

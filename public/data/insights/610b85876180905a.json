@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "610b85876180905a",
+ "contentHash": "089c4dda3a1586cd",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T02:51:37.577Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "summary": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on Amazon SageMaker HyperPod clusters orchestrated by Amazon Elastic Kubernetes Service (Amazon EKS). The feature automates the process of finding the optimal settings for serving large language models by running automated deployment and load testing based on user goals. It tests candidates on temporary nodes added to the cluster and saves the resulting Kubernetes configurations to Amazon S3.",
+   "impact": "Development and infrastructure teams could save significant time and reduce manual trial-and-error efforts when tuning LLM serving performance on Kubernetes-orchestrated HyperPod clusters. Security and ops teams may benefit from automated testing running within their VPC while utilizing managed recommendations for optimizing throughput, latency, or cost.",
+   "keyPoints": [
+    "Optimized Generative AI inference recommendations are now available on Amazon SageMaker HyperPod clusters orchestrated by Amazon EKS.",
+    "Users specify a goal such as maximizing throughput, minimizing time to first token, or lowering cost.",
+    "The recommendation job tests configurations using temporary nodes and a load generator inside the user VPC.",
+    "Results and deployment-ready Kubernetes manifests are saved to Amazon S3."
+   ]
+  },
+  "km": {
+   "title": "ការណែនាំអំពីការសន្និដ្ឋាន Generative AI ដែលបានបង្កើនប្រសិទ្ធភាពរបស់ Amazon SageMaker ឥឡូវនេះមាននៅលើកុស្ទ័រ Amazon SageMaker HyperPod របស់អ្នកហើយ",
+   "summary": "ការណែនាំអំពីការសន្និដ្ឋាន Generative AI ដែលបានបង្កើនប្រសិទ្ធភាពរបស់ Amazon SageMaker ឥឡូវនេះអាចរកបាននៅលើកុស្ទ័រ Amazon SageMaker HyperPod ដែលគ្រប់គ្រងដោយ Amazon Elastic Kubernetes Service (Amazon EKS)។ វាស្វ័យប្រវត្តិកម្មដំណើរការនៃការស្វែងរកការកំណត់ដ៏ល្អបំផុតសម្រាប់ម៉ូដែលភាសាខ្នាតធំដោយផ្អែកលើគោលដៅរបស់អ្នកប្រើប្រាស់។ ប្រព័ន្ធនេះធ្វើតេស្តការកំណត់នៅលើノូដបណ្តោះអាសន្ន និងរក្សាទុកការកំណត់ Kubernetes ទៅក្នុង Amazon S3។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍ និងប្រតិបត្តិការអាចកាត់បន្ថយពេលវេលា និងការសាកល្បងដោយដៃពេលកំណត់រចនាសម្ព័ន្ធម៉ូដែលនៅលើកុស្ទ័រ HyperPod។ ការប្រើប្រាស់ប្រព័ន្ធស្វ័យប្រវត្តិអាចជួយកែលម្អល្បឿន និងកាត់បន្ថយចំណាយដោយផ្អែកលើការវាស់វែងជាក់ស្តែង។",
+   "keyPoints": [
+    "ការណែនាំអំពីការសន្និដ្ឋានមាននៅលើកុស្ទ័រ HyperPod ដែលគ្រប់គ្រងដោយ Amazon EKS។",
+    "អ្នកប្រើប្រាស់អាចជ្រើសរើសគោលដៅដូចជាបង្កើនទិន្នផល កាត់បន្ថយពេលវេលា ឬបញ្ចុះតម្លៃ។",
+    "ការងារណែនាំធ្វើតេស្តលើノូដបណ្តោះអាសន្ន និងរក្សាទុកលទ្ធផលទៅ Amazon S3។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Amazon SageMaker 优化的生成式 AI 推理推荐现已在 Amazon SageMaker HyperPod 集群上可用",
+   "summary": "Amazon SageMaker 优化的生成式 AI 推理推荐现已在由 Amazon Elastic Kubernetes Service (Amazon EKS) 编排的 Amazon SageMaker HyperPod 集群上推出。该功能通过自动化部署和负载测试，根据用户目标自动寻找大语言模型服务的最佳设置。它在临时添加到集群的节点上测试候选配置，并将可直接部署的 Kubernetes 清单保存到 Amazon S3。",
+   "impact": "开发和运维团队可以节省大量时间，避免在 Kubernetes 编排的 HyperPod 集群上手动调试大语言模型服务性能。通过在虚拟私有云内运行基准测试并自动生成配置，团队能够更高效地优化吞吐量、延迟或成本。",
+   "keyPoints": [
+    "优化的生成式 AI 推理推荐现已支持通过 Amazon EKS 编排的 HyperPod 集群。",
+    "用户可选择最大化吞吐量、最小化首字延迟或降低成本作为目标。",
+    "推荐任务在集群的临时节点上运行基准测试并使用虚拟私有云中的负载生成器。",
+    "测得的 Kubernetes 部署和服务配置会被保存到 Amazon S3。"
+   ]
+  },
+  "ko": {
+   "title": "Amazon SageMaker 최적화 생성형 AI 추론 추천 기능을 이제 Amazon SageMaker HyperPod 클러스터에서 사용할 수 있습니다",
+   "summary": "Amazon Elastic Kubernetes Service(Amazon EKS)로 오케스트레이션되는 Amazon SageMaker HyperPod 클러스터에서 이제 Amazon SageMaker 최적화 생성형 AI 추론 추천 기능을 사용할 수 있습니다. 이 기능은 자동화된 배포 및 부하 테스트를 통해 사용자 목표에 맞춰 대규모 언어 모델 서빙을 위한 최적의 설정 조합을 찾아줍니다. 클러스터에 일시적으로 추가된 노드에서 후보를 테스트하고 결과적인 Kubernetes 구성을 Amazon S3에 저장합니다.",
+   "impact": "개발 및 운영 팀은 Kubernetes 기반 HyperPod 클러스터에서 LLM 서빙 성능을 수동으로 조정하는 데 소요되는 시간과 시행착오를 크게 줄일 수 있습니다. VPC 내에서 부하 테스트를 수행하고 최적화된 구성을 자동으로 저장함으로써 처리량, 지연 시간 또는 비용을 효율적으로 개선할 수 있습니다.",
+   "keyPoints": [
+    "Amazon EKS로 오케스트레이션된 HyperPod 클러스터에서 최적화된 생성형 AI 추론 추천 기능을 지원합니다.",
+    "처리량 극대화, 첫 토큰 생성 시간 최소화 또는 비용 절감 중 하나의 목표를 선택할 수 있습니다.",
+    "추천 작업은 일시적인 노드와 VPC 내부의 부하 생성기를 사용하여 각 후보를 테스트합니다.",
+    "측정된 Kubernetes 배포 및 서비스 구성이 Amazon S3에 저장됩니다."
+   ]
+  }
+ }
+}

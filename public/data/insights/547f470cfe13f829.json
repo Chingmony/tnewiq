@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "547f470cfe13f829",
+ "contentHash": "ca32bd5505ae4b92",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T02:56:44.714Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+   "summary": "Researchers introduced SingVL-S1, a family of open-source 4B and 27B multimodal decision models designed to address the inefficiency of autoregressive decoding in frequent structured decision making. The models unify Choice, Noul, and Score into single-token predictions using extensive training data and a sample-train-merge paradigm. At inference time, SingVL-S1 switches to RI-Mask parallel execution to answer multiple shared-prefix questions in a single forward pass.",
+   "impact": "This approach may significantly improve inference speed and efficiency for developers deploying multimodal decision models on shared-prefix tasks. The reported reduction in latency could offer performance benefits for applications requiring frequent structured decision making.",
+   "keyPoints": [
+    "SingVL-S1 includes open-source 4B and 27B multimodal decision models.",
+    "The models unify Choice, Noul, and Score as single-token predictions.",
+    "RI-Mask parallel execution reduces median local API latency and delivers a 2.31x speedup over prefix-cached batching.",
+    "The SingVL-S1 4B model achieved high scores on external public benchmarks."
+   ]
+  },
+  "km": {
+   "title": "SingVL-S1៖ ម៉ូเดលសម្រេចចិត្តពហុញ្ញាណដែលរួបរួមគ្នាជាមួយការសន្និដ្ឋានស្របគ្នានៃបុព្វបទចែករំលែកប្រកបដោយប្រសិទ្ធភាព",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ SingVL-S1 ដែលជាគ្រួសារម៉ូដែលសម្រេចចិត្តពហុញ្ញាណទំហំ 4B និង 27B ប្រភពបើកចំហ ដែលត្រូវបានរចនាឡើងដើម្បីដោះស្រាយអប្រសិទ្ធភាពនៃការឌិកូដបែបស្វ័យប្រវត្តិ។ ម៉ូដែលទាំងនេះរួបរួមការជ្រើសរើស Noul និង Score ទៅជាការទายទុកជាមុននូវថូខឹនតែមួយ។ នៅពេលធ្វើការសន្និដ្ឋាន SingVL-S1 ប្រើប្រាស់ការប្រតិបត្តិស្របគ្នា RI-Mask ដើម្បីឆ្លើយសំណួរដែលមានបុព្វបទរួមគ្នាច្រើនក្នុងពេលតែមួយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយកែលម្អល្បឿន និងប្រសិទ្ធភាពនៃការសន្និដ្ឋានយ៉ាងខ្លាំងសម្រាប់អ្នកអភិវឌ្ឍន៍ដែលដាក់ពង្រាយម៉ូដែលសម្រេចចិត្តពហុញ្ញាណ។ ការកាត់បន្ថយភាពយឺតយ៉ាវដែលបានរាយការណ៍អាចផ្តល់នូវអត្ថប្រយោជន៍ផ្នែកដំណើរការសម្រាប់កម្មវិធីដែលទាមទារការសម្រេចចិត្តមានរចនាសម្ព័ន្ធញឹកញាប់។",
+   "keyPoints": [
+    "SingVL-S1 រួមបញ្ចូលម៉ូដែលសម្រេចចិត្តពហុញ្ញាណទំហំ 4B និង 27B ដែលជាប្រភពបើកចំហ។",
+    "ម៉ូដែលទាំងនេះរួបរួមការជ្រើសរើស Noul និង Score ទៅជាការទាយទុកជាមុននូវថូខឹនតែមួយ។",
+    "ការប្រតិបត្តិស្របគ្នា RI-Mask កាត់បន្ថយភាពយឺតយ៉ាវរបស់ API មូលដ្ឋាន និងផ្តល់នូវល្បឿនលឿនជាងមុន។",
+    "ម៉ូដែល SingVL-S1 4B ទទួលបានពិន្ទុខ្ពស់នៅលើគោលការណ៍វាយតម្លៃសាធារណៈខាងក្រៅ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SingVL-S1：具有高效共享前缀并行推理的统一多模态决策模型",
+   "summary": "研究人员推出了 SingVL-S1，这是一系列开源的 4B 和 27B 多模态决策模型，旨在解决频繁结构化决策中自回归解码效率低下的问题。该模型通过大规模训练数据和样本-训练-合并范式，将 Choice、Noul 和 Score 统一为单标记预测。在推理时，SingVL-S1 采用 RI-Mask 并行执行，在单次前向传递中回答多个具有共享前缀的问题。",
+   "impact": "这种方法可能会显著提高开发人员在部署共享前缀任务的多模态决策模型时的推理速度和效率。延迟的降低可能会为需要频繁进行结构化决策的应用带来性能优势。",
+   "keyPoints": [
+    "SingVL-S1 包含开源的 4B 和 27B 多模态决策模型。",
+    "该模型将 Choice、Noul 和 Score 统一为单标记预测。",
+    "RI-Mask 并行执行降低了本地 API 延迟，比前缀缓存批处理快 2.31 倍。",
+    "SingVL-S1 4B 模型在外部公共基准测试中名列前茅。"
+   ]
+  },
+  "ko": {
+   "title": "SingVL-S1: 효율적인 공유 접두사 병렬 추론을 갖춘 통합 멀티모달 결정 모델",
+   "summary": "연구원들은 빈번한 구조화된 의사 결정에서 자기회귀 디코딩의 비효율성을 해결하기 위해 설계된 오픈 소스 4B 및 27B 멀티모달 결정 모델 제품군인 SingVL-S1을 소개했습니다. 이 모델들은 방대한 훈련 데이터와 샘플-훈련-병합 패러다임을 사용하여 Choice, Noul, Score를 단일 토큰 예측으로 통합합니다. 추론 시 SingVL-S1은 RI-Mask 병렬 실행을 사용하여 단 한 번의 전방 패스로 공유 접두사가 있는 여러 질문에 답합니다.",
+   "impact": "이 접근 방식은 공유 접두사 작업에 멀티모달 결정 모델을 배포하는 개발자의 추론 속도와 효율성을 크게 향상시킬 수 있습니다. 보고된 지연 시간 단축은 빈번한 구조화된 의사 결정이 필요한 응용 프로그램에 성능 이점을 제공할 수 있습니다.",
+   "keyPoints": [
+    "SingVL-S1에는 오픈 소스 4B 및 27B 멀티모달 결정 모델이 포함되어 있습니다.",
+    "모델은 Choice, Noul, Score를 단일 토큰 예측으로 통합합니다.",
+    "RI-Mask 병렬 실행은 로컬 API 지연 시간을 줄이고 접두사 캐시 일괄 처리보다 2.31배 빠른 속도를 제공합니다.",
+    "SingVL-S1 4B 모델은 외부 공개 벤치마크에서 우수한 성과를 거두었습니다."
+   ]
+  }
+ }
+}
