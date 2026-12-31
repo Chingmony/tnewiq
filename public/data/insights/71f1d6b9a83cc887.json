@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "71f1d6b9a83cc887",
+ "contentHash": "3fc8c2fc9f918793",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-31T11:07:15.642Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Someone explored VLC's Santa hat Easter egg source code and found entering a Konami code makes the player snow",
+   "summary": "Every December, the orange cone icon of VLC wears a Santa hat. Software engineer Priyavrat Misra recently published an article documenting his process of searching through VLC's source code for this Easter egg, uncovering several unnoticed details. Misra discovered that the trigger condition for the VLC Santa hat is set in a constant named QT_XMAS_JOKE_DAY, which is defined as 354—representing the 354th day of the year (December 20 in common years and December 19 in leap years).",
+   "impact": "This insight reveals how seasonal Easter eggs are implemented inside open-source media software like VLC. Developers and technology users may find interest in the hidden mechanics and design choices used to activate festive features.",
+   "keyPoints": [
+    "VLC displays a Santa hat on its orange cone icon every December.",
+    "Software engineer Priyavrat Misra explored VLC's source code to trace the Easter egg.",
+    "The trigger condition is defined by the constant QT_XMAS_JOKE_DAY as day 354 of the year.",
+    "The trigger date falls on December 20 in common years and December 19 in leap years."
+   ]
+  },
+  "km": {
+   "title": "មានគេបានពិនិត្យមើលកូដ Easter egg មួកណូអែលរបស់ VLC ហើយបានរកឃើញថាការបញ្ចូល Konami code ធ្វើឱ្យកម្មវិធីចាក់មេឌៀមានធ្លាក់ព្រិល",
+   "summary": "ជារៀងរាល់ខែធ្នូ រូបតំណាងកោណពណ៌ទឹកក្រូចរបស់ VLC តែងតែពាក់មួកណូអែល។ វិស្វករកម្មវិធី Priyavrat Misra ថ្មីៗនេះបានចេញផ្សាយអត្ថបទមួយដែលកត់ត្រាអំពីដំណើរការរបស់គាត់ក្នុងការស្វែងរកកូដ Easter egg នេះនៅក្នុង VLC ដោយបានរកឃើញចំណុចដែលមិនធ្លាប់មានគេចាប់អារម្មណ៍មួយចំនួន។ យោងតាមការរកឃើញរបស់ Priyavrat Misra លក្ខខណ្ឌកេះសម្រាប់មួកណូអែល VLC ត្រូវបានកំណត់ក្នុងថេរ QT_XMAS_JOKE_DAY ដែលមានតម្លៃ 354 សំដៅលើថ្ងៃទី 354 នៃឆ្នាំ (ត្រូវនឹងថ្ងៃទី 20 ខែធ្នូ ក្នុងឆ្នាំធម្មតា និងថ្ងៃទី 19 ខែធ្នូ ក្នុងឆ្នាំបង្គ្រប់)។",
+   "impact": "ការរកឃើញនេះបង្ហាញពីរបៀបដែលមុខងារ Easter egg តាមរដូវកាលត្រូវបានបង្កើតឡើងនៅក្នុងកម្មវិធីកូដចំហដូចជា VLC។ អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានចំណេះដឹងពីយន្តការលាក់កំបាំងដែលប្រើសម្រាប់ដំណើរការមុខងារពិសេសទាំងនេះ។",
+   "keyPoints": [
+    "VLC បង្ហាញមួកណូអែលនៅលើរូបតំណាងកោណពណ៌ទឹកក្រូចជារៀងរាល់ខែធ្នូ។",
+    "វិស្វករកម្មវិធី Priyavrat Misra បានពិនិត្យកូដប្រភពរបស់ VLC ដើម្បីស្វែងរក Easter egg នេះ។",
+    "លក្ខខណ្ឌកេះត្រូវបានកំណត់ដោយថេរ QT_XMAS_JOKE_DAY ដែលជាថ្ងៃទី 354 នៃឆ្នាំ។",
+    "កាលបរិច្ឆេទនេះត្រូវនឹងថ្ងៃទី 20 ខែធ្នូ ក្នុងឆ្នាំធម្មតា និងថ្ងៃទី 19 ខែធ្នូ ក្នុងឆ្នាំបង្គ្រប់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
+   "summary": "每年 12 月，VLC 的橙色圆锥图标都会戴上圣诞帽。软件工程师 Priyavrat Misra 近日发文记录了他查阅 VLC 源码寻找该彩蛋的过程，并挖掘出几项此前未被注意的细节。根据他的发现，VLC 圣诞帽的触发条件被写在常量 QT_XMAS_JOKE_DAY 中，该常量定义为 354，即一年中的第 354 天（平年为 12 月 20 日，闰年为 12 月 19 日）。",
+   "impact": "这一发现展示了开源播放器 VLC 如何在底层代码中实现节日彩蛋功能。这可能为关注开源项目趣味功能设计的开发者和技术用户提供参考。",
+   "keyPoints": [
+    "每年 12 月 VLC 橙色圆锥图标会戴上圣诞帽。",
+    "软件工程师 Priyavrat Misra 翻阅 VLC 源码查找彩蛋实现细节。",
+    "圣诞帽触发条件在常量 QT_XMAS_JOKE_DAY 中定义为一年的第 354 天。",
+    "该触发日在平年为 12 月 20 日，在闰年为 12 月 19 日。"
+   ]
+  },
+  "ko": {
+   "title": "VLC의 산타 모자 이스터에그 소스코드를 살펴본 결과, Konami 코드를 입력하면 플레이어에 눈이 내리는 것을 발견함",
+   "summary": "매년 12월이 되면 VLC의 주황색 원뿔 아이콘에 산타 모자가 씌워집니다. 소프트웨어 엔지니어 Priyavrat Misra는 최근 VLC 소스코드를 살펴보며 이 이스터에그를 추적한 과정을 글로 공유하고 미처 주목받지 못했던 몇 가지 사실을 찾아냈습니다. Priyavrat Misra의 발견에 따르면 VLC 산타 모자의 작동 조건은 354로 정의된 상수 QT_XMAS_JOKE_DAY에 명시되어 있으며, 이는 1년 중 354번째 날(평년 12월 20일, 윤년 12월 19일)을 의미합니다.",
+   "impact": "이번 발견은 오픈소스 미디어 소프트웨어인 VLC에 시즌 이스터에그가 어떻게 구현되어 있는지를 보여줍니다. 개발자와 기술 사용자들은 숨겨진 특별 기능을 활성화하는 내부 구조와 방식에 관심을 가질 수 있습니다.",
+   "keyPoints": [
+    "매년 12월 VLC 주황색 원뿔 아이콘에 산타 모자가 적용됩니다.",
+    "소프트웨어 엔지니어 Priyavrat Misra가 VLC 소스코드에서 이스터에그 작동 방식을 추적했습니다.",
+    "트리거 조건은 1년 중 354번째 날을 가리키는 상수 QT_XMAS_JOKE_DAY에 정의되어 있습니다.",
+    "해당 날짜는 평년의 경우 12월 20일, 윤년의 경우 12월 19일에 해당합니다."
+   ]
+  }
+ }
+}

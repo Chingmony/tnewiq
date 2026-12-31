@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1bbd46d3c8145f3f",
+ "contentHash": "9917dfac91baee0f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T11:12:16.024Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "summary": "Google has announced an upgrade to Android's network stack to make it quantum-resistant. The company is rolling out the hybrid post-quantum key exchange X25519MLKEM768 as the preferred TLS 1.3 key exchange mechanism. This mechanism pairs classical X25519 with NIST's ML-KEM-768 on supported Android 12 and higher devices.",
+   "impact": "This update could help protect network traffic on supported Android devices against future quantum computing threats. Security teams and developers may want to review how these hybrid key exchange mechanisms affect their secure communications.",
+   "keyPoints": [
+    "Google upgraded Android's network stack to be quantum-resistant.",
+    "The rollout introduces the hybrid post-quantum key exchange X25519MLKEM768.",
+    "It pairs classical X25519 with NIST's ML-KEM-768 as the preferred TLS 1.3 mechanism.",
+    "The feature is available on supported Android 12 and newer devices."
+   ]
+  },
+  "km": {
+   "title": "Google ចាប់ផ្តើមដាក់ឱ្យប្រើប្រាស់ការការពារ TLS បង្ការក្រោយសម័យក្វាន់តូមសម្រាប់ឧបករណ៍ Android 12 និងជំនាន់ថ្មីជាងនេះដែលគាំទ្រ",
+   "summary": "Google បានប្រកាសថាខ្លួនកំពុងធ្វើបច្ចុប្បន្នភាពបណ្តាញបណ្តុំរបស់ Android ដើម្បីទប់ទល់នឹងការគំរាមកំហែងពីកុំព្យូទ័រនាពេលអនាគត។ ក្រុមហ៊ុនបច្ចេកវិទ្យាយក្សនេះកំពុងដាក់ឱ្យប្រើប្រាស់ការដោះដូរគ្រាប់ចុច X25519MLKEM768 បែបកូនកាត់ក្រោយសម័យក្វាន់តូម ដែលផ្គូផ្គង X25519 បុរាណជាមួយ ML-KEM-768 របស់ NIST ជាយន្តការដោះដូរគ្រាប់ចុច TLS 1.3 ដែលចូលចិត្តនៅលើ Android 12 និងជំនាន់ខ្ពស់ជាងនេះដែលគាំទ្រ។",
+   "impact": "បច្ចុប្បន្នភាពនេះអាចជួយការពារចរាចរណ៍បណ្តាញនៅលើឧបករណ៍ Android ដែលគាំទ្រប្រឆាំងនឹងការគំរាមកំហែងពីកុំព្យូទ័រក្វាន់តូមនាពេលអនាគត។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចពិនិត្យមើលពីរបៀបដែលយន្តការដោះដូរគ្រាប់ចុចបែបកូនកាត់ទាំងនេះប៉ះពាល់ដល់ការទំនាក់ទំនងដែលមានសុវត្ថិភាពរបស់ពួកគេ។",
+   "keyPoints": [
+    "Google បានធ្វើបច្ចុប្បន្នភាពបណ្តាញបណ្តុំរបស់ Android ឱ្យមានភាពធន់នឹងក្វាន់តូម។",
+    "ការដាក់ឱ្យប្រើប្រាស់នេះណែនាំការដោះដូរគ្រាប់ចុច X25519MLKEM768 បែបកូនកាត់ក្រោយសម័យក្វាន់តូម។",
+    "វាផ្គូផ្គង X25519 បុរាណជាមួយ ML-KEM-768 របស់ NIST ជាយន្តការ TLS 1.3 ដែលពេញចិត្ត។",
+    "មុខងារនេះមាននៅលើឧបករណ៍ Android 12 និងជំនាន់ថ្មីជាងនេះដែលគាំទ្រ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "谷歌为受支持的 Android 12 及更新设备推出后量子 TLS 保护",
+   "summary": "谷歌宣布升级 Android 的网络栈以实现抗量子攻击，以应对未来量子计算机带来的威胁。为此，这家科技巨头正在受支持的 Android 12及更高版本设备上推出混合后量子密钥交换 X25519MLKEM768，作为首选的 TLS 1.3 密钥交换机制，该机制将传统的 X25519 与 NIST 的 ML-KEM-768 配对使用。",
+   "impact": "此更新可能有助于保护受支持的 Android 设备上的网络流量，以防范未来的量子计算威胁。安全团队和开发人员可能会评估这些混合密钥交换机制如何影响其安全通信。",
+   "keyPoints": [
+    "谷歌升级了 Android 的网络栈以具备抗量子能力。",
+    "推出了混合后量子密钥交换机制 X25519MLKEM768。",
+    "将经典 X25519 与 NIST 的 ML-KEM-768 配对作为首选的 TLS 1.3 机制。",
+    "适用于受支持的 Android 12 及更高版本设备。"
+   ]
+  },
+  "ko": {
+   "title": "구글, 지원되는 Android 12 이상 기기에 양자 암호 내성 TLS 보호 기능 배포",
+   "summary": "구글은 미래의 양자 컴퓨터가 제기하는 위협에 대응하기 위해 안드로이드의 네트워크 스택을 양자 내성으로 업그레이드한다고 발표했습니다. 이를 위해 지원되는 Android 12 이상 기기에서 선호하는 TLS 1.3 키 교환 메커니즘으로 기존 X25519와 NIST의 ML-KEM-768을 결합한 하이브리드 포스트 퀀텀 키 교환 X25519MLKEM768을 배포하고 있다고 밝혔습니다.",
+   "impact": "이번 업데이트는 지원되는 안드로이드 기기의 네트워크 트래픽을 미래의 양자 컴퓨팅 위협으로부터 보호하는 데 도움이 될 수 있습니다. 보안 팀과 개발자는 이러한 하이브리드 키 교환 메커니즘이 안전한 통신에 미치는 영향을 검토할 수 있습니다.",
+   "keyPoints": [
+    "구글은 안드로이드의 네트워크 스택을 양자 내성을 갖추도록 업그레이드했습니다.",
+    "하이브리드 포스트 퀀텀 키 교환 X25519MLKEM768을 배포합니다.",
+    "기존 X25519와 NIST의 ML-KEM-768을 선호하는 TLS 1.3 메커니즘으로 결합합니다.",
+    "지원되는 Android 12 이상의 기기에서 사용할 수 있습니다."
+   ]
+  }
+ }
+}

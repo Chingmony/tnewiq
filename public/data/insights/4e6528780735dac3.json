@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "4e6528780735dac3",
+ "contentHash": "3b68df6c3d122f43",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T11:13:46.941Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Is your AI agent context getting longer? I freed up 40,000 tokens for the agent",
+   "summary": "A local rules-based method trims requests before they are sent, without modifying client source code or making extra large model calls. In six rounds of real large file source code audits, it reduced total input tokens by 30.7 percent and the final round window by 43.8 percent. It also achieved a perfect score on cross-round precision recall questions with an average local processing latency of only 4.65 milliseconds.",
+   "impact": "Developers and technology users may benefit from this approach to reduce token consumption and latency during large file source code audits without altering client source code.",
+   "keyPoints": [
+    "Reduces total input tokens by 30.7 percent and the final round window by 43.8 percent",
+    "Achieves a 100 percent success rate on cross-round precision recall questions",
+    "Maintains an average local processing latency of 4.65 milliseconds",
+    "Operates using purely local rules before requests are sent without modifying client source code"
+   ]
+  },
+  "km": {
+   "title": "បរិបទ AI Agent កាន់តែវែងទៅៗ? ខ្ញុំបានសន្សំសំចៃ 4 ម៉ឺន Token សម្រាប់ Agent",
+   "summary": "វិធីសាស្ត្រផ្អែកលើច្បាប់ក្នុងស្រុកមួយជួយសម្រួលសំណើមុនពេលវាត្រូវបានបញ្ជូនចេញដោយមិនចាំបាច់កែប្រែកូដប្រភពរបស់អតិថិជន ឬហៅគំរូធំៗបន្ថែមទេ។ ក្នុងការសវនកម្មកូដប្រភពឯកសារធំៗជាក់ស្តែងចំនួនប្រាំទំព័រ វាបានកាត់បន្ថយ Token បញ្ចូលសរុបចំនួន 30.7 ភាគរយ និងបង្អួចជុំចុងក្រោយចំនួន 43.8 ភាគរយ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានផលប្រយោជន៍ពីវិធីសាស្ត្រនេះក្នុងការកាត់បន្ថយការប្រើប្រាស់ Token និងភាពយឺតយ៉ាវដោយមិនចាំបាច់កែប្រែកូដប្រភពឡើយ។",
+   "keyPoints": [
+    "កាត់បន្ថយ Token បញ្ចូលសរុបចំនួន 30.7 ភាគរយ",
+    "កាត់បន្ថយបង្អួចជុំចុងក្រោយចំនួន 43.8 ភាគរយ",
+    "ដំណើរការដោយប្រើប្រាស់ច្បាប់ក្នុងស្រុកដោយមិនកែប្រែកូដប្រភពអតិថិជន",
+    "latency នៃការដំណើរការក្នុងស្រុកមានតម្លៃមធ្យមត្រឹមតែ 4.65 មីលីវិនាទី"
+   ]
+  },
+  "zh-CN": {
+   "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+   "summary": "在不修改客户端源码且不额外调用大模型的情况下，该方案纯靠本地规则在请求发送前进行瘦身。在 6 轮真实大文件源码审计中，它将总输入 Token 削减了 30.7% 、末轮窗口压减了 43.8%，跨轮 6 道精准回忆题全部正确，本地处理延迟平均仅为 4.65 毫秒。",
+   "impact": "开发者和技术用户可以利用这种本地规则处理方法来减少大文件审计时的 Token 消耗并降低处理延迟，同时无需修改客户端源码。",
+   "keyPoints": [
+    "总输入 Token 削减 30.7%",
+    "末轮窗口压减 43.8%",
+    "跨轮 6 道精准回忆题全部答对",
+    "本地处理延迟平均仅为 4.65 毫秒"
+   ]
+  },
+  "ko": {
+   "title": "AI Agent 컨텍스트가 점점 길어지나요? Agent를 위해 4만 개의 토큰을 확보했습니다",
+   "summary": "클라이언트 소스 코드를 수정하거나 추가 대형 모델 호출 없이, 순수 로컬 규칙을 통해 요청이 전송되기 전에 크기를 줄입니다. 실제 대용량 파일 소스 코드 감사 6라운드에서 전체 입력 토큰을 30.7% 줄이고 마지막 라운드 창을 43.8% 압축했으며, 교차 라운드 정밀 회상 문제 6개를 모두 맞추고 평균 로컬 처리 지연 시간은 4.65밀리초에 불과했습니다.",
+   "impact": "개발자와 기술 사용자는 클라이언트 소스 코드를 변경하지 않고도 대용량 파일 소스 코드 감사 중 토큰 소비와 지연 시간을 줄이는 이 방법을 활용할 수 있습니다.",
+   "keyPoints": [
+    "전체 입력 토큰 30.7% 감소",
+    "마지막 라운드 창 43.8% 압축",
+    "교차 라운드 정밀 회상 문제 6개 모두 정답",
+    "평균 로컬 처리 지연 시간 4.65밀리초"
+   ]
+  }
+ }
+}

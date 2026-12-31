@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2e119ba6978fb69c",
+ "contentHash": "a41855dc65fddcfc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T11:12:54.595Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "\"Run Android iOS\" Open Source Project iDroid Releases Update, Significantly Improving Frame Rate Refresh and Rendering Performance",
+   "summary": "The open-source project iDroid, initiated by developer weishu, allows users to run unmodified iOS systems on Android phones without flashing, rooting, or CPU emulation. It executes Apple binary code directly on Google arm64 devices by replacing only the kernel part. System calls from iOS are intercepted by seccomp and passed to iDroid's own iker.",
+   "impact": "This project could offer developers and technology enthusiasts a unique method to run iOS binaries on arm64 Android devices without traditional modifications. Security teams and users may want to evaluate how the kernel replacement and system call interception mechanisms impact device stability and security.",
+   "keyPoints": [
+    "iDroid is initiated by open-source developer weishu.",
+    "It runs unmodified iOS on Android without flashing, root, or CPU emulation.",
+    "It directly executes Apple binary code on Google arm64 devices by replacing only the kernel.",
+    "iOS system calls are intercepted by seccomp and handled by iker."
+   ]
+  },
+  "km": {
+   "title": "គម្រោងប្រភពបើកចំហ “Android ដំណើរការ iOS” iDroid ចេញផ្សាយបច្ចុប្បន្នភាព ដោយកែលម្អការផ្ទុករូបភាពនិងអត្រាកូនដូយ៉ាងខ្លាំង",
+   "summary": "គម្រោងប្រភពបើកចំហ iDroid ដែលផ្តួចផ្តើមដោយអ្នកអភិវឌ្ឍន៍ weishu អនុញ្ញាតឱ្យដំណើរការប្រព័ន្ធ iOS ដែលមិនទាន់បានកែប្រែនៅលើទូរស័ព្ទ Android ដោយមិនបាច់ហ្វ្រុះ (flash) មិនបាច់ root និងគ្មានការត្រាប់តាម CPU ឡើយ។ វាប្រតិបត្តិኮដូប៊ីនែរីរបស់ Apple ដោយផ្ទាល់នៅលើឧបករណ៍ arm64 របស់ Google ដោយជំនួសតែកន្លែងខឺណែល (kernel) ប៉ុណ្ណោះ។ ការហៅប្រព័ន្ធរបស់ iOS ត្រូវបានរារាំងដោយ seccomp ហើយបញ្ជូនទៅកាន់ iker របស់ iDroid។",
+   "impact": "គម្រោងនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់នូវវិធីសាស្ត្រពិសេសមួយក្នុងការដំណើរការកូដ iOS នៅលើឧបករណ៍ Android arm64។ សុវត្ថិភាព និងស្ថេរភាពអាចនឹងត្រូវពិនិត្យមើលដោយសារការជំនួសខឺណែល និងការស្ទាក់ចាប់ការហៅប្រព័ន្ធ។",
+   "keyPoints": [
+    "iDroid ត្រូវបានផ្តួចផ្តើមដោយអ្នកអភិវឌ្ឍន៍ weishu ។",
+    "វាដំណើរការ iOS ដែលមិនបានកែប្រែនៅលើ Android ដោយមិនបាច់ root ឬ flash ។",
+    "វាប្រតិបត្តិኮដូប៊ីនែរីរបស់ Apple ដោយផ្ទាល់នៅលើឧបករណ៍ Google arm64 ។",
+    "ការហៅប្រព័ន្ធរបស់ iOS ត្រូវបានស្ទាក់ចាប់ដោយ seccomp និងគ្រប់គ្រងដោយ iker ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "“安卓跑 iOS”开源项目 iDroid 发布更新，显著提升帧率刷新绘制性能",
+   "summary": "开源项目 iDroid 由国内知名开发者 weishu 发起，支持在 Android 手机上运行未修改的 iOS 系统，无需刷机、无需 root 且没有 CPU 模拟。它在 Google 的 arm64 设备上直接执行苹果二进制代码，仅替换内核部分。实现上，iOS 的每次系统调用由 seccomp 拦截后交由 iDroid 自带的 iker 处理。",
+   "impact": "该项目可能为开发者和技术用户提供在 arm64 设备上直接运行 iOS 二进制代码的新途径。安全性与系统稳定性可能会受到内核替换以及系统调用拦截机制的影响。",
+   "keyPoints": [
+    "iDroid 是由开发者 weishu 发起的开源项目。",
+    "支持在 Android 手机上运行未修改的 iOS 系统，无需刷机和 root。",
+    "在 Google 的 arm64 设备上直接执行苹果二进制代码并替换内核部分。",
+    "iOS 的系统调用通过 seccomp 拦截并交由 iker 处理。"
+   ]
+  },
+  "ko": {
+   "title": "\"안드로이드에서 iOS 구동\" 오픈소스 프로젝트 iDroid 업데이트 발표, 프레임 레이트 갱신 및 렌더링 성능 대폭 향상",
+   "summary": "개발자 weishu가 시작한 오픈소스 프로젝트 iDroid는 루팅이나 기기 초기화, CPU 에뮬레이션 없이 안드로이드폰에서 수정되지 않은 iOS 시스템을 실행할 수 있도록 지원합니다. 구글의 arm64 기기에서 커널 부분만 교체하여 애플의 바이너리 코드를 직접 실행합니다. 구현 방식으로 iOS의 시스템 호출은 seccomp에 의해 가로채진 후 iDroid 자체의 iker로 전달됩니다.",
+   "impact": "이 프로젝트는 개발자와 기술 사용자에게 안드로이드 arm64 기기에서 iOS 바이너리를 실행하는 독특한 방식을 제공할 수 있습니다. 커널 교체와 시스템 호출 가로채기 메커니즘으로 인해 기기 안정성과 보안에 미치는 영향에 대한 검토가 필요할 수 있습니다.",
+   "keyPoints": [
+    "iDroid는 오픈소스 개발자 weishu가 시작한 프로젝트입니다.",
+    "루팅이나 기기 초기화, CPU 에뮬레이션 없이 안드로이드에서 수정되지 않은 iOS를 실행합니다.",
+    "구글의 arm64 기기에서 커널만 교체하여 애플 바이너리 코드를 직접 실행합니다.",
+    "iOS의 시스템 호출은 seccomp가 가로채어 iker가 처리합니다."
+   ]
+  }
+ }
+}

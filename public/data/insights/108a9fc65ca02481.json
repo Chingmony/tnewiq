@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "108a9fc65ca02481",
+ "contentHash": "81b04b78e9ab8cbd",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-31T11:08:55.271Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+   "summary": "Five US agencies, including the NSA, CISA, and NIST, have identified cryptographic algorithms that companies should prioritize replacing as they transition to post-quantum cryptography. Along with notably vulnerable algorithms such as DSA, the agencies are urging companies to quickly phase out P-256 and Ed25519. The guidance was prompted in part by mathematical research from Anthropic and OpenAI, although specific vulnerabilities have not been disclosed.",
+   "impact": "Security teams and developers may need to prioritize replacing widely used algorithms like P-256 and Ed25519 in their cryptographic systems. Organizations planning post-quantum transitions could face urgency to review their cryptographic infrastructure despite limited public details on the specific vulnerabilities.",
+   "keyPoints": [
+    "Five US agencies including NSA, CISA, and NIST issued guidance for transitioning to post-quantum cryptography.",
+    "Companies are urged to quickly phase out algorithms such as DSA, P-256, and Ed25519.",
+    "Mathematical research by Anthropic and OpenAI helped prompt the advisory.",
+    "The agencies have not disclosed specific details regarding the vulnerabilities."
+   ]
+  },
+  "km": {
+   "title": "ការព្រមានចុងក្រោយរបស់វ៉ាស៊ីនតោនអំពីការអ៊ិនគ្រីបបានបញ្ជាក់ពីក្បួនដោះស្រាយដែលក្រុមហ៊ុនគួរតែជំនួសមុនគេ",
+   "summary": "ទីភ្នាក់ងារសហរដ្ឋអាមេរិកចំនួនប្រាំ រួមទាំង NSA, CISA និង NIST បានកំណត់អត្តសញ្ញាណក្បួនដោះស្រាយការអ៊ិនគ្រីបដែលក្រុមហ៊ុនគួរតែជំនួសមុនគេ ខណៈពេលដែលពួកគេប្តូរទៅរក post-quantum cryptography។ ក្រៅពីក្បួនដោះស្រាយដែលងាយរងគ្រោះខ្លាំងដូចជា DSA ទីភ្នាក់ងារទាំងនេះចង់ឱ្យក្រុមហ៊ុនបញ្ឈប់ការប្រើប្រាស់ P-256 និង Ed25519 ឱ្យបានឆាប់រហ័ស។ ការស្រាវជ្រាវគណិតវិទ្យាដោយ Anthropic និង OpenAI បានជួយជំរុញឱ្យមានការព្រមាននេះ ប៉ុន្តែទីភ្នាក់ងារទាំងនោះមិនទាន់បានបង្ហាញពីភាពងាយរងគ្រោះជាក់លាក់នៅឡើយទេ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ប្រហែលជាត្រូវផ្តល់អាទិភាពដល់ការផ្លាស់ប្តូរក្បួនដោះស្រាយដែលប្រើប្រាស់យ៉ាងទូលំទូលាយដូចជា P-256 និង Ed25519 ចេញពីប្រព័ន្ធរបស់ពួកគេ។ ស្ថាប័ននានាអាចនឹងត្រូវត្រួតពិនិត្យហេដ្ឋារចនាសម្ព័ន្ធអ៊ិនគ្រីបរបស់ខ្លួនឡើងវិញសម្រាប់ការផ្លាស់ប្តូរទៅកាន់ post-quantum បើទោះបីជាព័ត៌មានលម្អិតជាក់លាក់មិនត្រូវបានបង្ហាញក៏ដោយ។",
+   "keyPoints": [
+    "ទីភ្នាក់ងារសហរដ្ឋអាមេរិកចំនួនប្រាំ រួមទាំង NSA, CISA និង NIST បានចេញសេចក្តីណែនាំសម្រាប់ការផ្លាស់ប្តូរទៅកាន់ post-quantum cryptography។",
+    "ក្រុមហ៊ុនត្រូវបានជំរុញឱ្យបញ្ឈប់ការប្រើប្រាស់ក្បួនដោះស្រាយ DSA, P-256 និង Ed25519 ឱ្យបានឆាប់រហ័ស។",
+    "ការស្រាវជ្រាវគណិតវិទ្យាពី Anthropic និង OpenAI បានជួយជំរុញឱ្យមានការព្រមាននេះ។",
+    "ទីភ្នាក់ងារទាំងនោះមិនទាន់បានបង្ហាញព័ត៌មានលម្អិតអំពីភាពងាយរងគ្រោះជាក់លាក់នៅឡើយទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "华盛顿发布最新加密警告 点名企业应优先替换的算法",
+   "summary": "包括 NSA、CISA 和 NIST 在内的五个美国政府机构点名了企业在转向后量子密码学时应优先替换的加密算法。除 DSA 等特别易受攻击的算法外，这些机构还敦促企业尽快淘汰 P-256 和 Ed25519。Anthropic 和 OpenAI 的数学研究促成了这些警告的发布，但相关机构尚未披露具体漏洞。",
+   "impact": "开发人员和安全团队可能需要重新评估其加密架构，并优先淘汰 P-256 和 Ed25519 等常用算法。尽管具体漏洞细节尚未公开，但准备进行后量子过渡的企业可能面临加速调整系统的需求。",
+   "keyPoints": [
+    "包括 NSA、CISA 和 NIST 在内的五个美国机构发布了后量子密码迁移建议。",
+    "机构建议企业迅速淘汰 DSA、P-256 和 Ed25519 算法。",
+    "Anthropic 和 OpenAI 的数学研究促成了此警告的发出。",
+    "官方尚未公开具体的漏洞细节。"
+   ]
+  },
+  "ko": {
+   "title": "미국 정부의 최신 암호화 경고 기업들이 가장 먼저 교체해야 할 알고리즘 지정",
+   "summary": "NSA, CISA, NIST를 포함한 5개 미국 기관이 포스트 퀀텀 암호화로 전환하면서 기업들이 가장 먼저 교체해야 할 암호화 알고리즘을 지정했습니다. 취약한 알고리즘인 DSA와 더불어 당국은 기업들이 P-256과 Ed25519를 신속히 단계적으로 폐지할 것을 요구하고 있습니다. Anthropic과 OpenAI의 수학적 연구가 이번 경고를 촉발하는 데 기여했으나 구체적인 취약점은 공개되지 않았습니다.",
+   "impact": "보안팀과 개발자는 널리 사용되는 P-256 및 Ed25519 알고리즘의 교체를 우선적으로 검토해야 할 수 있습니다. 구체적인 취약점 정보가 공개되지 않았더라도 기업들은 포스트 퀀텀 전환 과정에서 시스템을 정비해야 할 수 있습니다.",
+   "keyPoints": [
+    "NSA, CISA, NIST 등 5개 미국 기관이 포스트 퀀텀 암호화 전환 지침을 발표했습니다.",
+    "기업들에게 DSA, P-256, Ed25519 알고리즘을 조속히 단계적으로 폐지할 것을 촉구했습니다.",
+    "Anthropic과 OpenAI의 수학적 연구가 경고 발표의 계기가 되었습니다.",
+    "당국은 구체적인 취약점 세부 정보를 공개하지 않았습니다."
+   ]
+  }
+ }
+}

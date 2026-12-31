@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "fad01b0feed4791d",
+ "contentHash": "274915361a74a1fe",
+ "model": "gemini-flash-latest",
+ "generatedAt": "2026-12-31T11:09:55.957Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Why Does AI Fabricate Non-Existent Python APIs? University of Sydney and Others Test 8 Models",
+   "summary": "Researchers from the University of Sydney and CSIRO's Data61 investigated how coding assistants handle conflicting library requirements in the Impossible Requests project. The study examines scenarios like transposing tensors across PyTorch and TensorFlow, where users request familiar calling conventions restricted to a different library. Instead of pointing out conflicting constraints, models may fabricate plausible-looking interfaces that cannot actually be called.",
+   "impact": "Developers relying on AI coding assistants may encounter hallucinated, non-callable APIs when migrating code patterns between different libraries. This could cause runtime errors or debugging overhead if models do not identify conflicting requirements.",
+   "keyPoints": [
+    "Researchers from the University of Sydney and Data61 created the Impossible Requests project.",
+    "PyTorch and TensorFlow use different methods to specify dimensions when transposing tensors.",
+    "Coding assistants tested across eight models may generate non-existent APIs instead of pointing out conflicting constraints."
+   ]
+  },
+  "km": {
+   "title": "ហេតុអ្វីបានជា AI បង្កើត API របស់ Python ដែលមិនមានពិត? សាកលវិទ្យាល័យស៊ីដនី និងស្ថាប័នផ្សេងទៀតបានធ្វើតេស្តលើម៉ូដែលចំនួន 8",
+   "summary": "អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យស៊ីដនី និងស្ថាប័ន Data61 នៃអង្គការ CSIRO បានបង្កើតគម្រោង Impossible Requests ដើម្បីសិក្សាពីរបៀបដែលជំនួយការសរសេរកូដឆ្លើយតបនឹងលក្ខខណ្ឌដែលប៉ះទង្គិចគ្នា។ ការសិក្សានេះផ្តោតលើករណីដូចជាការផ្លាស់ប្តូរវិមាត្រ tensor រវាង PyTorch និង TensorFlow នៅពេលអ្នកប្រើប្រាស់ស្នើទម្រង់ហៅដែលធ្លាប់ស្គាល់ ប៉ុន្តែបង្ខំឱ្យប្រើបណ្ណាល័យផ្សេងទៀត។ ជំនួសឱ្យការបង្ហាញពីភាពមិនត្រូវគ្នានេះ ម៉ូដែលមួយចំនួនអាចបង្កើត interface ដែលមើលទៅសមហេតុផលប៉ុន្តែមិនអាចដំណើរការបានជាក់ស្តែង។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើជំនួយការសរសេរកូដ AI អាចប្រឈមនឹងបញ្ហា API ក្លែងក្លាយដែលមិនអាចហៅប្រើបាននៅពេលប្តូរកូដរវាងបណ្ណាល័យផ្សេងគ្នា។ បញ្ហានេះអាចបង្កឱ្យមានកំហុសពេលដំណើរការកម្មវិធី និងការចំណាយពេលបន្ថែមលើការដោះស្រាយកំហុស។",
+   "keyPoints": [
+    "អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យស៊ីដនី និង Data61 បានបង្កើតគម្រោង Impossible Requests។",
+    "PyTorch និង TensorFlow មានវិធីសាស្ត្រកំណត់វិមាត្រខុសគ្នានៅពេលធ្វើ tensor transpose។",
+    "ជំនួយការកូដអាចបង្កើត API ដែលមិនមានពិតប្រាកដ ជាជាងចង្អុលបង្ហាញលក្ខខណ្ឌដែលប៉ះទង្គិចគ្នា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+   "summary": "悉尼大学与澳大利亚联邦科学与工业研究组织 Data61 的研究人员在 Impossible Requests 项目中展开测试，探究编程助手如何处理冲突指令。例如在 PyTorch 与 TensorFlow 均能实现的张量转置中，如果用户要求用熟悉的方式调用却限定换到另一库，模型可能会编造出看似合理却无法调用的接口，而未能指出条件冲突。",
+   "impact": "依赖 AI 编程助手的开发者在跨库迁移调用习惯时，可能会遇到模型虚构的无效接口。这可能会增加调试成本或引入代码执行异常。",
+   "keyPoints": [
+    "悉尼大学与 Data61 研究人员开展了 Impossible Requests 项目。",
+    "PyTorch 和 TensorFlow 在指定张量转置维度的方式上存在不同。",
+    "面对相互冲突的跨库调用需求，编程助手可能会生成无法调用的虚构接口。"
+   ]
+  },
+  "ko": {
+   "title": "AI는 왜 존재하지 않는 Python 인터페이스를 지어낼까? 시드니대 등 8개 모델 실측",
+   "summary": "시드니 대학교와 Data61 연구진은 Impossible Requests 프로젝트를 통해 코딩 어시스턴트가 충돌하는 명령 조건을 어떻게 처리하는지 조사했습니다. 연구진은 텐서 전치 시 PyTorch와 TensorFlow의 차원 지정 방식이 다른 점에 착안하여 사용자가 익숙한 호출 방식을 다른 라이브러리에서 요구하는 상황을 분석했습니다. 이 과정에서 모델은 모순을 지적하는 대신 그럴듯해 보이지만 실제로 호출할 수 없는 인터페이스를 지어낼 가능성이 있습니다.",
+   "impact": "AI 코딩 어시스턴트를 사용하는 개발자는 라이브러리 간 코드를 전환할 때 허위로 생성된 인터페이스에 직면할 수 있습니다. 이는 런타임 오류를 발생시키거나 디버깅 부담을 증가시킬 수 있습니다.",
+   "keyPoints": [
+    "시드니 대학교와 Data61 연구진이 Impossible Requests 프로젝트를 진행했습니다.",
+    "PyTorch와 TensorFlow는 텐서 전치 시 차원을 지정하는 방식이 서로 다릅니다.",
+    "상충되는 라이브러리 호출 조건을 제시할 경우 모델이 호출 불가능한 허위 인터페이스를 생성할 수 있습니다."
+   ]
+  }
+ }
+}

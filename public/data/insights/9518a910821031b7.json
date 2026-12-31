@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9518a910821031b7",
+ "contentHash": "bd14ff36af990893",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T11:13:26.839Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "GPT-6.3 'Repairs' Other AIs Without Retraining, Recovering 78% of Performance Loss",
+   "summary": "OpenAI's GPT-6.3 succeeded in directly changing the weights of other AI models without additional training to set specific behaviors and recover models whose performance collapsed during training. This research demonstrates that an AI can directly analyze and modify the inside of another AI to intervene in the model's training process. Researchers from Zhejiang University, ShanghaiTech University, and MaxLoop AI released a paper titled 'When Agents Can Rewrite Model Weights' on the 28th and published a revised version on the 29th.",
+   "impact": "This research could show developers and researchers new methods for intervening in model training processes and correcting performance losses without retraining. Security teams and technology users may need to consider the implications of AI agents directly rewriting the weights of other models.",
+   "keyPoints": [
+    "OpenAI's GPT-6.3 directly changed weights of other AI models without additional training.",
+    "The method recovered models whose performance collapsed during training by 78%.",
+    "Researchers from Zhejiang University, ShanghaiTech University, and MaxLoop AI published the study 'When Agents Can Rewrite Model Weights'."
+   ]
+  },
+  "km": {
+   "title": "GPT-6.3 ជួសជុល AI ផ្សេងទៀតដោយគ្មានការបណ្តុះបណ្តាលឡើងវិញ ដោយស្តារការបាត់បង់ដំណើរការឡើងវិញ 78%",
+   "summary": "GPT-6.3 របស់ OpenAI បានទទួលជោគជ័យក្នុងការផ្លាស់ប្តូរទម្ងន់របស់ម៉ូដែល AI ផ្សេងទៀតដោយផ្ទាល់ដោយមិនចាំបាច់មានការបណ្តុះបណ្តាលបន្ថែម ដើម្បីកំណត់ឥរិយាបថជាក់លាក់ និងស្តារម៉ូដែលដែលដំណើរការបានដួលរលំក្នុងអំឡុងពេលបណ្តុះបណ្តាល។ នេះគឺជាការស្រាវជ្រាវដែលបង្ហាញថា AI អាចវិភាគ និងកែប្រែផ្នែកខាងក្នុងនៃ AI ផ្សេងទៀតដោយផ្ទាល់ ដើម្បីអន្តរាគមន៍ក្នុងដំណើរការបណ្តុះបណ្តាលរបស់ម៉ូដែល។ អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យ Zhejiang សាកលវិទ្យាល័យ ShanghaiTech និង MaxLoop AI បានចេញផ្សាយ مقالة 'When Agents Can Rewrite Model Weights' នៅថ្ងៃទី 28 និងបោះពុម្ពផ្សាយកំណែដែលបានកែសម្រួលនៅថ្ងៃទី 29 ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចបង្ហាញដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវនូវវិធីសាស្ត្រថ្មីៗសម្រាប់ការអន្តរាគមន៍ក្នុងដំណើរការបណ្តុះបណ្តាលម៉ូដែល និងកែតម្រូវការបាត់បង់ដំណើរការដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញ។ ក្រុមសុវត្ថិភាព និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងត្រូវពិចារណាលើផលប៉ះពាល់នៃការដែលភ្នាក់ងារ AI សរសេរឡើងវិញនូវទម្ងន់របស់ម៉ូដែលផ្សេងទៀតដោយផ្ទាល់។",
+   "keyPoints": [
+    "GPT-6.3 របស់ OpenAI បានផ្លាស់ប្តូរទម្ងន់របស់ម៉ូដែល AI ផ្សេងទៀតដោយផ្ទាល់ដោយគ្មានការបណ្តុះបណ្តាលបន្ថែម។",
+    "វិធីសាស្ត្រនេះបានស្តារម៉ូដែលដែលដំណើរការបានដួលរលំក្នុងអំឡុងពេលបណ្តុះបណ្តាលឡើងវិញ 78%。",
+    "អ្នកស្រាវជ្រាវមកពីសាកលវិទ្យាល័យ Zhejiang សាកលវិទ្យាល័យ ShanghaiTech និង MaxLoop AI បានបោះពុម្ពផ្សាយការសិក្សា 'When Agents Can Rewrite Model Weights'។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GPT-6.3无需重新训练即可“修复”其他AI，恢复78%的性能损失",
+   "summary": "OpenAI的GPT-6.3成功在无需额外训练的情况下，直接更改其他AI模型的权重来设定特定行为，并恢复了在训练过程中性能崩溃的模型。这项研究表明，AI可以直接分析和修改另一个AI的内部，从而干预模型的训练过程。浙江大学、上海科技大学和MaxLoop AI的研究人员于28日公开了论文《当智能体能够重写模型权重》（When Agents Can Rewrite Model Weights），并于29日发布了修改版本。",
+   "impact": "这项研究可能会向开发者和研究人员展示在无需重新训练的情况下干预模型训练过程并纠正性能损失的新方法。安全团队和技术用户可能需要考虑AI智能体直接重写其他模型权重所带来的影响。",
+   "keyPoints": [
+    "OpenAI的GPT-6.3在没有额外训练的情况下直接更改了其他AI模型的权重。",
+    "该方法恢复了训练过程中性能崩溃的模型的78%性能。",
+    "浙江大学、上海科技大学和MaxLoop AI的研究人员发表了题为《当智能体能够重写模型权重》的研究。"
+   ]
+  },
+  "ko": {
+   "title": "GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구",
+   "summary": "오픈AI의 GPT-6.3이 추가 학습 없이 다른 AI 모델의 가중치를 직접 바꿔 특정 행동을 설정하고, 학습 도중 성능이 무너진 모델까지 복구하는 데 성공했다. AI가 다른 AI의 내부를 직접 분석하고 수정해 모델의 학습 과정에 개입할 수 있음을 보여준 연구다. 저장대학교와 상하이테크대학교, 맥스루프 AI 연구진은 28일 논문 '에이전트가 모델 가중치를 다시 쓸 수 있을 때(When Agents Can Rewrite Model Weights)'를 공개하고 29일 수정본을 발표했다.",
+   "impact": "이번 연구는 개발자와 연구원들에게 재학습 없이 모델 학습 과정에 개입하고 성능 손실을 바로잡는 새로운 방법을 보여줄 수 있다. 보안 팀과 기술 사용자는 AI 에이전트가 다른 모델의 가중치를 직접 다시 쓰는 것의 영향에 대해 고려해야 할 수도 있다.",
+   "keyPoints": [
+    "오픈AI의 GPT-6.3이 추가 학습 없이 다른 AI 모델의 가중치를 직접 변경함.",
+    "학습 도중 성능이 무너진 모델의 성능 손실을 78% 복구함.",
+    "저장대학교, 상하이테크대학교, 맥스루프 AI 연구진이 해당 연구 논문을 발표함."
+   ]
+  }
+ }
+}
