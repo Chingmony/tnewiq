@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "187ef7f3cf710695",
+ "contentHash": "7ae2e90435cd440e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:59:29.537Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+   "summary": "Researchers studied hypothesis testing and mean estimation using $N$ observations partitioned across $m$ centers that cannot pool records. Each center privatizes a statistic under differential privacy using Laplace noise, and the study maximizes local asymptotic power and analyzes error rates for Gaussian and Bernoulli means. The findings show how optimal clipping thresholds and weighting strategies affect statistical power and mean-squared error under different adjacency models.",
+   "impact": "This research could help security teams and data scientists design better privacy-preserving mechanisms for distributed data analysis. The findings may guide how observation budgets and clipping thresholds are optimized across heterogeneous centers without pooling raw data.",
+   "keyPoints": [
+    "Studied hypothesis testing and mean estimation across $m$ centers that cannot pool records.",
+    "Optimized local asymptotic power for Gaussian mean testing using center-specific thresholds and weights.",
+    "Derived the minimax mean-squared error rate for a common Bernoulli mean under independent mechanisms.",
+    "Showed that even observation allocation can either maximize or minimize error depending on the adjacency model."
+   ]
+  },
+  "km": {
+   "title": "ការធ្វើឱ្យប្រសើរឡើងនូវការសន្និដ្ឋានភាពឯកជនខុសគ្នាសម្រាប់ផ្នែកទិន្នន័យខុសគ្នា",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាពីការសាកល្បងសម្មតិកម្ម និងការប៉ាន់ស្មានមធ្យមពីការសង្កេតចំនួន $N$ ដែលបែងចែកនៅទូទាំងមជ្ឈមណ្ឌលចំនួន $m$ ដែលមិនអាចបង្រួបបង្រួមบันทึก។ មជ្ឈមណ្ឌលនីមួយៗធ្វើឱ្យស្ថិតិមានភាពឯកជនក្រោមភាពឯកជនខុសគ្នា និងបន្ថែមសំឡេង Laplace ។ ការសិក្សានេះបានបង្កើនថាមពលអסיតូតទិសក្នុងស្រុក និងវិភាគអត្រាគ្រោះថ្នាក់កំហុសសម្រាប់ការសង្កេត។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខបង្កើតយន្តការការពារភាពឯកជនកាន់តែប្រសើរសម្រាប់ការវិភាគទិន្នន័យចែកចាយ។ វាអាចណែនាំអំពីរបៀបបង្កើនប្រសិទ្ធភាពកម្រិតកំណត់កាត់ និងថវិកាឯកជនភាពឆ្លងកាត់មជ្ឈមណ្ឌលផ្សេងៗ។",
+   "keyPoints": [
+    "បានសិក្សាពីការសាកល្បងសម្មតិកម្ម និងការប៉ាន់ស្មានមធ្យមនៅទូទាំងមជ្ឈមណ្ឌលចំនួន $m$។",
+    "បានបង្កើនថាមពលអសមកាលក្នុងស្រុកសម្រាប់ការសាកល្បងមធ្យម Gaussian។",
+    "បានដកស្រង់អត្រាកំហុសការ៉េមធ្យម minimax សម្រាប់មធ្យម Bernoulli ទូទៅ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "优化异构数据分区的差分隐私推断",
+   "summary": "研究人员研究了在无法汇聚记录的 $m$ 个中心之间划分的 $N$ 个观测值的假设检验和均值估计。每个中心在差分隐私下对其观测值的统计量进行私有化处理并添加拉普拉斯噪声。研究最大化了局部渐近功效，并分析了高斯和伯努利均值的误差率。",
+   "impact": "这项研究可以帮助开发人员和安全团队为分布式数据分析设计更好的隐私保护机制。这些发现可能会指导如何在异构中心之间优化观测分配和截断阈值，而无需汇聚原始数据。",
+   "keyPoints": [
+    "研究了在无法汇聚记录的 $m$ 个中心之间的假设检验和均值估计。",
+    "通过特定中心的阈值和权重最大化了高斯均值检验的局部渐近功效。",
+    "推导出了在独立机制下常见伯努利均值的极小化极大均方误差率。",
+    "表明观测分配的均匀程度会根据邻接模型而使误差最大化或最小化。"
+   ]
+  },
+  "ko": {
+   "title": "이종 데이터 파티션을 위한 차분 프라이버시 추론 최적화",
+   "summary": "연구자들은 레코드를 풀링할 수 없는 $m$개의 센터에 분할된 $N$개의 관측값에서 가설 검정 및 평균 추정을 연구했습니다. 각 센터는 차분 프라이버시 하에서 통계량을 비공개 처리하고 Laplace 노이즈를 추가했습니다. 이 연구는 로컬 점근적 검정력을 최대화하고 가우스 및 베르누이 평균에 대한 오류율을 분석했습니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 분산 데이터 분석을 위한 더 나은 프라이버시 보호 메커니즘을 설계하는 데 도움을 줄 수 있습니다. 연구 결과는 원본 데이터를 풀링하지 않고 이종 센터 간에 관측값 예산과 임계값을 최적화하는 지침이 될 수 있습니다.",
+   "keyPoints": [
+    "레코드를 풀링할 수 없는 $m$개 센터 간의 가설 검정 및 평균 추정을 연구했습니다.",
+    "센터별 임계값과 가중치를 사용하여 가우스 평균 검정에 대한 로컬 점근적 검정력을 극대화했습니다.",
+    "독립적인 메커니즘 하에서 공통 베르누이 평균에 대한 minimax 평균제곱오차율을 유도했습니다.",
+    "관측값 할당 방식이 인접 모델에 따라 오류를 극대화하거나 최소화할 수 있음을 보였습니다."
+   ]
+  }
+ }
+}

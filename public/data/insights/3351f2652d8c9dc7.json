@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3351f2652d8c9dc7",
+ "contentHash": "01cf6c2f5c2ce4ac",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T19:01:43.230Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Multiscale Label Manifolds for Label Distribution Learning",
+   "summary": "Researchers propose Coarse-to-Fine Multiscale Label Distribution Manifolds (CFM-LDM) to address shifting label correlations in label distribution learning. Using a granular-ball hierarchy, the method decomposes label distributions into orthogonal scale components from coarse to fine and estimates distinct manifolds at each scale. Scale-matched manifold regularization is introduced to eliminate cross-scale overlap and prevent redundant penalties. Under nested cross-validation on 16 benchmark datasets, CFM-LDM achieved the best mean rank among 11 methods across six evaluation metrics.",
+   "impact": "This approach could improve label distribution learning performance by better handling label relationships that change across different sample groups. Developers and researchers working with multi-label data may see more accurate predictions, particularly on benchmarks with deep granular hierarchies.",
+   "keyPoints": [
+    "Standard label manifolds fail to separate label relationships that shift or invert between broad and fine subgroups.",
+    "CFM-LDM uses a granular-ball hierarchy to decompose label distributions into orthogonal scale components.",
+    "Scale-matched manifold regularization prevents redundant penalties by ensuring each manifold regularizes only its own scale component.",
+    "CFM-LDM achieved the best mean rank among 11 methods across six evaluation metrics on 16 benchmark datasets."
+   ]
+  },
+  "km": {
+   "title": "Multiscale Label Manifolds for Label Distribution Learning",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើង Coarse-to-Fine Multiscale Label Distribution Manifolds (CFM-LDM) ដើម្បីដោះស្រាយការប្រែប្រួលទំនាក់ទំនងស្លាកក្នុងការសិក្សាចែកចាយស្លាក។ ដោយប្រើប្រាស់ឋានានុក្រមគ្រាប់គ្រាប់ ការវិធីសាស្ត្រនេះបែងចែកការចែកចាយស្លាកទៅជាសមាសភាគមាត្រដ្ឋានអរតូហ្គោណលពីទូទៅទៅល្អិត និងប៉ាន់ស្មាន manifold ដាច់ដោយឡែកនៅតាមមាត្រដ្ឋាននីមួយៗ។ ការ റെកុឡារីសស្ទីន manifold ដែលត្រូវគ្នានឹងមាត្រដ្ឋានត្រូវបានណែនាំដើម្បីលុបបំបាត់ការ chồng គ្នាឆ្លងមាត្រដ្ឋាន។ ក្រោមការធ្វើសុពលភាពឆ្លងគ្នា嵌套នៅលើសំណុំទិន្នន័យគោលដៅចំនួន 16 CFM-LDM ទទួលបានចំណាត់ថ្នាក់មធ្យមល្អបំផុតក្នុងចំណោមវិធីសាស្ត្រចំនួន 11។",
+   "impact": "វិធីសាស្ត្រនេះអាចធ្វើឱ្យប្រសើរឡើងនូវដំណើរការនៃការសិក្សាចែកចាយស្លាកដោយគ្រប់គ្រងទំនាក់ទំនងស្លាកដែលផ្លាស់ប្តូរនៅទូទាំងក្រុមគំរូផ្សេងៗគ្នា។ អ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវដែលធ្វើការជាមួយទិន្នន័យស្លាកច្រើនអាចទទួលបានការព្យាករណ៍ដែលកាន់តែត្រឹមត្រូវ។",
+   "keyPoints": [
+    "CFM-LDM បែងចែកការចែកចាយស្លាកទៅជាសមាសភាគមាត្រដ្ឋានអរតូហ្គោណលដោយប្រើប្រាស់ឋានានុក្រមគ្រាប់គ្រាប់។",
+    "ការ റെកុឡារីសស្ទីន manifold ដែលត្រូវគ្នានឹងមាត្រដ្ឋានការពារការពិន័យស្ទួនគ្នា។",
+    "CFM-LDM ទទួលបានចំណាត់ថ្នាក់មធ្យមល្អបំផុតក្នុងចំណោមវិធីសាស្ត្រចំនួន 11 លើសំណុំទិន្នន័យគោលដៅចំនួន 16។"
+   ]
+  },
+  "zh-CN": {
+   "title": "面向标签分布学习的多尺度标签流形",
+   "summary": "研究人员提出了粗到细多尺度标签分布流形（CFM-LDM），以解决标签分布学习中标签相关性随样本群体细分而发生变化甚至反转的问题。该方法利用颗粒球层次结构将观察到的标签分布分解为从粗略群均值到逐渐精细偏差的正交尺度分量，并在每个尺度上估计不同的标签流形。通过尺度匹配的流形正则化，CFM-LDM消除了跨尺度重叠并防止了冗余惩罚。在16个基准数据集的嵌套交叉验证下，CFM-LDM在所有六个评估指标的11种方法中取得了最佳平均排名。",
+   "impact": "该方法可能通过更好地处理在不同样本组之间变化的标签关系，从而提升标签分布学习的性能。处理多标签数据的开发人员和研究人员可能会获得更准确的预测结果，特别是在具有深层颗粒层次结构的基准测试中。",
+   "keyPoints": [
+    "标准标签流形无法分离在粗略和精细子群之间发生变化或反转的模式。",
+    "CFM-LDM使用颗粒球层次结构将标签分布分解为正交尺度分量。",
+    "尺度匹配的流形正则化确保每个流形仅正则化其自身尺度的预测分量。",
+    "在16个基准数据集上，CFM-LDM在11种方法中取得了最佳平均排名。"
+   ]
+  },
+  "ko": {
+   "title": "Multiscale Label Manifolds for Label Distribution Learning",
+   "summary": "연구자들은 레이블 분포 학습에서 레이블 상관관계의 변화를 다루기 위해 Coarse-to-Fine Multiscale Label Distribution Manifolds (CFM-LDM)를 제안했습니다. 이 방법은 과립구 계층 구조를 사용하여 레이블 분포를 직교 스케일 구성 요소로 분해하고 각 스케일에서 별도의 매니폴드를 추정합니다. 스케일 매칭 매니폴드 정규화를 통해 스케일 간 중첩을 제거하고 중복 페널티를 방지합니다. 16개의 벤치마크 데이터셋에서 교차 검증을 수행한 결과, CFM-LDM은 6개의 평가 지표에서 11개 방법 중 가장 우수한 평균 순위를 달성했습니다.",
+   "impact": "이 접근 방식은 다양한 샘플 그룹에 걸쳐 변경되는 레이블 관계를 더 잘 처리함으로써 레이블 분포 학습 성능을 향상시킬 수 있습니다. 다중 레이블 데이터를 다루는 개발자와 연구원은 특히 깊은 과립 계층 구조를 가진 벤치마크에서 더 정확한 예측을 얻을 수 있습니다.",
+   "keyPoints": [
+    "표준 레이블 매니폴드는 넓은 그룹과 세부 하위 그룹 사이에서 반전되는 패턴을 분리하지 못합니다.",
+    "CFM-LDM은 과립구 계층 구조를 사용하여 레이블 분포를 직교 스케일 구성 요소로 분해합니다.",
+    "스케일 매칭 매니폴드 정규화는 각 매니폴드가 자신의 스케일 구성 요소만 규제하도록 보장합니다.",
+    "CFM-LDM은 16개의 벤치마크 데이터셋에서 11개 방법 중 가장 우수한 평균 순위를 기록했습니다."
+   ]
+  }
+ }
+}

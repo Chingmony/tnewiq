@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "876e066e249edf0f",
+ "contentHash": "b141271b19e8f3df",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:58:30.487Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Steering and certified editing with nearest prototypes",
+   "summary": "Researchers introduce a method to edit facts in language models or steer hidden states by using stored points called prototypes to limit unintended changes. A vector is added only when a text's representation approaches a stored point, and radiuses are calculated without training or tuning. This approach allows developers to certify that predictions remain unchanged for unaffected prompts. The method successfully maintains performance on related subjects and works across multiple models.",
+   "impact": "This method could help developers and security teams apply edits or steering to language models with greater precision and fewer unintended side effects. By certifying which prompts remain safe, it may reduce the need for extensive re-testing across all model outputs.",
+   "keyPoints": [
+    "Uses stored prototype points in representation space to limit unintended changes during fact editing.",
+    "Radiuses are calculated automatically as half the distance to the closest reference text without tuning.",
+    "Llama-3-8B-Instruct preferred the new answer on 96 percent of rephrased questions after 2,000 CounterFact edits.",
+    "The technique also works in three mixture-of-experts models and classification steering scenarios."
+   ]
+  },
+  "km": {
+   "title": "ការបញ្ជា និងការកែសម្រួលដែលមានវិញ្ញាបនបត្រជាមួយគំរូដើមដែលនៅជិតបំផុត",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំវិធីសាស្ត្រមួយដើម្បីកែសម្រួលការពិតនៅក្នុងម៉ូដែលភាសា ឬបញ្ជាស្ថានភាពលាក់កំបាំងដោយប្រើពិន្ទុដែលបានរក្សាទុកហៅថាគំរូដើម ដើម្បីកំណត់ការផ្លាស់ប្តូរដែលមិនបានរំពឹងទុក។ វេតទ័រត្រូវបានបន្ថែមនៅពេលដែលការតំណាងអត្ថបទចូលទៅជិតពិន្ទុដែលបានរក្សាទុក ហើយកាំត្រូវបានគណនាដោយមិនចាំបាច់បណ្តុះបណ្តាល។ វិធីសាស្ត្រនេះអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍បញ្ជាក់ថាការព្យាករណ៍នៅតែមិនផ្លាស់ប្តូរសម្រាប់ប្រអប់បញ្ចូលដែលមិនរងផលប៉ះពាល់។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខអនុវត្តការកែសម្រួល ឬការបញ្ជាទៅលើម៉ូដែលភាសាដោយមានភាពជាក់លាក់ខ្ពស់ជាងមុន និងមានផលប៉ះពាល់អវិជ្ជមានតិចតួច។ តាមរយៈការបញ្ជាក់ថាប្រអប់បញ្ចូលណាដែលនៅតែមានសុវត្ថិភាព វាអាចកាត់បន្ថយតម្រូវការសម្រាប់ការធ្វើតេស្តឡើងវិញទូលំទូលាយ។",
+   "keyPoints": [
+    "ប្រើពំុគំរូដើមដែលបានរក្សាទុកនៅក្នុងលំហតំណាងដើម្បីកំណត់ការផ្លាស់ប្តូរដែលមិនបានរំពឹងទុក។",
+    "កាំត្រូវបានគណនាដោយស្វ័យប្រវត្តិនូវពាក់កណ្តាលចម្ងាយទៅនឹងអត្ថបទយោងដែលនៅជិតបំផុតដោយគ្មានការលៃតម្រូវ។",
+    "Llama-3-8B-Instruct បានពេញចិត្តចម្លើយថ្មីលើ 96 ភាគរយនៃសំណួរដែលបានសរសេរឡើងវិញបន្ទាប់ពីការកែសម្រួល CounterFact ចំនួន 2,000 ។",
+    "បច្ចេកទេសនេះក៏ដំណើរការផងដែរនៅក្នុងម៉ូដែល mixture-of-experts ចំនួនបី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用最近原型进行引导和认证编辑",
+   "summary": "研究人员介绍了一种方法，通过使用存储的点（称为原型）来限制对不应改变的答案的干扰，从而编辑语言模型中的事实或引导其隐藏状态。只有当文本的表示接近存储的点时才会添加向量，且半径无需训练或调整即可计算得出。经过 2,000 次 CounterFact 编辑后，Llama-3-8B-Instruct 在 96% 的改写问题上更倾向于新答案，并且该方法也适用于三个 mixture-of-experts 模型。",
+   "impact": "这种方法可以帮助开发者和安全团队以更高的精度对语言模型进行编辑或引导，同时减少对未受影响输出的意外干扰。通过对未触及的提示进行预测认证，它可能减少对所有模型输出进行全面重新测试的需求。",
+   "keyPoints": [
+    "使用表示空间中存储的原型点来限制事实编辑期间的意外更改。",
+    "半径无需训练或调整，直接设定为到必须保持不变的最接近参考文本距离的一半。",
+    "在 2,000 次 CounterFact 编辑后，Llama-3-8B-Instruct 在 96% 的改写问题上偏好新答案。",
+    "该编辑方法同样适用于三个 mixture-of-experts 模型。"
+   ]
+  },
+  "ko": {
+   "title": "가장 가까운 프로토타입을 이용한 조향 및 인증된 편집",
+   "summary": "연구원들은 저장된 포인트인 프로토타입을 사용하여 의도하지 않은 변경을 제한함으로써 언어 모델의 팩트를 편집하거나 은닉 상태를 조향하는 방법을 소개합니다. 텍스트의 표현이 저장된 포인트에 가까워질 때만 벡터가 추가되며, 반경은 훈련이나 튜닝 없이 계산됩니다. 2,000번의 CounterFact 편집 후 Llama-3-8B-Instruct는 재구성된 질문의 96%에서 새로운 답변을 선호했으며, 이 기법은 세 가지 mixture-of-experts 모델에서도 작동합니다.",
+   "impact": "이 방법은 개발자와 보안 팀이 더 높은 정확도와 적은 부작용으로 언어 모델에 편집이나 조향을 적용하는 데 도움을 줄 수 있습니다. 영향을 받지 않는 프롬프트에 대해 예측이 유지된다는 것을 인증함으로써 광범위한 재테스트 필요성을 줄일 수 있습니다.",
+   "keyPoints": [
+    "팩트 편집 중 의도치 않은 변경을 제한하기 위해 표현 공간에 저장된 프로토타입 포인트를 사용합니다.",
+    "반경은 튜닝 없이 가장 가까운 참조 텍스트까지의 거리의 절반으로 자동 계산됩니다.",
+    "2,000번의 CounterFact 편집 후 Llama-3-8B-Instruct는 재구성된 질문의 96%에서 새 답변을 선호했습니다.",
+    "이 기술은 세 가지 mixture-of-experts 모델에서도 작동합니다."
+   ]
+  }
+ }
+}

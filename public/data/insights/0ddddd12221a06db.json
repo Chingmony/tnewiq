@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0ddddd12221a06db",
+ "contentHash": "8dc98bdfbe592510",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:53:42.865Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+   "summary": "Samsung Electronics' Samsung Account SRE team uses a multiagent AIOps system built on Amazon Bedrock AgentCore to operate its service for around 2.1 billion users. The system has evolved from read-only analysis to planning and executing approved operations, while human operators retain control over production changes. Operators interact with the system daily through a web console and Slack, utilizing features across tabs like MAIN, AGENTS, BLACKBOARD, and TRACE TRAIL. The MAIN dashboard provides an overview of architecture, agent status, conversation history, and metrics such as active agents and token usage.",
+   "impact": "Technology teams managing large-scale services could use these insights to understand how multiagent AIOps systems and conversational interfaces like Slack and web consoles can assist in daily site reliability engineering. Developers and security teams may explore how to maintain human oversight while gradually expanding operational autonomy using tools like Amazon Bedrock AgentCore.",
+   "keyPoints": [
+    "The Samsung Account SRE team operates a multiagent AIOps system built on Amazon Bedrock AgentCore for about 2.1 billion users.",
+    "Operations are conducted through a web console and Slack, allowing natural language interaction and conversational task execution.",
+    "The system has expanded from read-only analysis to planning and executing approved operations under human supervision.",
+    "The MAIN dashboard provides an overview of system architecture, active agents, token usage, success rates, and conversation history."
+   ]
+  },
+  "km": {
+   "title": "Samsung Account AIOps: ករណីប្រើប្រាស់ជាក់ស្តែង និងការពង្រីកស្វ័យភាពជាមួយ Amazon Bedrock AgentCore",
+   "summary": "ក្រុមការងារ SRE របស់ Samsung Account នៅក្រុមហ៊ុន Samsung Electronics ប្រើប្រាស់ប្រព័ន្ធ AIOpsភ្នាក់ងារច្រើន ដែលបង្កើតឡើងនៅលើ Amazon Bedrock AgentCore ដើម្បីដំណើរការសេវាកម្មសម្រាប់អ្នកប្រើប្រាស់ប្រហែល ២,១ ប៊ីននាក់។ ប្រព័ន្ធនេះបានរីកចម្រើនពីការវិភាគមើលតែមួយមុខ ទៅជាការរៀបចំផែនការ និងអនុវត្តប្រតិបត្តិការដែលបានអនុម័ត ដោយមនុស្សនៅតែរក្សាការគ្រប់គ្រងលើការផ្លាស់ប្តូរផលិតកម្ម។ អ្នកប្រតិបត្តិការធ្វើអន្តរកម្មជាមួយប្រព័ន្ធតាមរយៈកុងសូលបណ្តាញ និង Slack ដោយប្រើប្រាស់មុខងារផ្សេងៗដូចជា MAIN, AGENTS, BLACKBOARD និង TRACE TRAIL។ កម្រាលព័ត៌មាន MAIN ផ្តល់នូវទិដ្ឋភាពទូទៅនៃស្ថាបត្យកម្ម ស្ថានភាពភ្នាក់ងារ ប្រវត្តិការសន្ទនា និងរង្វាស់ផ្សេងៗ។",
+   "impact": "ក្រុមបច្ចេកវិទ្យាដែលគ្រប់គ្រងសេវាកម្មខ្នាតធំអាចប្រើប្រាស់ការយល់ដឹងទាំងនេះ ដើម្បីយល់ពីរបៀបដែលប្រព័ន្ធ AIOps ភ្នាក់ងារច្រើន និងចំណុចប្រទាក់ការសន្ទនាអាចជួយក្នុងវិស្វកម្មភាពជឿជាក់លើគេហទំព័រប្រចាំថ្ងៃ។ អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខអាចស្វែងយល់ពីរបៀបរក្សាការត្រួតពិនិត្យរបស់មនុស្ស ខណៈពេលដែលค่อยៗពង្រីកស្វ័យភាពប្រតិបត្តិការដោយប្រើប្រាស់ឧបករណ៍ដូចជា Amazon Bedrock AgentCore។",
+   "keyPoints": [
+    "ក្រុម SRE របស់ Samsung Account ដំណើរការប្រព័ន្ធ AIOps ភ្នាក់ងារច្រើននៅលើ Amazon Bedrock AgentCore សម្រាប់អ្នកប្រើប្រាស់ប្រហែល ២,១ ប៊ីននាក់។",
+    "ប្រតិបត្តិការត្រូវបានអនុវត្តតាមរយៈកុងសូលបណ្តាញ និង Slack ដោយអនុញ្ញាតឱ្យមានអន្តរកម្មភាសាធម្មជាតិ។",
+    "ប្រព័ន្ធនេះបានពង្រីកពីការវិភាគមើលតែមួយមុខ ទៅជាការរៀបចំផែនការ និងប្រតិបត្តិការក្រោមការត្រួតពិនិត្យរបស់មនុស្ស។",
+    "កម្រាលព័ត៌មាន MAIN បង្ហាញពីស្ថាបត្យកម្ម ស្ថានភាពភ្នាក់ងារ ការប្រើប្រាស់ថូខឹន និងអត្រាជោគជ័យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Samsung Account AIOps：使用 Amazon Bedrock AgentCore 的实际用例与自主性扩展",
+   "summary": "三星电子 Samsung Account Sre 团队使用基于 Amazon Bedrock AgentCore 构建的多智能体 AIOps 系统，为全球约 21 亿用户运营服务。该系统已从只读分析扩展到规划和执行经批准的操作，同时由人工保留对生产环境变更的控制权。运营人员每天通过 Web 控制台和 Slack 与系统进行交互，使用包括 MAIN、AGENTS、BLACKBOARD 和 TRACE TRAIL 在内的多个选项卡功能。MAIN 仪表板提供了系统架构、智能体状态、对话历史以及活跃智能体和令牌使用量等指标的概览。",
+   "impact": "管理大规模服务的技术团队可以借鉴这些见解，了解多智能体 AIOps 系统以及 Slack 和 Web 控制台等对话界面如何协助日常站点可靠性工程。开发人员和安全团队可以探索如何在利用 Amazon Bedrock AgentCore 等工具逐步扩展运营自主性的同时，保持对系统的监管。",
+   "keyPoints": [
+    "Samsung Account SRE 团队为约 21 亿用户运营一个构建在 Amazon Bedrock AgentCore 上的多智能体 AIOps 系统。",
+    "日常操作通过 Web 控制台和 Slack 进行，支持自然语言交互和任务请求。",
+    "系统已从只读分析扩展到在人类监督下规划和执行获批的操作。",
+    "MAIN 仪表板集中显示了系统架构、智能体状态、令牌使用量、成功率和最近活动。"
+   ]
+  },
+  "ko": {
+   "title": "Samsung Account AIOps: Amazon Bedrock AgentCore를 통한 실제 사용 사례 및 자율성 확장",
+   "summary": "삼성전자 Samsung Account SRE 팀은 약 21억 명의 사용자를 위한 서비스를 운영하기 위해 Amazon Bedrock AgentCore로 구축된 멀티 에이전트 AIOps 시스템을 사용합니다. 이 시스템은 읽기 전용 분석에서 승인된 작업의 계획 및 실행으로 확장되었으며, 운영 환경 변경에 대한 통제권은 사람이 유지합니다. 운영자는 웹 콘솔과 Slack을 통해 매일 시스템과 상호 작용하며 MAIN, AGENTS, BLACKBOARD, TRACE TRAIL 등의 탭 기능을 활용합니다. MAIN 대시보드는 아키텍처, 에이전트 상태, 대화 기록 및 활성 에이전트 수와 같은 지표의 개요를 제공합니다.",
+   "impact": "대규모 서비스를 관리하는 기술 팀은 이러한 통찰력을 활용하여 멀티 에이전트 AIOps 시스템과 Slack 및 웹 콘솔 같은 대화형 인터페이스가 일상적인 사이트 안정성 엔지니어링에 어떻게 도움을 줄 수 있는지 이해할 수 있습니다. 개발자와 보안 팀은 Amazon Bedrock AgentCore와 같은 도구를 사용하여 운영 자율성을 점진적으로 확장하는 동시에 인간의 관리 감독을 유지하는 방법을 모색할 수 있습니다.",
+   "keyPoints": [
+    "Samsung Account SRE 팀은 약 21억 명의 사용자를 위해 Amazon Bedrock AgentCore 기반의 멀티 에이전트 AIOps 시스템을 운영합니다.",
+    "운영은 웹 콘솔과 Slack을 통해 이루어지며 자연어 상호 작용과 작업 요청을 지원합니다.",
+    "시스템은 읽기 전용 분석에서 인간의 감독 하에 승인된 작업을 계획하고 실행하는 방향으로 확장되었습니다.",
+    "MAIN 대시보드는 시스템 아키텍처, 에이전트 상태, 토큰 사용량, 성공률 및 최근 활동에 대한 개요를 제공합니다."
+   ]
+  }
+ }
+}

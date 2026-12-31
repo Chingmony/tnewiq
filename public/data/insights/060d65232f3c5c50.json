@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "060d65232f3c5c50",
+ "contentHash": "3b95571627c26de9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T19:00:06.821Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+   "summary": "QMimic is introduced as a model-free off-policy reinforcement learning approach for humanoid motion tracking that does not require a world model or simulator gradients. It scales up HE-FastSAC and uses a simplified motion sampler to train a single policy. Using this method, a simulated Unitree G1 can learn to track 129,514 motions from BONES-SEED in 10 minutes on a single RTX 5090 GPU. The accuracy of QMimic is reported to be on par with the world-model-based method MimicNow.",
+   "impact": "This approach could allow developers and researchers to train large-scale humanoid motion tracking policies much faster and with simpler infrastructure, as it eliminates the need for learned world models or differentiable simulators. Teams working with reinforcement learning might find that model-free techniques can achieve competitive accuracy with lower training complexity.",
+   "keyPoints": [
+    "QMimic trains a single policy to track over 100,000 humanoid motions within minutes on a single GPU.",
+    "The method uses model-free off-policy reinforcement learning without a world model or simulator gradients.",
+    "It scales up HE-FastSAC and incorporates a simplified motion sampler.",
+    "Training on the 129,514 motions of BONES-SEED with a simulated Unitree G1 takes 10 minutes on an RTX 5090 GPU."
+   ]
+  },
+  "km": {
+   "title": "QMimic៖ ការតាមដានចលនារាងមនុស្សសាមញ្ញ និងលឿន ដោយប្រើប្រាស់ការរៀនពង្រឹងគោលនយោបាយក្រៅគោលនយោបាយគ្មានគំរូ",
+   "summary": "QMimic គឺជាវិធីសាស្ត្ររៀនពង្រឹងគោលនយោបាយក្រៅគោលនយោបាយគ្មានគំរូ ដែលត្រូវបានបង្ហាញសម្រាប់តាមដានចលនារាងមនុស្សដោយមិនចាំបាច់មានគំរូពិភពលោក ឬជម្រាលស៊ីមូលាត័រ។ វាធ្វើមាត្រដ្ឋាន HE-FastSAC ឡើង និងប្រើប្រាស់ឧបករណ៍គំរូសាមញ្ញមួយ ដើម្បីបណ្តុះបណ្តាលគោលនយោបាយតែមួយ។ តាមរយៈវិធីសាស្ត្រនេះ Unitree G1 ដែលបានក្លែងធ្វើអាចរៀនតាមដានចលនាចំនួន ១២៩,៥១៤ ពី BONES-SEED ក្នុងរយៈពេល ១០នាទី នៅលើ RTX 5090 GPU តែមួយ។ ភាពត្រឹមត្រូវរបស់វាគឺស្មើនឹងវិធីសាស្ត្រផ្អែកលើគំរូពិភពលោក MimicNow ដែរ។",
+   "impact": "វិធីសាស្ត្រនេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវបណ្តុះបណ្តាលគោលនយោបាយតាមដានចលនារាងមនុស្សទំហំធំបានលឿនជាងមុន និងមានហេដ្ឋារចនាសម្ព័ន្ធសាមញ្ញជាងមុន ព្រោះវាលុបបំបាត់តម្រូវការសម្រាប់គំរូពិភពលោកដែលបានរៀន ឬស៊ីមូលាត័រដែលអាចបែងចែកបាន។ ក្រុមការងារដែលធ្វើការជាមួយការរៀនពង្រឹងអាចរកឃើញថាបច្ចេកទេសគ្មានគំរូអាចសម្រេចបានភាពត្រឹមត្រូវប្រកួតប្រជែងជាមួយនឹងភាពស្មុគស្មាញនៃការបណ្តុះបណ្តាលទាបជាង។",
+   "keyPoints": [
+    "QMimic បណ្តុះបណ្តាលគោលនយោបាយតែមួយដើម្បីតាមដានចលនារាងមនុស្សជាង ១០០,០០០ ក្នុងរយៈពេលប៉ុន្មាននាទីនៅលើ GPU តែមួយ។",
+    "វិធីសាស្ត្រនេះប្រើប្រាស់ការរៀនពង្រឹងគោលនយោបាយក្រៅគោលនយោបាយគ្មានគំរូដោយគ្មានគំរូពិភពលោក ឬជម្រាលស៊ីមូលាត័រ។",
+    "វាធ្វើមាត្រដ្ឋាន HE-FastSAC ឡើង និងបញ្ចូលឧបករណ៍គំរូចលនាសាមញ្ញមួយ។",
+    "ការបណ្តុះបណ្តាលលើចលនាចំនួន ១២៩,៥១៤ នៃ BONES-SEED ជាមួយ Unitree G1 ក្លែងធ្វើចំណាយពេល ១០នាទីនៅលើ RTX 5090 GPU មួយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "QMimic：使用无模型离轨强化学习实现简单快速的人形机器人动作追踪",
+   "summary": "QMimic 被提出作为一种用于人形机器人动作追踪的无模型离轨强化学习方法，它不需要世界模型或模拟器梯度。该方法放大了 HE-FastSAC 并使用了简化的动作采样器来训练单一策略。利用这种方法，模拟的 Unitree G1 可以在单个 RTX 5090 GPU 上用 10 分钟时间学会追踪 BONES-SEED 中的 129,514 个动作。其准确度与基于世界模型的方法 MimicNow 相当。",
+   "impact": "这种方法可能会让开发人员和研究人员能够以更快的速度和更简单的基础设施来训练大规模的人形机器人动作追踪策略，因为它消除了对已学习的世界模型或可微分模拟器的需求。从事强化学习的团队可能会发现，无模型技术能够以较低的训练复杂度实现具有竞争力的准确度。",
+   "keyPoints": [
+    "QMimic 能够在单个 GPU 上在几分钟内训练单个策略来追踪超过 100,000 个人形机器人动作。",
+    "该方法使用无需世界模型或模拟器梯度的无模型离轨强化学习。",
+    "它放大了 HE-FastSAC 并结合了简化的动作采样器。",
+    "在一台 RTX 5090 GPU 上，使用模拟的 Unitree G1 对 BONES-SEED 的 129,514 个动作进行训练需要 10 分钟。"
+   ]
+  },
+  "ko": {
+   "title": "QMimic: 모델 프리 오프폴리시 강화학습을 이용한 간단하고 빠른 휴머노이드 모션 트래킹",
+   "summary": "QMimic은 월드 모델이나 시뮬레이터 그래디언트 없이 휴머노이드 모션 트래킹을 수행하는 모델 프리 오프폴리시 강화학습 접근 방식으로 소개되었습니다. 이 방법은 HE-FastSAC을 확장하고 단순화된 모션 샘플러를 사용하여 단일 정책을 학습시킵니다. 이 방식을 통해 시뮬레이션된 Unitree G1은 단일 RTX 5090 GPU에서 10분 만에 BONES-SEED의 129,514개 모션을 추적하는 법을 학습할 수 있습니다. 정확도는 월드 모델 기반 방식인 MimicNow와 동등한 수준입니다.",
+   "impact": "이 접근 방식은 학습된 월드 모델이나 미분 가능한 시뮬레이터에 대한 필요성을 없애주므로, 개발자와 연구자들이 대규모 휴머노이드 모션 트래킹 정책을 훨씬 더 빠르고 단순한 인프라로 학습할 수 있게 해줄 수 있습니다. 강화학습을 다루는 팀들은 모델 프리 기술이 더 낮은 학습 복잡도로 경쟁력 있는 정확도를 달성할 수 있음을 발견할 수도 있습니다.",
+   "keyPoints": [
+    "QMimic은 단일 GPU에서 몇 분 안에 10만 개가 넘는 휴머노이드 모션을 추적하는 단일 정책을 학습시킵니다.",
+    "이 방법은 월드 모델이나 시뮬레이터 그래디언트가 필요 없는 모델 프리 오프폴리시 강화학습을 사용합니다.",
+    "HE-FastSAC을 확장하고 단순화된 모션 샘플러를 통합했습니다.",
+    "시뮬레이션된 Unitree G1을 사용하여 BONES-SEED의 129,514개 모션을 RTX 5090 GPU 한 대로 학습하는 데 10분이 소요됩니다."
+   ]
+  }
+ }
+}

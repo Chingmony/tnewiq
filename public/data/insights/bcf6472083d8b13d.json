@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bcf6472083d8b13d",
+ "contentHash": "f96892c5c76ae8ef",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:57:54.045Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+   "summary": "Researchers introduce PANEA, a motor decoder that generalizes to new brains and species without requiring traditional fine-tuning. By combining in-context estimation with population functional inversion, the system adapts to new subjects using a small number of calibration trials. The method predicts continuous movement in a single forward pass without updating model weights.",
+   "impact": "This approach could significantly reduce the time and data required to adapt motor decoders for new individuals, tasks, or clinical applications. Security teams and developers may benefit from more robust and adaptable brain-computer interface architectures that avoid costly weight updates.",
+   "keyPoints": [
+    "PANEA adapts to new subjects without weight updates using in-context calibration.",
+    "The system achieved top performance across nine offline velocity benchmarks.",
+    "Calibration takes under two seconds, which is faster than traditional fine-tuning."
+   ]
+  },
+  "km": {
+   "title": "ការក្រិតតាមខ្នាតក្នុងបរិបទអនុញ្ញាតឱ្យមានការឌិកូដម៉ូទ័រជាសកលឆ្លងកាត់បុគ្គល ភារកិច្ច និងប្រភេទសត្វ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ PANEA ដែលជាឧបករណ៍ឌិកូដម៉ូទ័រដែលអាចទូទៅ化ទៅកាន់ខួរក្បាល និងប្រភេទសត្វថ្មីៗដោយមិនចាំបាច់មានការកែសម្រួលល្អិតល្អន់បែបប្រពៃណី។ តាមរយៈការបញ្ចូលគ្នានូវការប៉ាន់ស្មានក្នុងបរិបទជាមួយនឹងការបញ្ច្រាសមុខងារប្រជាសាស្ត្រ ប្រព័ន្ធនេះសម្របខ្លួនទៅនឹងប្រធានបទថ្មីៗដោយប្រើប្រាស់ការសាកល្បងក្រិតតាមខ្នាតចំនួនតិចតួច។ វិធីសាស្ត្រនេះព្យាករណ៍ចលនាបន្តបន្ទាប់គ្នាក្នុងដំណើរការតែមួយដោយមិនធ្វើបច្ចុប្បន្នភាពទម្ងន់ម៉ូដែលឡើយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចកាត់បន្ថយយ៉ាងខ្លាំងនូវពេលវេលា និងទិន្នន័យដែលទាមទារដើម្បីសម្របខ្លួនឧបករណ៍ឌិកូដម៉ូទ័រសម្រាប់បុគ្គល ភារកិច្ច ឬកម្មវិធីគ្លីនិកថ្មីៗ។",
+   "keyPoints": [
+    "PANEA សម្របខ្លួនទៅនឹងប្រធានបទថ្មីៗដោយមិនមានការធ្វើបច្ចុប្បន្នភាពទម្ងន់ដោយប្រើការក្រិតតាមខ្នាតក្នុងបរិបទ។",
+    "ប្រព័ន្ធនេះបានសម្រេចនូវដំណើរការល្អបំផុតលើគោលដៅល្បឿនក្រៅបណ្តាញចំនួនប្រាំបួន។",
+    "ការក្រិតតាមខ្នាតចំណាយពេលតិចជាងពីរវិនាទី ដែលលឿនជាងការកែសម្រួលល្អិតល្អន់បែបប្រពៃណី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "上下文校准实现跨个体、任务和物种的通用运动解码",
+   "summary": "研究人员推出了 PANEA，这是一种运动解码器，无需传统的微调即可推广到新的大脑和物种。通过将上下文估计与群体功能反演相结合，该系统使用少量的校准试验适应新受试者。该方法在单次前向传递中预测连续运动，而无需更新模型权重。",
+   "impact": "这种方法可以显著减少为新个体、任务或临床应用调整运动解码器所需的时间和数据。开发人员可能会受益于更具鲁棒性和适应性的脑机接口架构，从而避免昂贵的权重更新。",
+   "keyPoints": [
+    "PANEA 通过上下文校准适应新受试者，无需进行权重更新。",
+    "该系统在九个离线速度基准测试中排名第一。",
+    "校准时间不到两秒，比传统的微调速度快几个数量级。"
+   ]
+  },
+  "ko": {
+   "title": "문맥 내 보정을 통해 개인, 작업, 종에 걸쳐 범용 운동 디코딩 가능",
+   "summary": "연구진은 전통적인 미세 조정 없이 새로운 뇌와 종에 일반화되는 운동 디코더인 PANEA를 소개했습니다. 문맥 내 추정을 모집단 기능 역투사와 결합함으로써, 이 시스템은 소수의 보정 시험을 사용하여 새로운 피험자에 적응합니다. 이 방법은 모델 가중치를 업데이트하지 않고 단 한 번의 순방향 패스에서 연속적인 움직임을 예측합니다.",
+   "impact": "이 접근 방식은 새로운 개인, 작업 또는 임상 응용 프로그램을 위해 운동 디코더를 조정하는 데 필요한 시간과 데이터를 크게 줄일 수 있습니다. 개발자는 비용이 많이 드는 가중치 업데이트를 피하는 더 강력하고 적응력 있는 뇌-컴퓨터 인터페이스 아키텍처의 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "PANEA는 문맥 내 보정을 사용하여 가중치 업데이트 없이 새로운 피험자에 적응합니다.",
+    "이 시스템은 9개의 오프라인 속도 벤치마크에서 1위를 차지했습니다.",
+    "보정에는 2초 미만이 소요되며 이는 기존 미세 조정보다 훨씬 빠릅니다."
+   ]
+  }
+ }
+}

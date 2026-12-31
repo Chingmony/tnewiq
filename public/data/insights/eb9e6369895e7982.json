@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "eb9e6369895e7982",
+ "contentHash": "1c9f585b53623cd4",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:59:03.240Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+   "summary": "Researchers introduce FocusBranch 2, a re-engineered implementation designed to accelerate few-pixel robustness verification for image classifiers. The tool improves upon its predecessor by vectorizing node generation on GPUs, reducing search complexity, and using fused kernels for bounding nodes. Additionally, it splits input boxes for hard nodes to reduce reliance on mixed-integer programming solvers. FocusBranch 2 verifies all instances handled by the original tool while running 8.2 times faster and resolving hundreds of previously unsolved instances.",
+   "impact": "This advancement could significantly improve the efficiency of robustness verification for image classifiers by drastically reducing processing time and resolving previously unresolved instances. Developers and security teams working on AI robustness may benefit from faster and more thorough verification capabilities.",
+   "keyPoints": [
+    "FocusBranch 2 vectorizes the generator of covering blocks on GPUs and uses an Apriori join to reduce node search complexity.",
+    "It utilizes two fused kernels for bounding nodes to read affine bound coefficients only once.",
+    "Input boxes for hard nodes are split to reduce reliance on mixed-integer programming solvers.",
+    "It runs 8.2 times faster than FocusBranch on the same benchmark and GPU type while verifying 218 and refuting 29 of the previously unresolved instances."
+   ]
+  },
+  "km": {
+   "title": "FocusBranch ២៖ ការផ្ទៀងផ្ទាត់ភាពរឹងមាំភីកសែលតិចលឿននៅលើ GPU",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ FocusBranch 2 ដែលជាកំណែទម្រង់រចនាសម្ព័ន្ធថ្មីដើម្បីពន្លឿនការផ្ទៀងផ្ទាត់ភាពរឹងមាំនៃភីកសែលតិចសម្រាប់ឧបករណ៍ចាត់ថ្នាក់រូបភាព។ ឧបករណ៍នេះកែលម្អលើកំណែមុនដោយប្រើប្រាស់ vectorization លើ GPU និងកាត់បន្ថយភាពស្មុគស្មាញនៃការស្វែងរក។ វាក៏អាចផ្ទៀងផ្ទាត់គ្រប់ករណីទាំងអស់លឿនជាងមុន ៨.២ ដង និងដោះស្រាយករណីដែលមិនទាន់ដោះស្រាយបានពីមុនផងដែរ។",
+   "impact": "ការវិវត្តនេះអាចជួយកែលម្អប្រសិទ្ធភាពនៃការផ្ទៀងផ្ទាត់ភាពរឹងមាំសម្រាប់ AI យ៉ាងខ្លាំងតាមរយៈការកាត់បន្ថយពេលវេលាដំណើរការ។ ក្រុមការងារសុវត្ថិភាព និងអ្នកអភិវឌ្ឍន៍អាចទទួលបានប្រយោជន៍ពីសមត្ថភាពផ្ទៀងផ្ទាត់ដែលលឿនជាងមុន។",
+   "keyPoints": [
+    "FocusBranch 2 ប្រើប្រាស់ vectorization លើ GPU ដើម្បីកាត់បន្ថយភាពស្មុគស្មាញនៃការស្វែងរក.",
+    "វាប្រើប្រាស់ fused kernels សម្រាប់ការកំណត់ព្រំដែន.",
+    "វាដំណើរការលឿនជាងមុន ៨.២ ដងនៅលើប្រភេទ GPU ដូចគ្នា.",
+    "វាអាចផ្ទៀងផ្ទាត់ និងដោះស្រាយករណីដែល FocusBranch មិនអាចដោះស្រាយបានពីមុនចំនួន ២១៨ ករណី។"
+   ]
+  },
+  "zh-CN": {
+   "title": "FocusBranch 2：GPU上快速的少像素鲁棒性验证",
+   "summary": "研究人员推出了FocusBranch 2，这是一个经过重新设计的实现版本，旨在加速图像分类器的少像素鲁棒性验证。该工具通过在GPU上向量化节点生成器并将搜索复杂度从二次方降至几乎线性，改进了其前身。FocusBranch 2在相同的基准测试和GPU类型上，以快8.2倍的总运行时间验证了FocusBranch处理的所有实例，并解决了数百个先前未解决的实例。",
+   "impact": "这一进展可能会显著提高AI图像分类器鲁棒性验证的效率，大大缩短处理时间。开发人员和安全团队可以利用更快速、更全面的验证功能来增强模型安全性。",
+   "keyPoints": [
+    "FocusBranch 2在GPU上向量化了覆盖块的生成器，并使用Apriori联接将复杂度从二次方降低到几乎线性。",
+    "它采用两个融合内核来绑定节点，只需读取一次仿射边界的系数。",
+    "它通过分割难解节点的输入框，减少了对混合整数规划求解器的依赖。",
+    "在相同的基准测试和GPU类型上，它的总运行速度快8.2倍，并验证了218个先前未解决的实例。"
+   ]
+  },
+  "ko": {
+   "title": "FocusBranch 2: GPU 기반의 빠른 소수 픽셀 강인성 검증",
+   "summary": "연구진은 이미지 분류기의 소수 픽셀 강인성 검증을 가속화하기 위해 재설계된 구현체인 FocusBranch 2를 선보였습니다. 이 도구는 GPU에서 커버링 블록 생성기를 벡터화하고 아프리오리 조인을 사용하여 검색 복잡도를 줄였습니다. 동일한 벤치마크와 GPU 유형에서 FocusBranch 2는 기존 도구보다 8.2배 빠른 속도로 모든 인스턴스를 검증하며 이전에는 해결되지 않았던 인스턴스들을 처리합니다.",
+   "impact": "이번 발전은 처리 시간을 대폭 줄이고 미해결 인스턴스를 해결함으로써 AI 모델의 강인성 검증 효율성을 크게 향상시킬 수 있습니다. 개발자와 보안 팀은 더 빠르고 철저한 검증 기능을 통해 혜택을 얻을 수 있습니다.",
+   "keyPoints": [
+    "FocusBranch 2는 GPU에서 커버링 블록 생성기를 벡터화하고 아프리오리 조인을 사용하여 검색 복잡도를 거의 선형으로 줄였습니다.",
+    "아핀 경계의 계수를 한 번만 읽는 두 개의 융합된 커널을 사용합니다.",
+    "어려운 노드의 입력 상자를 분할하여 혼합 정수 계획법 솔버에 대한 의존도를 크게 낮췄습니다.",
+    "동일한 벤치마크와 GPU 유형에서 총 실행 시간이 8.2배 더 빠르며, 기존에 해결되지 않았던 인스턴스 중 218개를 검증했습니다."
+   ]
+  }
+ }
+}

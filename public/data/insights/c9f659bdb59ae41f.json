@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c9f659bdb59ae41f",
+ "contentHash": "8e1fa1d687cb7fd9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:57:41.101Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+   "summary": "Researchers introduce AnthroVLA, a humanoid loco-manipulation system aimed at achieving human-like whole-body intelligence. The high-level policy, System 1, predicts wrist and ankle poses, while the whole-body tracker, System 0, generates human-like motion for the rest of the body. Additionally, anchored real-time chunking allows the robot to execute action chunks without pausing. Tested on a Unitree G1 robot, AnthroVLA completed four loco-manipulation tasks with a mean success rate of 82.5% and chained them together in one episode.",
+   "impact": "This approach could help developers and robotics teams create humanoid robots that move more smoothly and continuously during loco-manipulation tasks. The use of anchored real-time chunking may reduce motion pauses and trajectory deviations, improving overall robot performance.",
+   "keyPoints": [
+    "System 1 predicts wrist and ankle poses and is pretrained on egocentric human video.",
+    "System 0 generates human-like motion for the rest of the body.",
+    "Anchored real-time chunking executes action chunks without pausing between them.",
+    "Tested on a Unitree G1, AnthroVLA achieved a mean success rate of 82.5% across four loco-manipulation tasks."
+   ]
+  },
+  "km": {
+   "title": "AnthroVLA: ឆ្ពោះទៅរកបញ្ញាពេញតួខ្លួនស្រដៀងនឹងមនុស្ស",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ AnthroVLA ដែលជាប្រព័ន្ធចលនា និងការរៀបចំតួខ្លួនមនុស្សយន្ត ដែលមានគោលដៅសម្រេចបានបញ្ញាពេញតួខ្លួនស្រដៀងនឹងមនុស្ស។ គោលនយោបាយកម្រិតខ្ពស់ System 1 ព្យាករណ៍ឥរិយាបថកដៃ និងកជើង ខណៈដែលឧបករណ៍តាមដាន System 0 បង្កើតចលនាស្រដៀងនឹងមនុស្សសម្រាប់ផ្នែកផ្សេងទៀតនៃរាងកាយ។ បន្ថែមពីនេះ វិធីសាស្ត្រ anchored real-time chunking អនុញ្ញាតឱ្យមនុស្សយន្តប្រតិបត្តិសកម្មភាពដោយមិនមានការផ្អាក។ នៅលើ Unitree G1 មនុស្សយន្ត AnthroVLA បានបញ្ចប់ភារកិច្ចចំនួនបួនដោយទទួលបានអត្រាជោគជ័យមធ្យម 82.5%។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមការងារមនុស្សយន្តបង្កើតមនុស្សយន្តដែលផ្លាស់ទីបានដោយរលូនជាងមុនអំឡុងពេលបំពេញភារកិច្ច។ ការប្រើប្រាស់ anchored real-time chunking អាចកាត់បន្ថយការផ្អាកចលនា និងការវង្វេងផ្លូវគន្លង។",
+   "keyPoints": [
+    "System 1 ព្យាករណ៍ឥរិយាបថកដៃ និងកជើង។",
+    "System 0 បង្កើតចលនាស្រដៀងនឹងមនុស្សសម្រាប់ផ្នែកដទៃទៀត។",
+    "Anchored real-time chunking អនុញ្ញាតឱ្យប្រតិបត្តិសកម្មភាពដោយមិនផ្អាក។",
+    "បានធ្វើតេស្តនៅលើ Unitree G1 ជាមួយនឹងអត្រាជោគជ័យមធ្យម 82.5%。"
+   ]
+  },
+  "zh-CN": {
+   "title": "AnthroVLA：迈向类人全身智能",
+   "summary": "研究人员推出了 AnthroVLA，这是一个旨在实现类人全身智能的人形机器人运动操作系统。其高层策略 System 1 预测手腕和脚踝的姿势，而全身追踪器 System 0 则为身体其余部分生成类人动作。此外，锚定实时分块技术使机器人能够在不暂停的情况下执行动作块。在 Unitree G1 机器人上测试时，AnthroVLA 完成了四个运动操作任务，平均成功率为 82.5%，并在一个回合中将这四个任务串联起来。",
+   "impact": "这种方法可以帮助开发者和机器人团队创建在执行运动操作任务时移动更平稳、连续的人形机器人。锚定实时分块技术的应用可能会减少动作暂停和轨迹偏差，从而改善整体机器人性能。",
+   "keyPoints": [
+    "System 1 负责预测手腕和脚踝的姿势。",
+    "System 0 为身体其余部分生成类人动作。",
+    "锚定实时分块技术能够在不暂停的情况下连续执行动作块。",
+    "在 Unitree G1 上测试时四个任务的平均成功率为 82.5%。"
+   ]
+  },
+  "ko": {
+   "title": "AnthroVLA: 인간 유사 전身 지능을 향하여",
+   "summary": "연구진은 인간과 유사한 전신 지능을 목표로 하는 휴머노이드 로코-조작 시스템인 AnthroVLA를 발표했습니다. 고수준 정책인 System 1은 손목과 발목의 자세를 예측하며, 전신 추적기인 System 0은 신체의 나머지 부분에 대해 인간과 유사한 동작을 생성합니다. 또한 앵커드 실시간 청킹 기법을 통해 로봇이 멈춤 없이 각 동작 청크를 실행할 수 있습니다. Unitree G1 로봇에서 테스트한 결과, AnthroVLA는 평균 82.5%의 성공률로 네 가지 로코-조작 태스크를 완료했습니다.",
+   "impact": "이 접근 방식은 개발자와 로봇 공학 팀이 태스크 수행 시 더 부드럽고 연속적으로 움직이는 휴머노이드 로봇을 개발하는 데 도움을 줄 수 있습니다. 앵커드 실시간 청킹의 사용은 동작 멈춤과 궤적 편차를 줄여 전반적인 로봇 성능을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "System 1은 손목과 발목의 자세를 예측합니다.",
+    "System 0은 신체의 나머지 부분에 대한 인간 유사 동작을 생성합니다.",
+    "앵커드 실시간 청킹은 멈춤 없이 동작 청크를 실행합니다.",
+    "Unitree G1에서 테스트하여 4개 태스크에서 평균 82.5%의 성공률을 기록했습니다."
+   ]
+  }
+ }
+}

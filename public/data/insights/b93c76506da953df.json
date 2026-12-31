@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b93c76506da953df",
+ "contentHash": "2c3c718083681c57",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:58:41.751Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+   "summary": "Researchers introduced Loocas, a looped neural network model designed for global weather forecasting that uses weight reuse rather than scaling up parameters. The model passes atmospheric states through a small set of Transformer and convolutional blocks multiple times per step, utilizing only 9.9 million parameters. It generates forecasts on a global 1.4 degree grid and can operate as a 50-member ensemble using a small noise layer. In tests on WeatherBench 2 for 2020, Loocas outperformed operational systems like IFS-ENS and IFS-HRES across various evaluation metrics and lead times.",
+   "impact": "This approach could offer developers and meteorologists a way to achieve high-accuracy weather forecasting with significantly lower computational overhead and smaller model sizes. Security and technology teams operating weather infrastructure may benefit from its efficient performance, which computes 50 ten-day forecasts in seconds on a single Nvidia A100 GPU.",
+   "keyPoints": [
+    "Loocas uses 9.9 million parameters to predict 69 variables on a global 1.4 degree grid.",
+    "The model reuses the same blocks four times in every forecast step.",
+    "A small noise layer turns the deterministic forecast into a 50-member ensemble.",
+    "It computes 50 ten-day forecasts in 23 seconds on one Nvidia A100 GPU, or 12 seconds with a custom inference engine."
+   ]
+  },
+  "km": {
+   "title": "Loocas៖ បណ្តាញប្រសាទរង្វិលខ្នាតតូចដែលមានជំនាញសម្រាប់ការទស្សន៍ទាយអាកាសធាតុសកល",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Loocas ដែលជាម៉ូដែលបណ្តាញប្រសាទរង្វិលសម្រាប់ទស្សន៍ទាយអាកាសធាតុសកលដោយប្រើប្រាស់ទម្ងន់ឡើងវិញ។ ម៉ូដែលនេះឆ្លងកាត់ស្ថានភាពបរិយាកាសតាមរយៈប្លុក Transformer និង convolutional ចំនួនតិចតួចដដែលៗក្នុងមួយជំហាន ដោយប្រើប្រាស់ប៉ារ៉ាម៉ែត្រត្រឹមតែ 9.9 លានប៉ុណ្ណោះ។ វាបង្កើតការទស្សន៍ទាយនៅលើក្រឡាចត្រង្គសកល 1.4 ដឺក្រេ និងអាចដំណើរការជាក្រុមដែលមានសមាជិក 50 តាមរយៈស្រទាប់រំខានតូចមួយ។ នៅក្នុងការធ្វើតេស្តនៅលើ WeatherBench 2 សម្រាប់ឆ្នាំ 2020 Loocas បានបង្ហាញលទ្ធផលល្អជាងប្រព័ន្ធប្រតិបត្តិការដូចជា IFS-ENS និង IFS-HRES។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយសម្រេចបានការទស្សន៍ទាយអាកាសធាតុដែលមានភាពត្រឹមត្រូវខ្ពស់ជាមួយនឹងការប្រើប្រាស់ធនធានកុំព្យូទ័រតិចជាងមុន។ ក្រុមបច្ចេកវិទ្យាអាចទទួលបានផលប្រយោជន៍ពីដំណើរការដ៏មានប្រសិទ្ធភាពរបស់វា ដែលអាចគណនាការទស្សន៍ទាយរយៈពេលដប់ថ្ងៃចំនួន 50 ក្នុងរយៈពេលប៉ុន្មានវិនាទីនៅលើបន្ទះឈីប Nvidia A100 GPU តែមួយ។",
+   "keyPoints": [
+    "Loocas ប្រើប្រាស់ប៉ារ៉ាម៉ែត្រ 9.9 លានដើម្បីព្យាករណ៍អុបទិកចំនួន 69 នៅលើក្រឡាចត្រង្គសកល 1.4 ដឺក្រេ។",
+    "ម៉ូដែលនេះប្រើប្រាស់ប្លុកដដែលៗចំនួនបួនដងក្នុងមួយជំហាននៃការទស្សន៍ទាយ។",
+    "ស្រទាប់រំខានខ្នាតតូចបំប្លែងការទស្សន៍ទាយទៅជាក្រុមដែលមានសមាជិក 50។",
+    "វាគណនាការទស្សន៍ទាយរយៈពេលដប់ថ្ងៃចំនួន 50 ក្នុងរយៈពេល 23 វិនាទីនៅលើ Nvidia A100 GPU មួយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Loocas：用于全球天气预报的熟练小型循环神经网络",
+   "summary": "研究人员推出了 Loocas，这是一个用于全球天气预报的循环神经网络模型，它通过权重重用来代替增加参数规模。该模型在每个预测步骤中让大气状态通过相同的几个 Transformer 和卷积模块多次，仅使用了 990 万个参数。它在全球 1.4 度网格上预测 69 个变量，并通过一个小的噪声层作为 50 成员集合运行。在 2020 年的 WeatherBench 2 测试中，Loocas 的表现优于诸如 IFS-ENS 和 IFS-HRES 等业务系统。",
+   "impact": "这种方法可能为开发人员和气象学家提供一种以显著较低的计算开销和更小的模型规模实现高精度天气预报的方法。运营天气基础设施的技术团队可能会受益于其高效的性能，它能够在单个 Nvidia A100 GPU 上在几秒钟内计算 50 个十天预报。",
+   "keyPoints": [
+    "Loocas 使用 990 万个参数在全球 1.4 度网格上预测 69 个变量。",
+    "该模型在每个预测步骤中重复使用相同的模块四次。",
+    "一个小的噪声层将确定性预测转化为 50 成员集合。",
+    "它可以在单个 Nvidia A100 GPU 上用 23 秒计算 50 个十天预报，使用自定义推理引擎则只需 12 秒。"
+   ]
+  },
+  "ko": {
+   "title": "Loocas: 전 지구 일기 예보를 위한 능숙하고 작은 루프 신경망",
+   "summary": "연구원들은 매개변수를 늘리는 대신 가중치 재사용을 사용하는 전 지구 일기 예보용 루프 신경망 모델인 Loocas를 소개했습니다. 이 모델은 예측 단계마다 대기 상태를 소수의 Transformer 및 합성곱 블록을 통해 여러 번 통과시키며 990만 개의 매개변수만 사용합니다. 전 지구 1.4도 격자에서 69개의 변수를 예측하며 작은 노이즈 레이어를 통해 50개 멤버 앙상블로 작동할 수 있습니다. 2020년 WeatherBench 2 테스트에서 Loocas는 IFS-ENS 및 IFS-HRES와 같은 기존 운영 시스템보다 우수한 성능을 보였습니다.",
+   "impact": "이 접근 방식은 개발자와 기상학자에게 훨씬 낮은 연산 비용과 작은 모델 크기로 높은 정확도의 일기 예보를 달성할 수 있는 방법을 제공할 수 있습니다. 날씨 인프라를 운영하는 기술 팀은 단일 Nvidia A100 GPU에서 몇 초 만에 50개의 10일 예보를 계산하는 효율적인 성능으로부터 혜택을 받을 수 있습니다.",
+   "keyPoints": [
+    "Loocas는 전 지구 1.4도 격자에서 69개의 변수를 예측하기 위해 990만 개의 매개변수를 사용합니다.",
+    "이 모델은 모든 예측 단계에서 동일한 블록을 네 번 재사용합니다.",
+    "작은 노이즈 레이어가 결정론적 예보를 50개 멤버 앙상블로 전환합니다.",
+    "단일 Nvidia A100 GPU에서 23초 만에 50개의 10일 예보를 계산합니다."
+   ]
+  }
+ }
+}

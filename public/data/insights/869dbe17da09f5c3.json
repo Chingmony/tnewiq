@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "869dbe17da09f5c3",
+ "contentHash": "da03cc29835a5da3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:58:19.552Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+   "summary": "Researchers extended weight-space learning to 3D object localization in real-world scenes using a triplane-based NeRF called Tri-MipRF. By fitting 12,491 Tri-MipRF models to Objectron scenes, they developed a supervised weight-space reader that encodes feature planes with ResNet-50 and predicts 3D bounding boxes directly. This approach was evaluated and compared against render-and-detect and query-and-detect methods, highlighting tradeoffs between speed and box precision.",
+   "impact": "This research could offer developers and researchers a much faster alternative for 3D object localization in NeRF scenes, taking only milliseconds per scene compared to slower rendering methods. Security teams and technology users might leverage this for efficient spatial analysis, though the trade-offs in box tightness could affect applications requiring high precision.",
+   "keyPoints": [
+    "Extended weight-space learning to 3D object localization using Tri-MipRF models on real-world Objectron scenes.",
+    "The best supervised weight-space reader uses ImageNet-initialized ResNet-50 encoders and takes 11.5 ms per scene.",
+    "Achieved 0.301 mean 3D IoU on 2,514 test scenes across three seeds.",
+    "Compared against render-and-detect and query-and-detect methods, showing significantly faster speeds than multi-view rendering."
+   ]
+  },
+  "km": {
+   "title": "ការដាក់ទីតាំងវត្ថុ 3D លំហទម្ងន់នៅលើ NeRFs ក្នុងពិភពពិត",
+   "summary": "អ្នកស្រាវជ្រាវបានពង្រីកការរៀនលំហទម្ងន់ទៅនឹងការដាក់ទីតាំងវត្ថុ 3D ក្នុងឈុតពិភពពិតដោយប្រើ Tri-MipRF ។ តាមរយៈការផ្គូផ្គងម៉ូឌែល Tri-MipRF ចំនួន 12,491 ទៅនឹងឈុត Objectron ពួកគេបានបង្កើតកម្មវិធីអានលំហទម្ងន់ដែលព្យាករណ៍ប្រអប់ព័ទ្ធជុំវិញ 3D ដោយផ្ទាល់។ វិធីសាស្ត្រនេះត្រូវបានវាយតម្លៃ និងប្រៀបធៀបជាមួយវិធីសាស្ត្របង្ហាញនិងរកឃើញ ក៏ដូចជាសួរនិងរកឃើញផងដែរ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវជម្រើសលឿនជាងមុនសម្រាប់ការដាក់ទីតាំងវត្ថុ 3D ក្នុងឈុត NeRF ដែលចំណាយពេលត្រឹមតែប៉ុន្មានមីលីវិនាទីប៉ុណ្ណោះ។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចប្រើប្រាស់វាសម្រាប់ការវិភាគលំហប្រកបដោយប្រសិទ្ធភាព ទោះបីជាការផ្លាស់ប្តូរភាពច្បាស់លាស់នៃប្រអប់អាចប៉ះពាល់ដល់កម្មវិធីដែលត្រូវការភាពជាក់លាក់ខ្ពស់ក៏ដោយ។",
+   "keyPoints": [
+    "បានពង្រីកការរៀនលំហទម្ងន់ទៅនឹងការដាក់ទីតាំងវត្ថុ 3D ដោយប្រើម៉ូឌែល Tri-MipRF លើឈុត Objectron ។",
+    "កម្មវិធីអានលំហទម្ងន់ដែលបានត្រួតពិនិត្យល្អបំផុតប្រើប្រាស់ ResNet-50encoders និងចំណាយពេល 11.5 ms ក្នុងមួយឈុត។",
+    "សម្រេចបាន 0.301 mean 3D IoU លើឈុតសាកល្បងចំនួន 2,514 ។",
+    "បានប្រៀបធៀបជាមួយនឹងវិធីសាស្ត្របង្ហាញនិងរកឃើញ ដោយបង្ហាញពីល្បឿនលឿនជាងមុនយ៉ាងខ្លាំង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "现实世界 NeRF 上的权重空间 3D 对象定位",
+   "summary": "研究人员将权重空间学习扩展到了现实场景中的 3D 对象定位，使用了基于三平面的 NeRF 即 Tri-MipRF。通过将 12,491 个 Tri-MipRF 模型拟合到 Objectron 场景中，他们开发了一个有监督的权重空间读取器，利用 ResNet-50 对特征平面进行编码并直接预测 3D 边界框。该方法经过评估，并与渲染检测和查询检测方法进行了对比。",
+   "impact": "这项研究可以为开发人员提供一种在 NeRF 场景中进行 3D 对象定位的更快替代方案，每个场景仅需毫秒级时间，相比渲染方法更快。安全团队和技术人员可以利用它进行高效的空间分析，不过边界框精度的权衡可能会影响需要高精度的应用。",
+   "keyPoints": [
+    "在真实的 Objectron 场景中使用 Tri-MipRF 模型将权重空间学习扩展到了 3D 对象定位。",
+    "表现最好的有监督权重空间读取器使用 ImageNet 初始化的 ResNet-50 编码器，每个场景耗时 11.5 毫秒。",
+    "在 2,514 个测试场景中，三个随机种子下平均 3D IoU 达到了 0.301±0.002。",
+    "与渲染检测和查询检测方法进行了比较，展示出比多视角渲染快得多的速度。"
+   ]
+  },
+  "ko": {
+   "title": "실제 세계 NeRF에서의 가중치 공간 3D 객체 지역화",
+   "summary": "연구원들은 Tri-MipRF라는 삼중면 기반 NeRF를 사용하여 실제 장면에서의 3D 객체 지역화로 가중치 공간 학습을 확장했습니다. 12,491개의 Tri-MipRF 모델을 Objectron 장면에 적합시켜 ResNet-50으로 특징 평면을 인코딩하고 3D 경계 상자를 직접 예측하는 지도 학습 기반 가중치 공간 리더를 개발했습니다. 이 접근 방식은 평가되었으며 렌더 앤드 디텍트 및 쿼리 앤드 디텍트 방법과 비교되었습니다.",
+   "impact": "이 연구는 개발자들에게 렌더링 방식보다 훨씬 빠른 속도로 NeRF 장면에서 3D 객체를 지역화할 수 있는 대안을 제공할 수 있습니다. 보안 팀과 기술 사용자는 이를 통해 효율적인 공간 분석을 수행할 수 있지만, 상자의 정확도 트레이드오프로 인해 고정밀도가 요구되는 응용 프로그램에는 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "실제 Objectron 장면에서 Tri-MipRF 모델을 사용하여 가중치 공간 학습을 3D 객체 지역화로 확장했습니다.",
+    "가장 우수한 지도 학습 기반 가중치 공간 리더는 ImageNet으로 초기화된 ResNet-50 인코더를 사용하며 장면당 11.5ms가 소요됩니다.",
+    "세 가지 시드에서 2,514개의 테스트 장면에 대해 0.301±0.002 평균 3D IoU를 달성했습니다.",
+    "다중 뷰 렌더링보다 훨씬 빠른 속도를 보이면서 렌더 앤드 디텍트 및 쿼리 앤드 디텍트 방법과 비교되었습니다."
+   ]
+  }
+ }
+}

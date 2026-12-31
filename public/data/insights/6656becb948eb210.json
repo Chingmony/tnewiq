@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6656becb948eb210",
+ "contentHash": "89849f4b650f0c6a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T19:01:32.222Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+   "summary": "Researchers examined the Switch auxiliary loss used to regularize mixture-of-experts routers and proved that the common belief of its minimum being 1 under uniform routing is false. Instead, the sharp infimum is lower and is approached by routing tokens evenly among roughly half the experts while leaving the rest unused. Observations in released models such as Switch Transformer, Qwen, DeepSeek, LLM-jp, Trinity, and Marco confirm that normalized losses below 1 can occur alongside unused experts. All theorems presented in the study were formally verified using Lean 4.",
+   "impact": "This discovery shows that minimizing the auxiliary loss does not necessarily balance expert utilization, which may affect how developers and researchers design and tune mixture-of-experts architectures. Security teams and technology users might need to account for unexpected routing behaviors or dead experts in large language models.",
+   "keyPoints": [
+    "The Switch auxiliary loss minimum is not 1 under uniform routing as widely believed.",
+    "The sharp infimum approaches a state where roughly half the experts are left unused.",
+    "Normalized losses below 1 were explicitly observed in released models including Switch Transformer, Qwen, and DeepSeek.",
+    "All theorems are formally verified in Lean 4."
+   ]
+  },
+  "km": {
+   "title": "ពេលដែលការខាតបង់ការផ្ទុកមានតុល្យភាពផ្តល់រង្វាន់ដល់អ្នកជំនាញដែលស្លាប់៖ ធរណីមាត្រសកលដ៏មុតស្រួចនៃការបញ្ជូនបន្ត Switch",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលការខាតបង់ជំនួយ Switch ដែលប្រើដើម្បីកែតម្រូវរ៉ោតទ័រ mixture-of-experts ហើយបានបញ្ជាក់ថាជំនឿទូទៅថាអប្បបរមារបស់វាគឺ 1 ក្រោមការបញ្ជូនបន្តបែបឯកសណ្ឋានគឺមិនពិតនោះទេ។ ផ្ទុយទៅវិញ infimum ដ៏មុតស្រួចគឺទាបជាងមុន ហើយត្រូវបានខិតជិតដោយការបញ្ជូនបន្តថូខឹនស្មើៗគ្នាក្នុងចំណោមអ្នកជំនាញប្រហែលពាក់កណ្តាល ខណៈដែលទុកផ្នែកដែលនៅសល់មិនប្រើប្រាស់។ ការសង្កេតក្នុងម៉ូដែលដែលបានបញ្ចេញបង្ហាញថាការខាតបង់ធម្មតាបន្ថែមក្រោម 1 អាចកើតឡើងទន្ទឹមនឹងអ្នកជំនាញដែលไม่ได้ប្រើប្រាស់។ ទ្រឹស្តីបទទាំងអស់ត្រូវបានផ្ទៀងផ្ទាត់យ៉ាងផ្លូវការដោយប្រើ Lean 4 ។",
+   "impact": "ការរកឃើញនេះបង្ហាញថាការកាត់បន្ថយការខាតបង់ជំនួយមិនចាំបាច់មានតុល្យភាពការប្រើប្រាស់អ្នកជំនាញនោះទេ ដែលអាចប៉ះពាល់ដល់របៀបដែលអ្នកអភិវឌ្ឍន៍រចនានិងปรับปรุงស្ថាបត្យកម្ម mixture-of-experts ។",
+   "keyPoints": [
+    "អប្បបរមានៃការខាតបង់ជំនួយ Switch គឺមិនមែន 1 ទេ។",
+    "ការខាតបង់ធម្មតាបន្ថែមក្រោម 1 ត្រូវបានរកឃើញនៅក្នុងម៉ូដែល Switch Transformer, Qwen និង DeepSeek ។",
+    "ទ្រឹស្តីបទទាំងអស់ត្រូវបានផ្ទៀងផ្ទាត់ជាផ្លូវការនៅក្នុង Lean 4 ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "当负载均衡损失奖励失效专家：Switch 路由的尖锐全局几何结构",
+   "summary": "研究人员审查了用于正则化 mixture-of-experts 路由器的 Switch 辅助损失，证明了普遍认为其在均匀路由下最小值为 1 的观点是错误的。相反，其精确下确界更低，并且可以通过将词元平均路由给大约一半的专家而将其余专家闲置来逼近。在 Switch Transformer、Qwen、DeepSeek、LLM-jp、Trinity 和 Marco 等已发布模型中，研究人员明确观察到了低于 1 的归一化损失与未使用的专家并存的情况。研究中的所有定理均已在 Lean 4 中得到形式化验证。",
+   "impact": "这一发现表明，最小化辅助损失并不一定能平衡专家利用率，这可能会影响开发人员设计和调优 mixture-of-experts 架构的方式。技术人员和用户在处理大型语言模型时，可能需要考虑未使用的专家或意料之外的路由行为。",
+   "keyPoints": [
+    "Switch 辅助损失在均匀路由下的最小值并非普遍认为的 1。",
+    "精确下确界由将约半数专家闲置的路由方式逼近。",
+    "在 Switch Transformer、Qwen 和 DeepSeek 等多个已发布模型中观察到了低于 1 的归一化损失。",
+    "所有定理均已通过 Lean 4 进行形式化验证。"
+   ]
+  },
+  "ko": {
+   "title": "부하 분산 손실이 죽은 전문가에게 보상을 줄 때: Switch 라우팅의 날카로운 전역 기하학",
+   "summary": "연구원들은 mixture-of-experts 라우터를 정규화하는 데 사용되는 Switch 보조 손실을 조사하여 균일 라우팅에서 최솟값이 1이라는 일반적인 통념이 거짓임을 증명했습니다. 대신 날카로운 하향 상한선은 더 낮으며, 나머지 전문가들은 사용하지 않은 채 약 절반의 전문가에게 토큰을 고르게 라우팅함으로써 접근됩니다. Switch Transformer, Qwen, DeepSeek, LLM-jp, Trinity, Marco 모델에서 1 미만의 정규화된 손실이 사용되지 않은 전문가와 함께 공존하는 것이 명확히 관찰되었습니다. 모든 정리는 Lean 4에서 형식적으로 검증되었습니다.",
+   "impact": "이 발견은 보조 손실을 최소화하는 것이 전문가 활용도의 균형을 반드시 맞추는 것은 아님을 보여주며, 개발자와 연구자가 mixture-of-experts 아키텍처를 설계하고 조정하는 방식에 영향을 미칠 수 있습니다. 기술 사용자들은 대형 언어 모델의 예기치 않은 라우팅 동작을 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "균일 라우팅 하에서 Switch 보조 손실의 최솟값은 1이 아님.",
+    "날카로운 하한은 절반 정도의 전문가를 유휴 상태로 두는 방식으로 접근됨.",
+    "Switch Transformer, Qwen, DeepSeek 등의 모델에서 1 미만의 정규화된 손실이 관찰됨.",
+    "모든 정리는 Lean 4에서 형식적으로 검증됨."
+   ]
+  }
+ }
+}

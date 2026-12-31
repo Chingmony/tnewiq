@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a8742a8ba87e4b49",
+ "contentHash": "6e1a2eaefcaa60d3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T19:02:38.521Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+   "summary": "Researchers tested 14 language models on 240 fabricated and 120 genuine results tables to see how well they detect flaws. Models successfully solved 70.8% of items with contradictory numbers, but only 5.4% of tables with overly regular patterns. Providing a checklist of flaws only raised the latter score to 25.4%, and models frequently falsely claimed no derivative relationships existed when accepting tables. The findings indicate that a clean report from a language model does not prove data is genuine, and the team has released the items, answers, and scoring code.",
+   "impact": "Security teams, developers, and technology users relying on language models for automated data verification or scientific review should be aware that these systems may fail to detect sophisticated fabrications. Automated checks alone may not guarantee the authenticity of research results.",
+   "keyPoints": [
+    "Tested 14 current models on 240 fabricated and 120 genuine results tables.",
+    "Models solved 70.8% of items containing contradictory numbers.",
+    "Models solved only 5.4% of items where tables were too regular for independent experiments.",
+    "A flaw checklist only raised the score to 25.4% for overly regular tables."
+   ]
+  },
+  "km": {
+   "title": "ទិន្នន័យកែច្នៃ របាយការណ៍ស្អាត៖ ប្រព័ន្ធភាសាគាំទ្រលទ្ធផលស្រាវជ្រាវក្លែងបន្លំ",
+   "summary": "អ្នកស្រាវជ្រាវបានធ្វើតេស្តម៉ូដែលភាសាចំនួន ១៤ លើតារាងលទ្ធផលក្លែងបន្លំចំនួន ២៤០ និងតារាងពិតចំនួន ១២០ ដើម្បីមើលថាតើពួកវាអាចរកឃើញកំហុសបានកម្រិតណា។ ម៉ូដែលទាំងនោះបានដោះស្រាយបញ្ហាលេខផ្ទុយគ្នាបាន ៧០.៨% ប៉ុន្តែដោះស្រាយតារាងដែលមានលក្ខណៈទៀងទាត់ហួសហេតុបានត្រឹមតែ ៥.៤% ប៉ុណ្ណោះ។ ការផ្ដល់បញ្ជីរាយនាមកំហុសបានត្រឹមតែដំឡើងពិន្ទុដល់ ២៥.៤% ប៉ុណ្ណោះ ហើយម៉ូដែលទាំងនោះតែងតែអះអាងខុសៗពេលទទួលយកតារាង។ លទ្ធផលបង្ហាញថា របាយការណ៍ស្អាតពីម៉ូដែលភាសាមិនបានបង្ហាញថាទិន្នន័យនោះពិតប្រាកដនោះទេ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលពឹងផ្អែកលើម៉ូដែលភាសាសម្រាប់ការផ្ទៀងផ្ទាត់ទិន្នន័យគួរតែមានការប្រុងប្រយ័ត្ន ព្រោះប្រព័ន្ធទាំងនេះអាចខកខានក្នុងការរកឃើញការក្លែងបន្លំទិន្នន័យដែលមានភាពស្មុគស្មាញ។",
+   "keyPoints": [
+    "បានធ្វើតេស្តម៉ូដែលចំនួន ១៤ លើតារាងក្លែងបន្លំ ២៤០ និងតារាងពិត ១២០។",
+    "ម៉ូដែលបានដោះស្រាយ ៧០.៨% នៃសំណួរដែលមានលេខផ្ទុយគ្នា។",
+    "ម៉ូដែលដោះស្រាយបានត្រឹមតែ ៥.៤% ប៉ុណ្ណោះនៃតារាងដែលមានលក្ខណៈទៀងទាត់ហួសហេតុ។",
+    "បញ្ជីពិនិត្យកំហុសបានដំឡើងពិន្ទុដល់ ២៥.៤% ប៉ុណ្ណោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "虚假数据与干净报告：大语言模型为捏造的研究结果作保",
+   "summary": "研究人员在240个虚假结果表和120个真实结果表上测试了14个当前的大语言模型，以检验其检测缺陷的能力。模型成功解决了70.8%包含矛盾数字的项目，但对于数据过于规律以至于无法独立实验的表格，解决率仅为5.4%。提供包含各类缺陷的检查清单仅能将这一得分提升至25.4%。研究结果表明，大语言模型的干净报告并不代表数据真实，研究团队已发布了相关测试项目、所有模型回答以及评分代码。",
+   "impact": "依赖大语言模型进行自动化数据验证或科学审查的开发人员和技术用户应当注意，这些系统可能无法检测出复杂的造假手段。仅凭自动化检查可能无法保证研究结果的真实性。",
+   "keyPoints": [
+    "在240个虚假结果表和120个真实结果表上测试了14个当前模型。",
+    "模型解决了70.8%数字互相矛盾的项目。",
+    "对于过于规律而无法作为独立实验的表格，模型仅解决了5.4%。",
+    "提供缺陷检查清单仅能将该得分提升至25.4%。"
+   ]
+  },
+  "ko": {
+   "title": "조작된 데이터, 깨끗한 보고서: 언어 모델이 조작된 연구 결과를 보증하다",
+   "summary": "연구원들은 14개의 최신 언어 모델을 대상으로 240개의 조작된 결과 표와 120개의 실제 결과 표를 테스트하여 결함을 얼마나 잘 감지하는지 확인했습니다. 모델은 숫자가 서로 모순되는 항목의 70.8%를 해결했지만, 표 전체가 너무 규칙적인 항목은 5.4%만 해결했습니다. 결함 종류가 나열된 체크리스트를 제공해도 이 점수는 25.4%로 상승하는 데 그쳤으며, 모델들은 파생 관계가 없다고 잘못 주장하는 경우가 많았습니다. 따라서 언어 모델의 깨끗한 보고서가 데이터가 진짜임을 증명하지는 않으며, 연구팀은 테스트 항목과 모델 답변 및 점수 산정 코드를 공개했습니다.",
+   "impact": "자동 데이터 검증이나 과학적 검토를 위해 언어 모델에 의존하는 개발자와 기술 사용자는 이러한 시스템이 정교한 조작을 감지하지 못할 수 있음을 인지해야 합니다. 자동화된 검사만으로는 연구 결과의 진위가 보장되지 않을 수 있습니다.",
+   "keyPoints": [
+    "14개의 현재 모델을 대상으로 240개의 조작된 결과 표와 120개의 실제 결과 표 테스트 진행.",
+    "숫자가 서로 모순되는 항목의 70.8%를 모델이 해결함.",
+    "독립적인 실험을 하기에는 너무 규칙적인 표 항목은 5.4%만 해결함.",
+    "결함 체크리스트를 제공해도 해당 점수는 25.4%까지만 상승함."
+   ]
+  }
+ }
+}

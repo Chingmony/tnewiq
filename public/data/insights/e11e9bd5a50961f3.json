@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e11e9bd5a50961f3",
+ "contentHash": "601792b1f1a4cb4a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:59:52.838Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+   "summary": "GraphSim is a PyTorch library designed to address the fragmentation of graph neural network simulators by providing a common pipeline for GNN-based rigid-body physics prediction. It features interchangeable graph building methods and decoding specifications to allow direct comparison and benchmarking of different models. The library currently supports colliding rigid objects under gravity and robotic contact-rich manipulation, and includes an adapted dataset generator and an evaluation suite.",
+   "impact": "This library could make it easier for researchers and developers to compare GNN physics models and use them as baselines. The support for batched simulation and integration with MPC agents and particle filters may facilitate practical robotics applications such as control and state estimation.",
+   "keyPoints": [
+    "GraphSim is a PyTorch library featuring a shared pipeline with interchangeable graph building and decoding.",
+    "It currently supports scenarios involving colliding rigid objects under gravity and robotic contact-rich manipulation.",
+    "The library includes an adapted Kubric MOVi dataset generator and a physical plausibility probe suite.",
+    "Code and datasets are publicly available as open source."
+   ]
+  },
+  "km": {
+   "title": "GraphSim៖ បណ្ណាល័យសម្រាប់ការព្យាករណ៍រូបវិទ្យារឹងដោយផ្អែកលើ GNN",
+   "summary": "GraphSim គឺជាបណ្ណាល័យ PyTorch ដែលត្រូវបានបង្កើតឡើងដើម្បីផ្តល់នូវដំណើរការទូទៅសម្រាប់ការទស្សន៍ទាយរូបវិទ្យារឹងដោយផ្អែកលើបណ្តាញសរសៃប្រសាទក្រាហ្វ (GNN)។ បណ្ណាល័យនេះអនុញ្ញាតឱ្យមានការប្រៀបធៀប និងការវាស់វែងដោយផ្ទាល់រវាងម៉ូដែលផ្សេងៗគ្នា ដោយប្រើប្រាស់វិធីសាស្ត្រកសាងក្រាហ្វដែលអាចផ្លាស់ប្តូរគ្នាបាន។ បច្ចុប្បន្ន GraphSim គាំទ្រសេណារីយ៉ូពីរគឺ វត្ថុរឹងប៉ះទង្គិចគ្នាក្រោមឥទ្ធិពលទំនាញផែនដី និងការ thao tác ស្មុគស្មាញរបស់មនុស្សយន្ត។",
+   "impact": "បណ្ណាល័យនេះអាចជួយសម្រួលដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវក្នុងការប្រៀបធៀបម៉ូដែលរូបវិទ្យា GNN និងប្រើប្រាស់ពួកវាជាមូលដ្ឋានសម្រាប់ការអភិវឌ្ឍថ្មីៗ។ ការគាំទ្រសម្រាប់ការក្លែងធ្វើជាបាច់ និងការរួមបញ្ចូលជាមួយភ្នាក់ងារ MPC អាចមានប្រយោជន៍សម្រាប់កម្មវិធីមនុស្សយន្តជាក់ស្តែង។",
+   "keyPoints": [
+    "GraphSim គឺជាបណ្ណាល័យ PyTorch ដែលមានដំណើរការរួមគ្នាសម្រាប់ម៉ូដែល GNN។",
+    "វាគាំទ្រសេណារីយ៉ូវត្ថុរឹងប៉ះទង្គិចគ្នាក្រោមទំនាញផែនដី និងការគ្រប់គ្រងមនុស្សយន្ត។",
+    "កូដនិងសំណុំទិន្នន័យត្រូវបានដាក់ឱ្យប្រើប្រាស់ជាសាធារណៈក្រោមទម្រង់កូដបើកចំហរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "GraphSim：一个用于基于GNN的刚体物理预测的库",
+   "summary": "GraphSim是一个PyTorch库，旨在通过为基于图神经网络的刚体物理预测提供通用的处理流程来解决现有方法代码库分散的问题。它具有可互换的图构建方法和解码规范，使不同的模型能够直接进行比较和基准测试。该库目前支持重力作用下碰撞的刚体和机器人接触丰富的操作这两种场景。",
+   "impact": "该库可能使研究人员和开发人员更容易比较GNN物理模型并将其作为新方法的基准。其对批处理模拟的支持以及与MPC智能体和粒子滤波器的集成，可能有助于实际的机器人控制和状态估计应用。",
+   "keyPoints": [
+    "GraphSim是一个提供共享处理流程和可互换图构建方法的PyTorch库。",
+    "目前支持重力下刚体碰撞和机器人接触操作两种场景。",
+    "包含适配的Kubric MOVi数据集生成器和物理合理性评估套件。",
+    "代码和数据集已作为开源公开提供。"
+   ]
+  },
+  "ko": {
+   "title": "GraphSim: GNN 기반 강체 물리 예측을 위한 라이브러리",
+   "summary": "GraphSim은 그래프 신경망 기반의 강체 물리 예측을 위해 공통 파이프라인을 제공하는 PyTorch 라이브러리입니다. 상호 교환 가능한 그래프 구축 방법과 디코딩 사양을 갖추어 서로 다른 모델을 직접 비교하고 벤치마킹할 수 있도록 지원합니다. 현재 중력 하의 충돌하는 강체와 로봇의 접촉 조작 등 두 가지 시나리오를 지원합니다.",
+   "impact": "이 라이브러리는 연구원과 개발자들이 GNN 물리 모델을 쉽게 비교하고 새로운 방법의 기준으로 활용할 수 있도록 도울 수 있습니다. 일괄 시뮬레이션 지원과 제어 에이전트 통합은 실제 로보틱스 응용 분야에 유용할 수 있습니다.",
+   "keyPoints": [
+    "GraphSim은 상호 교환 가능한 그래프 구축 기능을 갖춘 PyTorch 라이브러리입니다.",
+    "중력 하의 강체 충돌 및 로봇 접촉 조작 시나리오를 지원합니다.",
+    "코드와 데이터셋이 오픈 소스로 공개되어 있습니다."
+   ]
+  }
+ }
+}

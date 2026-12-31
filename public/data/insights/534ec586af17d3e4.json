@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "534ec586af17d3e4",
+ "contentHash": "7ed15444b718517c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:59:42.576Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+   "summary": "Researchers have proven a long-standing conjecture regarding the memory requirements for learning parity with noise. They demonstrated that every learner recovering an unknown vector requires Omega(n^2/epsilon^2) bits of memory or 2^(Omega(n)) equations. This bound is proven to be tight up to a constant factor for all epsilon >= 2^(-n/201).",
+   "impact": "This finding could impact researchers and security teams analyzing the theoretical limits of learning algorithms and cryptographic primitives based on parity learning. The tighter memory lower bound provides a more precise understanding of the computational and storage tradeoffs involved.",
+   "keyPoints": [
+    "Proved the conjecture that learning parity with noise requires Omega(n^2/epsilon^2) bits of memory or 2^(Omega(n)) equations.",
+    "The memory bound is tight up to a constant factor for all epsilon >= 2^(-n/201).",
+    "The method applies broadly to arbitrary concept classes defined by matrices with plus-minus one entries."
+   ]
+  },
+  "km": {
+   "title": "ដែនកំណត់ទាបនៃសតិដ៏ប្រសើរបំផុតសម្រាប់ការស្វែងយល់ភាពស្មើគ្នាជាមួយនឹងសំឡេងរំខាន",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពីការបញ្ជាក់ទៅលើការសន្មត់ដ៏យូរអង្វែងទាក់ទងនឹងតម្រូវការសតិសម្រាប់ការស្វែងយល់ភាពស្មើគ្នាជាមួយនឹងសំឡេងរំខាន។ ពួកគេបានបង្ហាញថាអ្នកសិក្សាតម្រូវឱ្យមានសតិ Omega(n^2/epsilon^2) ប៊ីត ឬសមីការ 2^(Omega(n))។ ដែនកំណត់នេះគឺរឹតបន្តឹងរហូតដល់កត្តាថេរសម្រាប់រាល់ epsilon >= 2^(-n/201)។",
+   "impact": "ការរកឃើញនេះអាចមានឥទ្ធិពលលើអ្នកស្រាវជ្រាវ និងក្រុមសន្តិសុខដែលវិភាគដែនកំណត់ទ្រឹស្តីនៃក្បួនដោះស្រាយការរៀន និងប្រព័ន្ធគ្រីបតូដែលផ្អែកលើការរៀនភាពស្មើគ្នា។ ការកំណត់ដែនកំណត់សតិទាបដែលតឹងជាងមុនផ្តល់នូវការយល់ដឹងកាន់តែច្បាស់អំពីការដោះដូរការគណនា និងការផ្ទុកដែលពាក់ព័ន្ធ។",
+   "keyPoints": [
+    "បានพิสูจន៍ការសន្មត់ថាការរៀនភាពស្មើគ្នាជាមួយនឹងសំឡេងរំខានទាមទារសតិ Omega(n^2/epsilon^2) ប៊ីត ឬសមីការ 2^(Omega(n))។",
+    "ដែនកំណត់សតិគឺតឹងរ៉ឹងរហូតដល់កត្តាថេរសម្រាប់រាល់ epsilon >= 2^(-n/201)។",
+    "វិធីសាស្ត្រនេះអនុវត្តយ៉ាងទូលំទូលាយចំពោះថ្នាក់គោលគំនិតតាមអំពើចិត្តដែលកំណត់ដោយម៉ាទ្រីស។"
+   ]
+  },
+  "zh-CN": {
+   "title": "带噪声学习奇偶校验的最优内存下界",
+   "summary": "研究人员证明了一项关于带噪声学习奇偶校验内存需求的长期猜想。他们证明，恢复未知向量的每个学习器需要 Omega(n^2/epsilon^2) 比特内存或 2^(Omega(n)) 个方程。对于所有 epsilon >= 2^(-n/201)，该内存界限在常数因子范围内是紧确的。",
+   "impact": "这一发现可能会影响分析学习算法和基于奇偶校验学习的密码学基元理论限制的研究人员和安全团队。更严格的内存下界为理解计算和存储权衡提供了更精确的视角。",
+   "keyPoints": [
+    "证明了带噪声学习奇偶校验需要 Omega(n^2/epsilon^2) 比特内存或 2^(Omega(n)) 个方程的猜想。",
+    "对于所有 epsilon >= 2^(-n/201)，该内存界限在常数因子范围内是紧确的。",
+    "该方法更普遍地适用于由矩阵定义的任意概念类。"
+   ]
+  },
+  "ko": {
+   "title": "노이즈가 있는 패리티 학습을 위한 최적의 메모리 하한",
+   "summary": "연구원들은 노이즈가 있는 패리티 학습을 위한 메모리 요구 사항에 관한 오랜 추측을 증명했습니다. 그들은 미지 벡터를 복원하는 모든 학습자가 Omega(n^2/epsilon^2) 비트의 메모리 또는 2^(Omega(n))개의 방정식을 필요로 함을 입증했습니다. 이 메모리 한계는 모든 epsilon >= 2^(-n/201)에 대해 상수 팩터까지 최적입니다.",
+   "impact": "이 연구 결과는 학습 알고리즘의 이론적 한계와 패리티 학습 기반의 암호 원시 3요소를 분석하는 연구원과 보안 팀에 영향을 미칠 수 있습니다. 더 엄격해진 메모리 하한은 계산 및 저장 트레이드오프에 대한 보다 정확한 이해를 제공합니다.",
+   "keyPoints": [
+    "노이즈가 있는 패리티 학습에 Omega(n^2/epsilon^2) 비트의 메모리 또는 2^(Omega(n))개의 방정식이 필요하다는 추측을 증명함.",
+    "메모리 한계는 모든 epsilon >= 2^(-n/201)에 대해 상수 팩터까지 조밀함.",
+    "이 방법은 행렬로 정의된 임의의 개념 클래스에 더 넓게 적용됨."
+   ]
+  }
+ }
+}

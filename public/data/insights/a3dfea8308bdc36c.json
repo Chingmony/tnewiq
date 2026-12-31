@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a3dfea8308bdc36c",
+ "contentHash": "48cfedf7889c670a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T19:01:21.328Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Learning When to Forget at Long Contexts",
+   "summary": "Researchers introduce Query-Dependent Decay (QDecay), a controller that sets decay strength for each query to balance local context and distant information. By applying QDecay to ALiBi, the model maintains stable perplexity up to 16 times the training length and outperforms baselines on RULER recall tasks. The approach adds under 0.1% parameters and remains compatible with FlashAttention-style algorithms.",
+   "impact": "This technique could help developers and technology users improve long-context recall and language modeling performance without sacrificing short-context efficiency. Security teams and developers may benefit from more reliable handling of large amounts of context in AI systems.",
+   "keyPoints": [
+    "QDecay allows each query to set its own decay at read time.",
+    "It keeps perplexity stable through 16x the training length.",
+    "It beats baselines by at least 17 absolute points on RULER recall tasks at 32K and 64K.",
+    "It adds under 0.1% parameters and is compatible with FlashAttention-style algorithms."
+   ]
+  },
+  "km": {
+   "title": "ការរៀនពីពេលដែលត្រូវភ្លេចនៅបរិបទវែង",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Query-Dependent Decay (QDecay) ដែលជាឧបករណ៍បញ្ជាកំណត់កម្លាំងសុកសម្រាប់សំណួរនីមួយៗ ដើម្បីgetBalance បរិបទមូលដ្ឋាន និងព័ត៌មានឆ្ងាយ។ តាមរយៈការអនុវត្ត QDecay ទៅលើ ALiBi ម៉ូដែលរក្សាបាននូវភាពស្មុគស្មាញមានស្ថេរភាពរហូតដល់ ១៦ ដងនៃប្រវែងបណ្តុះបណ្តាល។ វិធីសាស្ត្រនេះបន្ថែមប៉ារ៉ាម៉ែត្រតិចជាង 0.1% និងស្របគ្នាជាមួយក្បួនដោះស្រាយរចនាប័ទ្ម FlashAttention។",
+   "impact": "បច្ចេកទេសនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការពង្រឹងការចងចាំបរិបទវែង និងដំណើរការគំរូភាសាដោយមិនបាត់បង់ប្រសិទ្ធភាពបរិបទខ្លី។",
+   "keyPoints": [
+    "QDecay អនុញ្ញាតឱ្យសំណួរនីមួយៗកំណត់ការសុកផ្ទាល់ខ្លួននៅពេលអាន។",
+    "វាជួយឱ្យ perplexity មានស្ថេរភាពដល់ ១៦ ដងនៃប្រវែងបណ្តុះបណ្តាល។",
+    "វាបន្ថែមប៉ារ៉ាម៉ែត្រតិចជាង 0.1% និងស្របគ្នាជាមួយក្បួនដោះស្រាយ FlashAttention។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在长上下文中学习何时遗忘",
+   "summary": "研究人员推出了Query-Dependent Decay (QDecay)，这是一个为每个查询设置衰减强度的控制器，以平衡局部上下文和远程信息。通过将QDecay应用于ALiBi，模型在达到训练长度16倍的情况下仍能保持稳定的困惑度，并在RULER召回任务中超越所有基线。该方法增加了不到0.1%的参数，并且完全兼容FlashAttention类型的算法。",
+   "impact": "这项技术可能帮助开发者和技术用户在不牺牲短上下文效率的情况下，提升长上下文的召回率和语言建模性能。开发人员可以更可靠地在AI系统中处理大量上下文数据。",
+   "keyPoints": [
+    "QDecay允许每个查询在读取时设置自己的衰减。",
+    "它使困惑度在达到16倍训练长度时保持稳定。",
+    "在32K和64K的RULER召回任务中，它比所有基线至少高出17个绝对百分点。",
+    "它增加了不到0.1%的参数并兼容FlashAttention风格算法。"
+   ]
+  },
+  "ko": {
+   "title": "긴 문맥에서 잊어야 할 때를 학습하기",
+   "summary": "연구원들은 각 쿼리에 대한 감쇠 강도를 설정하여 로컬 문맥과 원거리 정보를 균형 있게 조절하는 제어기인 Query-Dependent Decay (QDecay)를 소개했습니다. QDecay를 ALiBi에 적용함으로써 모델은 학습 길이의 16배까지 안정적인 perplexity를 유지하며 RULER 회상 작업에서 기존 기준선을 능가합니다. 이 접근 방식은 0.1% 미만의 파라미터를 추가하며 FlashAttention 스타일의 알고리즘과 완전히 호환됩니다.",
+   "impact": "이 기법은 개발자와 기술 사용자가 단문맥 효율성을 희생하지 않으면서도 긴 문맥 회상 및 언어 모델링 성능을 향상시키는 데 도움을 줄 수 있습니다. 인공지능 시스템에서 대규모 문맥을 더 안정적으로 처리할 수 있게 될 수 있습니다.",
+   "keyPoints": [
+    "QDecay는 각 쿼리가 읽기 시점에 자체 감쇠를 설정할 수 있도록 합니다.",
+    "학습 길이의 16배까지 perplexity를 안정적으로 유지합니다.",
+    "32K 및 64K의 RULER 회상 작업에서 모든 기준선을 최소 17포인트 이상 앞섭니다.",
+    "0.1% 미만의 파라미터를 추가하며 FlashAttention 스타일 알고리즘과 호환됩니다."
+   ]
+  }
+ }
+}

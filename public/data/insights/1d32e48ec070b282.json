@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1d32e48ec070b282",
+ "contentHash": "30d739c1c0ba88a5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:57:30.762Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
+   "summary": "Researchers introduced Simplicity, a new stream cipher designed specifically for Hybrid Homomorphic Encryption (HHE) to reduce client-side overhead in privacy-preserving computation. Simplicity is built on a filtered LFSR paradigm utilizing a new class of weightwise quadratic Boolean functions that guarantee algebraic immunity and resistance against algebraic attacks. It features a coding-theoretic technique for reconstructing LFSR states with bounded noise growth and an optimized filter-function evaluation strategy. In its fastest configuration for 128-bit security, Simplicity achieves a single-threaded latency of 4.8 ms per bit, which drops to 2.6 ms using 2 threads.",
+   "impact": "This new cipher could significantly improve transciphering latency and throughput for developers working on privacy-preserving computation and hybrid homomorphic encryption. Security teams may benefit from its stronger provable algebraic guarantees and explicit resistance against algebraic attacks.",
+   "keyPoints": [
+    "Simplicity is a filtered LFSR stream cipher designed specifically for Hybrid Homomorphic Encryption.",
+    "It uses a new class of weightwise quadratic Boolean functions guaranteeing algebraic immunity of at least d+1.",
+    "Achieves a single-threaded latency of 4.8 ms per bit for 128-bit security parameters.",
+    "Offers a 7.3x improvement over Nostalgia and up to a 38.4x improvement over Transistor."
+   ]
+  },
+  "km": {
+   "title": "Simplicity៖ កូដស្ទ្រីម Filtered LFSR សម្រាប់ការអ៊ិនគ្រីប Homomorphic បង្កប់",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Simplicity ដែលជាកូដស្ទ្រីមថ្មីមួយត្រូវបានរចនាឡើងជាពិសេសសម្រាប់ Hybrid Homomorphic Encryption ដើម្បីកាត់បន្ថយបន្ទុកលើភាគីអតិថិជនក្នុងការគណនាការពារឯកជនភាព។ វាត្រូវបានបង្កើតឡើងនៅលើគំរូ filtered LFSR និងប្រើប្រាស់មុខងារ Boolean បួនជ្រុងដែលមានទម្ងន់ថ្មី ដែលធានានូវភាពស៊ាំនឹងពិជគណិត។ Simplicity សម្រេចបាននូវភាពយឺតយ៉ាវនៃការឆ្លងកូដក្នុងល្បឿន 4.8 មីលីវិនាទីក្នុងមួយប៊ីតសម្រាប់ការកំណត់សុវត្ថិភាព 128 ប៊ីត។",
+   "impact": "ការរចនានេះអាចជួយកែលម្អល្បឿន និងប្រសិទ្ធភាពសម្រាប់អ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើការគណនាការពារឯកជនភាព និងការអ៊ិនគ្រីប homomorphic ។ ក្រុមសន្តិសុខអាចទទួលបានអត្ថប្រយោជន៍ពីការធានាផ្នែកពិជគណិតដ៏រឹងមាំរបស់វា។",
+   "keyPoints": [
+    "Simplicity គឺជាកូដស្ទ្រីម filtered LFSR ដែលរចនាឡើងសម្រាប់ Hybrid Homomorphic Encryption។",
+    "វាប្រើប្រាស់មុខងារ Boolean ថ្មីដើម្បីធានាភាពស៊ាំនឹងពិជគណិតយ៉ាងហោចណាស់ d+1។",
+    "សម្រេចបានភាពយឺតយ៉ាវ 4.8 មីលីវិនាទីក្នុងមួយប៊ីតសម្រាប់សុវត្ថិភាព 128 ប៊ីតក្នុងកម្រិតអតិបរមា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Simplicity：用于混合同态加密的滤波 LFSR 序列密码",
+   "summary": "研究人员推出了 Simplicity，这是一种专为混合同态加密（HHE）设计的新型序列密码，旨在减少隐私保护计算中的客户端开销。Simplicity 遵循滤波 LFSR 范式，围绕一类新的加权二次布尔函数构建，可确保代数免疫力并提供针对代数攻击的明确抵抗保证。在 128 位安全参数的最快配置下，Simplicity 实现了每比特 4.8 毫秒的单线程转换延迟，使用 2 个线程时延迟可降至 2.6 毫秒。",
+   "impact": "这一新密码可能显著提高隐私保护计算和同态加密中转换的吞吐量并减少延迟，从而使开发人员受益。安全团队可能会从其更强的可证明代数保证和明确的抗攻击能力中获益。",
+   "keyPoints": [
+    "Simplicity 是一种专为混合同态加密设计的滤波 LFSR 序列密码。",
+    "它构建于一类新的加权二次布尔函数之上，代数免疫力至少为 d+1。",
+    "在 128 位安全参数下，单线程转换延迟为每比特 4.8 毫秒。",
+    "相比 Nostalgia 实现了 7.3 倍的性能提升，相比 Transistor 实现了高达 38.4 倍的提升。"
+   ]
+  },
+  "ko": {
+   "title": "Simplicity: 하이브리드 동형 암호화를 위한 필터링된 LFSR 스트림 암호",
+   "summary": "연구원들은 프라이버시 보호 연산에서 클라이언트 측 오버헤드를 줄이기 위해 특별히 설계된 새로운 스트림 암호인 Simplicity를 발표했습니다. Simplicity는 필터링된 LFSR 패러다임을 따르며 대수적 면역성을 보장하는 새로운 가중치 이차 부울 함수 클래스를 기반으로 구축되었습니다. 128비트 보안 매개변수에서 가장 빠른 구성으로 비트당 4.8ms의 단일 스레드 변환 지연을 달성하며, 2개의 스레드를 사용할 경우 지연이 2.6ms로 감소합니다.",
+   "impact": "이 새로운 암호는 프라이버시 보호 연산 및 하이브리드 동형 암호화를 다루는 개발자들의 변환 지연과 처리량을 크게 향상시킬 수 있습니다. 보안 팀은 이 암호가 제공하는 더 강력한 대수적 보장과 공격에 대한 명시적 저항성의 혜택을 받을 수 있습니다.",
+   "keyPoints": [
+    "Simplicity는 하이브리드 동형 암호화를 위해 설계된 필터링된 LFSR 스트림 암호입니다.",
+    "최소 d+1의 대수적 면역성을 보장하는 새로운 가중치 이차 부울 함수 클래스를 사용합니다.",
+    "128비트 보안 매개변수에서 비트당 4.8ms의 단일 스레드 변환 지연을 달성합니다.",
+    "Nostalgia에 비해 7.3배, Transistor에 비해 최대 38.4배 향상된 성능을 제공합니다."
+   ]
+  }
+ }
+}

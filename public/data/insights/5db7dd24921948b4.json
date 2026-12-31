@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5db7dd24921948b4",
+ "contentHash": "581fd982312200c6",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2026-12-31T18:58:52.762Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+   "summary": "This paper presents an end-to-end evaluation of compression-aware delivery strategies for Gaussian-based immersive scene streaming using a free5GC-based 5G/B5G user-plane platform. The evaluation compares compact model-level delivery with expanded sequence delivery across various bandwidth and concurrency conditions. Results show that delivery format is a dominant factor in end-to-end behavior, with compact representations reducing transmission overhead, download time, and playback interruptions.",
+   "impact": "This research could help developers and network engineers understand how to optimize immersive content delivery over mobile networks. It may guide the design of more scalable streaming mechanisms for applications like extended reality and holographic communication.",
+   "keyPoints": [
+    "Evaluates compression-aware delivery strategies for 3D Gaussian Splatting-based immersive scene streaming.",
+    "Uses a free5GC-based 5G/B5G user-plane platform to test HTTP delivery over the end-to-end network path.",
+    "Compares compact model-level delivery with expanded sequence delivery using multiple PLY files.",
+    "Finds that compact representations reduce transmission overhead, download time, and playback interruptions."
+   ]
+  },
+  "km": {
+   "title": "ការវាយតម្លៃបច្ចេកទេសបង្ហាប់សម្រាប់ចាក់ផ្សាយឈុតឆាកនិម្មិតផ្អែកលើ 3D Gaussian Splatting លើបណ្តាញ 5G/B5G",
+   "summary": "អត្ថបទនេះបង្ហាញពីការវាយតម្លៃពីដើមដល់ចប់នៃយុទ្ធសាស្ត្រដឹកជញ្ជូនដែលយល់ដឹងពីការបង្ហាប់សម្រាប់ការចាក់ផ្សាយឈុតឆាកនិម្មិតផ្អែកលើ Gaussian ដោយប្រើប្រាស់វេទិកាផ្ទៃអ្នកប្រើប្រាស់ 5G/B5G ដែលផ្អែកលើ free5GC។ ការវាយតម្លៃបានប្រៀបធៀបការបញ្ជូនកម្រិតម៉ូដែលបង្រួមជាមួយនឹងការបញ្ជូនលំដាប់ពង្រីកក្រោមលក្ខខណ្ឌបណ្តាញ និងការប្រើប្រាស់ đồng thời ផ្សេងៗគ្នា។ លទ្ធផលបង្ហាញថា ទម្រង់នៃការបញ្ជូនគឺជាកត្តាឈានមុខគេក្នុងឥរិយាបថពីដើមដល់ចប់ ដែលការតំណាងបែបបង្រួមជួយកាត់បន្ថយបន្ទុកនៃការបញ្ជូន និងការរំខានពេលចាក់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសុវត្ថិភាពក្នុងការបង្កើនប្រសិទ្ធភាពការបញ្ជូនមាតិកានិម្មិតលើបណ្តាញចល័ត។ វាអាចណែនាំការរចនាប្រព័ន្ធចាក់ផ្សាយដែលអាចពង្រីកបានកាន់តែប្រសើរសម្រាប់កម្មវិធីការពិតបន្ថែម និងការទំនាក់ទំនងបែបហូឡូក្រាហ្វិក។",
+   "keyPoints": [
+    "វាយតម្លៃយុទ្ធសាស្ត្រដឹកជញ្ជូនដែលយល់ដឹងពីការបង្ហាប់សម្រាប់ឈុតឆាកនិម្មិត 3D Gaussian Splatting។",
+    "ប្រើប្រាស់វេទិកាផ្ទៃអ្នកប្រើប្រាស់ 5G/B5G ដែលផ្អែកលើ free5GC សម្រាប់ការធ្វើតេស្ត។",
+    "ប្រៀបធៀបការបញ្ជូនកម្រិតម៉ូដែលបង្រួមជាមួយនឹងការបញ្ជូនលំដាប់ពង្រីកជាច្រើនឯកសារ PLY។",
+    "រកឃើញថាការតំណាងបែបបង្រួមជួយកាត់បន្ថយបន្ទុកបញ្ជូន និងពេលវេលាទាញយក។"
+   ]
+  },
+  "zh-CN": {
+   "title": "评估 5G/B5G 网络上基于 3D Gaussian Splatting 的沉浸式场景流传输压缩技术",
+   "summary": "本文对基于 free5GC 的 5G/B5G 用户面平台上的高斯沉浸式场景流传输的压缩感知分发策略进行了端到端评估。评估比较了紧凑模型级分发与扩展序列分发，并在各种带宽和并发条件下进行了分析。结果表明，分发格式是端到端行为的主要因素，紧凑的模型级表示和压缩场景格式减少了传输开销、下载时间并降低了播放中断。",
+   "impact": "这项研究可以帮助开发人员和网络团队了解如何优化移动网络上的沉浸式内容分发。它可能为扩展现实和全息通信等应用指导更具可扩展性的流传输机制的设计。",
+   "keyPoints": [
+    "评估了基于 3D Gaussian Splatting 的沉浸式场景流传输的压缩感知分发策略。",
+    "使用基于 free5GC 的 5G/B5G 用户面平台测试了通过 Data Network、UPF、gNB/RAN 和 UE 路径的 HTTP 交付。",
+    "比较了紧凑模型级交付与传输多个 PLY 文件的扩展序列交付。",
+    "结果表明紧凑表示可减少传输开销、下载时间并减少播放中断。"
+   ]
+  },
+  "ko": {
+   "title": "5G/B5G 네트워크를 통한 3D Gaussian Splatting 기반 몰입형 장면 스트리밍을 위한 압축 기법 평가",
+   "summary": "이 논문은 free5GC 기반 5G/B5G 사용자 평면 플랫폼을 사용하여 Gaussian 기반 몰입형 장면 스트리밍을 위한 압축 인식 전달 전략의 종단간 평가를 제시합니다. 평가는 다양한 대역폭 및 동시 접속 조건에서 소형 모델 수준 전달과 확장된 시퀀스 전달을 비교합니다. 결과적으로 전달 형식이 종단간 동작의 지배적인 요인이며, 소형 모델 수준 표현 및 압축된 장면 형식이 전송 오버헤드, 다운로드 시간, 재생 중단을 줄여준다는 것을 보여줍니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 모바일 네트워크를 통한 몰입형 콘텐츠 전달을 최적화하는 방법을 이해하는 데 도움을 줄 수 있습니다. 확장 현실 및 홀로그램 통신과 같은 애플리케이션을 위한 보다 확장 가능한 스트리밍 메커니즘 설계의 지침이 될 수 있습니다.",
+   "keyPoints": [
+    "3D Gaussian Splatting 기반 몰입형 장면 스트리밍을 위한 압축 인식 전달 전략 평가.",
+    "free5GC 기반 5G/B5G 사용자 평면 플랫폼을 사용하여 Data Network, UPF, gNB/RAN, UE 경로를 통한 HTTP 전달 테스트.",
+    "소형 모델 수준 전달과 여러 PLY 파일로 재구성된 확장 시퀀스 전달 비교.",
+    "소형 표현이 전송 오버헤드, 다운로드 시간, 재생 중단을 줄인다는 사실을 확인."
+   ]
+  }
+ }
+}
