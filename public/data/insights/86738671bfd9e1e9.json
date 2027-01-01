@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "86738671bfd9e1e9",
+ "contentHash": "dde0e3c993c328c1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:50:27.178Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+   "summary": "Evaluating two language models on a benchmark subset often hides how often exactly one model succeeds when only aggregate scores are used. Researchers derived a finite-sample upper bound demonstrating the power limits of tests relying solely on two success totals. Analyzing archives and SWE-bench Verified pairs, they found that paired tests consistently outperform two-score approaches in statistical power. Consequently, the authors recommend reporting one disagreement count per planned pair.",
+   "impact": "Security teams and developers evaluating large language models may need to adjust their statistical methodologies to avoid inaccurate conclusions. Utilizing paired tests like the exact McNemar test instead of relying only on aggregate totals could improve the reliability of model comparisons.",
+   "keyPoints": [
+    "Aggregate scores often omit the exact count of how frequently only one model succeeds.",
+    "A strict power gap can persist between paired and two-score tests as benchmarks grow.",
+    "The exact McNemar test and monotone paired tests show higher mean power than two-score upper bounds.",
+    "Researchers recommend reporting one disagreement count for each planned model pair."
+   ]
+  },
+  "km": {
+   "title": "មុនពេលប្រកាសអ្នកឈ្នះក្នុងការវាយតម្លៃ LLM៖ដែនកំណត់ថាមពលនៃពិន្ទុសរុបចំនួនពីរ",
+   "summary": "ការវាយតម្លៃគំរូភាសាធំពីរនៅលើសំណាកគោលដៅតែមួយជាញឹកញាប់មិនបានបង្ហាញពីចំនួនដងពិតប្រាកដដែលគំរូតែមួយទទួលបានជោគជ័យនោះទេ នៅពេលដែលប្រើប្រាស់តែពិន្ទុសរុប។ អ្នកស្រាវជ្រាវបានរកឃើញដែនកំណត់ខាងលើនៅលើសំណាកដែលមានកំណត់ ដែលបង្ហាញពីដែនកំណត់ថាមពលនៃការធ្វើតេស្តដែលពឹងផ្អែកតែលើសរុបជោគជ័យពីរ។ តាមរយៈការវិភាគលើឃ្លាំងទិន្នន័យ និងគូរ SWE-bench Verified ពួកគេបានរកឃើញថាការធ្វើតេស្តជាគូមានដំណើរការល្អជាងវិធីសាស្ត្រពិន្ទុសរុបពីរ។ ហេតុដូច្នេះហើយ អ្នកនិពន្ធបានណែនាំឱ្យរាយការណ៍ពីចំនួននៃការមិនយល់ស្របមួយសម្រាប់គូដែលបានគ្រោងទុកនីមួយៗ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលវាយតម្លៃគំរូភាសាធំៗអាចនឹងត្រូវកែសម្រួលវិធីសាស្ត្រស្ថិតិរបស់ពួកគេដើម្បីជៀសវាងការសន្និដ្ឋានមិនត្រឹមត្រូវ។ ការប្រើប្រាស់ការធ្វើតេស្តជាគូជំនួសឱ្យការផ្អែកលើពិន្ទុសរុបតែប៉ុណ្ណោះអាចជួយបង្កើនភាពជឿជាក់នៃការប្រៀបធៀបគំរូ។",
+   "keyPoints": [
+    "ពិន្ទុសរុបជារឿយៗមិនរាប់បញ្ចូលចំនួនពិតប្រាកដនៃពេលដែលគំរូតែមួយទទួលបានជោគជ័យនោះឡើយ។",
+    "គម្លាតថាមពលដ៏តឹងរ៉ឹងអាចបន្តកើតមានរវាងការធ្វើតេស្តជាគូ និងការធ្វើតេស្តពិន្ទុសរុបពីរ នៅពេលដែលសំណាកគោលដៅរីកចម្រើន។",
+    "ការធ្វើតេស្ត McNemar ពិតប្រាកដ និងការធ្វើតេស្តជាគូបង្ហាញពីថាមពលមធ្យមខ្ពស់ជាងដែនកំណត់ខាងលើនៃពិន្ទុសរុបពីរ។",
+    "អ្នកស្រាវជ្រាវណែនាំឱ្យរាយការណ៍ពីចំនួនមិនយល់ស្របមួយសម្រាប់គូគំរូដែលបានគ្រោងទុកនីមួយៗ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在LLM评估中宣布获胜者之前：两个聚合分数的功效限制",
+   "summary": "当在同一个基准子集上评估两个语言模型时，它们的总分通常无法显示究竟只有一个模型成功的次数。研究人员量化了忽略这种分歧计数如何限制识别全基准获胜者的概率。通过分析多个档案库和SWE-bench Verified数据集，他们发现成对测试在统计功效上始终优于仅使用两个总分的测试。因此，作者建议每个计划的成对比较报告一个分歧计数。",
+   "impact": "评估大语言模型的开发人员和安全团队可能需要调整其统计方法，以避免得出不准确的结论。使用成对测试而不是仅依赖总体分总分，可能会提高模型比较的可靠性。",
+   "keyPoints": [
+    "聚合分数往往省略了仅有一个模型成功的确切次数。",
+    "随着基准的增长，成对测试与双分数测试之间的功效差距可能会持续存在。",
+    "精确的McNemar测试的平均功效超过了双分数上限。",
+    "研究人员建议为每个计划的成对比较报告一个分歧计数。"
+   ]
+  },
+  "ko": {
+   "title": "LLM 평가에서 승자를 선언하기 전에: 두 가지 집계 점수의 검정력 한계",
+   "summary": "두 언어 모델을 동일한 벤치마크 하위 집합에서 평가할 때 집계 점수만으로는 정확히 하나의 모델만 성공한 빈도를 드러내지 못하는 경우가 많습니다. 연구자들은 이러한 불일치 횟수를 누락하는 것이 전체 벤치마크 승자를 식별할 확률을 어떻게 제한하는지 수치화했습니다. 아카이브와 SWE-bench Verified 쌍을 분석한 결과, 짝을 이룬 테스트가 통계적 검정력 측면에서 두 점수 접근 방식보다 지속적으로 우수하다는 사실이 밝혀졌습니다. 이에 따라 저자들은 계획된 쌍마다 하나의 불일치 횟수를 보고할 것을 권장합니다.",
+   "impact": "대형 언어 모델을 평가하는 개발자와 보안 팀은 부정확한 결론을 피하기 위해 통계 방법론을 조정해야 할 수 있습니다. 총점에만 의존하는 대신 정확한 McNemar 테스트와 같은 짝을 이룬 테스트를 활용하면 모델 비교의 신뢰성을 높일 수 있습니다.",
+   "keyPoints": [
+    "집계 점수는 종종 단 하나의 모델만 성공한 정확한 횟수를 누락합니다.",
+    "벤치마크가 커짐에 따라 짝을 이룬 테스트와 두 점수 테스트 간의 엄격한 검정력 격차가 지속될 수 있습니다.",
+    "정확한 McNemar 테스트의 평균 검정력은 두 점수 상한선을 초과합니다.",
+    "연구자들은 계획된 모델 쌍마다 하나의 불일치 횟수를 보고할 것을 권장합니다."
+   ]
+  }
+ }
+}

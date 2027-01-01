@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "070f6541e7cf30a1",
+ "contentHash": "675568f8c18b2693",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:50:07.479Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+   "summary": "Researchers introduced Neural Space Programming (NSP), allowing frontier large language models like GPT and Gemini to translate written behavioral descriptions into standalone simulated biological neural systems. Without gradient training, the LLMs synthesize complete neural systems for tasks like odor learning, 2D navigation, and six-legged walking. These compiled networks achieve high task accuracy while producing sparse circuits that can be audited before simulation.",
+   "impact": "This approach could allow developers and researchers to translate plain-language specifications directly into inspectable, reusable neural circuits without traditional training. Security and technology teams may also benefit from the ability to audit raw compiled weights to identify specific causal targets and behaviors prior to running simulation systems.",
+   "keyPoints": [
+    "NSP uses frontier LLMs to translate written behavioral descriptions into simulated biological neural systems.",
+    "Models achieved an average task accuracy of 87.2% and 75.7% without gradient training.",
+    "An independent LLM can pinpoint specific neurons and synapses driving memories and behaviors in 92.0% of passing networks from raw weights alone.",
+    "Compiled networks act like modular hardware, allowing direct weight-space edits to alter or add behaviors without retraining."
+   ]
+  },
+  "km": {
+   "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Neural Space Programming (NSP) ដែលអនុញ្ញាតឱ្យម៉ូដែលភាសាខ្នាតធំ (LLMs) បកប្រែការពិពណ៌នាអំពីអាកប្បកិរិយាជាลายលក្ខណ៍អក្សរទៅជាប្រព័ន្ធប្រសាទជីវសាស្ត្រក្លែងធ្វើ។ ដោយគ្មានការបណ្តុះបណ្តាលជម្រាល ម៉ូដែល GPT និង Gemini បានสังเคราะห์ប្រព័ន្ធប្រសាទពេញលេញសម្រាប់កិច្ចការផ្សេងៗ។ បណ្តាញទាំងនេះបង្កើតសៀគ្វីស្តើងដែលងាយស្រួលពិនិត្យមុនពេលក្លែងធ្វើ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍បម្លែងការបញ្ជាក់ជាភាសាធម្មតាទៅជាសៀគ្វីប្រសាទដែលអាចពិនិត្យមើលបានដោយគ្មានការបណ្តុះបណ្តាលបែបប្រពៃណី។ ក្រុមបច្ចេកវិទ្យាក៏អាចទទួលបានអត្ថប្រយោជន៍ពីសមត្ថភាពពិនិត្យទម្ងន់ដែលបានចងក្រងដើម្បីកំណត់គោដៅបុគ្គលផងដែរ។",
+   "keyPoints": [
+    "NSP ប្រើប្រាស់ LLMs ដើម្បីបកប្រែការពិពណ៌នាអាកប្បកិរិយាទៅជាប្រព័ន្ធប្រសាទជីវសាស្ត្រ។",
+    "សម្រេចបាននូវភាពត្រឹមត្រូវនៃកិច្ចការខ្ពស់ដោយគ្មានការបណ្តុះបណ្តាលជម្រាល។",
+    "LLM ឯករាជ្យអាចកំណត់អត្តសញ្ញាណណឺរ៉ូន និងស៊ីណាប់ដែលជំរុញការចងចាំនៅក្នុងបណ្តាញភាគច្រើន។",
+    "បណ្តាញដំណើរការដូចជាផ្នែករឹងម៉ូឌុល ដែលអនុញ្ញាតឱ្យកែសម្រួលទម្ងន់ដោយផ្ទាល់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+   "summary": "研究人员引入了神经空间编程（NSP），使前沿大语言模型能够将书面的行为描述转化为独立的模拟生物神经系统。在没有梯度训练的情况下，GPT和Gemini模型合成了跨越气味学习、二维导航和六足行走的完整神经系统。这些编译好的网络在模拟前生成了可审计的稀疏电路。",
+   "impact": "这种方法可能会让开发者将纯语言规范直接转换为可检查、可重用的神经电路，而无需传统的训练。技术团队也可能受益于从原始编译权重中识别因果目标和行为的能力。",
+   "keyPoints": [
+    "NSP利用前沿大语言模型将书面行为描述转换为模拟生物神经系统。",
+    "在没有梯度训练的情况下平均任务准确率较高。",
+    "独立的大语言模型可以通过原始编译权重准确找出驱动特定记忆和行为的神经元。",
+    "编译后的网络像模块化硬件一样工作，允许直接在权重空间进行编辑。"
+   ]
+  },
+  "ko": {
+   "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+   "summary": "연구진은 프론티어 거대 언어 모델이 작성된 행동 설명을 독립적인 시뮬레이션 생물학적 신경 시스템으로 변환할 수 있게 해주는 신경 공간 프로그래밍(NSP)을 소개했습니다. 경사 학습 없이 GPT 및 Gemini 모델은 냄새 학습, 2차원 내비게이션, 6족 보행 전반에 걸쳐 완전한 신경 시스템을 합성합니다. 이러한 컴파일된 네트워크는 시뮬레이션 전에 감사할 수 있는 희소 회로를 생성합니다.",
+   "impact": "이 접근 방식은 개발자가 전통적인 학습 없이도 일반 언어 사양을 검사 및 재사용 가능한 신경 회로로 직접 변환할 수 있게 해줄 수 있습니다. 보안 및 기술 팀은 시뮬레이션 실행 전에 원시 컴파일 가중치에서 인과 관계 목표를 식별하는 기능의 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "NSP는 프론티어 LLM을 사용하여 작성된 행동 설명을 시뮬레이션된 생물학적 신경 시스템으로 번역합니다.",
+    "경사 학습 없이 높은 작업 정확도를 달성합니다.",
+    "독립적인 LLM이 원시 가중치만으로 특정 기억과 행동을 유도하는 뉴런을 정확히 찾아낼 수 있습니다.",
+    "컴파일된 네트워크는 모듈식 하드웨어처럼 작동하여 재구축 없이 가중치 공간을 직접 편집할 수 있습니다."
+   ]
+  }
+ }
+}

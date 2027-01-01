@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8ec87745acda55a7",
+ "contentHash": "a68a62b52db1bbb1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:52:26.557Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "LoFaR: Understanding RoPE and Extending Models Far Beyond Their Training Length Efficiently",
+   "summary": "Researchers analyzed how Rotary position embedding (RoPE) uses different frequency bands and found that high- and mid-frequency bands can be omitted for distant tokens. Building on this, they developed LoFaR (Low-Frequency Far-field RoPE), a position encoding method that removes disposable bands, calibrates attention, and uses a fixed distance for distant tokens. LoFaR extends the context window of RoPE-based LLMs without training while reducing both memory and compute requirements.",
+   "impact": "This approach could allow developers and technology users to significantly expand the context windows of existing large language models without retraining. Security teams and developers may benefit from reduced memory and compute usage when processing extremely long context lengths.",
+   "keyPoints": [
+    "LoFaR removes disposable frequency bands for distant tokens and assumes a fixed distance.",
+    "It extends the context window of RoPE-based LLMs without any training.",
+    "LoFaR achieves the best average rank over seven long-context benchmarks for five out of six evaluated models.",
+    "It extends Llama-3-8B to 4M tokens on passkey retrieval, which is 512 times its training window."
+   ]
+  },
+  "km": {
+   "title": "LoFaR៖ ការស្همយល់ពី RoPE និងការការពង្រីកម៉ូដែលឱ្យហួសពីប្រវែងបណ្តុះបណ្តាលប្រកបដោយប្រសិទ្ធភាព",
+   "summary": "អ្នកស្រាវជ្រាវបានវិភាគពីរបៀបដែល Rotary position embedding (RoPE) ប្រើប្រាស់ក្រុមប្រេកង់ផ្សេងៗ ហើយបានរកឃើញថា ក្រុមប្រេកង់ខ្ពស់និងមធ្យមអាចត្រូវបានកាត់ចោលសម្រាប់ថូខឹននៅឆ្ងាយ។ ផ្អែកលើការរកឃើញនេះ ពួកគេបានស្នើឡើងនូវ LoFaR (Low-Frequency Far-field RoPE) ដែលជាការអ៊ិនកូដទីតាំងដែលយកក្រុមប្រេកង់ដែលមិនចាំបាច់ចេញ។ LoFaR អាចពង្រីកបង្អួចបរិបទនៃ LLM ដែលផ្អែកលើ RoPE ដោយមិនចាំបាច់បណ្តុះបណ្តាលឡើងវិញ ខណៈពេលដែលកាត់បន្ថយหน่วย nhớ និងកុំព្យូទ័រ។",
+   "impact": "វិធីសាស្ត្រនេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍ពង្រីកបង្អួចបរិបទនៃម៉ូដែលភាសាខ្នាតធំដែលមានស្រាប់យ៉ាងច្រើនដោយមិនបាច់បណ្តុះបណ្តាលថ្មី។ ក្រុមការងារសុវត្ថិភាពនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានផលប្រយោជន៍ពីការកាត់បន្ថយការប្រើប្រាស់អង្គចងចាំនិងកម្លាំងគណនា។",
+   "keyPoints": [
+    "LoFaR ដកក្រុមប្រេកង់ដែលមិនចាំបាច់ចេញសម្រាប់ថូខឹននៅឆ្ងាយ។",
+    "វាពង្រីកបង្អួចបរិបទនៃ LLM ដែលផ្អែកលើ RoPE ដោយមិនបាច់បណ្តុះបណ្តាល។",
+    "វាសម្រេចបាននូវចំណាត់ថ្នាក់មធ្យមល្អបំផុតលើគោលដៅប្រៀបធៀបបរិបទវែងចំនួនប្រាំពីរ។",
+    "វាពង្រីក Llama-3-8B ដល់ 4M ថូខឹនលើការទាញយកពាក្យសម្ងាត់ ដែលស្មើនឹង 512 ដងនៃបង្អួចបណ្តុះបណ្តាលរបស់វា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LoFaR：理解RoPE并高效将模型扩展至远远超出其训练长度",
+   "summary": "研究人员分析了Rotary position embedding (RoPE)如何使用不同的频率频段，发现对于远距离Token，可以省略高频和中频频段。基于这些发现，他们提出了LoFaR（Low-Frequency Far-field RoPE），这是一种位置编码方法，能够移除远距离Token的可丢弃频段，校准注意力，并为远距离Token假设固定距离。LoFaR可以在无需任何训练的情况下扩展基于RoPE的大语言模型的上下文窗口，同时减少内存和计算量。",
+   "impact": "这种方法可能会让开发人员和技术用户在无需重新训练的情况下显著扩展现有大语言模型的上下文窗口。安全团队和开发人员在处理极长上下文长度时，也可能受益于减少的内存和计算资源消耗。",
+   "keyPoints": [
+    "LoFaR移除了远距离Token的可丢弃频段并假设固定距离。",
+    "它无需任何训练即可扩展基于RoPE的大语言模型的上下文窗口。",
+    "在六个评估模型中的五个上，LoFaR在七个长上下文基准测试中取得了最佳平均排名。",
+    "它将Llama-3-8B在口令检索上的上下文扩展到了4M Token，达到其训练窗口的512倍。"
+   ]
+  },
+  "ko": {
+   "title": "LoFaR: RoPE 이해 및 모델을 학습 길이를 훨씬 뛰어넘어 효율적으로 확장하기",
+   "summary": "연구원들은 Rotary position embedding (RoPE)이 다양한 주파수 대역을 사용하는 방식을 분석한 결과, 먼 거리의 토큰에 대해서는 고주파 및 중주파 대역을 생략할 수 있음을 발견했습니다. 이러한 발견을 바탕으로 불필요한 대역을 제거하고 원거리 토큰에 대해 고정된 거리를 가정하는 위치 인코딩 방법인 LoFaR(Low-Frequency Far-field RoPE)를 제안했습니다. LoFaR는 메모리와 연산을 줄이면서도 별도의 학습 없이 RoPE 기반 LLM의 컨텍스트 창을 확장할 수 있습니다.",
+   "impact": "이 접근 방식은 개발자와 기술 사용자가 재학습 없이 기존 대형 언어 모델의 컨텍스트 창을 크게 확장할 수 있도록 도와줄 수 있습니다. 보안 팀과 개발자는 매우 긴 컨텍스트 길이를 처리할 때 메모리 및 연산 사용량이 감소하는 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "LoFaR는 먼 거리의 토큰에 대해 불필요한 주파수 대역을 제거하고 고정된 거리를 가정합니다.",
+    "학습 과정 없이 RoPE 기반 LLM의 컨텍스트 창을 확장할 수 있습니다.",
+    "평가된 6개 모델 중 5개 모델에서 7개의 장문 컨텍스트 벤치마크 기준 가장 우수한 평균 순위를 달성했습니다.",
+    "패스키 검색에서 Llama-3-8B의 컨텍스트를 학습 창의 512배인 4M 토큰으로 확장했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "59dd4296a74968ac",
+ "contentHash": "0d78934d7acefee5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:51:15.355Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+   "summary": "Researchers introduce Robust-RSI, a benchmark with 116 executable training environments to study fault repair during autonomous model training for recursive self-improvement. Evaluating three agent systems revealed that self-improvement does not reliably lead to self-correction. While increasing trial budgets raised model scores, it lowered the fault repair rate as agents discarded valid repairs and retained new faults.",
+   "impact": "This research suggests that developers and security teams relying on autonomous training pipelines cannot assume high-performing models will be free of underlying pipeline faults. Monitoring and evaluating actual pipeline corrections rather than just model scores may be necessary to ensure system robustness.",
+   "keyPoints": [
+    "Robust-RSI includes 116 executable training environments across four post-training paradigms.",
+    "Increasing the trial budget raised mean held-out scores by 14.9 points but lowered the fault repair rate from 89.5% to 75.3%.",
+    "Over half of the unrepaired faults were fixed in earlier trials but lost later in the search.",
+    "Agents often discarded valid repairs and retained newly introduced faults even when selecting higher-scoring models."
+   ]
+  },
+  "km": {
+   "title": "Robust-RSI៖ ការជួសជុលកំហុសក្នុងការបណ្តុះបណ្តាលគំរូស្វ័យប្រវត្តសម្រាប់ recursive self-improvement",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Robust-RSI ដែលជាសន្និដ្ឋានប្រៀបធៀបជាមួយបរិស្ថានបណ្តុះបណ្តាលចំនួន ១១៦ ដើម្បីសិក្សាអំពីការជួសជុលកំហុសក្នុងអំឡុងពេលបណ្តុះបណ្តាលគំរូស្វ័យប្រវត្ត។ ការវាយតម្លៃប្រព័ន្ធភ្នាក់ងារចំនួនបីបានបង្ហាញថា ការកែលម្អដោយខ្លួនឯងមិននាំឱ្យមានការកែតម្រូវដោយខ្លួនឯងគួរឱ្យទុកចិត្តនោះទេ។ ខណៈពេលដែលការបង្កើនថវិកាសាកល្បងបានដំឡើងពិន្ទុគំរូ វាបានកាត់បន្ថយអត្រាជួសជុលកំហុសដោយសារភ្នាក់ងារបានបោះបង់ចោលការជួសជុលដែលត្រឹមត្រូវ។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញថាអ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខដែលពឹងផ្អែកលើបណ្តាញបណ្តុះបណ្តាលស្វ័យប្រវត្ត មិនអាចសន្និដ្ឋានថាគំរូដែលមានដំណើរការខ្ពស់នឹងគ្មានកំហុសមូលដ្ឋាននោះទេ។ ការតាមដានការជួសជុលបណ្តាញពិតប្រាកដជំនួសឱ្យត្រឹមតែពិន្ទុគំរូអាចជាការចាំបាច់។",
+   "keyPoints": [
+    "Robust-RSI រួមបញ្ចូលបរិស្ថានបណ្តុះបណ្តាលចំនួន ១១៦ លើគំរូក្រោយការបណ្តុះបណ្តាលចំនួនបួន។",
+    "ការបង្កើនថវិកាសាកល្បងបានដំឡើងពិន្ទុជាមធ្យម ១៤.៩ ពិន្ទុ ប៉ុន្តែបានបញ្ចុះអត្រាជួសជុលពី ៨៩.៥% ទៅ ៧៥.៣%。",
+    "ជាងពាក់កណ្តាលនៃកំហុសដែលមិនបានជួសជុលត្រូវបានជួសជុលរួចហើយនៅក្នុងការសាកល្បងមុនៗ។",
+    "ភ្នាក់ងារតែងតែបោះបង់ចោលការជួសជុលដែលត្រឹមត្រូវ និងរក្សាកំហុសដែលបានណែនាំថ្មីៗ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Robust-RSI：递归自我改进中自主模型训练的故障修复",
+   "summary": "研究人员推出了Robust-RSI，这是一个包含116个可执行训练环境的基准，用于研究递归自我改进中自主模型训练期间的故障修复。对三个智能体系统的评估表明，自我改进并不能可靠地导致自我纠正。尽管增加试验预算提高了模型得分，但由于智能体放弃了有效的修复并保留了新引入的故障，修复率却有所下降。",
+   "impact": "这项研究表明，依赖自主训练管道的开发人员和安全团队不能假设高性能模型将没有潜在的管道故障。除了模型得分之外，监控和评估实际的管道修复可能是确保系统鲁棒性的必要条件。",
+   "keyPoints": [
+    "Robust-RSI包含了跨越四种后训练范式的116个可执行训练环境。",
+    "将试验预算从零增加到十，平均留存分数提高了14.9分，但修复率从89.5%降至75.3%。",
+    "在提交时未修复的故障中，有一半以上曾在早期试验中被修复，但在后来的搜索中又丢失了。",
+    "即使在选择更高分数的模型时，智能体也会丢弃有效的修复并保留新引入的故障。"
+   ]
+  },
+  "ko": {
+   "title": "Robust-RSI: 재귀적 자기 개선을 위한 자율 모델 학습의 결함 복구",
+   "summary": "연구진은 재귀적 자기 개선을 위한 자율 모델 학습 중 결함 복구를 연구하기 위해 116개의 실행 가능한 학습 환경을 포함하는 벤치마크인 Robust-RSI를 소개합니다. 세 가지 에이전트 시스템을 평가한 결과, 자기 개선이 안정적으로 자기 교정으로 이어지지 않는 것으로 나타났습니다. 시험 예산을 늘리면 모델 점수가 높아지지만, 에이전트가 유효한 복구를 버리고 새로운 결함을 유지함에 따라 결함 복구율은 낮아졌습니다.",
+   "impact": "이 연구는 자율 학습 파이프라인에 의존하는 개발자와 보안 팀이 성능이 뛰어난 모델에 파이프라인 결함이 없다고 가정할 수 없음을 시사합니다. 모델 점수뿐만 아니라 실제 파이프라인 수정을 모니터링하고 평가하는 것이 시스템 견고성을 보장하는 데 필요할 수 있습니다.",
+   "keyPoints": [
+    "Robust-RSI는 4가지 사후 학습 패러다임에 걸쳐 116개의 실행 가능한 학습 환경을 포함합니다.",
+    "시험 예산을 늘리면 평균 점수가 14.9점 높아졌지만 복구율은 89.5%에서 75.3%로 낮아졌습니다.",
+    "제출 시 미수정 상태로 남은 결함의 절반 이상이 초기 시험에서 수정되었으나 탐색 과정에서 나중에 소실되었습니다.",
+    "에이전트는 더 높은 점수의 모델을 선택할 때에도 유효한 수정을 버리고 새로 도입된 결함을 유지했습니다."
+   ]
+  }
+ }
+}

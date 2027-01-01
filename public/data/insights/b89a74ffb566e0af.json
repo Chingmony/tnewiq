@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b89a74ffb566e0af",
+ "contentHash": "2fb7e6b94147cf9f",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:54:02.384Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
+   "summary": "Researchers formalize the Wait-vs.-Delay boundary for LLM agents executing multi-step tasks where human oversight is involved. By auditing performance across stopping games, dialogue corpora, and simulations, the study identifies three gates that shape wait utility: reply invariance, user repair, and scoring granularity. The findings show that exact counterfactual pruning can eliminate a significant percentage of waits with zero decision changes, while the effectiveness of concentrating waits heavily depends on scoring granularity and curbing repeats.",
+   "impact": "Developers and security teams working on interactive LLM agents could use these timing audit principles to optimize agent responsiveness and reduce unnecessary waiting latency. Understanding the Wait-vs.-Delay boundary may help fine-tune agent architectures for better decision-making and efficiency.",
+   "keyPoints": [
+    "The study formalizes the Wait-vs.-Delay boundary for interactive LLM agents.",
+    "Three gates shape wait utility: reply invariance, user repair, and scoring granularity.",
+    "Exact counterfactual pruning cuts 51.4% of waits for Qwen3-4B with zero decision changes.",
+    "Scoring granularity and curbing repeats significantly impact finish gains and wait effectiveness."
+   ]
+  },
+  "km": {
+   "title": "រង់ចាំ ឬមិនរង់ចាំ៖ នៅពេលណាដែលការឆ្លើយតបឱ្យបានទាន់ពេលវេលាមានសារៈសំខាន់សម្រាប់ភ្នាក់ងារអន្តរកម្ម",
+   "summary": "អ្នកស្រាវជ្រាវបានធ្វើτυង់ប្រព័ន្ធកំណត់ព្រំដែនរវាងការរង់ចាំនិងការពន្យារពេលសម្រាប់ភ្នាក់ងារ LLM ដែលអនុវត្តភារកិច្ចច្រើនជំហាន។ ការសិក្សានេះបានពិនិត្យមើលទៅលើលទ្ធផលតាមរយៈល្បែងបញ្ឈប់ កម្រងអត្ថបទសន្ទនា និងការក្លែងធ្វើ ដើម្បីកំណត់កត្តាដែលជះឥទ្ធិពលដល់តម្លៃនៃការរង់ចាំ។ លទ្ធផលបង្ហាញថាការកាត់បន្ថយការរង់ចាំអាចធ្វើទៅបានដោយមិនផ្លាស់ប្តូរការសម្រេចចិត្តឡើយ។",
+   "impact": "ក្រុមអភិវឌ្ឍន៍និងសុវត្ថិភាពអាចប្រើប្រាស់ការរកឃើញទាំងនេះដើម្បីបង្កើនប្រសិទ្ធភាពភ្នាក់ងារអន្តរកម្ម និងកាត់បន្ថយភាពយឺតយ៉ាវដែលមិនចាំបាច់។",
+   "keyPoints": [
+    "ការសិក្សាកំណត់ព្រំដែនរវាងការរង់ចាំនិងការពន្យារពេលសម្រាប់ភ្នាក់ងារ LLM ។",
+    "កត្តាបីកំណត់តម្លៃនៃការរង់ចាំគឺភាពមិនប្រែប្រួលនៃការឆ្លើយតប ការកែតម្រូវរបស់អ្នកប្រើប្រាស់ និងកម្រិតពិន្ទុ។",
+    "ការកាត់បន្ថយការរង់ចាំអាចកាត់បន្ថយចំនួនការរង់ចាំបាន ៥១.៤% សម្រាប់ Qwen3-4B ដោយគ្មានការផ្លាស់ប្តូរការសម្រេចចិត្ត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "等待还是不等待：适时回复对交互式智能体的重要性",
+   "summary": "研究人员对执行多步任务的LLM智能体的等待与延迟边界进行了形式化定义。通过对停止游戏、对话语料库和模拟进行审计，研究确定了决定等待效用的三个门控因素：回复不变性、用户修复和评分粒度。研究表明，精确的反事实修剪可以在零决策变化的情况下削减Qwen3-4B的大量等待时间。",
+   "impact": "开发人员和安全团队可以利用这些审计原则来优化智能体的响应速度，并减少不必要的等待延迟。理解等待与延迟边界可能有助于微调智能体架构以提高效率。",
+   "keyPoints": [
+    "研究将LLM智能体的等待与延迟边界进行了形式化。",
+    "三个门控决定了等待的效用：回复不变性、用户修复和评分粒度。",
+    "精确的反事实修剪在零决策变化下为Qwen3-4B削减了51.4%的等待。",
+    "评分粒度和抑制重复显著影响完成增益和等待效果。"
+   ]
+  },
+  "ko": {
+   "title": "기다릴 것인가 말 것인가: 대화형 에이전트에게 시기적절한 응답이 중요한 시점",
+   "summary": "연구진은 다단계 작업을 수행하는 LLM 에이전트를 위한 대기 대 지연 경계를 정형화했습니다. 중단 게임, 대화 말뭉치, 시뮬레이션을 통해 대기의 효용을 좌우하는 세 가지 관문인 응답 불변성, 사용자 복구, 채점 세분성을 확인했습니다. 연구 결과에 따르면 정확한 반사실적 가지치기를 통해 결정 변경 없이 대기 시간을 크게 줄일 수 있는 것으로 나타났습니다.",
+   "impact": "개발자와 보안 팀은 이러한 타이밍 감사 원칙을 사용하여 에이전트의 응답성을 최적화하고 불필요한 대기 지연을 줄일 수 있습니다. 대 대 지연 경계를 이해하면 더 나은 의사 결정과 효율성을 위해 에이전트 아키텍처를 미세 조정하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "연구는 LLM 에이전트에 대한 대기 대 지연 경계를 정형화했습니다.",
+    "세 가지 관문이 대기 효용을 형성합니다: 응답 불변성, 사용자 복구, 채점 세분성.",
+    "정확한 반사실적 가지치기는 결정 변경 없이 Qwen3-4B의 대기 시간을 51.4% 줄입니다.",
+    "채점 세분성과 반복 억제는 완료 이득과 대기 효과에 큰 영향을 미칩니다."
+   ]
+  }
+ }
+}

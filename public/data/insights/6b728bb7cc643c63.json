@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6b728bb7cc643c63",
+ "contentHash": "d4019f685237ebe5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:53:49.303Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "RAGossip: Inferring Document Membership in RAG through Target Fact Recovery",
+   "summary": "RAGossip is a black-box membership inference attack designed to determine which documents a retrieval-augmented generation service has indexed by using natural-language questions. The attack measures the recovery of target facts in responses, combining fact coverage with lexical overlap. Tested on a fixed set of documents, RAGossip achieves high macro-average ROC-AUC scores across corpora. Additionally, the authors introduce FaMIR, a benchmark with thousands of annotated facts across candidate documents.",
+   "impact": "This research highlights potential privacy risks in RAG services where indexed documents could be exposed through targeted querying. Security teams and developers may need to consider such membership inference vulnerabilities when evaluating the privacy of retrieval-augmented generation deployments.",
+   "keyPoints": [
+    "RAGossip is a black-box membership inference attack using natural-language questions.",
+    "It measures the fraction of target facts recovered and combines this with lexical overlap.",
+    "RAGossip achieved a macro-average ROC-AUC of 0.9801 with two queries per document.",
+    "The authors introduced FaMIR, a benchmark containing 30,647 annotated facts across 4,200 candidate documents."
+   ]
+  },
+  "km": {
+   "title": "RAGossip៖ ការសន្និដ្ឋានលើការជាសមាជិកឯកសារនៅក្នុង RAG តាមរយៈការសង្គ្រោះការពិតគោលដៅ",
+   "summary": "RAGossip គឺជាការវាយប្រហារសន្និដ្ឋានសមាជិកប្រអប់ខ្មៅដែលត្រូវបានបង្កើតឡើងដើម្បីកំណត់ថាតើឯកសារណាមួយត្រូវបានលិបិក្រមដោយសេវាកម្ម RAG ។ ការវាយប្រហារនេះវាស់វែងការងើបឡើងវិញនៃការពិតគោលដៅនៅក្នុងការឆ្លើយតបដោយរួមបញ្ចូលគ្ននូវការគ្របដណ្តប់ការពិតជាមួយនឹងការត្រួតស៊ីគ្នា lexical ។ អ្នកស្រាវជ្រាវក៏បានណែនាំ FaMIR ដែលជាស្តង់ដារមួយដែលមានការពិតដែលបានចំណាំរាប់ពាន់ផងដែរ។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញពីហានិភ័យความเป็นส่วนตัวនៅក្នុងសេវាកម្ម RAG ដែលឯកសារលិបិក្រមអាចត្រូវបានបង្ហាញតាមរយៈសំណួរគោលដៅ។ ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ប្រហែលជាត្រូវពិចារណាវង្សនៃភាពងាយរងគ្រោះនៃការសន្និដ្ឋានសមាជិកទាំងនេះនៅពេលវាយតម្លៃความเป็นส่วนตัวនៃការដាក់ពង្រាយ RAG ។",
+   "keyPoints": [
+    "RAGossip គឺជាការវាយប្រហារសន្និដ្ឋានសមាជិកប្រអប់ខ្មៅដោយប្រើសំណួរភាសាធម្មជាតិ។",
+    "វាវាស់វែងផ្នែកនៃការពិតគោលដៅដែលបានសង្គ្រោះ។",
+    "RAGossip សម្រេចបាននូវ ROC-AUC ជាមធ្យម 0.9801 ជាមួយនឹងការសាកសួរចំនួនពីរក្នុងមួយឯកសារ។",
+    "FaMIR គឺជាស្តង់ដារថ្មីមួយដែលមានការពិតចំណាំចំនួន 30,647 នៅទូទាំងឯកសារបេក្ខជនចំនួន 4,200 ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "RAGossip：通过目标事实恢复推断RAG中的文档归属",
+   "summary": "RAGossip是一种黑盒成员推断攻击，旨在通过自然语言问题确定检索增强生成服务已索引的文档。该攻击通过测量响应中目标事实的恢复比例，并结合词汇重叠度来推断文档的包含情况。在固定文档集上，RAGossip取得了很高的宏平均ROC-AUC得分。此外，研究人员还推出了包含数万个带注释事实的基准测试FaMIR。",
+   "impact": "这项研究突显了RAG服务中潜在的隐私风险，其中索引文档可能会通过定向查询暴露。安全团队和开发人员在评估检索增强生成部署的隐私性时，可能需要考虑此类成员推断漏洞。",
+   "keyPoints": [
+    "RAGossip是一种使用自然语言问题的黑盒成员推断攻击。",
+    "它通过测量恢复的目标事实比例并结合词汇重叠来工作。",
+    "使用每篇文档两次查询时，RAGossip实现了0.9801的宏平均ROC-AUC。",
+    "研究引入了FaMIR基准，包含4,200个候选文档中的30,647个注释事实。"
+   ]
+  },
+  "ko": {
+   "title": "RAGossip: 타겟 팩트 복구를 통한 RAG 내 문서 멤버십 추론",
+   "summary": "RAGossip은 자연어 질문을 사용하여 검색증강생성(RAG) 서비스가 색인화한 문서를 파악하는 블랙박스 멤버십 추론 공격입니다. 이 공격은 응답에서 복구된 타겟 팩트의 비율을 측정하고 어휘적 중첩과 결합합니다. 고정된 문서 세트에서 RAGossip은 높은 매크로 평균 ROC-AUC 점수를 달성했습니다. 또한 연구진은 수만 개의 주석 달린 팩트가 포함된 FaMIR 벤치마크를 도입했습니다.",
+   "impact": "이번 연구는 대상 쿼리를 통해 색인된 문서가 노출될 수 있는 RAG 서비스의 잠재적 프라이버시 위험을 강조합니다. 보안 팀과 개발자는 검색증강생성 배포의 프라이버시를 평가할 때 이러한 멤버십 추론 취약점을 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "RAGossip은 자연어 질문을 사용하는 블랙박스 멤버십 추론 공격입니다.",
+    "복구된 타겟 팩트의 비율과 어휘적 중첩을 결합하여 측정합니다.",
+    "문서당 두 번의 쿼리로 0.9801의 매크로 평균 ROC-AUC를 달성했습니다.",
+    "4,200개의 후보 문서에 걸쳐 30,647개의 주석이 달린 팩트가 포함된 FaMIR 벤치마크가 도입되었습니다."
+   ]
+  }
+ }
+}

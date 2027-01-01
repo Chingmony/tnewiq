@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "291407bafa2c3384",
+ "contentHash": "60f6764d25026326",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:50:50.123Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Which \"Post-Quantum\"? Measuring What Password Managers' Post-Quantum Claims Protect",
+   "summary": "Password managers frequently advertise post-quantum protection without specifying which cryptographic surfaces are covered. Researchers established a benchmark and baseline covering 18 products to evaluate these claims through two passive capture sources, ten vault surfaces, a key-graph model, and a coding rubric. A reference implementation and TLS probe were used to test models and build key graphs from coded evidence.",
+   "impact": "Security teams and developers may need to carefully scrutinize vendor post-quantum claims, as private vault keys can still be reached through classical public keys in several popular products, leaving stolen stores exposed. Additionally, the findings show that post-quantum wrapping added beside a classical one protects nothing, and past captures remain vulnerable.",
+   "keyPoints": [
+    "A new benchmark was created to measure password manager post-quantum claims across ten vault surfaces and two passive capture sources.",
+    "The December 2026 baseline covers 18 products and tested 28 probed endpoints.",
+    "Private vault keys are reached through a classical public key in designs from 1Password, Proton Pass, NordPass, Passbolt, Padloc, and Apple.",
+    "Hybrid key exchange is accepted by 27 of 28 probed endpoints, often without vendor claims."
+   ]
+  },
+  "km": {
+   "title": "តើមួយណាជា Post-Quantum? ការវាស់វែងสิ่งที่ទាមទារ Post-Quantum របស់កម្មវិធីគ្រប់គ្រងពាក្យសម្ងាត់ការពារ",
+   "summary": "កម្មវិធីគ្រប់គ្រងពាក្យសម្ងាត់ឥឡូវនេះផ្សាយពាណិជ្ជកម្មអំពីការការពារ post-quantum ប៉ុន្តែការប្រកាសកម្របញ្ជាក់ឱ្យច្បាស់ពីផ្ទៃគ្រីបតូដែលបានគ្របដណ្តប់នោះទេ។ អ្នកស្រាវជ្រាវបានបង្កើតស្តង់ដារមួយ និងមូលដ្ឋានគ្រឹះដំបូងដែលគ្របដណ្តប់លើផលិតផលចំនួន ១៨ ដើម្បីវាយតម្លៃការទាមទារទាំងនេះតាមរយៈប្រភពចាប់យកអសកម្មចំនួនពីរ ផ្ទៃតុបតែងចំនួនដប់ និងគំរូក្រាហ្វគន្លឹះ។ ការ اجرای បង្ហាញពីការធ្វើតេស្តផ្ទៀងផ្ទាត់គំរូ និងការបង្កើតក្រាហ្វគន្លឹះសម្រាប់ផលិតផលនីមួយៗ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចចាំបាច់ត្រូវពិនិត្យមើលការទាមទារ post-quantum របស់អ្នកលក់ឱ្យបានហ្មត់ចត់ ដោយសារសោរកន្លែងផ្ទុកឯកជននៅតែអាចចូលទៅដល់តាមរយៈសោសាធារណៈបុរាណនៅក្នុងផលិតផលល្បីៗជាច្រើន។ លើសពីនេះ ការរុំ post-quantum បន្ថែមពីលើសោបុរាណមិនការពារអ្វីទាំងអស់ និងទិន្នន័យដែលបានចាប់យកពីមុននៅតែប្រឈមមុខនឹងគ្រោះថ្នាក់។",
+   "keyPoints": [
+    "ស្តង់ដារថ្មីមួយត្រូវបានបង្កើតឡើងដើម្បីវាស់វែងការទាមទារ post-quantum របស់កម្មវិធីគ្រប់គ្រងពាក្យសម្ងាត់។",
+    "មូលដ្ឋានគ្រឹះខែធ្នូ ឆ្នាំ ២០២៦ គ្របដណ្តប់លើផលិតផលចំនួន ១៨។",
+    "សោរកន្លែងផ្ទុកឯកជនអាចចូលទៅដល់តាមរយៈសោសាធារណៈបុរាណនៅក្នុងការរចនារបស់ 1Password, Proton Pass, NordPass, Passbolt, Padloc និង Apple។",
+    "ការផ្លាស់ប្តូរសោរំលាយត្រូវបានទទួលយកដោយចំណុចបញ្ចប់ចំនួន ២៧ ក្នុងចំណោម ២៨ ដែលបានពិនិត្យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "哪个“后量子”？衡量密码管理器后量子声明的实际保护效果",
+   "summary": "密码管理器现在宣传“后量子”保护，但公告很少说明其涵盖的具体密码表面。研究人员制定了一项基准和首个基线，涵盖18款产品，通过两个被动捕获源、十个保险库表面、密钥图模型以及编码准则来评估这些声明。参考实现和TLS探针用于测试模型并从编码证据中构建每个产品的密钥图。",
+   "impact": "安全团队和开发人员可能需要仔细审查厂商的后量子声明，因为在多款流行产品中，私有保险库密钥仍然可以通过经典公钥被访问，从而导致被盗的存储库暴露。此外，研究表明，在经典包装旁边添加后量子包装无法提供额外的保护，且以前被捕获的数据依然容易受到攻击。",
+   "keyPoints": [
+    "建立了一项新基准，用于衡量密码管理器的后量子声明，涵盖十个保险库表面和两个被动捕获源。",
+    "2026年12月的基线涵盖了18款产品并测试了28个探测端点。",
+    "在1Password、Proton Pass、NordPass、Passbolt、Padloc和Apple的设计中，私有保险库密钥仍然通过经典公钥到达。",
+    "在探测的产品端点中，有27个接受了混合密钥交换，且通常没有任何厂商声明。"
+   ]
+  },
+  "ko": {
+   "title": "어떤 '포스트 퀀텀'인가? 비밀번호 관리자의 포스트 퀀텀 주장 보호 범위 측정",
+   "summary": "비밀번호 관리자들이 이제 '포스트 퀀텀' 보호를 광고하고 있으나, 볼트의 여러 암호화 표면 중 어느 것을 다루는지 명시하는 경우는 드물다. 연구원들은 이러한 주장을 평가하기 위해 두 개의 수동 캡처 소스, 10개의 볼트 표면, 키 그래프 모델, 코딩 루브릭을 포함하는 벤치마크를 정의하고 첫 번째 베이스라인을 보고했다. 참조 구현과 TLS 프로브가 모델 검증과 키 그래프 구축에 사용되었다.",
+   "impact": "보안 팀과 개발자는 공급업체의 포스트 퀀텀 주장을 면밀히 검토해야 할 수 있으며, 여러 인기 제품에서 비공개 볼트 키가 여전히 고전적 공개 키를 통해 도달될 수 있어 도난당한 저장소가 노출될 수 있기 때문이다. 또한 고전적 래핑 옆에 추가된 포스트 퀀텀 래핑은 아무것도 보호하지 못하며 이전 캡처 데이터는 보호되지 않는다.",
+   "keyPoints": [
+    "10개의 볼트 표면과 2개의 수동 캡처 소스에 걸쳐 비밀번호 관리자의 포스트 퀀텀 주장을 측정하기 위한 새로운 벤치마크가 마련되었습니다.",
+    "2026년 12월 베이스라인은 18개 제품을 다룹니다.",
+    "1Password, Proton Pass, NordPass, Passbolt, Padloc, Apple의 설계에서 비공개 볼트 키는 고전적 공개 키를 통해 도달됩니다.",
+    "조사된 27개의 엔드포인트에서 하이브리드 키 교환이 수용되었습니다."
+   ]
+  }
+ }
+}

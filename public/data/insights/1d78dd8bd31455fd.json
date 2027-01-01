@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "1d78dd8bd31455fd",
+ "contentHash": "5d21e4f862ba9271",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:54:14.088Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "What Counts as One Fix? Shared Upgrade Work and What a Patching Budget Covers",
+   "summary": "Researchers conducted an exploratory sensitivity analysis on 12 software systems to examine how different models account for vulnerability remediation effort versus dependency upgrades. The study found that patching budget coverage varies drastically based on the marginal effort required for each additional vulnerability, dropping from 59% to 12% depending on cost assumptions. These findings show that models must clearly define what constitutes a single fix and its associated cost growth.",
+   "impact": "Security teams and developers may need to carefully evaluate how their prioritization models estimate patching effort, as assumptions about upgrade costs significantly impact resource allocation. Teams could improve future planning by tracking the time upgrades take alongside the number of vulnerabilities they resolve.",
+   "keyPoints": [
+    "Prioritization models often charge effort per vulnerability, whereas dependency tools count upgrades that can fix multiple issues.",
+    "Without marginal effort, 40 hours of patching covers 59% of total priority, but coverage drops to 12% if each additional vulnerability costs a full upgrade.",
+    "The realistic marginal effort remains unknown, highlighting a need for teams to record upgrade durations and closed vulnerability counts."
+   ]
+  },
+  "km": {
+   "title": "តើអ្វីដែលត្រូវបានាប់ជាការជួសជុលមួយ? ការងារអាប់ដេតដែលបានចែករំលែក និងថវិកា תיכון תיקון",
+   "summary": "ក្រុមការងារបានធ្វើការវិភាគលើប្រព័ន្ធ सफ્ટዌ어 ចំនួន ១២ ដើម្បីពិនិត្យមើលពីរបៀបដែលម៉ូដែលផ្សេងៗគ្នាគណនាការខិតខំប្រឹងប្រែងក្នុងការជួសជុលភាពងាយរងគ្រោះធៀបនឹងការអាប់ដេតបណ្តុំ។ ការសិក្សាបានរកឃើញថា ការគ្របដណ្តប់ថវិកា תיקון ប្រែប្រួលយ៉ាងខ្លាំងអាស្រ័យលើកិច្ចខិតខំប្រឹងប្រែងរឹមសម្រាប់ភាពងាយរងគ្រោះនីមួយៗ។ លទ្ធផលទាំងនេះបង្ហាញថា ម៉ូដែលគួរតែបញ្ជាក់ច្បាស់អំពីអ្វីដែលជាការជួសជុលមួយ និងរបៀបដែលការចំណាយរបស់វាលូតលាស់។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចត្រូវវាយតម្លៃដោយប្រុងប្រយ័ត្ននូវរបៀបដែលម៉ូដែលកំណត់អាទិភាពរបស់ពួកគេប៉ាន់ស្មានការខិតខំប្រឹងប្រែង תיקון។ ការយល់ដឹងទាំងនេះអាចជួយឱ្យក្រុមការងាររៀបចំផែនការកាន់តែប្រសើរឡើងតាមរយៈការកត់ត្រាពេលវេលាអាប់ដេត។",
+   "keyPoints": [
+    "ម៉ូដែលកំណត់អាទិភាពมักនឹងគិតថ្លៃខិតខំប្រឹងប្រែងលើភាពងាយរងគ្រោះនីមួយៗ ខណៈដែលឧបករណ៍អាប់ដេតរាប់បញ្ចូលការអាប់ដេតដែលអាចបិទភាពងាយរងគ្រោះជាច្រើន។",
+    "ដោយគ្មានកិច្ចខិតខំប្រឹងប្រែងរឹម ម៉ោង תיקון ៤០ ម៉ោងអាចគ្របដណ្តប់ ៥៩% នៃអាទិភាពសរុប។",
+    "កិច្ចខិតខំប្រឹងប្រែងរឹមពិតប្រាកដនៅតែមិនទាន់ដឹងនៅឡើយ ដែលទាមទារឱ្យមានការកត់ត្រាពេលវេលាអាប់ដេត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "什么算作一次修复？共享升级工作与补丁预算的涵盖范围",
+   "summary": "研究人员对12个软件系统进行了探索性敏感性分析，以研究不同模型如何计算漏洞修复工作量与依赖项升级。研究发现，补丁预算的覆盖范围根据每个额外漏洞所需的边际工作量而大幅变化，根据成本假设的不同，覆盖率会从59%降至12%。这些发现表明，模型必须明确定义单次修复的内容及其成本的增长方式。",
+   "impact": "安全团队和开发人员可能需要仔细评估其优先级模型如何估计修补工作量，因为关于升级成本的假设会对资源分配产生重大影响。团队可以通过记录升级所需的时间以及它们关闭的漏洞数量来改进未来的规划。",
+   "keyPoints": [
+    "优先级模型通常按漏洞计费，而依赖项修复工具则计算可以关闭多个漏洞的升级。",
+    "在没有边际工作量的情况下，40小时的修补工作可以覆盖59%的总优先级。",
+    "实际的边际工作量仍然未知，模型应说明单次修复的定义及其成本增长方式。"
+   ]
+  },
+  "ko": {
+   "title": "무엇을 하나의 수정으로 볼 것인가? 공유된 업그레이드 작업과 패치 예산이 커버하는 범위",
+   "summary": "연구진은 12개의 소프트웨어 시스템을 대상으로 탐색적 민감도 분석을 수행하여 다양한 모델이 취약점 수정 노력과 종속성 업그레이드를 어떻게 다루는지 조사했습니다. 연구에 따르면 패치 예산의 커버리지는 추가 취약점마다 요구되는 한계 노력에 따라 크게 달라지며 비용 가정에 따라 59%에서 12%로 떨어졌습니다. 이러한 결과는 모델이 단일 수정이 무엇이며 그 비용이 어떻게 증가하는지 명시해야 함을 보여줍니다.",
+   "impact": "보안 팀과 개발자는 업그레이드 비용에 대한 가정이 자원 배분에 큰 영향을 미치므로 우선순위 모델이 패치 노력을 추정하는 방식을 신중하게 평가해야 할 수 있습니다. 팀은 업그레이드 소요 시간과 해결된 취약점 수를 함께 기록하여 향후 계획을 개선할 수 있습니다.",
+   "keyPoints": [
+    "우선순위 모델은 각 취약점에 노력을 부과하는 반면, 종속성 수정 도구는 여러 취약점을 한 번에 닫을 수 있는 업그레이드를 계산합니다.",
+    "한계 노력이 없는 경우 40시간의 패치 작업으로 전체 우선순위의 59%를 커버할 수 있습니다.",
+    "현실적인 한계 노력은 아직 알려지지 않았으며, 모델은 하나의 수정이 무엇인지 명시해야 합니다."
+   ]
+  }
+ }
+}

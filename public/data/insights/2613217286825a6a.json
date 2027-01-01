@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2613217286825a6a",
+ "contentHash": "42ea574da9378086",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:53:01.124Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair",
+   "summary": "Researchers have introduced EviFix, a strategy-constrained evidence reasoning framework for automated vulnerability repair using LLMs. EviFix combines a security strategy database with an evidence-exploration agent that navigates codebases over a Code Property Graph. Independent generation agents then create candidate patches and validate them through compilation and PoC re-execution. In evaluations, EviFix correctly repaired 82.8% of real-world C/C++ vulnerabilities from the Vul4C benchmark and 70.0% on a contamination-free set.",
+   "impact": "This framework could help development and security teams repair vulnerabilities more efficiently by anchoring repair decisions in source-facts and reducing reliance on memorized patches. The lower token cost and strong performance on unseen vulnerabilities may make automated repair tools more practical for everyday secure coding workflows.",
+   "keyPoints": [
+    "EviFix uses a strategy database and an evidence-exploration agent to navigate code via a Code Property Graph.",
+    "It takes a sanitizer crash log and vulnerable source code as input.",
+    "EviFix correctly repaired 82.8% of vulnerabilities in the Vul4C benchmark, outperforming the strongest baseline.",
+    "It successfully repaired 70.0% of a contamination-free set of vulnerabilities disclosed after the LLM training cutoff at about a quarter of the token cost."
+   ]
+  },
+  "km": {
+   "title": "EviFix៖ ការហេតុផលភស្តុតាងដែលដាក់កម្រិតដោយយុទ្ធសាស្ត្រសម្រាប់ការជួសជុលភាពងាយរងគ្រោះដោយស្វ័យប្រវត្តិ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ EviFix ដែលជាក្របខ័ណ្ឌហេតុផលភស្តុតាងដែលដាក់កម្រិតដោយយុទ្ធសាស្ត្រសម្រាប់ការជួសជុលភាពងាយរងគ្រោះដោយស្វ័យប្រវត្តិដោយប្រើ LLM។ EviFix រួមបញ្ចូលគ្នានូវមូលដ្ឋានទិន្នន័យយុទ្ធសាស្ត្រសុវត្ថិភាពជាមួយនឹងភ្នាក់ងារស្វែងរកភស្តុតាងដែលរុករកកូដតាមរយៈ Code Property Graph។ ភ្នាក់ងារបង្កើតឯករាជ្យបន្ទាប់មកបង្កើតបំណះសាកល្បងនិងសុពលភាពពួកវាដោយការចងក្រងនិងការប្រតិបត្តិ PoC ឡើងវិញ។ ក្នុងការវាយតម្លៃ EviFix បានជួសជុលយ៉ាងត្រឹមត្រូវនូវ 82.8% នៃភាពងាយរងគ្រោះ C/C++ ក្នុងពិភពពិតពីតេស្តប្រៀបធៀប Vul4C។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចជួយក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខជួសជុលភាពងាយរងគ្រោះបានយ៉ាងមានប្រសិទ្ធភាពជាងមុនដោយផ្អែកលើការពិតប្រភព។ ការចំណាយថូខឹនទាប និងដំណើរការខ្លាំងលើភាពងាយរងគ្រោះដែលមិនធ្លាប់ឃើញអាចធ្វើឱ្យឧបករណ៍ជួសជុលស្វ័យប្រវត្តិកាន់តែមានប្រយោជន៍។",
+   "keyPoints": [
+    "EviFix ប្រើប្រាស់មូលដ្ឋានទិន្នន័យយុទ្ធសាស្ត្រ និងភ្នាក់ងារស្វែងរកភស្តុតាងដើម្បីរុករកកូដ។",
+    "វាទទួលយកកំណត់ហេតុគាំងឧបករណ៍សម្អាត និងកូដប្រភពងាយរងគ្រោះជា உள்ளீடு។",
+    "EviFix បានជួសជុលភាពងាយរងគ្រោះ 82.8% យ៉ាងត្រឹមត្រូវនៅលើតេស្តប្រៀបធៀប Vul4C។",
+    "វាបានជួសជុល 70.0% នៃសំណុំដែលគ្មានការបំពុលដែលត្រូវបានបង្ហាញបន្ទាប់ពីការកាត់បន្ថយការបណ្តុះបណ្តាល LLM។"
+   ]
+  },
+  "zh-CN": {
+   "title": "EviFix：用于自动化漏洞修复的策略受限证据推理",
+   "summary": "研究人员提出了 EviFix，这是一个用于自动化漏洞修复的策略受限证据推理框架。EviFix 将安全策略数据库与证据探索代理相结合，后者在代码属性图上导航代码库。独立的生成代理随后将每个计划实例化为候选补丁，并通过编译和 PoC 重新执行进行验证。在对 Vul4C 基准测试中的真实 C/C++ 漏洞进行评估时，EviFix 正确修复了 82.8% 的漏洞。",
+   "impact": "该框架可以通过将修复决策根植于源码事实中，帮助开发和安全团队更高效地修复漏洞。在未见过的漏洞上展现出的强劲性能和较低的 Token 成本，可能会使自动化修复工具在日常安全编码中更具实用性。",
+   "keyPoints": [
+    "EviFix 使用策略数据库和证据探索代理通过代码属性图导航代码库。",
+    "它以净化器崩溃日志和漏洞源代码作为输入。",
+    "EviFix 正确修复了 Vul4C 基准测试中 82.8% 的漏洞，超过了最强的基线。",
+    "它在 LLM 训练截止日期之后披露的一组 30 个无污染漏洞上修复了 70.0%。"
+   ]
+  },
+  "ko": {
+   "title": "EviFix: 자동화된 취약점 복구를 위한 전략 제약 증거 추론",
+   "summary": "연구진은 LLM을 사용한 자동화된 취약점 복구를 위한 전략 제약 증거 추론 프레임워크인 EviFix를 발표했습니다. EviFix는 보안 전략 데이터베이스와 코드 속성 그래프를 통해 코드베이스를 탐색하는 증거 탐색 에이전트를 결합합니다. 이후 독립적인 생성 에이전트가 각 계획을 후보 패치로 인스턴스화하고 컴파일 및 PoC 재실행을 통해 검증합니다. Vul4C 벤치마크의 실제 C/C++ 취약점에 대한 평가에서 EviFix는 82.8%를 올바르게 복구했습니다.",
+   "impact": "이 프레임워크는 복구 결정을 소스 앵커 사실에 기반하게 함으로써 개발 및 보안 팀이 취약점을 더 효율적으로 복구하는 데 도움을 줄 수 있습니다. 보지 못한 취약점에 대한 강력한 성능과 낮은 토큰 비용은 자동화된 복구 도구를 일상적인 작업에 더 유용하게 만들 수 있습니다.",
+   "keyPoints": [
+    "EviFix는 전략 데이터베이스와 증거 탐색 에이전트를 사용하여 코드 속성 그래프를 통해 코드를 탐색합니다.",
+    "새니타이저 크래시 로그와 취약한 소스 코드를 입력으로 받습니다.",
+    "EviFix는 Vul4C 벤치마크의 취약점 중 82.8%를 올바르게 복구하여 가장 강력한 기준선을 상회했습니다.",
+    "LLM 학습 차단 이후 공개된 30개의 오염되지 않은 취약점 집합에서 70.0%를 올바르게 복구했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2e7a4900b2a643f4",
+ "contentHash": "e4051d49fea3e280",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:52:13.873Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Comparing Hybrid KEM Combiners Across Component Pairs",
+   "summary": "A recent paper on arXiv explores how hybrid KEM combiners can be compared across component pairs. It examines the concatenation combiner of RFC 10024 and the LAMPS composite ML-KEM combiner at three specified pairs. The study proves that if a pair moves the difference by less than twice the smallest absolute difference, changing the pair cannot reverse the ranking.",
+   "impact": "This research could help developers and security teams understand how different hybrid KEM combiners compare in performance and security under various component pairs. It may provide mathematical guarantees for ranking stability against adversaries with quantum side information.",
+   "keyPoints": [
+    "Hybrid KEM combiners are compared by cost and what they leave to an adversary.",
+    "The study examines the concatenation combiner of RFC 10024 and the LAMPS composite ML-KEM combiner.",
+    "Changing the pair cannot reverse the ranking if the difference moves by less than twice the smallest absolute difference."
+   ]
+  },
+  "km": {
+   "title": "ការប្រៀបធៀបឧបករណ៍បញ្ចូលគ្នា Hybrid KEM ឆ្លងកាត់គូសមាសភាគ",
+   "summary": "ឯកសារស្រាវជ្រាវមួយនៅលើ arXiv បានពិភាក្សាអំពីរបៀបដែលឧបករណ៍បញ្ចូលគ្នា Hybrid KEM ត្រូវបានប្រៀបធៀបឆ្លងកាត់គូសមាសភាគ។ វាបានពិនិត្យមើលឧបករណ៍បញ្ចូលគ្នា concatenation នៃ RFC 10024 និងឧបករណ៍បញ្ចូលគ្នា LAMPS composite ML-KEM នៅលើគូទាំងបីដែលបានបញ្ជាក់។ ការសិក្សានេះបានបង្ហាញថា ប្រសិនបើគូនោះផ្លាស់ប្តូរភាពខុសគ្នាតិចជាងពីរដងនៃភាពខុសគ្នាតិចបំផុតនោះ ការប្តូរគូមិនអាចប្តូរចំណាត់ថ្នាក់បានទេ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខក្នុងការយល់ដឹងពីរបៀបដែលឧបករណ៍បញ្ចូលគ្នា Hybrid KEM ផ្សេងៗគ្នាប្រៀបធៀបគ្នាលើផ្នែកចំណាយនិងសុវត្ថិភាព។ វាអាចផ្តល់នូវការធានារ៉ាប់រងផ្នែកគណិតវិទ្យាសម្រាប់ស្ថិរភាពចំណាត់ថ្នាក់ប្រឆាំងនឹងគូប្រជែងដែលមានព័ត៌មានជំនួយ კ្វាន់ទុម។",
+   "keyPoints": [
+    "ឧបករណ៍បញ្ចូលគ្នា Hybrid KEM ត្រូវបានប្រៀបធៀបតាមការចំណាយនិងអ្វីដែលវាបន្សល់ទុកដល់គូប្រជែង។",
+    "ការសិក្សានេះពិនិត្យមើលឧបករណ៍បញ្ចូលគ្នា concatenation នៃ RFC 10024 និង LAMPS composite ML-KEM។",
+    "ការប្តូរគូមិនអាចផ្លាស់ប្តូរចំណាត់ថ្នាក់បានទេប្រសិនបើភាពខុសគ្នាតិចជាងពីរដងនៃភាពខុសគ្នាតិចបំផុតដាច់ខាត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "跨组件对比较混合 KEM 组合器",
+   "summary": "arXiv 上的近期文章探讨了如何在组件对之间比较混合 KEM 组合器。它在两者指定的三个对上研究了 RFC 10024 的 concatenation 组合器和 LAMPS 复合 ML-KEM 组合器。研究证明，如果组件对使差值发生的变化小于最小绝对差值的两倍，则更改组件对无法逆转排序结果。",
+   "impact": "这项研究可能有助于开发人员和安全团队了解不同的混合 KEM 组合器在不同组件对下的性能和安全性对比。它可能为面对具有量子边信息的对手时的排序稳定性提供数学保证。",
+   "keyPoints": [
+    "混合 KEM 组合器通过成本以及留给对手的内容进行比较。",
+    "研究检查了 RFC 10024 的 concatenation 组合器和 LAMPS 复合 ML-KEM 组合器。",
+    "如果差值变化小于最小绝对差值的两倍，更改对则无法反转排名。"
+   ]
+  },
+  "ko": {
+   "title": "컴포넌트 쌍에 따른 하이브리드 KEM 결합기 비교",
+   "summary": "arXiv의 최근 논문은 컴포넌트 쌍 간에 하이브리드 KEM 결합기를 비교하는 방법을 다룹니다. 이 연구는 지정된 세 가지 쌍에서 RFC 10024의 concatenation 결합기와 LAMPS 복합 ML-KEM 결합기를 검토합니다. 연구 결과에 따르면 쌍이 차이를 가장 작은 절대 차이의 두 배 미만으로 이동시키는 경우 쌍을 변경해도 순위가 역전되지 않습니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 다양한 컴포넌트 쌍에서 하이브리드 KEM 결합기의 성능과 보안을 비교하는 데 도움을 줄 수 있습니다. 양자 부가 정보가 있는 공격자에 대항하여 순위 안정성에 대한 수학적 보장을 제공할 수 있습니다.",
+   "keyPoints": [
+    "하이브리드 KEM 결합기는 비용과 공격자에게 남기는 것에 따라 비교됩니다.",
+    "이 연구는 RFC 10024의 concatenation 결합기와 LAMPS 복합 ML-KEM 결합기를 조사합니다.",
+    "차이가 최소 절대 차이의 두 배 미만으로 이동하면 쌍을 변경해도 순위가 뒤집히지 않습니다."
+   ]
+  }
+ }
+}

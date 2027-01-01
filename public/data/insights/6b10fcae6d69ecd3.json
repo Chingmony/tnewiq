@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6b10fcae6d69ecd3",
+ "contentHash": "fab2a0e9e7d30ab2",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:52:37.231Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
+   "summary": "Researchers formulated the regular-to-singular transfer (R2S) problem to update frozen pretrained networks using few summary statistics instead of raw observations. They constructed r summary statistics for ridge-regularized linear updates and derived the minimum-norm edit for updates through a monotone nonlinear decoder. Experiments showed that fewer than half of the statistics recovered nearly all fidelity in RNA-protein regressions transferred into frozen scGPT features, and 32 coarse next-token counts closed part of the loss gap in Pythia language models.",
+   "impact": "This research could help developers update frozen models efficiently without sharing raw data. Security teams and technology users may benefit from methods that transmit minimal statistics while preserving model performance across different architectures.",
+   "keyPoints": [
+    "Formulated the regular-to-singular transfer (R2S) problem in prediction space for updating frozen networks.",
+    "Constructed r summary statistics combining source variation with recipient feature sensitivity.",
+    "Tested R2S on RNA-protein regressions into scGPT features, survival models, and Pythia language models from 70M to 2.8B parameters."
+   ]
+  },
+  "km": {
+   "title": "ការផ្ទេរធម្មតាទៅឯកវចនៈនៃម៉ូដែលស្ថិតិ៖ តើសាស្ថិតិណាមួយដែលបណ្តាញដែលត្រូវបាន πάρε គួរទទួលបាន?",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្កើតបញ្ហាប្ដូរផ្ទេរ regular-to-singular (R2S) ដើម្បីអាប់ដេតបណ្តាញដែលត្រូវបានផ្អាកទុកដោយប្រើស្ថិតិសង្ខេបចំនួនតិចតួចជំនួសឱ្យការចែករំលែកទិន្នន័យឆៅ។ ពួកគេបានសាងសង់ស្ថិតិសង្ខេប r សម្រាប់ការអាប់ដេតលីនេអ៊ែរដែលបានកែតម្រូវ និងបានរកឃើញការកែសម្រួលទំហំអប្បបរមាសម្រាប់ការអាប់ដេតតាមរយៈឌីកូឌ័រមិនមែនលីនេអ៊ែរ។ ការពិសោធន៍បានបង្ហាញថាស្ថិតិតិចជាងពាក់កណ្តាលអាចយកមកវិញនូវភាពស្មោះត្រង់ស្ទើរតែទាំងអស់នៅក្នុងការថយចុះ RNA-protein ដែលបានផ្ទេរទៅក្នុងលក្ខណៈពិសេស scGPT ដែលត្រូវបានផ្អាក។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍អាប់ដេតម៉ូដែលដែលត្រូវបានផ្អាកយ៉ាងមានប្រសិទ្ធភាពដោយមិនចាំបាច់ចែករំលែកទិន្នន័យឆៅ។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានប្រយោជន៍ពីវិធីសាស្ត្រដែលបញ្ជូនស្ថិតិអប្បបរមាខណៈពេលដែលរក្សាបាននូវដំណើរការម៉ូដែល។",
+   "keyPoints": [
+    "បានបង្កើតបញ្ហា R2S ក្នុងលំហការព្យាករណ៍សម្រាប់ការអាប់ដេតបណ្តាញដែលត្រូវបានផ្អាក។",
+    "បានសាងសង់ស្ថិតិសង្ខេប r ដែលផ្សំការប្រែប្រួលប្រភពជាមួយភាពរសើបរបស់អ្នកទទួល។",
+    "បានសាកល្បង R2S លើការថយចុះ RNA-protein និងម៉ូដែលភាសា Pythia ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "统计模型的正则到奇异迁移：冻结网络应该接收哪些统计数据？",
+   "summary": "研究人员提出了正则到奇异迁移（R2S）问题，旨在通过少量统计数据更新冻结的预训练网络，而无需共享原始观测数据。他们为岭正则化线性更新构建了 r 个汇总统计量，并推导出了通过单调非线性解码器更新的最小范数编辑。实验表明，在转移到冻结的 scGPT 特征中的 RNA-protein 回归中，不到一半的统计数据就恢复了近乎全部的保真度，并且 32 个粗粒度下一个词计数缩小了 Pythia 语言模型中的损失差距。",
+   "impact": "这项研究可以帮助开发人员高效更新冻结的模型，而无需共享原始数据。安全团队和技术用户可能会受益于在保持模型性能的同时传输最少统计数据的方法。",
+   "keyPoints": [
+    "在预测空间中提出了正则到奇异迁移（R2S）问题，用于更新冻结的网络。",
+    "构建了结合源模型变异与接收特征敏感性的 r 个汇总统计量。",
+    "在 scGPT 特征、生存模型以及 70M 到 2.8B 参数的 Pythia 语言模型上测试了 R2S。"
+   ]
+  },
+  "ko": {
+   "title": "통계 모델의 정규-특이 변환: 동결된 네트워크가 받아야 할 통계는 무엇인가?",
+   "summary": "연구진은 원본 관측 데이터를 공유하지 않고 소수의 요약 통계를 사용하여 동결된 사전 훈련된 네트워크를 업데이트하기 위한 정규-특이 변환(R2S) 문제를 공식화했습니다. 그들은 릿지 정규화된 선형 업데이트를 위한 r개의 요약 통계를 구축하고 단조 비선형 디코더를 통한 업데이트를 위한 최소 노름 수정을 유도했습니다. 실험에 따르면 동결된 scGPT 특징으로 전송된 RNA-protein 회귀에서 전체 업데이트를 재현하는 데 필요한 통계의 절반 미만으로도 충실도가 거의 완벽하게 복원되었으며, Pythia 언어 모델에서는 32개의 거친 다음 토큰 카운트가 손실 격차를 일부 줄였습니다.",
+   "impact": "이번 연구는 개발자들이 원본 데이터를 공유하지 않고도 동결된 모델을 효율적으로 업데이트하는 데 도움을 줄 수 있습니다. 보안 팀과 기술 사용자는 최소한의 통계를 전송하면서도 다양한 아키텍처에서 모델 성능을 유지하는 방법으로부터 이점을 얻을 수 있습니다.",
+   "keyPoints": [
+    "동결된 네트워크 업데이트를 위해 예측 공간에서 정규-특이 변환(R2S) 문제를 공식화함.",
+    "소스 모델의 변동성과 수신자 특징의 민감도를 결합한 r개의 요약 통계를 구축함.",
+    "RNA-protein 회귀 및 70M에서 2.8B 파라미터의 Pythia 언어 모델에서 R2S를 테스트함."
+   ]
+  }
+ }
+}

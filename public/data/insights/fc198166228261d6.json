@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "fc198166228261d6",
+ "contentHash": "c5ef88a03574e99c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:51:48.809Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Decision Boundaries and Selective Risk in Reasoning Verification",
+   "summary": "Recent research studies policies for reasoning verifiers that defer verdicts near a score threshold while trusting both tails. The study finds that moving the threshold changes error behavior and that reordering accounts for 79.5% to 98.3% of the observed AURC reduction when fitting outcome verifiers. Additionally, training on 1,024 PRM800K traces increases minimum-step AUROC for Gemma and Qwen, while adding log length lowers accuracy.",
+   "impact": "Developers and researchers working with reasoning verifiers may use these insights on threshold policies and selective risk to understand error behavior and model fitting trade-offs. The findings suggest that reordering plays a major role in AURC reduction, which could influence future training and verification strategies.",
+   "keyPoints": [
+    "Policies that defer verdicts nearest a score threshold and trust both tails were studied.",
+    "Reordering accounts for 79.5% to 98.3% of observed AURC reduction from outcome verifiers.",
+    "Training on 1,024 PRM800K traces raises minimum-step AUROC by +0.1402 on Gemma and +0.0118 on Qwen.",
+    "Adding log length lowers accuracy on both model families."
+   ]
+  },
+  "km": {
+   "title": "ដែនកំណត់នៃការសម្រេចចិត្ត និងហានិភ័យជ្រើសរើសក្នុងការផ្ទៀងផ្ទាត់ការហេតុផល",
+   "summary": "ការស្រាវជ្រាវថ្មីៗសិក្សាអំពីគោលនយោបាយសម្រាប់អ្នកផ្ទៀងផ្ទាត់ការហេតុផលដែលពន្យារពេលការសម្រេចចិត្តនៅជិតកម្រិតពិន្ទុ។ ការសិក្សាបានរកឃើញថាការផ្លាស់ប្តូរដែនកំណត់ផ្លាស់ប្តូរឥរិយាបថកំហុស និងការរៀបចំឡើងវិញគឺជាមូលហេតុនៃ 79.5% ដល់ 98.3% នៃកាត់បន្ថយ AURC ។ បន្ថែមពីនេះ ការបណ្តុះបណ្តាលលើដាន PRM800K ចំនួន 1,024 កើនឡើង minimum-step AUROC លើ Gemma និង Qwen ខណៈដែលការបន្ថែមប្រវែងឡុកបន្ថយភាពត្រឹមត្រូវ។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវអាចប្រើប្រាស់ការយល់ដឹងទាំងនេះអំពីគោលនយោបាយដែនកំណត់ និងហានិភ័យជ្រើសរើស ដើម្បីស្វែងយល់ពីឥរិយាបថកំហុស និងការដោះដូរការសមស្របរបស់ម៉ូដែល។ លទ្ធផលអាចមានឥទ្ធិពលលើការបណ្តុះបណ្តាលនាពេលអនាគត និងយុទ្ធសាស្ត្រផ្ទៀងផ្ទាត់។",
+   "keyPoints": [
+    "គោលនយោបាយដែលពន្យារពេលការសម្រេចចិត្តនៅជិតកម្រិតពិន្ទុត្រូវបានសិក្សា។",
+    "ការរៀបចំឡើងវិញគិតជា 79.5% ដល់ 98.3% នៃការកាត់បន្ថយ AURC ដែលបានកត់សម្គាល់។",
+    "ការបណ្តុះបណ្តាលលើដាន PRM800K ចំនួន 1,024 ដងដំឡើង minimum-step AUROC ។",
+    "ការបន្ថែមប្រវែងឡុកបន្ថយភាពត្រឹមត្រូវលើម៉ូដែលទាំងពីរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "推理验证中的决策边界与选择性风险",
+   "summary": "研究探讨了推理验证器的策略，这些策略推迟接近评分阈值的判定并信任两个尾部。研究发现，移动阈值会改变错误行为，且在拟合结果验证器时，重新排序占观察到的AURC减少量的79.5%到98.3%。此外，在1,024个PRM800K轨迹上进行训练提高了Gemma和Qwen的最小步数AUROC，而添加对数长度则降低了两者的准确率。",
+   "impact": "从事推理验证的开发人员和研究人员可以利用这些关于阈值策略和选择性风险的见解来理解错误行为和模型拟合权衡。这些发现表明重新排序在AURC减少中发挥了主要作用，可能会影响未来的训练和验证策略。",
+   "keyPoints": [
+    "研究了推迟接近评分阈值判定的策略。",
+    "重新排序占拟合结果验证器观察到的AURC减少量的79.5%至98.3%。",
+    "在1,024个PRM800K轨迹上训练提高了Gemma和Qwen的最小步数AUROC。",
+    "添加对数长度会降低两者的准确率。"
+   ]
+  },
+  "ko": {
+   "title": "추론 검증에서의 결정 경계와 선택적 위험",
+   "summary": "최근 연구는 점수 임계값에 가까운 판정을 보류하고 양쪽 꼬리를 신뢰하는 추론 검증기의 정책을 연구합니다. 연구에 따르면 임계값을 이동하면 오류 동작이 변경되며, 결과 검증기를 맞출 때 재정렬이 관찰된 AURC 감소의 79.5%에서 98.3%를 차지합니다. 또한 1,024개의 PRM800K 추적 데이터로 학습하면 Gemma와 Qwen의 최소 단계 AUROC가 상승하며, 로그 길이를 추가하면 정확도가 저하됩니다.",
+   "impact": "추론 검증기를 다루는 개발자와 연구원은 임계값 정책 및 선택적 위험에 대한 통찰력을 사용하여 오류 동작과 모델 피팅 절충안을 이해할 수 있습니다. 이러한 결과는 재정렬이 AURC 감소에 큰 역할을 한다는 점을 시사하며 향후 학습 및 검증 전략에 영향을 미칠 수 있습니다.",
+   "keyPoints": [
+    "점수 임계값에 가까운 판정을 보류하는 정책을 연구했습니다.",
+    "재정렬은 결과 검증기에서 관찰된 AURC 감소의 79.5%~98.3%를 차지합니다.",
+    "1,024개의 PRM800K 추적 학습은 Gemma와 Qwen의 최소 단계 AUROC를 높입니다.",
+    "로그 길이를 추가하면 두 모델 모두 정확도가 낮아집니다."
+   ]
+  }
+ }
+}

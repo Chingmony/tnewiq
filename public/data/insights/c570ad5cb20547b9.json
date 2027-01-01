@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c570ad5cb20547b9",
+ "contentHash": "ffacd1ecdd7d41cc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:53:23.801Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty",
+   "summary": "Researchers proposed CAWSA, an intermediate approach for robust uncertainty quantification in long-form LLM generations. CAWSA retains token probabilities as the underlying uncertainty signal while using hidden states to learn how to aggregate them into a robust score. To evaluate this method, the authors introduced ProbeDriftLong to test performance and robustness under challenging out-of-distribution settings across various tasks. Results show that CAWSA outperforms training-free probability-based baselines and achieves high out-of-distribution performance when combined with a hidden-state probe.",
+   "impact": "This approach may help developers and security teams achieve more reliable uncertainty quantification for long-form AI outputs. By improving out-of-distribution robustness across different tasks, it could enhance the reliability of large language models in diverse production environments.",
+   "keyPoints": [
+    "CAWSA stands for Constrained Activation-Weighted Surprisal Aggregation.",
+    "It learns aggregation weights from labels while using token probabilities as the uncertainty signal.",
+    "ProbeDriftLong was introduced as a comprehensive evaluation framework for out-of-distribution testing.",
+    "CAWSA combined with a hidden-state probe improved on the strongest probe baseline by 8% in mean out-of-distribution performance."
+   ]
+  },
+  "km": {
+   "title": "CAWSA៖ ការសិក្សាអំពីការប្រមូលផ្តុំប្រូបាប៊ីលីតេថូខនដ៏រឹងមាំសម្រាប់ភាពមិនប្រាកដប្រជារបស់ LLM ទម្រង់វែង",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើងនូវ CAWSA ដែលជាវិធីសាស្ត្រកម្រិតមុមសម្រាប់កំណត់បរិមាណភាពមិនប្រាកដប្រជាប្រកបដោយភាពរឹងមាំក្នុងការបង្កើត LLM ទម្រង់វែង។ CAWSA រក្សាប្រូបាប៊ីលីតេថូខនជាសញ្ញាភាពមិនប្រាកដប្រជាមូលដ្ឋាន ខណៈពេលដែលប្រើប្រាស់ស្ថានភាពលាក់កំបាំងដើម្បីរៀនពីរបៀបប្រមូលផ្តុំពួកវាទៅជាពិន្ទុភាពមិនប្រាកដប្រជាដ៏រឹងមាំ។ ដើម្បីវាយតម្លៃវិធីសាស្ត្រនេះ អ្នកនិពន្ធបានណែនាំ ProbeDriftLong ដើម្បីសាកល្បងដំណើរការ និងភាពរឹងមាំក្រោមការកំណត់ក្រៅការចែកចាយដ៏លំបាក។ លទ្ធផលបង្ហាញថា CAWSA ធ្វើការបានល្អជាង baseline មូលដ្ឋានប្រូបាប៊ីលីតេដែលមិនមានការបណ្តុះបណ្តាល។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខសម្រេចបាននូវការកំណត់បរិមាណភាពមិនប្រាកដប្រជាដែលគួរឱ្យទុកចិត្តជាងមុនសម្រាប់លទ្ធផល AI ទម្រង់វែង។ តាមរយៈការកែលម្អភាពរឹងមាំក្រៅការចែកចាយ វាអាចបង្កើនភាពជឿជាក់នៃម៉ូដែលភាសាខ្នាតធំនៅក្នុងបរិយាកាសផលិតកម្មផ្សេងៗ។",
+   "keyPoints": [
+    "CAWSA តំណាងឱ្យ Constrained Activation-Weighted Surprisal Aggregation។",
+    "វាស្វែងយល់ពីទម្ងន់នៃការប្រមូលផ្តុំពីស្លាកសញ្ញា ខណៈពេលដែលប្រើប្រាស់ប្រូបាប៊ីលីតេថូខន។",
+    "ProbeDriftLong ត្រូវបានណែនាំជាក្របខ័ណ្ឌវាយតម្លៃដ៏ទូលំទូលាយសម្រាប់ការធ្វើតេស្តក្រៅការចែកចាយ។",
+    "CAWSA រួមបញ្ចូលគ្នាជាមួយ probe ស្ថានភាពលាក់កំបាំងបានប្រសើរឡើងជាង baseline ខ្លាំងបំផុតចំនួន 8% ក្នុងដំណើរការក្រៅការចែកចាយជាមធ្យម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CAWSA：学习用于长文本大模型不确定性的鲁棒 Token 概率聚合",
+   "summary": "研究人员提出了 CAWSA，这是一种用于长文本大模型生成中稳健不确定性量化的中间方法。CAWSA 保留 token 概率作为底层不确定性信号，同时利用隐藏状态学习如何将其聚合为稳健的不确定性得分。为了评估该方法，作者引入了 ProbeDriftLong 评估框架，用于测试在具有挑战性的分布外设置下的性能和稳健性。结果表明，CAWSA 的表现优于所有免训练的基于概率的基线，并且与隐藏状态探针结合使用时取得了最高的平均分布外性能。",
+   "impact": "该方法可能帮助开发人员和安全团队为长文本 AI 输出实现更可靠的不确定性量化。通过提高跨不同任务的分布外稳健性，它可能会增强大型语言模型在各种生产环境中的可靠性。",
+   "keyPoints": [
+    "CAWSA 代表受限激活加权惊讶度聚合。",
+    "它仅从标签中学习聚合权重，同时使用 token 概率作为不确定性信号。",
+    "引入了 ProbeDriftLong 作为测试分布外泛化的全面评估框架。",
+    "与隐藏状态探针结合时，其平均分布外性能比最强的探针基线提高了 8%。"
+   ]
+  },
+  "ko": {
+   "title": "CAWSA: 롱폼 LLM 불확실성을 위한 견고한 토큰 확률 집계 학습",
+   "summary": "연구원들은 롱폼 LLM 생성에서 견고한 불확실성 정량화를 위한 중간 접근 방식인 CAWSA를 제안했습니다. CAWSA는 토큰 확률을 기본 불확실성 신호로 유지하면서 숨겨진 상태에서 이를 견고한 불확실성 점수로 집계하는 방법을 학습합니다. 이 방법을 평가하기 위해 저자들은 다양한 작업에 걸쳐 까다로운 분포 외 설정에서 성능과 견고성을 테스트하는 ProbeDriftLong 평가 프레임워크를 도입했습니다. 결과에 따르면 CAWSA는 훈련이 필요 없는 확률 기반 기준선보다 우수한 성능을 보였습니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀이 롱폼 AI 출력에 대해 더 신뢰할 수 있는 불확실성 정량화를 달성하는 데 도움이 될 수 있습니다. 다양한 작업에 걸쳐 분포 외 견고성을 향상시킴으로써 다양한 프로덕션 환경에서 대규모 언어 모델의 신뢰성을 높일 수 있습니다.",
+   "keyPoints": [
+    "CAWSA는 제약된 활성화 가중 놀라움 집계를 의미합니다.",
+    "라벨에서 집계 가중치만 학습하며 토큰 확률을 불확실성 신호로 사용합니다.",
+    "분포 외 일반화를 테스트하기 위한 포괄적인 평가 프레임워크로 ProbeDriftLong이 도입되었습니다.",
+    "숨겨진 상태 프로브와 결합된 CAWSA는 가장 강력한 프로브 기준선보다 평균 분포 외 성능이 8% 향상되었습니다."
+   ]
+  }
+ }
+}

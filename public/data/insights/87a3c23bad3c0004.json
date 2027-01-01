@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "87a3c23bad3c0004",
+ "contentHash": "faaa95b14acb4bbc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:53:12.993Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Forecasting Short-Budget Reasoning Accuracy: Grid Artifacts, Extrapolation Limits, and Readout Sensitivity",
+   "summary": "Researchers evaluated 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K to see how early measurements predict reasoning accuracy. They tested curve fitting on short prefixes and evaluated performance across different token caps and readout methods. The findings show that interventions like closing unfinished blocks and prompting for answers significantly boost accuracy at certain token caps, while sandbox configurations on MBPP can reverse budget gains.",
+   "impact": "Developers and researchers working with language model reasoning budgets may find that early measurements and readout techniques can affect accuracy outcomes. Adjusting sandbox environments or prompt strategies could impact how self-tests and budget gains perform on identical programs.",
+   "keyPoints": [
+    "Evaluated 48,000 native thinking outputs from two Qwen checkpoints on MATH and GSM8K.",
+    "Sigmoids outperform flat tails on MATH, while logit gives the lowest mean error on GSM8K.",
+    "Doubling the token cap from 4096 to 8192 raised strict accuracy by 22.3 to 29.8 percentage points without intervention.",
+    "Changing sandbox treatment of self-tests on MBPP reverses the sign of a budget gain on identical programs."
+   ]
+  },
+  "km": {
+   "title": "ការព្យាករណ៍ភាពត្រឹមត្រូវនៃការហេតុផលក្នុងថវិកាខ្លី៖ កាកសំណល់ក្រឡាចត្រង្គ ដែនកំណត់នៃការបន្តពង្រីក និងភាពងាយយល់នៃការអាន",
+   "summary": "អ្នកស្រាវជ្រាវបានវាយតម្លៃទិន្នផលគិតដើមចំនួន 48,000 មកពី Qwen checkpoints ចំនួនពីរនៅលើ MATH និង GSM8K ដើម្បីមើលថាតើការវាស់វែងដំបូងអាចព្យាករណ៍ភាពត្រឹមត្រូវនៃការហេតុផលយ៉ាងដូចម្ដេច។ ពួកគេបានធ្វើតេស្តការសមស្របខ្សែកោងលើប្រហ្វិចខ្លី និងបានវាយតម្លៃដំណើរការឆ្លងកាត់ដែនកំណត់តូខិន និងវិធីសាស្ត្រអានផ្សេងៗ។ ការរកឃើញបង្ហាញថាការអន្តរាគមន៍ដូចជាការបិទប្លុកដែលមិនទាន់រួចរាល់និងការជំរុញឱ្យមានចម្លើយជួយបង្កើនភាពត្រឹមត្រូវយ៉ាងខ្លាំងនៅដែនកំណត់តូខិនជាក់លាក់។",
+   "impact": "អ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវដែលធ្វើការជាមួយថវិកាហេតុផលរបស់ម៉ូដែលភាសាអាចនឹងរកឃើញថាការវាស់វែងដំបូងនិងបច្ចេកទេសអានអាចប៉ះពាល់ដល់លទ្ធផលភាពត្រឹមត្រូវ។ ការលៃតម្រូវបរិស្ថានស៊ិនបុកឬយុទ្ធសាស្ត្រប្រអប់បញ្ចូលអាចប៉ះពាល់ដល់ដំណើរការធ្វើតេស្តខ្លួនឯង។",
+   "keyPoints": [
+    "បានវាយតម្លៃទិន្នផលគិតដើមចំនួន 48,000 មកពី Qwen checkpoints ចំនួនពីរនៅលើ MATH និង GSM8K។",
+    "ការទ្វេដងដែនកំណត់តូខិនពី 4096 ទៅ 8192 បានដំឡើងភាពត្រឹមត្រូវតឹងរ៉ឹងពី 22.3 ទៅ 29.8 ពិន្ទុភាគរយ។",
+    "ការផ្លាស់ប្តូររបៀបដែលស៊ិនបុកប្រព្រឹត្តចំពោះការធ្វើតេស្តខ្លួនឯងនៅលើ MBPP បញ្ច្រាសសញ្ញានៃការទទួលបានថវិកា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "预测低预算推理准确率：网格伪影、外推限制与读出敏感性",
+   "summary": "研究人员在 MATH 和 GSM8K 上评估了来自两个 Qwen 检查点的 48,000 个原生思考输出，以了解早期测量如何预测推理准确率。他们在短前缀上测试了曲线拟合，并在不同的令牌上限和读出方法下评估了性能。研究结果表明，关闭未完成块并提示答案等干预措施可以在特定令牌上限下显着提高准确率。",
+   "impact": "使用语言模型推理预算的开发人员和研究人员可能会发现，早期测量和读出技术会影响准确率结果。调整沙箱环境或提示策略可能会对相同程序的自测和预算收益产生影响。",
+   "keyPoints": [
+    "在 MATH 和 GSM8K 上评估了来自两个 Qwen 检查点的 48,000 个原生思考输出。",
+    "在 MATH 上，Sigmoid 函数表现优于平尾，而在 GSM8K 上，Logit 误差均值最低。",
+    "在没有干预的情况下，将令牌上限从 4096 翻倍至 8192，严格准确率提高了 22.3 至 29.8 个百分点。",
+    "在 MBPP 上改变沙箱对待自测的方式会逆转相同程序预算收益的正负号。"
+   ]
+  },
+  "ko": {
+   "title": "저예산 추론 정확도 예측: 그리드 아티팩트, 외삽 한계 및 판독 민감도",
+   "summary": "연구진은 MATH 및 GSM8K에서 두 개의 Qwen 체크포인트로부터 48,000개의 네이티브 사고 출력을 평가하여 초기 측정이 추론 정확도를 얼마나 잘 예측하는지 살펴보았습니다. 짧은 프리픽스에서 곡선 적합을 테스트하고 서로 다른 토큰 상한 및 판독 방법에서 성능을 평가했습니다. 연구 결과 미완료 블록 닫기 및 답변 프롬프트와 같은 개입이 특정 토큰 상한에서 정확도를 크게 높이는 것으로 나타났습니다.",
+   "impact": "언어 모델 추론 예산을 다루는 개발자와 연구원은 초기 측정과 판독 기법이 정확도 결과에 영향을 미칠 수 있음을 알 수 있습니다. 샌드박스 환경이나 프롬프트 전략을 조정하면 동일한 프로그램의 자체 테스트 및 예산 이점에 영향을 줄 수 있습니다.",
+   "keyPoints": [
+    "MATH 및 GSM8K에서 두 개의 Qwen 체크포인트로부터 48,000개의 네이티브 사고 출력을 평가함.",
+    "MATH에서는 시그모이드가 플랫 테일보다 우수했으며, GSM8K에서는 로짓이 가장 낮은 평균 오차를 나타냄.",
+    "개입 없이 토큰 상한을 4096에서 8192로 두 배 늘리면 엄격한 정확도가 22.3~29.8 퍼센트 포인트 상승함.",
+    "MBPP에서 샌드박스가 자체 테스트를 처리하는 방식을 변경하면 동일한 프로그램에서 예산 이점의 부호가 반전됨."
+   ]
+  }
+ }
+}

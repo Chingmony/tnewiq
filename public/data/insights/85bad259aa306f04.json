@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "85bad259aa306f04",
+ "contentHash": "961c94ffebf4b324",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:56:14.059Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Exact Router Extraction in Production Mixture-of-Experts LLMs",
+   "summary": "Researchers studied whether an external attacker with continuous inputs and output scores can recover hidden routing weights in Sparse Mixture-of-Experts language models. They showed that large continuous inputs weaken earlier-layer nonlinearities, allowing a black-box extraction method to recover hidden routers using a small subset of output scores or top-5 log-probabilities. Tested on Granite-1B and OLMoE-1B-7B models, the method successfully recovered deep routers and achieved high next-token agreement. Additionally, the study found that capping input norms to the normal token range can block these deep-layer attacks at virtually zero cost and no quality loss, avoiding the trade-offs of other defenses.",
+   "impact": "This research highlights a security vulnerability in production Mixture-of-Experts language models where hidden routing weights can be extracted using large continuous inputs. Security teams and developers may use the suggested input norm capping defense to protect their models against deep-layer extraction attacks without incurring performance or accuracy losses.",
+   "keyPoints": [
+    "Large continuous inputs weaken earlier-layer nonlinearities and expose deep routing boundaries in output scores.",
+    "A black-box extraction method recovered all deep routers on Granite-1B and OLMoE-1B-7B models.",
+    "Defenses like softening discrete switches face accuracy-security trade-offs and GPU latency.",
+    "Capping input norms to the normal token range blocks deep-layer attacks at virtually zero cost and no quality loss."
+   ]
+  },
+  "km": {
+   "title": "ការទាញយក Router ពិតប្រាកដនៅក្នុង ماოდែល LLM ប្រភេទ Mixture-of-Experts ផលិតកម្ម",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាថាតើអ្នកវាយប្រហារខាងក្រៅដែលមានការបញ្ចូលជាបន្តបន្ទាប់និងពិន្ទុចេញអាចទាញយកទម្ងន់ routing ដែលលាក់នៅក្នុងម៉ូដែលភាសា Sparse Mixture-of-Experts បានដែរឬទេ។ ពួកគេបានបង្ហាញថាការបញ្ចូលទំហំធំបន្តបន្ទាប់ធ្វើឱ្យ nonlinearity ស្រទាប់មុនៗខ្សោយ ដែលអនុញ្ញាតឱ្យមានវិធីសាស្ត្រទាញយកប្រអប់ខ្មៅដើម្បីទាញយក routers ដែលលាក់។ ការសាកល្បងលើម៉ូដែល Granite-1B និង OLMoE-1B-7B បានទទួលជោគជ័យក្នុងការទាញយក deep routers ។ បន្ថែមពីនេះ ការកំណត់ការបញ្ចូលត្រឹមរង្វង់ថូខែនធម្មតាអាចទប់ស្កាត់ការវាយប្រហារនេះដោយគ្មានការខាតបង់គុណភាព។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញពីភាពងាយរងគ្រោះផ្នែកសុវត្ថិភាពនៅក្នុងម៉ូដែល Mixture-of-Experts ដែលទម្ងន់ routing អាចត្រូវបានទាញយក។ ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍អាចប្រើប្រាស់ការកំណត់ទំហំបញ្ចូលដើម្បីការពារម៉ូដែលរបស់ពួកគេប្រឆាំងនឹងការវាយប្រហារដោយមិនបាត់បង់គុណភាព។",
+   "keyPoints": [
+    "ការបញ្ចូលទំហំធំបន្តបន្ទាប់ធ្វើឱ្យ nonlinearity ស្រទាប់មុនៗខ្សោយ និងបង្ហាញព្រំដែន routing ។",
+    "វិធីសាស្ត្រទាញយកប្រអប់ខ្មៅបានទាញយក deep routers ទាំងអស់លើម៉ូដែល Granite-1B និង OLMoE-1B-7B ។",
+    "ការការពារបែបលាក់ព្រំដែនជួបប្រទះបញ្ហាពន្យាពេល GPU និងតុល្យភាពសុវត្ថិភាព។",
+    "ការកំណត់ទំហំបញ្ចូលត្រឹមរង្វង់ធម្មតាអាចទប់ស្កាត់ការវាយប្រហារដោយគ្មានការខាតបង់គុណភាព។"
+   ]
+  },
+  "zh-CN": {
+   "title": "生产 Mixture-of-Experts 大语言模型中的精确路由提取",
+   "summary": "研究人员研究了拥有连续输入和输出分数的外部攻击者是否可以恢复稀疏混合专家语言模型中的隐藏路由权重。他们发现，较大的连续输入会削弱早期层的非线性，从而暴露出隐藏的深层路由边界。基于这一发现，他们开发了一种黑盒提取方法，仅使用一小部分输出分数或前5个对数概率就能恢复隐藏的路由器。在未经修改的 Granite-1B 和 OLMoE-1B-7B 模型上，该方法成功恢复了深层路由器并达到了高词元契合度。研究还证明，将输入范数限制在正常词元范围内可以以零成本和零质量损失阻断深层攻击。",
+   "impact": "这项研究突显了 Mixture-of-Experts 语言模型中可能通过大型连续输入提取隐藏路由权重的安全漏洞。开发人员和安全团队可以采用限制输入范数的防御措施，以保护模型免受深层提取攻击，同时不产生性能或准确性损失。",
+   "keyPoints": [
+    "较大的连续输入会削弱早期层的非线性并在输出分数中直接暴露深层路由边界。",
+    "黑盒提取方法成功在 Granite-1B 和 OLMoE-1B-7B 模型上恢复了所有深层路由器。",
+    "平滑离散开关或添加随机性的传统防御面临准确性与安全性的权衡并产生GPU延迟。",
+    "将输入范数限制在正常词元范围内能以零成本和零质量损失阻断深层攻击。"
+   ]
+  },
+  "ko": {
+   "title": "프로덕션 Mixture-of-Experts LLM에서의 정확한 라우터 추출",
+   "summary": "연구원들은 연속적인 입력과 출력 점수를 가진 외부 공격자가 Sparse Mixture-of-Experts 언어 모델에서 숨겨진 라우팅 가중치를 복구할 수 있는지 조사했습니다. 그들은 큰 연속 입력이 초기 레이어의 비선형성을 약화시켜 숨겨진 깊은 라우팅 경계를 직접 노출한다는 것을 보여주었습니다. 이 관찰을 바탕으로 그들은 소수의 출력 점수나 상위 5개의 로그 확률만 사용하여 숨겨진 라우터를 복구하는 블랙박스 추출 방법을 개발했습니다. Granite-1B 및 OLMoE-1B-7B 모델에서 이 방법은 모든 깊은 라우터를 성공적으로 복구했습니다. 또한 입력 노멀을 정상 토큰 범위로 제한하면 비용과 품질 손실 없이 심층 레이어 공격을 차단할 수 있음을 증명했습니다.",
+   "impact": "이번 연구는 프로덕션 Mixture-of-Experts 언어 모델에서 큰 연속 입력을 사용하여 숨겨진 라우팅 가중치를 추출할 수 있는 보안 취약점을 강조합니다. 보안 팀과 개발자는 성능이나 정확도 저하 없이 심층 레이어 추출 공격으로부터 모델을 보호하기 위해 입력 노멀 제한 방어를 사용할 수 있습니다.",
+   "keyPoints": [
+    "큰 연속 입력은 초기 레이어의 비선형성을 약화시키고 출력 점수에서 깊은 라우팅 경계를 노출합니다.",
+    "블랙박스 추출 방법은 Granite-1B 및 OLMoE-1B-7B 모델에서 깊은 라우터를 성공적으로 복구했습니다.",
+    "이산 스위치를 부드럽게 하거나 무작위성을 추가하는 방어는 정확도와 보안의 트레이드오프 및 GPU 지연을 유발합니다.",
+    "입력 노멀을 정상 토큰 범위로 제한하면 비용과 품질 손실 없이 심층 공격을 차단할 수 있습니다."
+   ]
+  }
+ }
+}

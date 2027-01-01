@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3b8961e8a1321005",
+ "contentHash": "dfc5ccd0e875f052",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:52:48.964Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+   "summary": "Unsupervised intrusion detectors for the Internet of Things frequently evaluate new flows using a device's recent traffic history, which can be contaminated by attack flows in infected devices. Researchers investigated this impact and proposed a context-free admission rule to store flows only if they appear benign without relying on history. Experiments on IoT-23 and CTU-SME-11 datasets demonstrated how contaminated history affects detector performance, showing that previous attack flows can hide later ones.",
+   "impact": "Security teams and developers working on IoT intrusion detection systems may need to carefully evaluate how traffic history contamination impacts detection performance. The findings suggest that detectors using and not using history should be directly compared on infected devices to better understand their effectiveness.",
+   "keyPoints": [
+    "Attack flows in infected devices can contaminate the recent traffic history used by unsupervised IoT intrusion detectors.",
+    "A proposed context-free admission rule stores a flow only if it looks benign without using history.",
+    "On IoT-23 captures, contaminated history reduced the mean AUROC of a flow-matching detector from 0.694 to 0.398.",
+    "Tests confirmed that previous attack flows can hide later ones."
+   ]
+  },
+  "km": {
+   "title": "ផលប៉ះពាល់នៃប្រវត្តិចរាចរណ៍ដែលមានមេរោគប្រយុទ្ធលើការរកឃើញការ intrusions IoT ដែលគ្មានការគ្រប់គ្រង",
+   "summary": "ឧបករណ៍រកឃើញការ intrusion គ្មានការគ្រប់គ្រងសម្រាប់អ៊ីនធឺណិតនៃវត្ថុ (IoT) ជាញឹកញាប់ប្រើប្រាស់ប្រវត្តិចរាចរណ៍ថ្មីៗរបស់ឧបករណ៍ដើម្បីវាយតម្លៃលំហូរថ្មី ដែលអាចត្រូវបានរំខានដោយលំហូរការវាយប្រហារនៅក្នុងឧបករណ៍ដែលឆ្លងមេរោគ។ អ្នកស្រាវជ្រាវបានស៊ើបអង្កេតផលប៉ះពាល់នៃការរំខាននេះ និងបានស្នើច្បាប់ចូលដោយគ្មានបរិបទដើម្បីរក្សាទុកលំហូរលុះត្រាតែវាមានលក្ខណៈល្អប្រសើរដោយមិនពឹងផ្អែកលើប្រវត្តិ។ ការពិសោធន៍នៅលើទិន្នន័យ IoT-23 និង CTU-SME-11 បានបង្ហាញពីរបៀបដែលប្រវត្តិដែលមានមេរោគប៉ះពាល់ដល់ដំណើរការរបស់ឧបករណ៍រកឃើញ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើប្រព័ន្ធរកឃើញការ intrusion របស់ IoT ប្រហែលជាត្រូវវាយតម្លៃដោយប្រុងប្រយ័ត្នថាតើការរំខានប្រវត្តិចរាចរណ៍ប៉ះពាល់ដល់ការអនុវត្តការរកឃើញយ៉ាងដូចម្ដេច។ លទ្ធផលបង្ហាញថាឧបករណ៍រកឃើញទាំងនោះគួរតែត្រូវបានប្រៀបធៀបដោយផ្ទាល់នៅលើឧបករណ៍ដែលឆ្លងមេរោគ។",
+   "keyPoints": [
+    "លំហូរការវាយប្រហារនៅក្នុងឧបករណ៍ដែលឆ្លងអាចរំខានដល់ប្រវត្តិចរាចរណ៍របស់ឧបករណ៍។",
+    "ច្បាប់ចូលដោយគ្មានបរិបទដែលបានស្នើឡើងរក្សាទុកលំហូរលុះត្រាតែវាល្អប្រសើរដោយមិនប្រើប្រវត្តិ។",
+    "នៅលើ IoT-23 ប្រវត្តិដែលមានមេរោគបានកាត់បន្ថយ AUROC មធ្យមពី 0.694 ទៅ 0.398។",
+    "ការធ្វើតេស្តបានបញ្ជាក់ថាការវាយប្រហារមុនៗអាចលាក់បាំងការវាយប្រហារបន្ទាប់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "攻击污染的流量历史对无监督物联网入侵检测的影响",
+   "summary": "物联网的无监督入侵检测器经常使用设备的近期流量历史来评估新流，而在受感染设备中，攻击流会污染此历史。研究人员调查了这种污染的影响，并提出了一种上下文无关的准入规则，仅在流量不依赖历史且看起来正常的情况下才将其存储。在 IoT-23 和 CTU-SME-11 数据集上的测试表明了受污染的历史如何影响检测器性能，并证实了先前的攻击流可以隐藏后来的攻击流。",
+   "impact": "开发物联网入侵检测系统或从事相关安全工作的团队可能需要仔细评估流量历史污染对检测性能的具体影响。研究结果表明，在受感染的设备上应当对有历史记录和无历史记录的检测器进行对比测试。",
+   "keyPoints": [
+    "受感染设备中的攻击流会污染无监督物联网入侵检测器使用的近期流量历史。",
+    "提出的上下文无关准入规则仅在不使用历史记录且流量看起来良性的情况下存储流。",
+    "在 IoT-23 数据集上，受到污染的历史将流匹配检测器的平均 AUROC 从 0.694 降低到 0.398。",
+    "测试确认先前的攻击流会掩盖随后的攻击流。"
+   ]
+  },
+  "ko": {
+   "title": "공격에 오염된 트래픽 이력이 비지도 IoT 침입 탐지에 미치는 영향",
+   "summary": "사물인터넷을 위한 비지도 침입 탐지기는 새로운 흐름을 평가하기 위해 기기의 최근 트래픽 이력을 자주 사용하며, 감염된 기기에서는 공격 흐름이 이 이력을 오염시킵니다. 연구원들은 이러한 오염의 영향을 조사하고 이력을 사용하지 않고 양성으로 보이는 경우에만 흐름을 저장하는 맥락 무관 승인 규칙을 제안했습니다. IoT-23 및 CTU-SME-11 데이터셋에 대한 실험은 오염된 이력이 탐지기 성능에 미치는 영향을 보여주었으며, 이전의 공격 흐름이 이후의 공격 흐름을 숨길 수 있음을 확인했습니다.",
+   "impact": "IoT 침입 탐지 시스템을 개발하거나 보안을 담당하는 팀은 트래픽 이력 오염이 탐지 성능에 미치는 영향을 신중하게 평가해야 할 수 있습니다. 연구 결과는 이력을 사용하는 탐지기와 사용하지 않는 탐지기를 감염된 기기에서 직접 비교해야 함을 시사합니다.",
+   "keyPoints": [
+    "감염된 기기의 공격 흐름은 비지도 IoT 침입 탐지기가 사용하는 최근 트래픽 이력을 오염시킬 수 있습니다.",
+    "제안된 맥락 무관 승인 규칙은 이력을 사용하지 않고 양성으로 보일 때만 흐름을 저장합니다.",
+    "IoT-23 캡처에서 오염된 이력은 흐름 일치 탐지기의 평균 AUROC를 0.694에서 0.398로 낮췄습니다.",
+    "테스트를 통해 이전 공격 흐름이 이후의 공격을 숨길 수 있음이 확인되었습니다."
+   ]
+  }
+ }
+}

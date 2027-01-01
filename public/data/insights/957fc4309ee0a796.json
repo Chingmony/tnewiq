@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "957fc4309ee0a796",
+ "contentHash": "f52bd249dfea40ee",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:53:36.390Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Conic Programming for Transformer Certification",
+   "summary": "This paper presents an accuracy theory for conic certificates of transformers of any depth, which are structured as networks of softmax, quadratic, and normalization relations. The authors prove that a semidefinite program with exponential cones for the softmax exhibits a second-order gap in the perturbation radius through any depth. Experiments on synthetic networks and attention layers of GPT-2 small confirm the predicted measured orders.",
+   "impact": "This research could help developers and security teams better distinguish between fragile models and loose verifiers by addressing limitations in existing transformer verification methods. The sparse and joint relaxations may offer practical approaches for certifying transformer models with predictable accuracy.",
+   "keyPoints": [
+    "Developed an accuracy theory for conic certificates of transformers of any depth.",
+    "Proved that one moment relaxation of the whole network has a gap of second order in the perturbation radius.",
+    "Evaluated on synthetic networks and attention layers of GPT-2 small, matching predicted orders."
+   ]
+  },
+  "km": {
+   "title": "ការសរសេរកម្មវិធីកោណសម្រាប់វិញ្ញាបនបត្រ Transformer",
+   "summary": "អត្ថបទនេះបង្ហាញពីទ្រឹស្ដីភាពត្រឹមត្រូវសម្រាប់វិញ្ញាបនបត្រកោណនៃ Transformer គ្រប់ជម្រៅ ដែលបង្កើតឡើងជាបណ្តាញនៃទំនាក់ទំនង softmax, quadratic និង normalization។ អ្នកនិពន្ធបានបង្ហាញថា កម្មវិធី semidefinite ដែលមានកោណអិចស្ប៉ូណង់ស្យែលសម្រាប់ softmax បង្ហាញពីគម្លាតលំដាប់ទីពីរនៅក្នុងកាំនៃការរំខាន។ ការពិសោធន៍លើបណ្តាញសំយោគ និងស្រទាប់ attention នៃ GPT-2 small បានបញ្ជាក់ពីលទ្ធផលដែលបានទស្សន៍ទាយ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការបែងចែករវាងម៉ូដែលដែលផុយស្រួយ និងឧបករណ៍ផ្ទៀងផ្ទាត់ដែលមានកម្រិតធូររលុង។",
+   "keyPoints": [
+    "បានអភិវឌ្ឍទ្រឹស្ដីភាពត្រឹមត្រូវសម្រាប់វិញ្ញាបនបត្រកោណនៃ Transformer គ្រប់ជម្រៅ។",
+    "បានបង្ហាញថាការបន្ធូរបន្ថយពេលវេលាមួយនៃបណ្តាញទាំងមូលមានគម្លាតលំដាប់ទីពីរ។",
+    "បានវាយតម្លៃលើបណ្តាញសំយោគ និងស្រទាប់ attention នៃ GPT-2 small។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用于 Transformer 认证的锥规划",
+   "summary": "本文提出了一种针对任意深度 Transformer 锥证书的精度理论，这些 Transformer 被编写为由 softmax、二次型和归一化关系组成的网络。作者证明，对于 softmax 具有指数锥的半定规划在任何深度下都具有关于摄动半径的二阶间隙。在合成网络和 GPT-2 small 的注意层上的实验证实了预测的测量阶数。",
+   "impact": "这项研究可能有助于开发人员和安全团队更好地区分脆弱模型与宽松的验证器。稀疏松弛和联合松弛可能为以可预测的精度验证 Transformer 模型提供实际方法。",
+   "keyPoints": [
+    "开发了任意深度 Transformer 锥证书的精度理论。",
+    "证明了整个网络的一个矩松弛在摄动半径中具有二阶间隙。",
+    "在合成网络和 GPT-2 small 的注意层上进行了评估，结果与预测阶数相符。"
+   ]
+  },
+  "ko": {
+   "title": "Transformer 인증을 위한 코닉 프로그래밍",
+   "summary": "이 논문은 softmax, 이차 및 정규화 관계의 네트워크로 작성된 모든 깊이의 Transformer에 대한 코닉 인증서의 정확도 이론을 제시합니다. 저자들은 softmax를 위한 지수 콘이 있는 반정부 계획이 모든 깊이에 걸쳐 섭동 반경에서 2차 오차를 가짐을 증명합니다. 합성 네트워크 및 GPT-2 small의 어텐션 레이어에 대한 실험은 예측된 측정 차수를 확인합니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 취약한 모델과 느슨한 검증기를 더 잘 구별하는 데 도움을 줄 수 있습니다. 공동 및 희소 완화는 예측 가능한 정확도로 Transformer 모델을 인증하는 실용적인 접근 방식을 제공할 수 있습니다.",
+   "keyPoints": [
+    "모든 깊이의 Transformer의 코닉 인증서를 위한 정확도 이론 개발",
+    "전체 네트워크의 단일 모멘트 완화가 섭동 반경에서 2차 오차를 가짐을 증명",
+    "합성 네트워크 및 GPT-2 small의 어텐션 레이어에서 평가 수행"
+   ]
+  }
+ }
+}

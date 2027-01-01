@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ac384355bb5d71f1",
+ "contentHash": "53597a6bd7d2d3b3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:55:19.375Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "What Was Known That Day: Point-in-Time Evaluation of Vulnerability Matching and Prioritisation",
+   "summary": "Vulnerability management tools typically evaluate current CVE data, ignoring what was actually public on the specific decision day. Researchers reconstructed daily public states for 397,612 CVEs from April 2021 to October 2026, tracking affected products, scores, KEV listings, and exploitation evidence. Replaying matching and ranking across synthetic inventories exposed significant discrepancies caused by late products and late scores.",
+   "impact": "Security teams relying on current vulnerability data may experience distorted prioritisation and matching results. Understanding point-in-time states could help organizations better assess remediation budgets and patching strategies.",
+   "keyPoints": [
+    "Daily public states were reconstructed for 397,612 CVEs from April 2021 to October 2026.",
+    "On publication day, CVE records named an affected product for over 93 percent of 2024-2025 KEV CVEs compared to 2.5 percent in NVD.",
+    "EPSS scores were found to rise mainly after CISA listed the vulnerabilities."
+   ]
+  },
+  "km": {
+   "title": "អ្វីដែលត្រូវបានដឹងនៅថ្ងៃនោះ៖ ការវាយតម្លៃចំណុចក្នុងពេលវេលានៃការផ្គូផ្គងភាពរងគ្រោះ និងការកំណត់អាទិភាព",
+   "summary": "ឧបករណ៍គ្រប់គ្រងភាពរងគ្រោះជាទូទៅវាយតម្លៃទិន្នន័យ CVE បច្ចុប្បន្ន ដោយមិនអើពើនឹងអ្វីដែលត្រូវបានផ្សព្វផ្សាយជាសាធារណៈនៅថ្ងៃសម្រេចចិត្តនោះទេ។ អ្នកស្រាវជ្រាវបានបង្កើតឡើងវិញនូវស្ថានភាពសាធារណៈប្រចាំថ្ងៃសម្រាប់ CVE ចំនួន 397,612 ចាប់ពីខែមេសា ឆ្នាំ 2021 ដល់ខែតុលា ឆ្នាំ 2026 ដោយតាមដានផលិតផលដែលរងផលប៉ះពាល់ ពិន្ទុ បញ្ជី KEV និងភស្តុតាងនៃការរុករក។ ការចាក់សាថ្មីនៃការផ្គូផ្គង និងការจัดថ្នាក់បង្ហាញពីភាពខុសគ្នាដ៏សំខាន់ដែលបណ្តាលមកពីផលិតផលយឺត និងពិន្ទុយឺត។",
+   "impact": "ក្រុមសន្តិសុខដែលពឹងផ្អែកលើទិន្នន័យភាពរងគ្រោះបច្ចុប្បន្នអាចនឹងជួបប្រទះនូវការកំណត់អាទិភាព និងលទ្ធផលផ្គូផ្គងដែលមានភាពខុសប្លែកគ្នា។ ការយល់ដឹងអំពីស្ថានភាពតាមចំណុចក្នុងពេលវេលាអាចជួយឱ្យអង្គការនានាវាយតម្លៃថវិកាដោះស្រាយ និងយុទ្ធសាស្ត្របំណះបានប្រសើរជាងមុន។",
+   "keyPoints": [
+    "ស្ថានភាពសាធារណៈប្រចាំថ្ងៃត្រូវបានបង្កើតឡើងវិញសម្រាប់ CVE ចំនួន 397,612 ពីខែមេសា ឆ្នាំ 2021 ដល់ខែតុលា ឆ្នាំ 2026។",
+    "នៅថ្ងៃចេញផ្សាយ កំណត់ត្រា CVE បានដាក់ឈ្មោះផលិតផលដែលរងផលប៉ះពាល់សម្រាប់ KEV CVE ឆ្នាំ 2024-2025 ជាង 93 ភាគរយ ខណៈ NVD មានត្រឹមតែ 2.5 ភាគរយប៉ុណ្ណោះ។",
+    "ពិន្ទុ EPSS ភាគច្រើនកើនឡើងបន្ទាប់ពី CISA បានរាយបញ្ជីពួកវា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "当天的已知信息：漏洞匹配与优先级排序的时间点评估",
+   "summary": "漏洞管理工具及其评估通常读取当前的 CVE 数据，而防御者则根据决策当天公开的信息采取行动。研究人员重建了从 2021 年 4 月到 2026 年 10 月期间 397,612 个 CVE 的每日公开状态，涵盖受影响的产品、评分、KEV 列表和利用证据。在 200 个合成清单中重新运行匹配和排序，揭示了由于产品和评分延迟所带来的互动影响。",
+   "impact": "依赖当前漏洞数据的安全团队可能会遇到扭曲的优先级和匹配结果。了解时间点状态可能有助于组织更好地评估修复预算和补丁策略。",
+   "keyPoints": [
+    "重建了从 2021 年 4 月到 2026 年 10 月期间 397,612 个 CVE 的每日公开状态。",
+    "在发布当天，CVE 记录在 2024-2025 年 KEV CVE 中有超过 93% 命名了受影响的产品，而 NVD 中仅为 2.5%。",
+    "EPSS 评分主要在 CISA 列出漏洞后才上升。"
+   ]
+  },
+  "ko": {
+   "title": "그날 알려진 것: 취약점 매칭 및 우선순위 지정을 위한 시점별 평가",
+   "summary": "취약점 관리 도구와 평가는 오늘의 CVE 데이터를 읽는 반면, 방어자는 결정 당일에 공개된 내용을 바탕으로 조치합니다. 연구원들은 2021년 4월부터 2026년 10월까지 397,612개의 CVE에 대해 영향받는 제품, 점수, KEV 목록, 익스플로잇 증거를 아우르는 일별 공개 상태를 재구성했습니다. 200개의 가상 인벤토리에서 매칭과 순위 지정을 재현한 결과, 늦은 제품과 늦은 점수로 인한 상호작용이 드러났습니다.",
+   "impact": "현재의 취약점 데이터에 의존하는 보안 팀은 왜곡된 우선순위 지정 및 매칭 결과를 경험할 수 있습니다. 시점별 상태를 이해하면 조직이 수정 예산과 패치 전략을 더 잘 평가하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "2021년 4월부터 2026년 10월까지 397,612개 CVE의 일별 공개 상태가 재구성되었습니다.",
+    "발행 당일 CVE 기록은 2024-2025년 KEV CVE의 93퍼센트 이상에서 영향받는 제품을 명시한 반면, NVD는 2.5퍼센트였습니다.",
+    "EPSS 점수는 주로 CISA가 목록에 올린 후에 상승했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a94dc9c7ba9b1ee0",
+ "contentHash": "cc6afae0bd6e80a0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:55:08.489Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Why Satoshi was a GPU miner",
+   "summary": "Recent analysis of nonce and timestamp data from early Bitcoin blocks provides evidence about the mining hardware used by an early large miner, assumed to be Satoshi Nakamoto. The research proves that five GPUs with a peak hashrate over 70 MH/s were used, utilizing Nvidia G94 chips found in GeForce 9600 GT cards and a miner written in CUDA. This builds on previous discoveries made by Sergio Lerner in 2013 regarding block patterns.",
+   "impact": "Security researchers and technology historians may use these hardware and software findings to better understand the early days of Bitcoin mining architecture. The identification of CUDA and specific Nvidia chips offers technical insights into how early cryptographic mining operations were conducted.",
+   "keyPoints": [
+    "Sergio Lerner discovered patterns in early Bitcoin blocks in 2013 pointing to a single miner holding about 1.1M bitcoin.",
+    "Detailed analysis of nonce and timestamp data proves the use of five GPUs with a peak hashrate over 70 MH/s.",
+    "The hardware was identified as the Nvidia G94 chip found in the GeForce 9600 GT.",
+    "The miner software used was written in CUDA."
+   ]
+  },
+  "km": {
+   "title": "ហេតុអ្វីបានជា Satoshi ជាអ្នកជីកកាក់ដោយប្រើ GPU",
+   "summary": "ការវិភាគថ្មីលើទិន្នន័យ nonce និង timestamp ពីប្លុក Bitcoin ដំបូងៗបានផ្តល់នូវหลักฐานអំពីផ្នែករឹងដែលប្រើប្រាស់ដោយអ្នកជីកកាក់ធំដំបូង ដែលសន្មតថាជា Satoshi Nakamoto។ ការស្រាវជ្រាវនេះបង្ហាញថា GPU ចំនួនប្រាំដែលមាន hashrate កំពូលជាង 70 MH/s ត្រូវបានប្រើប្រាស់ ដោយប្រើបន្ទះឈីប Nvidia G94 ដែលមាននៅក្នុង GeForce 9600 GT និងកម្មវិធីជីកកាក់ដែលសរសេរដោយ CUDA។ ការរកឃើញទាំងនេះបានបន្ថែមទៅលើหลักฐานដែលថាប្រតិបត្តិករគឺជា Satoshi Nakamoto ផ្ទាល់។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកប្រវត្តិសាស្ត្របច្ចេកវិទ្យាអាចប្រើប្រាស់ការរកឃើញផ្នែករឹង និងផ្នែកទន់ទាំងនេះ ដើម្បីស្វែងយល់កាន់តែច្បាស់អំពីថ្ងៃដំបូងនៃស្ថាបត្យកម្មជីកកាក់ Bitcoin ។ ការកំណត់អត្តសញ្ញាណ CUDA និងបន្ទះឈីប Nvidia ជាក់លាក់ផ្តល់នូវការយល់ដឹងផ្នែកបច្ចេកទេសអំពីរបៀបដែលប្រតិបត្តិការជីកកាក់គ្រីបតូដំបូងត្រូវបានអនុវត្ត។",
+   "keyPoints": [
+    "Sergio Lerner បានរកឃើញគំរូនៅក្នុងប្លុក Bitcoin ដំបូងក្នុងឆ្នាំ 2013 ដែលចង្អុលបង្ហាញអ្នកជីកកាក់តែមួយដែលមាន Bitcoin ប្រមាណ 1.1 លាន។",
+    "ការវិភាគលម្អិតនៃទិន្នន័យ nonce និង timestamp បង្ហាញពីការប្រើប្រាស់ GPU ប្រាំដែលមាន hashrate កំពូលជាង 70 MH/s ។",
+    "ផ្នែករឹងត្រូវបានកំណត់ថាជាបន្ទះឈីប Nvidia G94 ដែលមាននៅក្នុង GeForce 9600 GT ។",
+    "កម្មវិធីជីកកាក់ដែលបានប្រើគឺសរសេរជា CUDA ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "为什么Satoshi是GPU矿工",
+   "summary": "对早期比特币区块中的随机数（nonce）和时间戳数据的最新分析，为推测为Satoshi Nakamoto的大型早期矿工所使用的挖矿硬件提供了证据。该研究证明，当时使用了五个峰值哈希率超过 70 MH/s 的 GPU，其芯片为英伟达 GeForce 9600 GT 中使用的 Nvidia G94，且挖矿程序是用 CUDA 编写的。这些发现进一步证明了该操作员就是 Satoshi Nakamoto 本人。",
+   "impact": "安全团队和技术历史学家可能会利用这些硬件和软件发现，更好地了解比特币挖矿架构的早期历史。对 CUDA 和特定 Nvidia 芯片的识别，为早期加密货币挖矿操作的实施方式提供了技术见解。",
+   "keyPoints": [
+    "Sergio Lerner 于 2013 年发现早期比特币区块中的模式，指向一个拥有约 110 万枚比特币的单一矿工。",
+    "对随机数和时间戳数据的详细分析证明，当时使用了五个峰值哈希率超过 70 MH/s 的 GPU。",
+    "该硬件被确定为 GeForce 9600 GT 中采用的 Nvidia G94 芯片。",
+    "使用的挖矿软件是用 CUDA 编写的。"
+   ]
+  },
+  "ko": {
+   "title": "Satoshi가 GPU 채굴자였던 이유",
+   "summary": "초기 비트코인 블록의 넌스(nonce) 및 타임스탬프 데이터에 대한 최신 분석은 Satoshi Nakamoto로 추정되는 대형 초기 채굴자가 사용한 채굴 하드웨어에 대한 증거를 제공합니다. 이 연구는 70 MH/s 이상의 최고 해시레이트를 가진 5개의 GPU가 사용되었으며, GeForce 9600 GT에 탑재된 Nvidia G94 칩과 CUDA로 작성된 채굴 프로그램이 사용되었음을 증명합니다. 이러한 발견은 운영자가 Satoshi Nakamoto 자신이라는 증거를 더합니다.",
+   "impact": "보안 팀과 기술 역사학자들은 이러한 하드웨어 및 소프트웨어 발견을 통해 비트코인 채굴 아키텍처의 초기 시기를 더 잘 이해할 수 있습니다. CUDA와 특정 Nvidia 칩의 식별은 초기 암호화폐 채굴 작업이 어떻게 수행되었는지에 대한 기술적 통찰력을 제공합니다.",
+   "keyPoints": [
+    "Sergio Lerner는 2013년 초기 비트코인 블록에서 단일 채굴자가 약 110만 개의 비트코인을 보유하고 있음을 가리키는 패턴을 발견했습니다.",
+    "넌스 및 타임스탬프 데이터에 대한 상세한 분석을 통해 70 MH/s 이상의 최고 해시레이트를 가진 5개의 GPU가 사용되었음을 증명했습니다.",
+    "하드웨어는 GeForce 9600 GT에 있는 Nvidia G94 칩으로 확인되었습니다.",
+    "사용된 채굴 소프트웨어는 CUDA로 작성되었습니다."
+   ]
+  }
+ }
+}

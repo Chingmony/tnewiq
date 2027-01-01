@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2619a04218781e14",
+ "contentHash": "9d5dd7304fd24e62",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T23:55:51.588Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "DRAMA++: Reverse-Engineering Asymmetric and Hierarchical DRAM Address Mappings",
+   "summary": "This paper presents DRAMA++ (v2.0), a cross-architecture reverse-engineering framework designed to overcome the limitations of classical timing-based tools on modern hardware. Classical tools often rely on assumptions like memory-level parallelism and flat bank equivalence that are violated by modern x86-64 and ARM64 systems. DRAMA++ eliminates these failure modes using L1D cache-set conflict filtering, automatic normalization, multi-region recovery, and five-level hierarchy recovery.",
+   "impact": "This framework could significantly aid security teams and researchers by enabling accurate recovery of complex memory hierarchies across various platforms, which is essential for microarchitectural security and performance isolation research.",
+   "keyPoints": [
+    "Introduces DRAMA++ (v2.0) as a cross-architecture reverse-engineering framework for DRAM address mappings.",
+    "Addresses limitations of classical tools like DRAMA on modern DDR4, DDR5, LPDDR4, and LPDDR5 systems.",
+    "Features L1D cache-set conflict filtering, automatic normalization, multi-region recovery, and five-level hierarchy recovery.",
+    "Evaluated across nine ARM64 and x86-64 platforms, achieving exact recovery of up to 512 banks and completing end-to-end tasks in 1.4 to 196.9 seconds."
+   ]
+  },
+  "km": {
+   "title": "DRAMA++: Reverse-Engineering Asymmetric and Hierarchical DRAM Address Mappings",
+   "summary": "អត្ថបទនេះបង្ហាញពី DRAMA++ (v2.0) ដែលជាក្របខ័ណ្ឌបញ្ច្រាសវិស្វកម្មឆ្លងស្ថាបត្យកម្ម ត្រូវបានបង្កើតឡើងដើម្បីដោះស្រាយដែនកំណត់នៃឧបករណ៍ផ្អែកលើពេលវេលាបុរាណនៅលើហាដវែរទំនើប។ ឧបករណ៍បុរាណច្រើនតែពឹងផ្អែកលើការសន្មត់ដូចជាភាពស្របគ្នានៃកម្រិតអង្គចងចាំ ដែលត្រូវបានរំលោភបំពានដោយប្រព័ន្ធ x86-64 និង ARM64 ទំនើបៗ។ DRAMA++ លុបបំបាត់របៀបបរាជ័យទាំងនេះដោយប្រើការត្រងជម្លោះឃ្លាំងសម្ងាត់ L1D ការធ្វើឱ្យធម្មតាដោយស្វ័យប្រវត្តិ ការសង្្គោះតំបន់ច្រើន និងការសង្្គោះឋានានុក្រមប្រាំកម្រិត។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចជួយយ៉ាងខ្លាំងដល់ក្រុមសន្តិសុខ និងអ្នកស្រាវជ្រាវ ដោយអនុញ្ញាតឱ្យមានការសង្្គោះត្រឹមត្រូវនៃឋានានុក្រមអង្គចងចាំស្មុគស្មាញលើវេទិកាផ្សេងៗ ដែលមានសារៈសំខាន់សម្រាប់ការស្រាវជ្រាវសន្តិសុខមីក្រូស្ថាបត្យកម្ម និងភាពឯកោដំណើរការ។",
+   "keyPoints": [
+    "ណែនាំ DRAMA++ (v2.0) ជាក្របខ័ណ្ឌបញ្ច្រាសវិស្វកម្មឆ្លងស្ថាបត្យកម្មសម្រាប់ការគូសផែនទីអាសយដ្ឋាន DRAM។",
+    "ដោះស្រាយដែនកំណត់នៃឧបករណ៍បុរាណដូចជា DRAMA នៅលើប្រព័ន្ធ DDR4, DDR5, LPDDR4 និង LPDDR5 ទំនើប។",
+    "មានការត្រងជម្លោះឃ្លាំងសម្ងាត់ L1D ការធ្វើឱ្យធម្មតាដោយស្វ័យប្រវត្តិ ការសង្្គោះតំបន់ច្រើន និងការសង្្គោះឋានានុក្រមប្រាំកម្រិត។",
+    "បានវាយតម្លៃលើវេទិកា ARM64 និង x86-64 ចំនួនប្រាំបួន ដោយសម្រេចបានការសង្្គោះពិតប្រាកដរហូតដល់ 512 banks។"
+   ]
+  },
+  "zh-CN": {
+   "title": "DRAMA++: 逆向工程非对称与分层 DRAM 地址映射",
+   "summary": "本文介绍了 DRAMA++ (v2.0)，这是一个跨架构逆向工程框架，旨在克服现代硬件上传统基于时序的工具的局限性。传统工具通常假设内存级并行性和平坦的存储体等效性，而这些假设经常被现代 x86-64 和 ARM64 系统打破。DRAMA++ 通过 L1D 缓存集冲突过滤、自动归一化、多区域恢复以及五级层次结构恢复，系统性地消除了这些失效模式。",
+   "impact": "该框架可以显著协助安全团队和研究人员准确恢复各种平台上的复杂内存层次结构，这对于微架构安全和性能隔离研究至关重要。",
+   "keyPoints": [
+    "推出了 DRAMA++ (v2.0) 这一用于 DRAM 地址映射的跨架构逆向工程框架。",
+    "解决了传统工具在现代 DDR4、DDR5、LPDDR4 和 LPDDR5 系统上的局限性。",
+    "具备 L1D 缓存集冲突过滤、自动归一化、多区域恢复和五级层次结构恢复功能。",
+    "在九个 ARM64 和 x86-64 平台上进行了评估，实现了多达 512 个 bank 的精确恢复。"
+   ]
+  },
+  "ko": {
+   "title": "DRAMA++: 비대칭 및 계층적 DRAM 주소 매핑의 리버스 엔지니어링",
+   "summary": "이 논문은 최신 하드웨어에서 고전적인 타이밍 기반 도구의 한계를 극복하기 위해 설계된 크로스 아키텍처 리버스 엔지니어링 프레임워크인 DRAMA++ (v2.0)를 소개합니다. 고전적인 도구들은 최신 x86-64 및 ARM64 시스템에서 흔히 깨지는 메모리 수준 병렬성 및 평면 뱅크 동등성 등의 가정에 의존합니다. DRAMA++는 L1D 캐시 세트 충돌 필터링, 자동 정규화, 다중 영역 복구, 5단계 계층 구조 복구를 통해 이러한 실패 모드를 체계적으로 제거합니다.",
+   "impact": "이 프레임워크는 보안 팀과 연구원들이 다양한 플랫폼에서 복잡한 메모리 계층 구조를 정확하게 복구할 수 있도록 지원하여 마이크로아키텍처 보안 및 성능 격리 연구에 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "DRAM 주소 매핑을 위한 크로스 아키텍처 리버스 엔지니어링 프레임워크로 DRAMA++ (v2.0) 도입.",
+    "최신 DDR4, DDR5, LPDDR4 및 LPDDR5 시스템에서 DRAM과 같은 고전적 도구의 한계 해결.",
+    "L1D 캐시 세트 충돌 필터링, 자동 정규화, 다중 영역 복구 및 5단계 계층 구조 복구 기능 제공.",
+    "9개의 ARM64 및 x86-64 플랫폼에서 평가되었으며 최대 512개의 뱅크를 정확하게 복구."
+   ]
+  }
+ }
+}
