@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "83be371fb36300d3",
+ "contentHash": "2ff3cefd931824cc",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:37:05.388Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+   "summary": "Researchers have proposed ARISA, an Adaptive Residual Image-Sampling Architecture, for UAV LiDAR point cloud semantic segmentation. The model uses an initial multimodal feature to predict a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates this new feature without requiring an additional image-encoder pass.",
+   "impact": "This lightweight architecture could improve segmentation accuracy near semantic boundaries and inter-class boundaries for UAV LiDAR point clouds. Developers and researchers working on multimodal fusion might use these techniques to optimize processing efficiency.",
+   "keyPoints": [
+    "ARISA stands for Adaptive Residual Image-Sampling Architecture.",
+    "The model achieves foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone.",
+    "Point-specific offsets are used most discriminatively near semantic boundaries."
+   ]
+  },
+  "km": {
+   "title": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើងនូវ ARISA ដែលជាស្ថាបត្យកម្មគំរូសម្រាប់ការបែងចែកផ្នែកពពកចំណុច LiDAR របស់យន្តហោះគ្មានមនុស្សបើក។ ម៉ូដែលនេះប្រើប្រាស់លក្ខណៈពិសេសពហុមុខងារដំបូងដើម្បីព្យាករណ៍ការផ្លាស់ប្តូរសម្រាប់រូបភាពទីពីរ។ ការអាប់ដេតដែលបានគណនាជួយបញ្ចូលលក្ខណៈពិសេសថ្មីនេះដោយមិនចាំបាច់ឆ្លងកាត់កូដកូដរូបភាពបន្ថែម។",
+   "impact": "ស្ថាបត្យកម្មដែលមានទម្ងន់ស្រាលនេះអាចជួយកែលម្អភាពត្រឹមត្រូវនៃការបែងចែកនៅជិតព្រំដែន语义 និងព្រំដែនរវាងថ្នាក់ផ្សេងៗ។ អ្នកអភិវឌ្ឍន៍ដែលធ្វើការលើការច្របាច់បញ្ចូលគ្នានៃពហុមុខងារអាចប្រើប្រាស់បច្ចេកទេសទាំងនេះដើម្បីបង្កើនប្រសិទ្ធភាព។",
+   "keyPoints": [
+    "ARISA គឺជាស្ថាបត្យកម្មគំរូសម្រាប់ការយកគំរូរូបភាពដែលនៅសល់។",
+    "ម៉ូដែលនេះទទួលបានពិន្ទុ mIoU 0.784 លើ UAVScenes និង 0.705 លើ SynDrone។",
+    "ការផ្លាស់ប្តូរជាក់លាក់ត្រូវបានប្រើប្រាស់យ៉ាងមានប្រសិទ្ធភាពនៅជិតព្រំដែន语义។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ARISA：用于无人机激光雷达点云语义分割的多模态自适应残差图像采样架构",
+   "summary": "研究人员提出了ARISA（自适应残差图像采样架构），用于无人机激光雷达点云的语义分割。该模型利用初始融合的多模态特征来预测偏移量，从而从共享图像特征图中进行第二次双线性读取。标量加权的残差更新整合了新特征，而无需额外的图像编码器传递。",
+   "impact": "这种轻量级架构可能会提高无人机激光雷达点云在语义边界和类间边界附近的分割准确性。从事多模态融合的开发人员和研究人员可以利用这些技术来优化处理效率。",
+   "keyPoints": [
+    "ARISA代表自适应残差图像采样架构。",
+    "该模型在UAVScenes上的前景mIoU达到0.784，在模拟的SynDrone上达到0.705。",
+    "点特定偏移量在语义边界附近的使用最具判别力。"
+   ]
+  },
+  "ko": {
+   "title": "ARISA: 멀티모달리티를 활용한 UAV LiDAR 포인트 클라우드 의미론적 분할을 위한 적응형 잔차 이미지 샘플링 아키텍처",
+   "summary": "연구원들은 UAV LiDAR 포인트 클라우드 의미론적 분할을 위해 ARISA라는 적응형 잔차 이미지 샘플링 아키텍처를 제안했습니다. 이 모델은 초기 융합된 멀티모달 기능을 사용하여 공유 이미지 특징 지도에서 두 번째 쌍선형 읽기를 위한 제한된 오프셋을 예측합니다. 스칼라 가중 잔차 업데이트는 추가 이미지 인코더 패스 없이 새로운 기능을 통합합니다.",
+   "impact": "이 경량 아키텍처는 UAV LiDAR 포인트 클라우드의 의미론적 경계 및 클래스 간 경계 근처에서 분할 정확도를 향상시킬 수 있습니다. 멀티모달 융합을 연구하는 개발자와 연구원은 이러한 기술을 사용하여 처리 효율성을 최적화할 수 있습니다.",
+   "keyPoints": [
+    "ARISA는 적응형 잔차 이미지 샘플링 아키텍처를 의미합니다.",
+    "이 모델은 UAVScenes에서 0.784, 시뮬레이션된 SynDrone에서 0.705의 전경 mIoU를 달성합니다.",
+    "포인트별 오프셋은 의미론적 경계 근처에서 가장 차별적으로 사용됩니다."
+   ]
+  }
+ }
+}

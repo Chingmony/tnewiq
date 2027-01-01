@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "572f95d19d282986",
+ "contentHash": "5445f919b77f90d0",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:35:31.221Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+   "summary": "Researchers introduced PersonalOSWorld, an executable benchmark designed to evaluate persistent personal agents in real computer environments rather than history-free single-session GUIs. The benchmark features 46 persistent personal worlds with a year of evolving history and 102 multi-session tasks across coupled desktop and web applications. Testing 8 frontier multimodal models, the strongest system achieved a 64.7% Subtask Pass Rate but only a 24.5% Overall Pass Rate.",
+   "impact": "This benchmark could help developers and security teams identify limitations in personal AI agents regarding memory, multi-session task handling, and safety constraints. The observed safety-capability cliff may highlight the need for better authorization and resistance to social pressure in future agent deployments.",
+   "keyPoints": [
+    "PersonalOSWorld evaluates persistent personal agents in real computer environments.",
+    "The benchmark includes 46 persistent personal worlds with roughly a year of evolving cross-application history.",
+    "It comprises 102 multi-session tasks spanning 4-8 sessions.",
+    "GPT-6.3 Astra achieved the highest performance among 8 frontier multimodal models with a 24.5% Overall Pass Rate."
+   ]
+  },
+  "km": {
+   "title": "PersonalOSWorld: การវាយតម្លៃភ្នាក់ងារផ្ទាល់ខ្លួនជាប់លាប់ក្នុងបរិយាកាសកុំព្យូទ័រពិតប្រាកដ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ PersonalOSWorld ដែលជាឧបករណ៍វាស់ស្ទង់ដែលអាចប្រតិបត្តិបាន ដើម្បីវាយតម្លៃភ្នាក់ងារផ្ទាល់ខ្លួនជាប់លាប់ក្នុងបរិយាកាសកុំព្យូទ័រពិតប្រាកដ។ ឧបករណ៍វាស់ស្ទង់នេះរួមមានពិភពផ្ទាល់ខ្លួនជាប់លាប់ចំនួន 46 និងកិច្ចការច្រើនវគ្គចំនួន 102 ដែលពាក់ព័ន្ធនឹងកម្មវិធីកុំព្យូទ័រ និងបណ្តាញ។ ការធ្វើតេស្តលើម៉ូឌែល multimodal ចំនួន 8 បានបង្ហាញថា ប្រព័ន្ធខ្លាំងបំផុតទទួលបានអត្រាជោគជ័យកិច្ចការរួមត្រឹមតែ 24.5% ប៉ុណ្ណោះ។",
+   "impact": "នេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការកំណត់ចំណុចខ្វះខាតរបស់ភ្នាក់ងារ AI ផ្ទាល់ខ្លួន ទាក់ទងនឹងអង្គចងចាំ ការគ្រប់គ្រងកិច្ចការ និងការរឹតបន្តឹងសុវត្ថិភាព។",
+   "keyPoints": [
+    "PersonalOSWorld វាយតម្លៃភ្នាក់ងារផ្ទាល់ខ្លួនជាប់លាប់ក្នុងបរិយាកាសកុំព្យូទ័រពិតប្រាកដ។",
+    "វាមានពិភពផ្ទាល់ខ្លួនចំនួន 46 ដែលមានប្រវត្តិទិន្នន័យឆ្លងកម្មវិធី។",
+    "វាមានកិច្ចការច្រើនវគ្គចំនួន 102 ។",
+    "GPT-6.3 Astra ទទួលបានអត្រាជោគជ័យកិច្ចការរួម 24.5% ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "PersonalOSWorld：在真实计算机环境中对持久型个人智能体进行基准测试",
+   "summary": "研究人员推出了 PersonalOSWorld，这是一个可执行的基准测试，旨在评估真实计算机环境中的持久型个人智能体。该基准测试构建了 46 个持久的个人世界，包含跨桌面和网络应用程序的演化历史，以及 102 个跨多会话的任务。在测试的 8 个前沿多模态模型中，最强的系统仅达到了 24.5% 的整体任务通过率。",
+   "impact": "这可能会帮助开发人员和安全团队发现个人 AI 智能体在处理多会话任务、授权及安全约束方面的局限性。性能与安全之间的差距突显了未来智能体部署中改进安全机制的必要性。",
+   "keyPoints": [
+    "PersonalOSWorld 用于评估真实计算机环境中的持久型个人智能体。",
+    "包含 46 个持久的个人世界和一年左右的演化历史数据。",
+    "涵盖跨 4 到 8 个会话的 102 个多会话任务。",
+    "GPT-6.3 Astra 在 8 个前沿多模态模型中取得了最高的 24.5% 整体通过率。"
+   ]
+  },
+  "ko": {
+   "title": "PersonalOSWorld: 실제 컴퓨터 환경에서 지속적인 개인 에이전트 벤치마킹",
+   "summary": "연구진은 히스토리가 없는 단일 세션 GUI 대신 실제 컴퓨터 환경에서 지속적인 개인 에이전트를 평가하기 위한 실행 가능한 벤치마크인 PersonalOSWorld를 소개했습니다. 이 벤치마크는 약 1년 동안 진화한 교차 응용 프로그램 히스토리를 가진 46개의 지속적인 개인 세계와 102개의 멀티 세션 작업을 포함합니다. 8개의 프론티어 멀티모달 모델을 테스트한 결과, 가장 강력한 시스템도 전체 작업 통과율 24.5%를 기록하는 데 그쳤습니다.",
+   "impact": "이는 개발자와 보안 팀이 메모리, 다중 세션 작업 처리 및 보안 제약 조건과 관련된 개인 AI 에이전트의 한계를 파악하는 데 도움을 줄 수 있습니다. 안전성과 기능 간의 격차는 향후 에이전트 배포에서 향상된 권한 부여 메커니즘의 필요성을 시사합니다.",
+   "keyPoints": [
+    "PersonalOSWorld는 실제 컴퓨터 환경에서 지속적인 개인 에이전트를 평가합니다.",
+    "약 1년 동안 진화한 크로스 애플리케이션 히스토리를 갖춘 46개의 지속적인 개인 세계를 구축했습니다.",
+    "4~8개의 세션에 걸쳐 102개의 멀티 세션 작업을 포함합니다.",
+    "8개의 프론티어 멀티모달 모델 중 GPT-6.3 Astra가 가장 높은 24.5%의 전체 작업 통과율을 기록했습니다."
+   ]
+  }
+ }
+}

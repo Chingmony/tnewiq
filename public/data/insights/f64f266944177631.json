@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f64f266944177631",
+ "contentHash": "11780c984242a404",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:36:52.647Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Performant and transportable risk models for coronary heart disease from EHR data",
+   "summary": "Researchers introduced COronary heart Disease risk Evaluation with Transformers (CODET), a new risk score for coronary heart disease built by relaxing expert-imposed constraints on inputs and survival curves. CODET utilizes an expanded input space using features available in electronic health records from typical patient interactions, avoiding extra screening burdens. Powered by the SetTransformer++ architecture for deep survival analysis, the model outperforms traditional expert-recommended scores in risk discrimination while maintaining good calibration across different hospital systems and demographic strata.",
+   "impact": "This model could provide technology users and healthcare developers with a more accurate and transportable alternative for coronary heart disease risk assessment without altering existing clinical workflows. Security and development teams working with healthcare data might also benefit from understanding how deep learning architectures like SetTransformer++ can safely handle expanded EHR inputs.",
+   "keyPoints": [
+    "CODET relaxes expert-imposed constraints on inputs and survival curves used in traditional scores like Framingham, PCE, and PREVENT.",
+    "The model uses electronic health record features from typical patient-provider interactions to avoid extra screening burdens.",
+    "It is powered by the SetTransformer++ architecture for deep survival analysis.",
+    "CODET consistently outperforms expert-recommended scores at discriminating risk levels across race, sex, and ethnicity strata."
+   ]
+  },
+  "km": {
+   "title": "ម៉ូដែលវាយតម្លៃហានិភ័យជំងឺសរសៃឈាមបេះដូងដែលមានដំណើរការល្អនិងងាយយកទៅប្រើប្រាស់ពីទិន្នន័យ EHR",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ COronary heart Disease risk Evaluation with Transformers (CODET) ដែលជាពិន្ទុហានិភ័យថ្មីសម្រាប់ជំងឺសរសៃឈាមបេះដូង ដោយកាត់បន្ថយការកំណត់របស់ អ្នកឯកទេសលើធាតុចូល និងខ្សែកោងរស់រានមានជីវិត។ CODET ប្រើប្រាស់ទំហំធាតុចូលដែលបានពង្រីកដោយផ្អែកលើលក្ខណៈពិសេសដែលមាននៅក្នុងកំណត់ត្រាសុខភាពអេឡិចត្រូនិក។ វាប្រើប្រាស់ស្ថាបត្យកម្ម SetTransformer++ ដើម្បីវិភាគការរស់រានមានជីវិតដោយស៊ីជម្រៅ ដែលដំណើរការល្អជាងពិន្ទុបុរាណដែលបានណែនាំដោយអ្នកឯកទេស។",
+   "impact": "ម៉ូដែលនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់នូវជម្រើសថ្មីដ៏មានប្រសិទ្ធភាពសម្រាប់ការវាយតម្លៃហានិភ័យជំងឺសរសៃឈាមបេះដូងដោយមិនចាំបាច់ផ្លាស់ប្តូរដំណើរការការងារគ្លីនិកដែលមានស្រាប់។",
+   "keyPoints": [
+    "CODET កាត់បន្ថយការកំណត់របស់អ្នកឯកទេសលើធាតុចូល និងខ្សែកោងរស់រានមានជីវិត។",
+    "វាប្រើប្រាស់លក្ខណៈពិសេសពីកំណត់ត្រាសុខភាពអេឡិចត្រូនិក (EHR) ដែលមានស្រាប់។",
+    "វាដំណើរការដោយស្ថាបត្យកម្ម SetTransformer++ ។",
+    "CODET ដំណើរការល្អជាងពិន្ទុដែលបានណែនាំដោយអ្នកឯកទេសក្នុងការបែងចែកកម្រិតហានិភ័យ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "基于EHR数据的冠心病高性能且可迁移风险模型",
+   "summary": "研究人员介绍了COronary heart Disease risk Evaluation with Transformers (CODET)，这是一种通过放宽专家对输入和生存曲线限制而构建的新型冠心病风险评分。CODET利用来自典型患者医患交互中电子健康记录的扩展输入空间，避免了额外的筛查负担。该模型采用由SetTransformer++架构驱动的深度生存分析，在区分风险水平方面始终优于专家推荐的传统评分。",
+   "impact": "该模型可能为医疗技术用户和开发人员提供一种更准确、可迁移的冠心病风险评估替代方案，且无需改变现有的临床工作流程。处理医疗数据的技术团队也可能从中受益，了解深度学习架构如何处理扩展的EHR输入。",
+   "keyPoints": [
+    "CODET放宽了传统评分对输入和生存曲线的专家设定限制。",
+    "该模型使用常规患者医患交互中电子健康记录可用的特征。",
+    "它采用SetTransformer++架构进行深度生存分析。",
+    "CODET在不同种族、性别和族裔群体中均表现出良好的校准度，且风险区分能力优于专家推荐的评分。"
+   ]
+  },
+  "ko": {
+   "title": "EHR 데이터를 활용한 관상동맥 질환용 고성능 및 이식성 위험 모델",
+   "summary": "연구진은 입력값과 생존 곡선에 대한 전문가 부과 제약을 완화하여 구축한 새로운 관상동맥 질환 위험 점수인 COronary heart Disease risk Evaluation with Transformers (CODET)를 소개했습니다. CODET은 일반적인 환자-의료진 상호작용에서 전자건강기록(EHR)으로 얻을 수 있는 기능을 사용하여 추가적인 선별 부담을 피합니다. 딥 생존 분석을 위한 SetTransformer++ 아키텍처를 기반으로 하는 이 모델은 위험 수준 판별에서 기존의 전문가 추천 점수보다 일관되게 우수한 성능을 보입니다.",
+   "impact": "이 모델은 기술 사용자 및 개발자에게 기존 임상 워크플로를 변경하지 않고도 관상동맥 질환 위험 평가를 위한 보다 정확하고 이식 가능한 대안을 제공할 수 있습니다. 의료 데이터를 다루는 팀은 딥러닝 아키텍처가 확장된 EHR 입력을 처리하는 방식을 이해하는 데 도움을 받을 수 있습니다.",
+   "keyPoints": [
+    "CODET은 기존 점수들이 가진 입력값과 생존 곡선의 전문가 제약을 완화했습니다.",
+    "일반적인 환자-의료진 상호작용의 전자건강기록 기능을 활용하여 추가적인 선별 부담이 없습니다.",
+    "SetTransformer++ 아키텍처를 기반으로 한 딥 생존 분석을 사용합니다.",
+    "인종, 성별, 민족 계층 전반에 걸쳐 일관되게 우수한 위험 판별 성능을 보여줍니다."
+   ]
+  }
+ }
+}

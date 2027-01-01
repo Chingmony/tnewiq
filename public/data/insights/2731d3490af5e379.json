@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2731d3490af5e379",
+ "contentHash": "9349062779d51c9d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:33:12.600Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+   "summary": "LaFreeWM introduces a label-free pretraining approach for action-conditioned Joint Embedding Predictive Architecture world models. It trains end-to-end on unlabeled video by using an inverse model to label frame changes with discrete codes, requiring action labels for only a small fraction of episodes. Using labels for just 1% of episodes, LaFreeWM successfully solves 75% of planning tasks across four benchmarks.",
+   "impact": "This approach could reduce the need for extensive action labeling in robotics and AI planning tasks. It may also help models overcome background distractions and improve planning speed compared to other architectures.",
+   "keyPoints": [
+    "Trains a compact encoder and latent dynamics model end-to-end on unlabeled video.",
+    "Requires action labels for only 1% of episodes while solving 75% of planning tasks across four benchmarks.",
+    "Uses a visible change target to handle background distractions where models with photos usually fail.",
+    "Plans at least 70 times faster than DINO-WM."
+   ]
+  },
+  "km": {
+   "title": "LaFree World Model: ការបណ្តុះបណ្តាលជាមុនដោយគ្មានស្លាកសញ្ញាសម្រាប់គំរូពិភពលោក JEPA ដែលមានលក្ខខណ្ឌសកម្មភាព",
+   "summary": "LaFreeWM ណែនាំអំពីវិធីសាស្ត្របណ្តុះបណ្តាលជាមុនដោយគ្មានស្លាកសញ្ញាសម្រាប់គំរូពិភពលោក JEPA ។ វាបណ្តុះបណ្តាលលើវីដេអូដែលគ្មានស្លាកសញ្ញាដោយប្រើគំរូបញ្ច្រាសដើម្បីដាក់ស្លាកការផ្លាស់ប្តូរស៊ុមជាមួយនឹងកូដដាច់ដោយឡែក ដែលត្រូវការស្លាកសញ្ញាសកម្មភាពសម្រាប់តែភាគតិចតូចប៉ុណ្ណោះ។ ដោយប្រើស្លាកសញ្ញាសម្រាប់ ១ភាគរយនៃភាគ LaFreeWM ដោះស្រាយបាន ៧៥ភាគរយនៃកិច្ចការរៀបចំផែនការឆ្លងកាត់ស្តង់ដារចំនួនបួន។",
+   "impact": "វិធីសាស្ត្រនេះអាចកាត់បន្ថយតម្រូវការសម្រាប់ការដាក់ស្លាកសញ្ញាសកម្មភាពយ៉ាងទូលំទូលាយក្នុងការងាររ៉ូបូត និងបញ្ញាសប្បុរសនិម្មិត។ វាក៏អាចជួយឱ្យគំរូយកឈ្នះលើការរំខានផ្ទៃខាងក្រោយផងដែរ។",
+   "keyPoints": [
+    "បណ្តុះបណ្តាលលើវីដេអូដែលគ្មានស្លាកសញ្ញា។",
+    "ត្រូវការស្លាកសញ្ញាសកម្មភាពសម្រាប់តែ ១ភាគរយនៃភាគប៉ុណ្ណោះ។",
+    "ដោះស្រាយបាន ៧៥ភាគរយនៃកិច្ចការរៀបចំផែនការឆ្លងកាត់ស្តង់ដារបួន។",
+    "មានល្បឿនលឿនជាង DINO-WM យ៉ាងហោចណាស់ ៧០ដង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LaFree World Model：针对动作条件 JEPA 世界模型的无标签预训练",
+   "summary": "LaFreeWM 引入了一种针对动作条件 JEPA 世界模型的无标签预训练方法。它通过在未标记的视频上进行端到端训练，并利用逆模型用离散代码标记帧变化，从而仅需要极少数剧集的动作标签。仅使用 1% 剧集的标签，LaFreeWM 就解决了四个基准测试中 75% 的规划任务。",
+   "impact": "这种方法可以减少机器人和 AI 规划任务中对大量动作标签的需求。它还可能帮助模型克服背景干扰，并提高规划速度。",
+   "keyPoints": [
+    "在未标记的视频上端到端训练紧凑的编码器和潜在动力学模型。",
+    "仅需 1% 剧集的标签即可在四个基准测试中解决 75% 的规划任务。",
+    "使用可见变化目标来处理背景照片干扰问题。",
+    "规划速度比 DINO-WM 快至少 70 倍。"
+   ]
+  },
+  "ko": {
+   "title": "LaFree World Model: 액션 조건부 JEPA 월드 모델을 위한 레이블 없는 사전 학습",
+   "summary": "LaFreeWM은 액션 조건부 JEPA 월드 모델을 위한 레이블 없는 사전 학습 접근 방식을 소개합니다. 이 모델은 레이블이 없는 비디오에서 단대단으로 학습하며 역모델을 사용해 프레임 변경에 이산 코드를 부여함으로써 소수의 에피소드에만 액션 레이블을 요구합니다. 전체 에피소드의 1%에만 레이블을 사용해도 LaFreeWM은 4개의 벤치마크에서 계획 작업의 75%를 해결합니다.",
+   "impact": "이 접근 방식은 로봇공학 및 인공지능 계획 작업에서 광범위한 액션 레이블 지정의 필요성을 줄일 수 있습니다. 또한 모델이 배경 방해 요소를 극복하고 계획 속도를 향상시키는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "레이블이 없는 비디오에서 소형 인코더와 잠재 동역학 모델을 단대단으로 학습합니다.",
+    "에피소드의 1%에만 레이블을 사용하여 4개의 벤치마크에서 75%의 계획 작업을 해결합니다.",
+    "배경 방해 요소를 처리하기 위해 가시적 변경 목표를 사용합니다.",
+    "DINO-WM보다 최소 70배 더 빠르게 계획을 수행합니다."
+   ]
+  }
+ }
+}

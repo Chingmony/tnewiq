@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "09444e35f7ad1e04",
+ "contentHash": "b5b9d4ebe81a8ea5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:36:19.115Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+   "summary": "Researchers introduce generalization surprise, a metric designed to approximate how surprised people would be by an AI system's performance on a new problem based on reported evaluation results. Using a model of human expectations and a new suite of 81 diverse benchmarks called GeneralBench, the metric is tested across five families of AI systems. The study demonstrates that generalization surprise can identify systems that generalize better, penalize inflated performance, find surprising failure patterns, and expose gaps in model cards.",
+   "impact": "This metric could help developers and security teams identify AI systems with inflated performance or hidden failure modes that standard benchmark scores miss. It may also offer a scalable approach for improving AI evaluation practices and reducing unexpected behaviors.",
+   "keyPoints": [
+    "Introduces generalization surprise to measure unexpected AI performance on new problems.",
+    "Evaluates five AI system families across a new benchmark suite named GeneralBench.",
+    "Identifies systems that generalize better despite similar standard benchmark scores.",
+    "Exposes gaps in frontier model cards and penalizes non-generalizing inflated performance."
+   ]
+  },
+  "km": {
+   "title": "ការប្រយុទ្ធប្រឆាំងនឹងច្បាប់របស់ Goodhart៖ ការវាស់វែងការភ្ញាក់ផ្អើលនៃការទូទៅក្នុង AI",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំពីការភ្ញាក់ផ្អើលនៃការទូទៅ ដែលជាមាត្រដ្ឋានមួយប៉ាន់ស្មានថាតើមនុស្សនឹងមានការភ្ញាក់ផ្អើលប៉ុណ្ណាចំពោះដំណើរការរបស់ប្រព័ន្ធ AI លើបញ្ហាថ្មីមួយ ដោយផ្អែកលើលទ្ធផលនៃការវាយតម្លៃដែលបានរាយការណ៍។ តាមរយៈការប្រើប្រាស់គំរូនៃការរំពឹងទុករបស់មនុស្ស និងឈុតសំណុំស្តង់ដារចម្រុះចំនួន ៨១ ដែលហៅថា GeneralBench មាត្រដ្ឋាននេះត្រូវបានសាកល្បងលើក្រុមប្រព័ន្ធ AI ចំនួនប្រាំ។ ការសិក្សានេះបង្ហាញថាការភ្ញាក់ផ្អើលនៃការទូទៅអាចកំណត់អត្តសញ្ញាណប្រព័ន្ធដែលមានការទូទៅល្អជាង និងដាក់ពិន័យលើដំណើរការដែលមិនពិតប្រាកដ។",
+   "impact": "មាត្រដ្ឋាននេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខក្នុងការកំណត់អត្តសញ្ញាណប្រព័ន្ធ AI ដែលមានដំណើរការ inflated ឬមានបញ្ហាដែលការវាយតម្លៃស្តង់ដារមើលមិនឃើញ។ វាក៏អាចផ្ដល់នូវវិធីសាស្ត្រដែលអាចពង្រីកបានសម្រាប់ការកែលម្អការវាយតម្លៃ AI ផងដែរ។",
+   "keyPoints": [
+    "ណែនាំការភ្ញាក់ផ្អើលនៃការទូទៅដើម្បីវាស់វែងដំណើរការ AI ដែលមិននស្គាល់នៅលើបញ្ហាថ្មី។",
+    "វាយតម្លៃក្រុមប្រព័ន្ធ AI ចំនួនប្រាំលើឈុតសំណុំស្តង់ដារ GeneralBench។",
+    "កំណត់អត្តសញ្ញាណប្រព័ន្ធដែលមានការទូទៅប្រសើរជាងមុនទោះបីពិន្ទុស្តង់ដារដូចគ្នាក៏ដោយ។",
+    "បង្ហាញពីចន្លោះប្រហោងក្នុងប័ណ្ណគំរូនិងដាក់ពិន័យលើដំណើរការដែលមិនអាចទូទៅបាន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "对抗古德哈特定律：衡量AI中的泛化惊奇度",
+   "summary": "研究人员引入了泛化惊奇度这一指标，用于根据报告的评估结果近似估计人们对AI系统在解决新问题时的表现会感到多么惊奇。通过使用人类期望模型并在包含81个多样化基准的新套件GeneralBench上进行测试，研究展示了该指标的有用属性。研究表明，泛化惊奇度可以识别出泛化能力更好的AI系统、惩罚无法泛化的膨胀性能、发现惊奇的失败模式并暴露出前沿模型卡中的差距。",
+   "impact": "该指标可能帮助开发人员和安全团队识别出标准基准分数无法显示的具有膨胀性能或隐藏失败模式的AI系统。它也可能为改进AI评估实践和减少意外行为提供一种可扩展的方法。",
+   "keyPoints": [
+    "引入泛化惊奇度来衡量AI在面对新问题时的意外性能。",
+    "在名为GeneralBench的81个多样化基准测试套件上评估了五个AI系统系列。",
+    "能够识别即使标准分数相同但泛化能力更好的AI系统。",
+    "有助于揭示前沿模型卡中的差距并惩罚过拟合等膨胀性能。"
+   ]
+  },
+  "ko": {
+   "title": "굿하트 법칙과의 싸움: AI의 일반화 의외성 측정",
+   "summary": "연구원들은 보고된 평가 결과를 바탕으로 새로운 문제에 대한 AI 시스템의 성능에 사람들이 얼마나 놀랄지 근사화하는 지표인 일반화 의외성을 소개했다. 인간의 기대 모델과 81개의 다양한 벤치마크 모음인 GeneralBench를 사용하여 5가지 AI 시스템 제품군을 평가하고 이 지표의 유용한 속성을 입증했다. 일반화 의외성은 표준 벤치마크 점수로는 구별할 수 없더라도 더 나은 일반화 성능을 가진 AI 시스템을 식별하고, 일반화되지 않는 과장된 성능을 벌하며, 놀라운 실패 패턴을 식별할 수 있음을 보여준다.",
+   "impact": "이 지표는 개발자와 보안 팀이 표준 벤치마크 점수가 놓치는 과장된 성능이나 숨겨진 실패 모드를 가진 AI 시스템을 식별하는 데 도움을 줄 수 있다. 또한 AI 평가 관행을 개선하고 예상치 못한 동작을 줄이기 위한 확장 가능한 접근 방식을 제공할 수 있다.",
+   "keyPoints": [
+    "새로운 문제에 대한 AI 시스템의 예상치 못한 성능을 측정하는 일반화 의외성을 도입함.",
+    "GeneralBench라는 81개의 다양한 벤치마크 제품군에서 5가지 AI 시스템 제품군을 평가함.",
+    "표준 벤치마크 점수가 비슷하더라도 더 나은 일반화 성능을 가진 시스템을 식별함.",
+    "모델 카드의 공백을 노출하고 일반화할 수 없는 과장된 성능에 페널티를 부여함."
+   ]
+  }
+ }
+}

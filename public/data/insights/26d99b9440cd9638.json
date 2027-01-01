@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "26d99b9440cd9638",
+ "contentHash": "30bde44b7dea9f36",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:35:20.835Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+   "summary": "Researchers investigated scheduling strategies for Delta-CRDT synchronization on battery-powered replicas using a simulator with five scenarios. They compared immediate synchronization, fixed periods, a rule-based controller (BW-δSync), and a learning agent that determines its own period. The rule-based controller saved energy compared to immediate synchronization, but fixed periods often performed comparably without the rules. A learning agent further improved on the rules and matched the best fixed period's delivery without knowing the scenario in advance.",
+   "impact": "This study could help developers and researchers understand the energy trade-offs of synchronization scheduling on battery-constrained devices. It highlights the importance of testing adaptive algorithms against simple and random baselines.",
+   "keyPoints": [
+    "Rule-based controllers used 9-23% less modelled energy per delivered megabyte compared to immediate synchronization depending on compression.",
+    "Fixed periods often delivered as much data as rule-based controllers within 30 ticks.",
+    "The learning agent improved on the rules across all five scenarios by replaying its own log.",
+    "Findings are limited to a simulator with reliable links and do not apply directly to deployed systems."
+   ]
+  },
+  "km": {
+   "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាពីយុទ្ធសាស្ត្រកំណត់ពេលសម្រាប់ការធ្វើសមកាលកម្ម Delta-CRDT នៅលើឧបករណ៍ប្រើថ្មដោយប្រើប្រាស់ស៊ីម្យូទ័រដែលមានប្រាំកាលៈទេសៈ។ ពួកគេបានប្រៀបធៀបការធ្វើសមកាលកម្មភ្លាមៗ រយៈពេលថេរ កម្មវិធីបញ្ជាផ្អែកលើច្បាប់ (BW-δSync) និងភ្នាក់ងាររៀនសូត្រដែលកំណត់រយៈពេលដោយខ្លួនឯង។ កម្មវិធីបញ្ជាផ្អែកលើច្បាប់បានសន្សំសំចៃថាមពល ប៉ុន្តែរយៈពេលថេរក៏អាចដំណើរការបានល្អស្រដៀងគ្នាដែរដោយមិនចាំបាច់មានច្បាប់។",
+   "impact": "ការសិក្សានេះអាចជួយអ្នកអភិវឌ្ឍន៍ឱ្យយល់កាន់តែច្បាស់អំពីការផ្ដល់ផលវិបាកផ្នែកថាមពលនៃការកំណត់ពេលធ្វើសមកាលកម្មនៅលើឧបករណ៍ប្រើថ្ម។ វាបង្ហាញពីសារៈសំខាន់នៃការសាកល្បងក្បួនដោះស្រាយសម្របខ្លួនធៀបនឹងមូលដ្ឋានសាមញ្ញនិងចៃដន្យ។",
+   "keyPoints": [
+    "កម្មវិធីបញ្ជាផ្អែកលើច្បាប់បានប្រើប្រាស់ថាមពលតិចជាង 9-23% ក្នុងមួយមេកាបៃដែលបានបញ្ជូន។",
+    "រយៈពេលថេរច្រើនតែបញ្ជូនទិន្នន័យបានច្រើនដូចកូនបញ្ជាផ្អែកលើច្បាប់ដែរ។",
+    "ភ្នាក់ងាររៀនសូត្របានកែលម្អលើច្បាប់នៅក្នុងគ្រប់កាលៈទេសៈទាំងអស់។",
+    "លទ្ធផលត្រូវបានកំណត់ចំពោះតែស៊ីម្យូទ័រនេះប៉ុណ្ណោះ និងមិនទាន់មានការអះអាងលើប្រព័ន្ធពិតប្រាកដទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+   "summary": "研究人员在电池供电设备上通过模拟器研究了 Delta-CRDT 同步的调度策略。他们比较了立即同步、固定周期、基于规则的控制器（BW-δSync）以及一个自主学习周期的学习智能体。结果表明，基于规则的控制器节省了能量，但某些固定周期也能达到相近的投递效果。学习智能体在所有场景中均优于基于规则的控制器，并在未知场景的情况下接近最佳固定周期的表现。",
+   "impact": "这项研究可以帮助开发人员和技术团队了解电池受限设备上同步调度的能量权衡。它强调了在归功于自适应算法之前，必须针对简单和随机基准进行测试的重要性。",
+   "keyPoints": [
+    "根据压缩情况，基于规则的控制器每传输一兆字节可减少 9% 到 23% 的模拟能量消耗。",
+    "在所有场景中，某些固定周期在 30 个时间步内能达到与规则相当的投递量。",
+    "学习智能体通过重放自身日志，在所有五个场景中都改进了规则的效果。",
+    "研究结果仅限于该模拟器，其链接永不失败，且未对实际部署的系统做出任何声明。"
+   ]
+  },
+  "ko": {
+   "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+   "summary": "연구원들은 5가지 시나리오가 포함된 시뮬레이터를 사용하여 배터리 구동 복제본에서의 Delta-CRDT 동기화 스케줄링 전략을 조사했습니다. 즉시 동기화, 고정 주기, 규칙 기반 제어기(BW-δSync), 그리고 자체 주기를 학습하는 에이전트 등 네 가지 방식을 비교했습니다. 규칙 기반 제어기는 에너지를 절약했지만, 고정 주기 방식 역시 규칙 없이도 유사한 성능을 보였습니다. 학습 에이전트는 모든 시나리오에서 규칙보다 향상된 성능을 보였습니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 배터리 제약 장치에서 동기화 스케줄링의 에너지 트레이드오프를 이해하는 데 도움을 줄 수 있습니다. 또한 적응형 알고리즘을 단순 및 무작위 기준선과 비교하여 테스트하는 것의 중요성을 강조합니다.",
+   "keyPoints": [
+    "규칙 기반 제어기는 압축 여부에 따라 전달된 메가바이트당 모델링된 에너지를 9-23% 적게 사용했습니다.",
+    "일부 고정 주기는 규칙 없이도 30 틱 내에 동일한 수준의 데이터를 전달했습니다.",
+    "자체 로그를 재생하는 학습 에이전트는 5가지 시나리오 모두에서 규칙보다 향상된 성능을 보였습니다.",
+    "결과는 링크가 실패하지 않는 시뮬레이터에 국한되며 실제 배포된 시스템에 대한 주장은 포함하지 않습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "3c40c1d5be6ac8d2",
+ "contentHash": "f3fc9c9bbbed2786",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:33:59.898Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+   "summary": "Research examining continued training from a store of versioned facts shows that retaining prior knowledge is the most tractable requirement, while learning changes and applying them are much harder. Tests across models ranging from 7B to a 397B mixture-of-experts demonstrate that replay significantly reduces forgetting. However, teaching a new fact or renamed API requires explicit corrections rather than just omitting the old name. Furthermore, procedural code examples were the only intervention tested that raised the executable pass rate on synthesis tasks.",
+   "impact": "This research could help developers and security teams better understand the limitations and requirements of continual learning in language models. It may guide future strategies for keeping deployed models updated without losing prior knowledge or failing to apply changed facts correctly.",
+   "keyPoints": [
+    "Retaining prior knowledge was the most tractable requirement, with replay reducing forgetting from 50 to 94 percent down to 4 to 18 percent.",
+    "Learning a change proved harder, requiring a stated correction rather than simply omitting the old name.",
+    "Applying changes was even more difficult, and only procedural code examples raised the executable pass rate on synthesis tasks.",
+    "Experiments utilized models including Llama-3.1-8B and Qwen2.5-7B at 4 bits with LoRA."
+   ]
+  },
+  "km": {
+   "title": "ការភ្លេចភ្លាំងគឺជាផ្នែកងាយស្រួល៖ អ្វីដែលការរៀនបន្តបន្ទាប់តម្រូវឱ្យមានពិតប្រាកដ ចាប់ពីការកែតម្រូវរហូតដល់អង្គចងចាំរួមគ្នា",
+   "summary": "ការស្រាវជ្រាវដែលពិនិត្យមើលការបណ្តុះបណ្តាលបន្តពីឃ្លាំងទិន្នន័យកំណែបង្ហាញថា ការរក្សាចំណេះដឹងមុនៗគឺជាតម្រូវការងាយស្រួលជាងគេ ខណៈពេលដែលការរៀនការផ្លាស់ប្តូរ និងការអនុវត្តវាគឺពិបាកជាង។ ការធ្វើតេស្តលើម៉ូដែលចាប់ពី 7B ដល់ម៉ូដែល mixture-of-experts ទំហំ 397B បង្ហាញថាការចាក់សារថ្មីកាត់បន្ថយការភ្លេចភ្លាំងយ៉ាងខ្លាំង។ ទោះជាយ៉ាងណាក៏ដោយ ការបង្រៀនការពិតថ្មីទាមទារឱ្យមានការកែតម្រូវច្បាស់លាស់ជាជាងការละអុិនឈ្មោះចាស់។ លើសពីនេះ ឧទាហរណ៍កូដដំណើរការគឺជាការអន្តរាគមន៍តែមួយគត់ដែលបានកើនឡើងនូវអត្រាឆ្លងកាត់ដែលអាចប្រតិបត្តិបានលើភារកិច្ចសំយោគ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខឱ្យយល់កាន់តែច្បាស់អំពីដែនកំណត់ និងតម្រូវការនៃការរៀនបន្តបន្ទាប់នៅក្នុងម៉ូដែលភាសា។ វាអាចណែនាំយុទ្ធសាស្ត្រនាពេលអនាគតសម្រាប់ការរក្សាឱ្យម៉ូដែលដែលបានដាក់ពង្រាយទាន់សម័យដោយមិនបាត់បង់ចំណេះដឹងពីមុន។",
+   "keyPoints": [
+    "ការរក្សាចំណេះដឹងពីមុនគឺជាតម្រូវការងាយស្រួលបំផុត ដោយការចាក់សារថ្មីកាត់បន្ថយការភ្លេចភ្លាំងពី 50 ដល់ 94 ភាគរយ ចុះមកត្រឹម 4 ដល់ 18 ភាគរយ។",
+    "ការរៀនការផ្លាស់ប្តូរគឺពិបាកជាង ដែលទាមទារឱ្យមានការកែតម្រូវច្បាស់លាស់។",
+    "មានតែឧទាហរណ៍កូដដំណើរការប៉ុណ្ណោះដែលបានដំឡើងអត្រាឆ្លងកាត់ដែលអាចប្រតិបត្តិបានលើភារកិច្ចសំយោគ។",
+    "ការពិសោធន៍បានប្រើប្រាស់ម៉ូដែលរួមមាន Llama-3.1-8B និង Qwen2.5-7B នៅ 4 bits ជាមួយ LoRA ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "遗忘是简单部分：持续学习的真正需求，从纠错到共享内存",
+   "summary": "一项关于从版本化事实库中进行持续训练的研究表明，保留先验知识是最容易实现的要求，而学习变更并将其应用则要困难得多。对从7B到397B的混合专家模型的测试表明，重放显着减少了遗忘。然而，教授新事实或重命名的API需要明确的纠错，而不仅仅是省略旧名称。此外，程序代码示例是测试中唯一提高合成任务可执行通过率的干预措施。",
+   "impact": "这项研究可以帮助开发人员和安全团队更好地理解语言模型中持续学习的局限性和要求。它可能指导未来的策略，使部署的模型保持更新，同时不会丢失先验知识或无法正确应用变更后的事实。",
+   "keyPoints": [
+    "保留先验知识是最容易的要求，重放将遗忘率从没有重放时的50%到94%降低至4%到18%。",
+    "学习变更更为困难，需要明确的纠错而不只是省略旧名称。",
+    "应用变更更加困难，只有程序代码示例提高了合成任务的可执行通过率。",
+    "实验使用了4位的Llama-3.1-8B和Qwen2.5-7B模型以及LoRA。"
+   ]
+  },
+  "ko": {
+   "title": "잊는 것은 쉬운 부분이다: 교정에서 공유 메모리까지 지속적 학습이 실제로 요구하는 것",
+   "summary": "버전 관리되는 사실 저장소에서의 지속적인 학습을 조사한 연구에 따르면 이전 지식을 유지하는 것이 가장 쉬운 요구 사항인 반면, 변경 사항을 학습하고 적용하는 것은 훨씬 더 어렵습니다. 7B부터 397B 전문가 혼합 모델에 이르는 테스트에서 리플레이가 망각을 크게 줄이는 것으로 나타났습니다. 그러나 새로운 사실이나 이름을 바꾼 API를 가르치려면 단순히 이전 이름을 생략하는 것이 아니라 명시적인 교정이 필요합니다. 또한 절차적 코드 예제만이 합성 작업에서 실행 가능한 통과율을 높인 유일한 개입이었습니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 언어 모델에서 지속적 학습의 한계와 요구 사항을 더 잘 이해하는 데 도움이 될 수 있습니다. 이전 지식을 잃거나 변경된 사실을 올바르게 적용하지 못하는 일 없이 배포된 모델을 최신 상태로 유지하기 위한 향후 전략의 지침이 될 수 있습니다.",
+   "keyPoints": [
+    "이전 지식 유지가 가장 쉬운 요구 사항이었으며, 리플레이를 통해 망각이 50~94%에서 4~18%로 감소했습니다.",
+    "변경 사항 학습은 더 어려웠으며 단순히 이전 이름을 생략하는 것 대신 명시된 교정이 필요했습니다.",
+    "변경 사항 적용은 더욱 어려웠으며, 합성 작업에서 실행 가능한 통과율을 높인 것은 절차적 코드 예제뿐이었습니다.",
+    "실험에는 4비트의 Llama-3.1-8B 및 Qwen2.5-7B와 LoRA가 사용되었습니다."
+   ]
+  }
+ }
+}

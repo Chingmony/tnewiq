@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "ce90bfee586d7d57",
+ "contentHash": "193a6b351a00786a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:38:08.532Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+   "summary": "Researchers propose SuperMem, an omni-native super-hypergraph memory designed to solve storage collapse, recall gaps, and update issues in LLM agents handling text, images, audio, and video. It binds text and native media in first-level hyperedges and nests units into second-level episode hyperedges without extra LLM calls. SuperMem achieved the best average performance across nine text, multimodal, and omni-modal benchmarks compared to 13 memory baselines.",
+   "impact": "This memory architecture could improve how LLM agents handle multimodal information and long-term memory tasks. Developers and researchers working with omni-modal AI agents may benefit from its public software and data availability to enhance agent recall and storage.",
+   "keyPoints": [
+    "Addresses modality collapse, modality gaps, and update repetition in LLM agent memory.",
+    "Binds text and native media into first-level hyperedges and nests them into second-level episode hyperedges.",
+    "Achieved a mean margin of 9.5 points over the strongest baseline across nine benchmarks.",
+    "Software and data are publicly available on GitHub."
+   ]
+  },
+  "km": {
+   "title": "SuperMem៖ អង្គចងចាំ Super-Hypergraph បែប Omni-Native សម្រាប់ភ្នាក់ងារ LLM",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើ SuperMem ដែលជាអង្គចងចាំ super-hypergraph បែប omni-native ត្រូវបានរចនាឡើងដើម្បីដោះស្រាយបញ្ហានៃការផ្ទុក ការហៅទិន្ន័យ និងការធ្វើបច្ចុប្បន្នភាពសម្រាប់ភ្នាក់ងារ LLM ដែលគ្រប់គ្រងអត្ថបទ រូបភាព សំឡេង និងវីដេអូ។ វាផ្សារភ្ជាប់អត្ថបទ និងមេឌៀដើមចូលទៅក្នុង hyperedges កម្រិតទីមួយ និងដាក់បញ្ចូលអង្គភាពទៅក្នុង hyperedges ភាគកម្រិតទីពីរដោយគ្មានការហៅ LLM បន្ថែម។ SuperMem ទទួលបានលទ្ធផលជាមធ្យមល្អបំផុតលើបទដ្ឋានចំនួនប្រាំបាំកោដិបើធៀបនឹងមូលដ្ឋានគ្រឹះអង្គចងចាំចំនួន 13។",
+   "impact": "ស្ថាបត្យកម្មអង្គចងចាំនេះអាចធ្វើឱ្យប្រសើរឡើងនូវរបៀបដែលភ្នាក់ងារ LLM គ្រប់គ្រងព័ត៌មានពហុមេឌៀ និងភារកិច្ចអង្គចងចាំរយៈពេលវែង។ អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការជាមួយភ្នាក់ងារ AI អាចទទួលបានផលប្រយោជន៍ពីកម្មវិធី និងទិន្នន័យសាធារណៈរបស់ខ្លួន។",
+   "keyPoints": [
+    "ដោះស្រាយបញ្ហានៃការផ្ទុក និងការហៅទិន្ន័យនៅក្នុងអង្គចងចាំភ្នាក់ងារ LLM។",
+    "ផ្សារភ្ជាប់អត្ថបទ និងមេឌៀដើមទៅក្នុង hyperedges កម្រិតទីមួយ និងកម្រិតទីពីរ។",
+    "ទទួលបានពិន្ទុជាមធ្យមខ្ពស់ជាងគំរូផ្សេងទៀតលើបទដ្ឋានចំនួនប្រាំបាំកោដិ។",
+    "កម្មវិធីនិងទិន្នន័យមាននៅលើ GitHub ជាសាធារណៈ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "SuperMem：面向大语言模型智能体的全原生超超图内存",
+   "summary": "研究人员提出了 SuperMem，这是一种全原生的超超图内存，旨在解决处理文本、图像、音频和视频的大语言模型智能体在存储、召回和更新方面的问题。它将文本和本地媒体绑定在一级超边中，并将单元嵌套在二级情景超边中，无需额外的 LLM 调用。在九个文本、多模态和全模态基准测试中，SuperMem 的平均性能超越了 13 个内存基线。",
+   "impact": "该内存架构可能会改善大语言模型智能体处理多模态信息和长期内存任务的方式。开发人员和研究人员可以利用其公开的软件和数据来增强智能体的召回和存储能力。",
+   "keyPoints": [
+    "解决了大语言模型智能体内存中的模态崩溃、模态间隙和更新重复问题。",
+    "将文本和本地媒体绑定到一级超边并嵌套到二级情景超边中。",
+    "在九个基准测试中表现由于最强的基线模型。",
+    "软件和数据已在 GitHub 上公开。"
+   ]
+  },
+  "ko": {
+   "title": "SuperMem: LLM 에이전트를 위한 옴니 네이티브 슈퍼 하이퍼그래프 메모리",
+   "summary": "연구원들은 텍스트, 이미지, 오디오, 비디오를 다루는 LLM 에이전트의 저장, 회수, 업데이트 문제를 해결하기 위해 설계된 옴니 네이티브 슈퍼 하이퍼그래프 메모리인 SuperMem을 제안했습니다. 추가적인 LLM 호출 없이 텍스트와 네이티브 미디어를 1차 하이퍼엣지에 바인딩하고 유닛을 2차 에피소드 하이퍼엣지에 중첩합니다. SuperMem은 9개의 벤치마크에서 13개의 메모리 기준선 대비 가장 우수한 평균 성능을 달성했습니다.",
+   "impact": "이 메모리 아키텍처는 LLM 에이전트가 멀티모달 정보와 장기 메모리 작업을 처리하는 방식을 개선할 수 있습니다. 개발자와 연구원은 공개된 소프트웨어와 데이터를 활용하여 에이전트의 성능을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "LLM 에이전트 메모리의 모달리티 붕괴, 간격 및 업데이트 문제를 해결합니다.",
+    "텍스트와 네이티브 미디어를 1차 하이퍼엣지에 바인딩하고 에피소드 하이퍼엣지에 중첩합니다.",
+    "9개의 벤치마크에서 가장 강력한 기준선 대비 우수한 평균 마진을 달성했습니다.",
+    "소프트웨어와 데이터는 GitHub에 공개되어 있습니다."
+   ]
+  }
+ }
+}

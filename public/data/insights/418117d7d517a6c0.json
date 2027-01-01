@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "418117d7d517a6c0",
+ "contentHash": "ef7c38732c54729c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:34:24.916Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+   "summary": "This study investigates the robustness of GPT-based robot-use agents (RUAs) to unreliable spatial information in simulated manipulation tasks. The research found that these agents can successfully complete tasks even when target coordinates are missing or systematically biased. Analysis suggests this robustness may stem from a strategy of approaching targets through shorter, incremental movements that allow frequent gripper observation and trajectory correction through visual feedback.",
+   "impact": "This research could help developers understand the resilience of LLM-based robotics agents under sensor errors and degraded visual inputs. Security and development teams may use these insights to improve trajectory correction and visual feedback mechanisms in real-world settings.",
+   "keyPoints": [
+    "Code-based robot-use agents were tested for robustness to unreliable spatial information in simulated manipulation tasks.",
+    "Agents can successfully complete tasks even when target coordinates are missing or systematically biased.",
+    "Models with higher clean success rates achieved higher success rates under camera translation bias, with Astra models outperforming SOL.",
+    "GPT 6.2 Astra retains much of its performance at reduced image resolutions."
+   ]
+  },
+  "km": {
+   "title": "ការធ្វើសាមញ្ញកម្មក្រោមធរណីមាត្រមិនល្អឥតខ្ចោះ៖ ការសិក្សាជាក់ស្តែងនៃភ្នាក់ងារកូដរ៉ូប៊ីតផ្អែកលើ LLM",
+   "summary": "ការសិក្សានេះបានពិនិត្យមើលភាពរឹងមាំនៃភ្នាក់ងារប្រើប្រាស់រ៉ូប៊ីត (RUAs) ដែលផ្អែកលើ GPT ចំពោះព័ត៌មានលំហដែលមិនអាចទុកចិត្តបាននៅក្នុងកិច្ចការរៀបចំក្នុងបរិយាកាសត្រាប់តាម។ ការស្រាវជ្រាវបានរកឃើញថាភ្នាក់ងារទាំងនេះអាចបំពេញកិច្ចការបានដោយជោគជ័យ សូម្បីតែពេលដែលកូអរដោនេគោលដៅបាត់ ឬមានភាពលំអៀងជាប្រព័ន្ធក៏ដោយ។ ការវិភាគបង្ហាញថាភាពរឹងមាំនេះអាចមកពីយុទ្ធសាស្ត្រនៃការចូលទៅជិតគោលដៅតាមរយៈចលនាខ្លីៗ ដែលអនុញ្ញាតឱ្យភ្នាក់ងារសង្កេតមើលឧបករណ៍ចាប់កាន់ញឹកញាប់ជាងមុន និងកែតម្រូវគន្លងរបស់វាតាមរយៈមតិត្រឡប់ផ្នែកមើលឃើញ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍យល់ពីភាពធន់នៃភ្នាក់ងាររ៉ូប៊ីតផ្អែកលើ LLM ក្រោមការខូចខាតឧបករណ៍ចាប់សញ្ញា និងការបញ្ចូលរូបភាពដែលខូចគុណភាព។ ក្រុមសុវត្ថិភាព និងការអភិវឌ្ឍន៍អាចប្រើប្រាស់ការយល់ដឹងទាំងនេះដើម្បីកែលម្អការកែតម្រូវគន្លងនិងយន្តការមតិត្រឡប់ផ្នែកមើលឃើញនៅក្នុងការកំណត់ពិភពពិត។",
+   "keyPoints": [
+    "ភ្នាក់ងារប្រើប្រាស់រ៉ូប៊ីតផ្អែកលើកូដត្រូវបានធ្វើតេស្តសម្រាប់ភាពរឹងមាំចំពោះព័ត៌មានលំហដែលមិនអាចទុកចិត្តបាននៅក្នុងកិច្ចការរៀបចំក្នុងបរិយាកាសត្រាប់តាម។",
+    "ភ្នាក់ងារអាចបំពេញកិច្ចការបានដោយជោគជ័យ សូម្បីតែពេលដែលកូអរដោនេគោលដៅបាត់ ឬមានភាពលំអៀងជាប្រព័ន្ធក៏ដោយ។",
+    "ម៉ូដែលដែលមានអត្រាជោគជ័យខ្ពស់ស្អាតក៏ទទួលបានអត្រាជោគជ័យខ្ពស់ជាងក្រោមភាពលំអៀងនៃការបកប្រែ කැមេរ៉ា ដោយម៉ូដែល Astra មានដំណើរការល្អជាង SOL។",
+    "GPT 6.2 Astra រក្សាបាននូវដំណើរការភាគច្រើនរបស់វាសូម្បីតែនៅកម្រិតភាពច្បាស់រូបភាពដែលបានកាត់បន្ថយក៏ដោយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "不完美几何结构下的泛化能力：基于LLM的机器人代码智能体实证研究",
+   "summary": "本研究调查了基于GPT的机器人使用智能体（RUA）在模拟操纵任务中对不可靠空间信息的鲁棒性。研究发现，即使目标坐标缺失或存在系统性偏差，这些智能体也能成功完成任务。分析表明，这种鲁棒性可能源于通过较短的增量移动接近目标的策略，使智能体能够更频繁地观察抓取器并通过视觉反馈修正其轨迹。",
+   "impact": "这项研究可以帮助开发人员了解基于LLM的机器人智能体在传感器错误和视觉输入退化情况下的弹性。安全和开发团队可以利用这些见解来改善现实世界环境中的轨迹修正和视觉反馈机制。",
+   "keyPoints": [
+    "在模拟操纵任务中测试了基于代码的机器人使用智能体对不可靠空间信息的鲁棒性。",
+    "即使目标坐标缺失或存在系统性偏差，智能体也能成功完成任务。",
+    "具有较高干净成功率的模型在相机平移偏差下也获得了更高的成功率，其中Astra模型的表现优于SOL。",
+    "GPT 6.2 Astra在降低图像分辨率时仍保留了大部分性能。"
+   ]
+  },
+  "ko": {
+   "title": "불완전한 기하학에서의 일반화: LLM 기반 로봇 코딩 에이전트에 대한 실증적 연구",
+   "summary": "본 연구는 시뮬레이션된 조작 작업에서 신뢰할 수 없는 공간 정보에 대한 GPT 기반 로봇 사용 에이전트(RUA)의 견고성을 조사합니다. 연구에 따르면 이 에이전트들은 목표 좌표가 누락되거나 체계적으로 편향된 경우에도 작업을 성공적으로 완료할 수 있습니다. 분석에 따르면 이러한 견고성은 에이전트가 그리퍼를 더 자주 관찰하고 시각적 피드백을 통해 궤적을 수정할 수 있도록 짧고 점진적인 움직임을 통해 목표에 접근하는 전략에서 비롯될 수 있음을 시사합니다.",
+   "impact": "이 연구는 개발자가 센서 오류 및 저하된 시각적 입력 조건에서 LLM 기반 로보틱스 에이전트의 탄력성을 이해하는 데 도움이 될 수 있습니다. 보안 및 개발 팀은 이러한 통찰력을 사용하여 실제 환경에서 궤적 수정 및 시각적 피드백 메커니즘을 개선할 수 있습니다.",
+   "keyPoints": [
+    "코드 기반 로봇 사용 에이전트가 시뮬레이션된 조작 작업에서 신뢰할 수 없는 공간 정보에 대한 견고성을 테스트받았습니다.",
+    "에이전트는 목표 좌표가 누락되거나 체계적으로 편향된 경우에도 작업을 성공적으로 완료할 수 있습니다.",
+    "깨끗한 성공률이 높았던 모델은 카메라 이동 편향 하에서도 더 높은 성공률을 달성했으며, Astra 모델이 SOL보다 우수한 성능을 보였습니다.",
+    "GPT 6.2 Astra는 이미지 해상도가 낮아진 상태에서도 성능의 많은 부분을 유지합니다."
+   ]
+  }
+ }
+}

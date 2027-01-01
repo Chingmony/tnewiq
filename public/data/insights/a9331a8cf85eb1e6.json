@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a9331a8cf85eb1e6",
+ "contentHash": "e6ad141a4c7db9f5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:37:42.241Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+   "summary": "Researchers introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for pancreatic ductal adenocarcinoma histology. The dataset includes 223 whole-slide images from 168 patients, providing 75,519 tiles with pixel-level labels for multiple tissue classes. A human-in-the-loop pipeline combining automated segmentation and expert-guided refinement was developed to achieve exhaustive whole-slide annotation. The authors also benchmarked several representative segmentation and foundation models using the new dataset.",
+   "impact": "This dataset and its accompanying benchmarks could provide valuable resources for developers and researchers working on digital pathology and computational tools. The release of baseline models, splits, and evaluation code may help improve semantic segmentation techniques for complex cancer tissues like PDAC.",
+   "keyPoints": [
+    "DHCP is a large-scale, multi-class, expert-curated segmentation dataset for PDAC histology.",
+    "It contains 223 whole-slide images from 168 patients yielding 75,519 annotated tiles.",
+    "Annotations include pixel-level labels for tumor, artery, vessel, nerve, and other tissue classes.",
+    "The researchers benchmarked models such as U-Net, DeepLabV3+, SegFormer, SwinUNet, MedSAM2, and PathSegmentor."
+   ]
+  },
+  "km": {
+   "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ DeepSeg Human-Curated PDAC (DHCP) ដែលជាชุดទិន្នន័យចំណាត់ថ្នាក់ផ្នែកស្វ័យប្រវត្តិទំហំធំដំបូងបង្អស់ដែលគ្រប់គ្រងដោយអ្នកជំនាញសម្រាប់ជាលិកាវិទ្យា PDAC។ ชุดទិន្នន័យនេះរួមមានរូបភាពស្លាយទាំងមូលចំនួន ២២៣ ពីអ្នកជំងឺ ១៦៨ នាក់ និងផ្តល់នូវក្បឿងចំនួន ៧៥.៥១៩ ព្រមទាំងស្លាកកម្រិតភីកសែលសម្រាប់ប្រភេទជាលិកាផ្សេងៗ។ ក្រុមការងារបានបង្កើតបំពង់បង្ហូរដំណើរការដែលមានមនុស្សចូលរួមដើម្បីសម្រេចបាននូវការកំណត់ចំណាំយ៉ាងហ្មត់ចត់។ ពួកគេក៏បានធ្វើការវាយតម្លៃគំរូផ្នែកស្វ័យប្រវត្តិ និងមូលដ្ឋានគ្រឹះជាច្រើនដោយប្រើប្រាស់ชุดទិន្នន័យថ្មីនេះផងដែរ។",
+   "impact": "ชุดទិន្នន័យនេះនិងការវាយតម្លៃរបស់វាអាចផ្តល់នូវធនធានដ៏មានតម្លៃសម្រាប់អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវដែលធ្វើការលើផ្នែករោគវិទ្យាឌីជីថល និងឧបករណ៍គណនា។ ការចេញផ្សាយគំរូគោល និងកូដវាយតម្លៃអាចជួយកែលម្អបច្ចេកទេសបែងចែកអត្ថន័យសម្រាប់ជាលិកាមហារីកស្មុគស្មាញ។",
+   "keyPoints": [
+    "DHCP គឺជាชุดទិន្នន័យចំណាត់ថ្នាក់ផ្នែកទំហំធំនិងគ្រប់គ្រងដោយអ្នកជំនាញសម្រាប់ PDAC។",
+    "វាមានរូបភាពស្លាយទាំងមូលចំនួន ២២៣ ពីអ្នកជំងឺ ១៦៨ នាក់។",
+    "ស្លាកកម្រិតភីកសែលរួមមានដុំសាច់ សរសៃឈាមក្រហម សរសៃឈាម និងសរសៃប្រសាទ។",
+    "ការសិក្សាបានវាយតម្លៃគំរូដូចជា U-Net, DeepLabV3+, SegFormer, SwinUNet, MedSAM2 និង PathSegmentor។"
+   ]
+  },
+  "zh-CN": {
+   "title": "DeepSeg Human-Curated PDAC (DHCP)：用于图像分割任务的人工精选基准数据集",
+   "summary": "研究人员推出了DeepSeg Human-Curated PDAC (DHCP)，这是首个针对胰腺导管腺癌组织学的大规模、多类别、经专家精选的分割数据集。该数据集包含来自168名患者的223张全切片图像，释放了75,519个带有像素级标签的图块，涵盖肿瘤、动脉、血管、神经和其他组织类别。为了实现全切片尺度的穷举标注，研究人员开发了一种结合自动分割与专家引导细化的闭环人工流程。利用DHCP，研究团队对一系列代表性分割模型和基础模型进行了基准测试。",
+   "impact": "该数据集及其基准测试可能为从事数字病理学和计算工具开发的研究人员和开发者提供宝贵的资源。基准模型、数据集划分和评估代码的发布可能有助于改进复杂癌症组织（如PDAC）的语义分割技术。",
+   "keyPoints": [
+    "DHCP是首个针对PDAC组织学的大规模、多类别、经专家标注的分割数据集。",
+    "它包含来自168名患者的223张全切片图像和75,519个图块。",
+    "标注涵盖肿瘤、动脉、血管、神经等多个组织类别。",
+    "研究对U-Net、DeepLabV3+、SegFormer、SwinUNet、MedSAM2和PathSegmentor等模型进行了基准测试。"
+   ]
+  },
+  "ko": {
+   "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+   "summary": "연구원들은 췌장 导管 腺癌 组织学을 위한 최초의 대규모, 다중 클래스, 전문가 큐레이션 분할 데이터셋인 DeepSeg Human-Curated PDAC (DHCP)를 소개했습니다. 이 데이터셋은 168명의 환자로부터 얻은 223개의 전체 슬라이드 이미지를 포함하며, 종양, 동맥, 혈관, 신경 및 기타 조직 클래스에 대한 픽셀 수준 레이블이 지정된 75,519개의 타일을 제공합니다. 자동 세분화와 전문가 유도 정제를 결합한 사람 개입 파이프라인이 개발되어 철저한 전체 슬라이드 주석을 가능하게 했습니다. 또한 연구팀은 이 새로운 데이터셋을 사용하여 여러 대표적인 분할 모델과 기초 모델을 벤치마킹했습니다.",
+   "impact": "이 데이터셋과 관련 벤치마크는 디지털 병리학 및 컴퓨팅 도구를 연구하는 개발자와 연구원에게 귀중한 자원을 제공할 수 있습니다. 기준 모델, 데이터 분할 및 평가 코드의 공개는 복잡한 암 조직에 대한 의미론적 분할 기술을 향상시키는 데 기여할 수 있습니다.",
+   "keyPoints": [
+    "DHCP는 PDAC 조직학을 위한 대규모, 다중 클래스 전문가 큐레이션 분할 데이터셋입니다.",
+    "168명의 환자로부터 수집된 223개의 전체 슬라이드 이미지와 75,519개의 주석 부착 타일을 포함합니다.",
+    "종양, 동맥, 혈관, 신경 등의 조직 클래스에 대한 픽셀 수준 레이블을 제공합니다.",
+    "U-Net, DeepLabV3+, SegFormer, SwinUNet, MedSAM2 및 PathSegmentor 모델을 벤치마크했습니다."
+   ]
+  }
+ }
+}

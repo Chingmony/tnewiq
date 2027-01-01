@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "d5c14e6ad687493b",
+ "contentHash": "29aaf5211a7bb6c8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:36:40.312Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Peacodec: Automatic Compressor Discovery with AI",
+   "summary": "Researchers introduced Peacodec, an open-source tool that uses AI agents to automatically discover expert-level compressors based on representative target data, a rate-fidelity specification, and a time budget. It features a Multi-Session Recursive Self-Improvement workflow to accumulate knowledge efficiently without growing the input context. Evaluations show that Peacodec's compressors outperform strongest baselines and surpass expert-designed media codecs like JPEG XL and the Opus Audio Codec across multiple datasets.",
+   "impact": "This tool could help researchers with large-scale dataset exchange, compressor design, and agent benchmarking by offering cost-effective and automated compressor discovery.",
+   "keyPoints": [
+    "Peacodec is an open-source tool for automatic compressor discovery using AI agents.",
+    "It uses a Multi-Session Recursive Self-Improvement workflow to accumulate knowledge efficiently.",
+    "Evaluations across nine datasets show it outperforms strongest baselines and expert-designed codecs like JPEG XL and Opus Audio Codec."
+   ]
+  },
+  "km": {
+   "title": "Peacodec៖ ការរកឃើញឧបករណ៍បង្ហាប់ស្វ័យប្រវត្តិជាមួយ AI",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ Peacodec ដែលជាឧបករណ៍ប្រភពបើកចំហប្រើប្រាស់ភ្នាក់ងារ AI ដើម្បីស្វែងរកឧបករណ៍បង្ហាប់កម្រិតអ្នកជំនាញដោយស្វ័យប្រវត្តិ។ វាប្រើប្រាស់លំហូរការងារ Multi-Session Recursive Self-Improvement ដើម្បីប្រមូលផ្តុំចំណេះដឹងប្រកបដោយប្រសិទ្ធភាព។ ការវាយតម្លៃបង្ហាញថាឧបករណ៍បង្ហាប់របស់ Peacodec គឺមានដំណើរការល្អជាងគោលនយោបាយមូលដ្ឋានខ្លាំងបំផុតនិងលើសពី codecs ប្រព័ន្ធផ្សព្វផ្សាយដែលរចនាដោយអ្នកជំនាញដូចជា JPEG XL និង Opus Audio Codec។",
+   "impact": "ឧបករណ៍នេះអាចជួយអ្នកស្រាវជ្រាវក្នុងការផ្លាស់ប្តូរទិន្នន័យខ្នាតធំ ការរចនាឧបករណ៍បង្ហាប់ និងការវាយតម្លៃភ្នាក់ងារ។",
+   "keyPoints": [
+    "Peacodec គឺជាឧបករណ៍ប្រភពបើកចំហសម្រាប់ការរកឃើញឧបករណ៍បង្ហាប់ស្វ័យប្រវត្តិដោយប្រើ AI។",
+    "វាប្រើប្រាស់លំហូរការងារ Multi-Session Recursive Self-Improvement។",
+    "ការវាយតម្លៃបង្ហាញពីដំណើរការល្អជាងឧបករណ៍បង្ហាប់ដែលបានរចនាដោយអ្នកជំនាញ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Peacodec：利用 AI 自动发现压缩器",
+   "summary": "研究人员推出了 Peacodec，这是一个开源工具，可利用 AI 代理根据目标数据的代表性样本、速率保真度规范和时间预算自动发现专家级压缩器。它采用多会话递归自我提升工作流，在不增加输入上下文的情况下有效积累知识。评估表明，Peacodec 的最佳压缩器在多项任务上超越了最强的基准以及像 JPEG XL 和 Opus Audio Codec 这样的专家设计媒体编码器。",
+   "impact": "该工具可能通过经济高效且自动化的压缩器发现，帮助研究人员进行大规模数据集交换、压缩器设计和代理基准测试。",
+   "keyPoints": [
+    "Peacodec 是一个用于利用 AI 代理自动发现压缩器的开源工具。",
+    "它采用了多会话递归自我提升工作流来积累知识。",
+    "在多个数据集上的评估显示其性能优于最强基准和专家设计的编解码器。"
+   ]
+  },
+  "ko": {
+   "title": "Peacodec: AI를 이용한 자동 압축기 발견",
+   "summary": "연구원들은 대상 데이터의 대표 샘플, 레이트-충실도 사양, 시간 예산을 바탕으로 AI 에이전트가 전문가 수준의 압축기를 자동으로 발견할 수 있는 오픈 소스 도구인 Peacodec을 발표했습니다. 이 도구는 입력 컨텍스트를 늘리지 않고 효율적으로 지식을 축적할 수 있는 다중 세션 재귀적 자기 개선 워크플로우를 사용합니다. 평가에 따르면 Peacodec의 압축기는 여러 데이터셋에서 가장 강력한 베이스라인과 JPEG XL 및 Opus Audio Codec 같은 전문가 설계 미디어 코덱을 능가합니다.",
+   "impact": "이 도구는 대규모 데이터셋 교환, 압축기 설계, 에이전트 벤치마킹 분야의 연구원들에게 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "Peacodec은 AI 에이전트를 사용하여 압축기를 자동으로 발견하는 오픈 소스 도구입니다.",
+    "입력 컨텍스트를 늘리지 않고 지식을 축적하는 다중 세션 재귀적 자기 개선 워크플로우를 활용합니다.",
+    "여러 데이터셋에서 가장 강력한 베이스라인 및 기존 미디어 코덱보다 우수한 성능을 보였습니다."
+   ]
+  }
+ }
+}

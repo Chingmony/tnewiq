@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8cb4b8d1fcd2db03",
+ "contentHash": "8bf6352c5fe27e13",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:38:19.488Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives",
+   "summary": "Researchers measured whether agent governance layers correctly see the arguments that tools receive when JSON text is decoded multiple times. By testing 101 tool-call argument strings across 14 agent stacks and multiple governance libraries, the study found significant discrepancies between decoded values and executed values. These parsing differences can cause policy evaluations to fail, allow unapproved calls through rounding, or block legitimate calls due to attribute mismatches.",
+   "impact": "Security teams and developers relying on agent governance layers could face compliance or security gaps if framework parsers and governance checks interpret tool arguments differently. These inconsistencies may lead to bypassed policies or false denials in production environments.",
+   "keyPoints": [
+    "Tested 101 tool-call argument strings in 11 classes across 14 agent stacks.",
+    "Frameworks disagreed on the executed value for 24 strings, changing policy decisions in 6 cases.",
+    "Bypasses and discrepancies stemmed from issues like schema coercion, prototype keys, and number rounding.",
+    "The study released the complete corpus, test harness, and raw results."
+   ]
+  },
+  "km": {
+   "title": "ឧបករណ៍ញែកពីរ ការហៅឧបករណ៍មួយ៖ ការវាស់វែងថាតើស្រទាប់គ្រប់គ្រងភ្នាក់ងារមើលឃើញអាគុយម៉ង់ដែលឧបករណ៍ទទួលបានដែរឬទេ",
+   "summary": "អ្នកស្រាវជ្រាវបានវាស់វែងថាតើស្រទាប់គ្រប់គ្រងភ្នាក់ងារមើលឃើញអាគុយម៉ង់ដែលឧបករណ៍ទទួលបានយ៉ាងត្រឹមត្រូវដែរឬទេ នៅពេលដែលអត្ថបទ JSON ត្រូវបានឌិកូដច្រើនជាងម្តង។ តាមរយៈការធ្វើតេស្តខ្សែអក្សរអាគុយម៉ង់ចំនួន ១០១ នៅលើស្តុកភ្នាក់ងារចំនួន ១៤ ការសិក្សាបានរកឃើញភាពខុសគ្នារវាងតម្លៃឌិកូដ និងតម្លៃប្រតិបត្តិ។ ភាពមិនស៊ីសង្វាក់គ្នានេះអាចបណ្តាលឱ្យការវាយតម្លៃគោលការណ៍បរាជ័យ ឬអនុញ្ញាតឱ្យមានការហៅដែលមិនបានអនុម័ត។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើស្រទាប់គ្រប់គ្រងភ្នាក់ងារអាចប្រឈមមុខនឹងគម្លាតសន្តិសុខ ប្រសិនបើឧបករណ៍ញែក និងការត្រួតពិនិត្យគោលការណ៍បកស្រាយអាគុយម៉ង់ខុសគ្នា។ ភាពមិនស៊ីសង្វាក់គ្នានេះអាចនាំឱ្យមានការរំលងគោលការណ៍ ឬការបដិសេធខុស.",
+   "keyPoints": [
+    "បានសាកល្បងខ្សែអក្សរអាគុយម៉ង់ចំនួន ១០១ ក្នុង ១១ ប្រភេទនៅលើស្តុកភ្នាក់ងារចំនួន ១៤។",
+    "ក្របខ័ណ្ឌមិនយល់ស្របគ្នាលើតម្លៃប្រតិបត្តិសម្រាប់ ២៤ ខ្សែអក្សរ ដែលផ្លាស់ប្តូរការសម្រេចចិត្តគោលការណ៍ចំនួន ៦ ករណី។",
+    "ភាពខុសគ្នាគឺកើតចេញពីបញ្ហាដូចជាការบังคับគ្រោងការណ៍ កូនសោគំរូ និងការបង្គត់លេខ។",
+    "ការសិក្សាបានចេញផ្សាយនូវសំណុំទិន្នន័យ កម្មវិធីសាកល្បង និងលទ្ធផលឆៅ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "两个解析器，一次工具调用：测量智能体治理层是否能看到工具接收到的参数",
+   "summary": "研究人员测量了当JSON文本被多次解码时，智能体治理层是否能正确看到工具所接收到的参数。通过在14个智能体技术栈中测试101个工具调用参数字符串，研究发现解码值与实际执行值之间存在显著差异。这些解析不一致可能导致策略评估失败、通过舍入绕过限制或者误拒合法调用。",
+   "impact": "依赖智能体治理层的安全团队和开发人员可能会面临安全漏洞，如果框架解析器和治理检查对工具参数的解释不同。这些不一致性可能会在生产环境中导致策略被绕过或产生错误的拒绝。",
+   "keyPoints": [
+    "在14个智能体技术栈中测试了11个类别的101个工具调用参数字符串。",
+    "框架对24个字符串的执行值存在分歧，其中6个改变了参考策略的决定。",
+    "差异源于架构强制转换、原型键以及数字舍入等问题。",
+    "研究发布了测试语料库、测试工具和原始结果。"
+   ]
+  },
+  "ko": {
+   "title": "두 개의 파서, 하나의 도구 호출: 에이전트 거버넌스 계층이 도구가 받는 인수를 볼 수 있는지 측정하기",
+   "summary": "연구원들은 JSON 텍스트가 여러 번 디코딩될 때 에이전트 거버넌스 계층이 도구가 받는 인수를 올바르게 볼 수 있는지 측정했습니다. 14개의 에이전트 스택에서 101개의 도구 호출 인수 문자열을 테스트한 결과, 디코딩된 값과 실행된 값 사이에 상당한 차이가 있음이 밝혀졌습니다. 이러한 파싱 불일치로 인해 정책 평가가 실패하거나, 반올림을 통해 승인되지 않은 호출이 허용되거나, 정당한 호출이 차단될 수 있습니다.",
+   "impact": "에이전트 거버넌스 계층에 의존하는 보안 팀과 개발자는 프레임워크 파서와 거버넌스 검기가 도구 인수를 다르게 해석할 경우 보안 공백에 직면할 수 있습니다. 이러한 불일치는 운영 환경에서 정책 우회나 오탐으로 이어질 수 있습니다.",
+   "keyPoints": [
+    "14개의 에이전트 스택에서 11개 범주의 101개 도구 호출 인수 문자열을 테스트했습니다.",
+    "프레임워크들은 24개의 문자열에 대해 실행된 값이 서로 달랐으며, 그중 6개는 정책 결정을 변경했습니다.",
+    "차이점은 스키마 강제 변환, 프로토타입 키, 숫자 반올림 등의 문제에서 비롯되었습니다.",
+    "연구진은 전체 말뭉치, 테스트 도구, 원시 결과를 공개했습니다."
+   ]
+  }
+ }
+}

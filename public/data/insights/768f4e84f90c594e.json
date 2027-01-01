@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "768f4e84f90c594e",
+ "contentHash": "679220ddb68f9837",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:35:43.056Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+   "summary": "Researchers propose RED, a modular framework that partitions long-term memory access into three independent units: Retrieve, Expand, and Decide. This design separates evaluation metrics to measure completeness at different stages alongside question-answering accuracy. Redesigning HippoRAG 2 and SimpleMem through RED exposes attribution errors while surpassing native systems in QA and reducing API costs. Across multiple combinations and evaluations, the framework demonstrates improved performance and cost efficiency on multi-hop queries.",
+   "impact": "This modular approach could help developers and security teams build and evaluate long-term memory systems with greater flexibility and lower API costs. By isolating components like Retrieve, Expand, and Decide, teams may more easily identify attribution errors and optimize specific parts of their memory access pipelines.",
+   "keyPoints": [
+    "RED partitions memory access into three reusable units: Retrieve, Expand, and Decide.",
+    "Redesigning HippoRAG 2 and SimpleMem using RED cuts build-and-query API cost by over 92%.",
+    "Main effects from R, E, and D explain 88.8% of delivery variance across 18 single-pass combinations.",
+    "RED-Compose and RED-Direct surpass native baselines on evaluated question suites."
+   ]
+  },
+  "km": {
+   "title": "ទាញយក ពង្រីក សម្រេចចិត្ត៖ ក្របខ័ណ្ឌការរចនាបែបម៉ូឌុលសម្រាប់ការចូលប្រើអង្គចងចាំរយៈពេលវែង",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើ RED ដែលជាក្របខ័ណ្ឌម៉ូឌុលមួយបែងចែកការចូលប្រើអង្គចងចាំរយៈពេលវែងទៅជាឯករាជ្យចំនួនបីគឺ ទាញយក ពង្រីក និងសម្រេចចិត្ត។ ការរចនានេះបំបែករង្វាស់វាយតម្លៃដើម្បីវាស់វែងភាពពេញលេញនៅដំណាក់កាលផ្សេងៗគ្នា។ ការរចនាឡើងវិញនូវ HippoRAG 2 និង SimpleMem តាមរយៈ RED កាត់បន្ថយការចំណាយ API និងជំនួសប្រព័ន្ធដើម។",
+   "impact": "វិធីសាស្ត្របែបម៉ូឌុលនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍សាងសង់ និងវាយតម្លៃប្រព័ន្ធអង្គចងចាំដោយមានភាពបត់បែនខ្ពស់ជាងមុន និងកាត់បន្ថយការចំណាយ API។ តាមរយៈការបំបែកសមាសភាគទាំងនេះ ក្រុមការងារអាចកំណត់ចំណុចខ្វះខាតបានកាន់តែងាយស្រួល។",
+   "keyPoints": [
+    "RED បែងចែកការចូលប្រើអង្គចងចាំជាបីឯកតាគឺ ទាញយក ពង្រីក និងសម្រេចចិត្ត។",
+    "ការរចនា HippoRAG 2 និង SimpleMem ឡើងវិញកាត់បន្ថយថ្លៃដើម API ជាង 92%។",
+    "RED-Compose និង RED-Direct លើសពីប្រព័ន្ធមូលដ្ឋានដើមនៅលើឈុតសំណួរដែលបានវាយតម្លៃ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "检索、扩展、决策：长期记忆访问的模块化设计框架",
+   "summary": "研究人员提出了RED，这是一个将长期记忆访问划分为三个独立设计单元的框架：检索、扩展和决策。这种设计将评估指标分开，以衡量不同阶段的完整性。通过RED重新设计HippoRAG 2和SimpleMem超越了原生系统的问答能力并大幅降低了API成本。多项组合和评估表明，该框架提高了多跳查询的性能和成本效益。",
+   "impact": "这种模块化方法可能有助于开发人员和安全团队以更高的灵活性和更低的API成本构建和评估长期记忆系统。通过隔离检索、扩展和决策等组件，团队可以更容易地识别归因错误并优化其记忆访问管道的特定部分。",
+   "keyPoints": [
+    "RED将内存访问划分为三个可重用单元：检索、扩展和决策。",
+    "使用RED重新设计HippoRAG 2和SimpleMem将构建和查询API成本降低了92%以上。",
+    "R、E和D的主效应解释了88.8%的交付方差。",
+    "RED-Compose和RED-Direct在评估的问答集上均超越了原生基线。"
+   ]
+  },
+  "ko": {
+   "title": "검색, 확장, 결정: 장기 메모리 접근을 위한 모듈식 설계 프레임워크",
+   "summary": "연구진은 장기 메모리 접근을 검색, 확장, 결정의 세 가지 독립적인 단위로 분할하는 모듈식 프레임워크인 RED를 제안했습니다. 이 설계는 질문-응답 정확도와 함께 단계별 완성도를 측정하기 위해 평가 지표를 분리합니다. RED를 통해 HippoRAG 2와 SimpleMem을 재설계한 결과 기본 시스템의 QA 성능을 능가하고 API 비용을 절감했습니다.",
+   "impact": "이러한 모듈식 접근 방식은 개발자와 보안 팀이 더 큰 유연성과 낮은 API 비용으로 장기 메모리 시스템을 구축하고 평가하는 데 도움을 줄 수 있습니다. 구성 요소를 격리함으로써 팀은 기여 오류를 더 쉽게 식별하고 최적화할 수 있습니다.",
+   "keyPoints": [
+    "RED는 메모리 접근을 검색, 확장, 결정의 세 가지 재사용 가능한 단위로 분할합니다.",
+    "RED를 사용해 HippoRAG 2와 SimpleMem을 재설계하여 빌드 및 쿼리 API 비용을 92% 이상 절감했습니다.",
+    "R, E, D의 주효과는 18개의 단일 패스 조합에서 전달 분산의 88.8%를 설명합니다.",
+    "RED-Compose와 RED-Direct는 평가된 질문 모음에서 기본 기준선을 모두 능가했습니다."
+   ]
+  }
+ }
+}

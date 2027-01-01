@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e8e813078126f449",
+ "contentHash": "ba5827f28fba4517",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:35:55.628Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+   "summary": "Researchers demonstrated that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos using agent swarms instead of gradient descent. The agents reconstruct 3D worlds, unroll robot actions, and rewrite the simulator's source code, including its physics. After nearly 10,000 agent hours, the evolved simulator outperformed Cosmos 3 Super (64B), MuJoCo, and Newton on validation sets and lab experiments.",
+   "impact": "This approach could allow developers and researchers to automatically build verifiable mechanistic world models from video data. It may also improve robotic control by enabling frontier LLMs to achieve better results in model-based and model-free tasks.",
+   "keyPoints": [
+    "Agent swarms were used in place of gradient descent to rewrite physics simulator code based on next-frame prediction errors.",
+    "The evolved simulator outperformed Cosmos 3 Super (64B) in pixel metrics and AI judge preference.",
+    "The system built new physics solvers that outperformed MuJoCo and Newton across multiple lab experiments.",
+    "Frontier LLMs achieved strong performance in robot control tasks using the evolved simulator."
+   ]
+  },
+  "km": {
+   "title": "ការវិវត្តនៃកម្មវិធីត្រាប់តាមរូបវិទ្យា ដោយប្រើការព្យាករណ៍ស៊ុមបន្ទាប់ជាមួយក្រុមភ្នាក់ងារ",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញថា កម្មវិធីត្រាប់តាមរូបវិទ្យាអាចត្រូវបានអភិវឌ្ឍដោយការកាត់បន្ថយកំហុសការព្យាករណ៍ស៊ុមបន្ទាប់នៅលើវីដេអូរ៉ូប៊ីតក្នុងពិភពពិត ដោយប្រើក្រុមភ្នាក់ងារជំនួសឱ្យការធ្លាក់ចុះជម្រាល។ ភ្នាក់ងារទាំងនោះបង្កើតឡើងវិញនូវពិភព 3D បញ្ចេញសកម្មភាពរ៉ូប៊ីត និងសរសេរកូដប្រភពរបស់កម្មវិធីត្រាប់តាមឡើងវិញ។ បន្ទាប់ពីម៉ោងភ្នាក់ងារជិត ១០.០០០ ម៉ោង កម្មវិធីត្រាប់តាមដែលបានវិវត្តនេះបានដំណើរការប្រសើរជាង Cosmos 3 Super (64B) យ៉ាងខ្លាំង។",
+   "impact": "វិធីសាស្ត្រនេះអាចអនុញ្ញាតឱ្យអ្នកអភិវឌ្ឍន៍បង្កើតគំរូពិភពលោកយន្តសាស្ត្រដែលអាចផ្ទៀងផ្ទាត់បានពីទិន្នន័យវីដេអូ។ វាក៏អាចកែលម្អការគ្រប់គ្រងរ៉ូប៊ីតផងដែរ។",
+   "keyPoints": [
+    "ក្រុមភ្នាក់ងារត្រូវបានប្រើជំនួសឱ្យការធ្លាក់ចុះជម្រាលដើម្បីសរសេរកូដកម្មវិធីត្រាប់តាមរូបវិទ្យាឡើងវិញ។",
+    "កម្មវិធីត្រាប់តាមដែលបានវិវត្តបានយកឈ្នះ Cosmos 3 Super (64B) លើរង្វាស់ភីកសែល។",
+    "ប្រព័ន្ធនេះបានបង្កើតឧបករណ៍ដោះស្រាយរូបវិទ្យាថ្មីដែលដំណើរការប្រសើរជាង MuJoCo និង Newton។"
+   ]
+  },
+  "zh-CN": {
+   "title": "通过智能体群的下一帧预测演化物理模拟器",
+   "summary": "研究人员展示了通过使用智能体群代替梯度下降，最小化真实世界机器人视频的下一帧预测误差，从而演化物理模拟器的方法。智能体重建3D世界、展开机器人的下一步动作，并重写模拟器的源代码（包括物理部分）。经过近10,000个智能体小时后，演化出的模拟器及其代码库在验证集的像素指标和AI评审偏好上显著优于Cosmos 3 Super (64B)。",
+   "impact": "这种方法可以帮助开发人员和研究人员从视频数据自动构建可验证的机械世界模型。它还可能通过使前沿大语言模型在模型控制中取得更好结果来改善机器人控制。",
+   "keyPoints": [
+    "使用智能体群代替梯度下降，根据下一帧预测误差重写物理模拟器代码。",
+    "演化后的模拟器在像素指标和AI评审偏好上表现优于Cosmos 3 Super (64B)。",
+    "构建了超越MuJoCo和Newton的新物理求解器。",
+    "前沿大语言模型在演化模拟器中的机器人任务上表现出优异的模型控制能力。"
+   ]
+  },
+  "ko": {
+   "title": "에이전트 군집을 이용한 다음 프레임 예측 기반 물리학 시뮬레이터 진화",
+   "summary": "연구진은 경사 하강법 대신 에이전트 군집을 사용하여 실제 로봇 비디오의 다음 프레임 예측 오차를 최소화함으로써 물리학 시뮬레이터를 진화시킬 수 있음을 입증했습니다. 에이전트들은 3D 세계를 재구성하고 로봇의 다음 행동을 펼치며 물리학을 포함한 시뮬레이터의 소스 코드를 다시 작성합니다. 약 10,000 시간의 에이전트 작업 시간 끝에, 진화된 시뮬레이터는 픽셀 지표 및 AI 평가자 선호도에서 Cosmos 3 Super (64B)를 크게 능가했습니다.",
+   "impact": "이 접근 방식은 개발자와 연구자들이 비디오 데이터로부터 검증 가능한 기계적 세계 모델을 자동으로 구축할 수 있도록 도울 수 있습니다. 또한 프론티어 LLM이 모델 기반 및 모델 프리 제어 작업에서 더 나은 결과를 달성할 수 있도록 로봇 제어를 개선할 수도 있습니다.",
+   "keyPoints": [
+    "다음 프레임 예측 오차를 기반으로 물리학 시뮬레이터 코드를 재작성하기 위해 경사 하강법 대신 에이전트 군집이 사용되었습니다.",
+    "진화된 시뮬레이터는 픽셀 지표와 AI 평가자 선호도 측면에서 Cosmos 3 Super (64B)를 능가했습니다.",
+    "시스템은 MuJoCo와 Newton을 능가하는 새로운 물리학 솔버를 구축했습니다.",
+    "프론티어 LLM은 진화된 시뮬레이터 내의 로봇 제어 작업에서 우수한 성능을 달성했습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "58436d5ee5f2aebf",
+ "contentHash": "4414bf2986db8a19",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:36:08.262Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+   "summary": "Researchers have proposed a new defense mechanism called Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT) to protect federated learning systems against adversarial attacks. The method builds on the AVmixup algorithm by integrating clean data representation loss, robustness representation loss, and an AVmixup loss term dynamically scaled by an adaptive coefficient based on cosine similarity. Evaluations across multiple datasets, architectures, aggregation algorithms, and client densities show that ARM-FAT outperforms or competes strongly with existing defense baselines.",
+   "impact": "This research could help security teams and developers improve the reliability and resilience of federated learning systems against various adversarial threats. The open-source implementation may allow practitioners to test and integrate this scalable defense framework into real-world distributed machine learning scenarios.",
+   "keyPoints": [
+    "ARM-FAT stands for Adaptive veRtex Mixup Federated Adversarial Training.",
+    "It integrates clean data representation loss and robustness representation loss with a dynamically scaled AVmixup loss term.",
+    "The method was tested on MNIST, Fashion-MNIST, CIFAR-10, and CIFAR-100 datasets.",
+    "The official implementation is available on GitHub."
+   ]
+  },
+  "km": {
+   "title": "ARM-FAT៖ ការបណ្តុះបណ្តាល adversarial federated សម្របខ្លួនតាម veRtex mixup ប្រឆាំងនឹងការវាយប្រហារ adversarial",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើឡើងនូវយន្តការការពារថ្មីមួយហៅថា Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT) ដើម្បីការពារប្រព័ន្ធរៀនបែបសហការ (Federated Learning) ប្រឆាំងនឹងការវាយប្រហារបែប adversarial ។ វិធីសាស្ត្រនេះកសាងឡើងលើក្បួនដោះស្រាយ AVmixup ដោយបញ្ចូលការបាត់បង់តំណាងទិន្នន័យស្អាត ការបាត់បង់តំណាងភាពរឹងមាំ និងពាក្យបាត់បង់ AVmixup ដែលត្រូវបានធ្វើមាត្រដ្ឋានថាមវន្តដោយមេគុណសម្របខ្លួនផ្អែកលើភាពស្រដៀងគ្នារបស់ cosine ។ ការវាយតម្លៃបង្ហាញថា ARM-FAT មានដំណើរការល្អជាង ឬប្រកួតប្រជែងយ៉ាងខ្លាំងបើធៀបនឹងមូលដ្ឋានគ្រឹះការពារដែលមានស្រាប់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ក្នុងការបង្កើនភាពជឿជាក់ និងភាពធន់នៃប្រព័ន្ធរៀនបែបសហការប្រឆាំងនឹងការគំរាមកំហែង adversarial ផ្សេងៗ។ ការអនុវត្តដែលមាននៅលើប្រភពបើកចំហអាចអនុញ្ញាតឱ្យអ្នកអនុវត្តធ្វើតេស្ត និងដាក់បញ្ចូលក្របខណ្ឌការពារនេះទៅក្នុងស្ថានភាពរៀនម៉ាស៊ីនចែកចាយក្នុងពិភពពិត។",
+   "keyPoints": [
+    "ARM-FAT តំណាងឱ្យ Adaptive veRtex Mixup Federated Adversarial Training។",
+    "វាបញ្ចូលការបាត់បង់តំណាងទិន្នន័យស្អាត និងការបាត់បង់ភាពរឹងមាំជាមួយនឹងពាក្យបាត់បង់ AVmixup ដែលមានមាត្រដ្ឋានថាមវន្ត។",
+    "វិធីសាស្ត្រនេះត្រូវបានធ្វើតេស្តលើชุดទិន្នន័យ MNIST, Fashion-MNIST, CIFAR-10 និង CIFAR-100។",
+    "ការអនុវត្តផ្លូវការមាននៅលើ GitHub។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ARM-FAT：抵御对抗攻击的自适应顶点混合联邦对抗训练",
+   "summary": "研究人员提出了一种名为自适应顶点混合联邦对抗训练（ARM-FAT）的新防御机制，以保护联邦学习系统免受对抗攻击。该方法建立在AVmixup算法的基础上，整合了干净数据表示损失、鲁棒性表示损失以及由基于余弦相似度的自适应系数动态缩放的AVmixup损失项。在多个数据集、架构、聚合算法和客户端密度下的评估表明，ARM-FAT系统性地优于或极具竞争力地对抗现有的防御基线。",
+   "impact": "这项研究可以帮助安全团队和开发人员提高联邦学习系统对抗各种对抗性威胁的可靠性和弹性。开源实现可能允许从业者在实际的分布式机器学习场景中测试并集成这个可扩展的防御框架。",
+   "keyPoints": [
+    "ARM-FAT代表自适应顶点混合联邦对抗训练。",
+    "它将干净数据表示损失和鲁棒性表示损失与动态缩放的AVmixup损失项相结合。",
+    "该方法在MNIST、Fashion-MNIST、CIFAR-10和CIFAR-100数据集上进行了测试。",
+    "官方实现可在GitHub上获取。"
+   ]
+  },
+  "ko": {
+   "title": "ARM-FAT: 적대적 공격에 대응하는 적응형 정점 믹스업 연합 적대적 훈련",
+   "summary": "연구원들은 연합 학습 시스템을 적대적 공격으로부터 보호하기 위해 적응형 정점 믹스업 연합 적대적 훈련(ARM-FAT)이라는 새로운 방어 메커니즘을 제안했습니다. 이 방법은 AVmixup 알고리즘을 기반으로 하여 깨끗한 데이터 표현 손실, 견고성 표현 손실, 그리고 코사인 유사도 기반의 적응형 계수로 동적으로 스케일링된 AVmixup 손실 항을 통합합니다. 여러 데이터셋, 아키텍처, 집계 알고리즘 및 클라이언트 밀도에 걸친 평가는 ARM-FAT이 기존 방어 기준선보다 체계적으로 우수하거나 높은 경쟁력을 가짐을 보여줍니다.",
+   "impact": "이 연구는 보안 팀과 개발자가 다양한 적대적 위협에 대응하여 연합 학습 시스템의 신뢰성과 탄력성을 향상시키는 데 도움을 줄 수 있습니다. 오픈소스 구현을 통해 실무자들이 이 확장 가능한 방어 프레임워크를 실제 분산 머신러닝 시나리오에 테스트하고 통합할 수 있습니다.",
+   "keyPoints": [
+    "ARM-FAT은 적응형 정점 믹스업 연합 적대적 훈련을 의미합니다.",
+    "깨끗한 데이터 표현 손실 및 견고성 표현 손실을 동적으로 스케일링된 AVmixup 손실 항과 통합합니다.",
+    "MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100 데이터셋에서 테스트되었습니다.",
+    "공식 구현 버전은 GitHub에서 확인할 수 있습니다."
+   ]
+  }
+ }
+}

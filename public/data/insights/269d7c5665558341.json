@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "269d7c5665558341",
+ "contentHash": "40a8bccb6c7b12e8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:36:29.283Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Circular Topological Transforms: Geometric Chirality with Completeness",
+   "summary": "Researchers propose Circular Topological Transforms (CIRCUiT), a new methodology that makes injective directional transforms like the persistent homology transform (PHT) both SE(n)-complete and chirality-aware. Existing approaches struggle to provide both properties at scale, as many invariant networks lack full expressivity while topological transforms are not SE(n)-complete. The resulting Circ-PHT achieves perfect chirality-sensitive retrieval on molecular benchmarks and captures long-range chirality across graph distances.",
+   "impact": "This methodology could help developers and researchers better represent complex geometric graphs like molecular conformations and 3D shapes without sacrificing completeness or chirality awareness. It may also provide more effective analysis tools for security teams or technology users handling geometric data where mirror images need to be reliably distinguished.",
+   "keyPoints": [
+    "Geometric graphs require both SE(n)-completeness and chirality awareness, which existing methods struggle to provide together.",
+    "CIRCUiT organizes directional information into ordered circular scans invariant to proper rotations while reflections reverse the scan.",
+    "Circ-PHT achieves perfect chirality-sensitive retrieval on multiple molecular benchmarks.",
+    "Code is available on GitHub."
+   ]
+  },
+  "km": {
+   "title": "ការផ្លាស់ប្តូរ τοποឡូស៊ីរាងជារង្វង់៖ ភាពផ្ទុយគ្នាបែបធរណីមាត្រជាមួយភាពពេញលេញ",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើការផ្លាស់ប្តូរ τοποឡូស៊ីរាងជារង្វង់ (CIRCUiT) ដែលជាវិធីសាស្ត្រថ្មីមួយធ្វើឱ្យការផ្លាស់ប្តូរទិសដៅចាក់បញ្ចូលគ្នាដូចជាការផ្លាស់ប្តូរ homology បន្ត (PHT) ក្លាយជា SE(n)-complete និងដឹងពីភាពផ្ទុយគ្នា។ វិធីសាស្ត្រដែលមានស្រាប់ពិបាកផ្តល់លក្ខណៈទាំងពីរនេះក្នុងទ្រង់ទ្រាយធំ។ Circ-PHT សម្រេចបាននូវការទាញយកប្រកបដោយភាពរសើបនៃភាពផ្ទុយគ្នាលើស្តង់ដារម៉ូលេគុល និងចាប់យកភាពផ្ទុយគ្នាចម្ងាយឆ្ងាយ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវតំណាងឱ្យក្រាហ្វធរណីមាត្រស្មុគស្មាញបានល្អប្រសើរដោយមិនបាត់បង់ភាពពេញលេញ ឬការដឹងពីភាពផ្ទុយគ្នា។ វាអាចផ្តល់នូវឧបករណ៍វិភាគที่มีប្រសិទ្ធភាពសម្រាប់ទិន្នន័យធរណីមាត្រ។",
+   "keyPoints": [
+    "ក្រាហ្វធរណីមាត្រទាមទារទាំង SE(n)-completeness និងភាពដឹងពីភាពផ្ទុយគ្នា។",
+    "CIRCUiT រៀបចំព័ត៌មានទិសដៅទៅជាការស្កេនរាងជារង្វង់តាមលំដាប់។",
+    "Circ-PHT សម្រេចបានការទាញយកប្រកបដោយភាពរសើបនៃភាពផ្ទុយគ្នាលើស្តង់ដារម៉ូលេគុលច្រើន។",
+    "កូដមាននៅលើ GitHub ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "循环拓扑变换：具有完备性的几何手性",
+   "summary": "研究人员提出了循环拓扑变换（CIRCUiT），这是一种将诸如持久同调变换（PHT）之类的单射方向变换转化为既具SE(n)完备性又具手性感知能力的新方法。现有方法难以大规模同时提供这两种属性，而新方法中的Circ-PHT在多个分子基准测试中实现了完美的对手性敏感的检索，并能跨图距离捕获长程手性。",
+   "impact": "该方法可以帮助开发人员和研究人员更好地表示复杂的几何图形（如分子构象和3D形状），而不会牺牲完备性或手性感知能力。它可能为处理需要可靠区分镜像的几何数据的技术用户提供更有效的分析工具。",
+   "keyPoints": [
+    "几何图形需要SE(n)完备性和手性感知，现有方法很难同时提供这两者。",
+    "CIRCUiT将方向信息组织成对旋转不变的有序圆形扫描，而反射会反转扫描。",
+    "Circ-PHT在多个分子基准测试中实现了完美的手性敏感检索。",
+    "代码可在GitHub上获取。"
+   ]
+  },
+  "ko": {
+   "title": "원형 위상 변환: 완전성을 갖춘 기하학적 카이랄성",
+   "summary": "연구원들은 지속 호몰로지 변환(PHT)과 같은 단사 방향 변환을 SE(n) 완전성과 카이랄성 인식이 모두 가능하도록 전환하는 새로운 방법론인 원형 위상 변환(CIRCUiT)을 제안했습니다. 기존 접근 방식은 대규모로 두 속성을 모두 제공하기 어려웠지만, 결과로 생성된 Circ-PHT는 여러 분자 벤치마크에서 완벽한 카이랄성 민감 검색을 달성하고 그래프 거리에 걸쳐 장거리 카이랄성을 포착합니다.",
+   "impact": "이 방법론은 개발자와 연구자들이 완전성이나 카이랄성 인식을 희생하지 않고도 분자 구조나 3D 형상과 같은 복잡한 기하학적 그래프를 더 잘 표현할 수 있도록 도울 수 있습니다. 또한 거울상을 안정적으로 구분해야 하는 기하학적 데이터를 다루는 기술 사용자에게 더 효과적인 분석 도구를 제공할 수 있습니다.",
+   "keyPoints": [
+    "기하학적 그래프는 SE(n) 완전성과 카이랄성 인식이 모두 필요합니다.",
+    "CIRCUiT은 방향 정보를 적절한 회전에 불변인 정렬된 원형 스캔으로 구성합니다.",
+    "Circ-PHT는 여러 분자 벤치마크에서 완벽한 카이랄성 민감 검색을 달성합니다.",
+    "코드는 GitHub에서 확인할 수 있습니다."
+   ]
+  }
+ }
+}

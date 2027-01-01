@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "09c33e64ba8a5a9f",
+ "contentHash": "095426438e7deda8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:33:02.194Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+   "summary": "Sapience introduces a hybrid architecture combining a replaceable transformer reader with a persistent, versioned memory store designed to handle long-context reasoning and continual learning. Informed by complementary learning systems theory, the system stores ingested facts, tracks fact replacements, and supplies only the necessary information for each query. Tests show that using store-retrieved tokens instead of raw windows improves multi-hop accuracy and maintains stability across large token scales. Additionally, replay from the store reduces catastrophic forgetting during LoRA training.",
+   "impact": "This architecture could offer developers and researchers a more efficient alternative to widening transformer context windows by using a persistent store for memory and retrieval. It may also help security and technology teams mitigate model forgetting during continual learning phases.",
+   "keyPoints": [
+    "Sapience uses a transformer reader alongside a persistent, versioned memory store.",
+    "Extracting facts into the store lifts 3-hop accuracy compared to using raw context windows.",
+    "Store replay cuts forgetting in two-phase LoRA model training by 47.0pp.",
+    "Per-query routing gains 13-31pp in performance over keeping all memory features active."
+   ]
+  },
+  "km": {
+   "title": "Sapience៖ ស្ថាបត្យកម្មកូនកាត់សម្រាប់ហេតុផលបរិបទវែង និងការរៀនបន្ត",
+   "summary": "Sapience ណែនាំស្ថាបត្យកម្មកូនកាត់មួយដែលផ្សំកម្មវិធីអាន transformer ដែលអាចជំនួសបានជាមួយនឹងឃ្លាំងផ្ទុកអង្គចងចាំជំនាន់ដែលមានស្ថេរភាព ដើម្បីដោះស្រាយការហេតុផលបរិបទវែង និងការរៀនបន្ត។ ប្រព័ន្ធនេះរក្សាទុកការពិតដែលបានបញ្ចូល តាមដានការជំនួសការពិត និងផ្តល់នូវព័ត៌មានដែលត្រូវការសម្រាប់សំណួរនីមួយៗ។ ការធ្វើតេស្តបង្ហាញថាការប្រើប្រាស់តូខេនពីឃ្លាំងជំនួសឱ្យបង្អួចឆៅជួយកែលម្អភាពត្រឹមត្រូវ និងរក្សាស្ថេរភាពនៅទូទាំងខ្នាតតូខេនធំៗ។ លើសពីនេះ ការចាក់សារថ្មីពីឃ្លាំងជួយកាត់បន្ថយការបាត់បង់ការចងចាំក្នុងអំឡុងពេលបណ្តុះបណ្តាល LoRA។",
+   "impact": "ស្ថាបត្យកម្មនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវជម្រើសដែលមានប្រសិទ្ធភាពជាងមុនក្នុងការជំនួសការពង្រីកបង្អួចបរិបទ transformer ដោយប្រើឃ្លាំងអចិន្ត្រៃយ៍សម្រាប់អង្គចងចាំ។ វាវាក៏អាចជួយក្រុមសុវត្ថិភាពនិងបច្ចេកវិទ្យាកាត់បន្ថយការបាត់បង់ការចងចាំរបស់ម៉ូដែលក្នុងដំណាក់កាលរៀនបន្តផងដែរ។",
+   "keyPoints": [
+    "Sapience ប្រើប្រាស់កម្មវិធីអាន transformer ជាមួយនឹងឃ្លាំងអង្គចងចាំជំនាន់ដែលមានស្ថេរភាព។",
+    "ការទាញយកការពិតទៅក្នុងឃ្លាំងជួយកើនឡើងភាពត្រឹមត្រូវ ៣ ដំណាក់កាលបើប្រៀបធៀបទៅនឹងការប្រើប្រាស់បរិបទឆៅ។",
+    "ការចាក់សារថ្មីពីឃ្លាំងកាត់បន្ថយការភ្លេចក្នុងការបណ្តុះបណ្តាលម៉ូដែល LoRA ២ ដំណាក់កាលចំនួន 47.0pp។",
+    "ការបញ្ជូនបន្តតាមសំណួរនីមួយៗទទួលបានការកើនឡើងសមត្ថភាព ១៣ ដល់ ៣១ ពិន្ទុ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Sapience：用于长文本推理和持续学习的混合架构",
+   "summary": "Sapience 引入了一种混合架构，将可替换的 transformer 阅读器与持久的版本化存储库相结合，旨在处理长文本推理和持续学习。该系统受互补学习系统理论启发，能够存储接收的事实、记录事实替换情况，并为每个问题提供所需的信息。测试表明，使用存储库检索到的标记代替原始窗口可以提高多-hop 准确率，并在大规模标记下保持稳定性。此外，从存储库中进行回放可以减少 LoRA 训练过程中的遗忘。",
+   "impact": "该架构可以为开发者和研究人员提供一种比扩大 transformer 上下文窗口更高效的替代方案，利用持久存储进行记忆和检索。它还可能帮助安全和技术团队在持续学习阶段减轻模型的遗忘现象。",
+   "keyPoints": [
+    "Sapience 使用 transformer 阅读器和一个持久的版本化内存存储库。",
+    "将事实提取到存储库中提升了 3-hop 准确率。",
+    "存储库回放将两阶段 LoRA 模型训练中的遗忘减少了 47.0pp。",
+    "按查询路由比始终开启所有记忆特征可提升 13-31pp 的性能。"
+   ]
+  },
+  "ko": {
+   "title": "Sapience: 긴 컨텍스트 추론 및 지속적 학습을 위한 하이브리드 아키텍처",
+   "summary": "Sapience는 교체 가능한 transformer 리더와 지속적인 버전 관리 스토어, 그리고 긴 컨텍스트 추론 및 지속적 학습을 처리하도록 설계된 하이브리드 아키텍처를 소개합니다. 보완적 학습 시스템 이론에 기반한 이 시스템은 주입된 사실을 저장하고, 사실 대체 기록을 유지하며, 각 질문에 필요한 소량의 정보를 제공합니다. 테스트 결과 원시 윈도우 대신 스토어에서 검색된 토큰을 사용하면 다중 홉 정확도가 향상되고 대규모 토큰 스케일에서 안정성이 유지되는 것으로 나타났습니다. 또한 스토어 재생은 LoRA 모델 훈련 중 망각을 줄여줍니다.",
+   "impact": "이 아키텍처는 개발자와 연구자에게 지속적인 메모리 스토어를 사용하여 transformer 컨텍스트 윈도우를 넓히는 것보다 더 효율적인 대안을 제공할 수 있습니다. 또한 보안 및 기술 팀이 지속적 학습 단계에서 모델의 망각을 줄이는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "Sapience는 transformer 리더와 지속적인 버전 관리 메모리 스토어를 함께 사용합니다.",
+    "스토어로 사실을 추출하면 원시 컨텍스트 윈도우를 사용하는 것보다 3-홉 정확도가 향상됩니다.",
+    "스토어 재생은 2단계 LoRA 모델 훈련에서 망각을 47.0pp 줄입니다.",
+    "쿼리별 라우팅은 모든 메모리 기능을 활성화하는 것보다 13-31pp의 성능 향상을 얻습니다."
+   ]
+  }
+ }
+}

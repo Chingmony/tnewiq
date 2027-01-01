@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "66ca2bff0f9d357a",
+ "contentHash": "14b547fc5881bd15",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:34:11.413Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+   "summary": "A study tested controlled GRPO on a 26.4B MoE variable-loop transformer model to see if length-penalized reinforcement learning shifts sequential reasoning from text into hidden loops. The results showed that a budget-squeezed multi-loop model uses 30 to 37 percent fewer tokens than a squeezed single-loop model while maintaining high accuracy. However, transcripts and linear probes confirmed that the model does not perform latent multi-hop composition in its hidden loops, but instead uses extra loops for scaffolding compression.",
+   "impact": "This research suggests that developers and researchers should not expect recurrent or looped transformer layers to perform hidden multi-hop reasoning on their own under token-squeezing constraints. While loop-based compression can reduce token counts and improve execution speed over unconstrained models, single-loop squeezed alternatives may still hold an advantage in raw wall-clock latency due to per-token decode costs.",
+   "keyPoints": [
+    "Tested controlled GRPO on TML-d24-varloop-research using pointer chasing tasks.",
+    "Squeezed L=3 model used 30-37 percent fewer tokens than squeezed L=1 model across depths.",
+    "Probes confirmed no latent multi-hop composition occurs; extra loops handle scaffolding compression.",
+    "Squeezed L=3 model runs faster than unconstrained L=3 but trails squeezed L=1 in wall-clock latency."
+   ]
+  },
+  "km": {
+   "title": "ការបង្ហាប់រចនាសម្ព័ន្ធទ្រទ្រង់ មិនមែនជាសមាសភាពឡាតង់៖ ការរឹតបន្តឹងតូខន GRPO ដែលគ្រប់គ្រងលើ Variable-Loop Transformer",
+   "summary": "ការសិក្សាមួយបានដាក់ឱ្យសាកល្បងការគ្រប់គ្រង GRPO លើម៉ូដែល variable-loop transformer ទំហំ 26.4B MoE ដើម្បីពិនិត្យមើលថាតើការរៀនពង្រឹងដោយផ្អែកលើការកាត់បន្ថយប្រវែងអាចប្តូរការវិភាគលំដាប់ពីអត្ថបទទៅក្នុងរង្វិលជុំលាក់កំបាំងដែរឬទេ។ លទ្ធផលបានបង្ហាញថា ម៉ូដែលរង្វិលជុំច្រើនដែលត្រូវបានកាត់បន្ថយថវិកាតូខន ប្រើប្រាស់តូខនតិចជាងម៉ូដែលរង្វិលជុំតែមួយពី 30 ទៅ 37 ភាគរយ ខណៈពេលដែលរក្សាបាននូវភាពត្រឹមត្រូវខ្ពស់។ ទោះជាយ៉ាងណាក៏ដោយ ការវិភាគបានបញ្ជាក់ថា ម៉ូដែលនេះមិនបានធ្វើការផ្សំដំដំណាក់កាលច្រើននៅក្នុងរង្វិលជុំលាក់កំបាំងនោះទេ ប៉ុន្តែវាប្រើប្រាស់រង្វិលជុំបន្ថែមសម្រាប់ការបង្ហាប់រចនាសម្ព័ន្ធទ្រទ្រង់វិញ។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញថាអ្នកអភិវឌ្ឍន៍និងក្រុមបច្ចេកវិទ្យាមិនគួររំពឹងថាកម្រាល transformer ដែលមានរង្វិលជុំនឹងធ្វើការវិភាគច្រើនជំហានដោយខ្លួនឯងក្រោមការដាក់កម្រិតតូខននោះទេ។ ទោះបីជាការបង្ហាប់តាមរង្វិលជុំអាចកាត់បន្ថយចំនួនតូខននិងបង្កើនល្បឿនដំណើរការក៏ដោយ ក៏ម៉ូដែលរង្វិលជុំតែមួយដែលបានកាត់បន្ថយអាចនៅតែមានអត្ថប្រយោជន៍ជាងបន្តិចទាក់ទងនឹងពេលសរុប។",
+   "keyPoints": [
+    "បានសាកល្បងការគ្រប់គ្រង GRPO លើ TML-d24-varloop-research ដោយប្រើភារកិច្ច pointer chasing ។",
+    "ម៉ូដែល L=3 ដែលបានកាត់បន្ថយបានប្រើប្រាស់តូខនតិចជាងម៉ូដែល L=1 ពី 30 ទៅ 37 ភាគរយ។",
+    "ការពិនិត្យបានបញ្ជាក់ថាគ្មានការផ្សំដំដំណាក់កាលឡាតង់កើតឡើងទេ ដោយរង្វិលជុំបន្ថែមគឺសម្រាប់បង្ហាប់រចនាសម្ព័ន្ធទ្រទ្រង់។",
+    "ម៉ូដែល L=3 ដែលបានកាត់បន្ថយដំណើរការលឿនជាងម៉ូដែល L=3 ធម្មតា ប៉ុន្តែនៅតែយឺតជាងម៉ូដែល L=1 ដែលបានកាត់បន្ថយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "脚手架压缩而非潜在组合：在可变循环 Transformer 上进行受控的 GRPO 词元压缩",
+   "summary": "一项研究在 26.4B MoE 可变循环 Transformer 模型上测试了受控的 GRPO，以观察带有长度惩罚的强化学习是否能将顺序推理从文本转移到隐藏循环中。结果表明，经过预算压缩的多循环模型在保持高准确率的同时，比压缩后的单循环模型少使用 30% 到 37% 的词元。然而，文本记录和线性探针证实，模型并未在其隐藏循环中执行潜在的多跳组合，而是将额外的循环用于脚手架压缩。",
+   "impact": "这项研究表明，开发者和技术团队不应期望在词元压缩约束下，循环或带权重的 transformer 层会自动执行隐藏的多跳推理。虽然基于循环的压缩可以减少词元数量并提高执行速度，但由于每个词元的解码成本，压缩后的单循环替代方案在实际运行时间上可能仍然具有优势。",
+   "keyPoints": [
+    "在指针追踪任务上对 TML-d24-varloop-research 进行了受控 GRPO 测试。",
+    "在各个深度下，压缩后的 L=3 模型比压缩后的 L=1 模型少使用 30-37% 的词元。",
+    "探针证实没有发生潜在的多跳组合，额外循环用于处理脚手架压缩。",
+    "压缩后的 L=3 模型运行速度比未约束的 L=3 快，但在实际耗时上仍落后于压缩的 L=1 模型。"
+   ]
+  },
+  "ko": {
+   "title": "잠재적 구성이 아닌 스캐폴딩 압축: 가변 루프 Transformer에서의 제어된 GRPO 토큰 스퀴징",
+   "summary": "한 연구는 길이 페널티가 적용된 강화 학습이 순차적 추론을 텍스트에서 숨겨진 루프로 이동시키는지 알아보기 위해 26.4B MoE 가변 루프 Transformer 모델에서 제어된 GRPO를 테스트했습니다. 결과에 따르면 예산이 압축된 다중 루프 모델은 높은 정확도를 유지하면서도 압축된 단일 루프 모델보다 30퍼센트에서 37퍼센트 적은 토큰을 사용했습니다. 그러나 대화록과 선형 프로브를 통해 모델이 숨겨진 루프에서 잠재적인 다중 홉 구성을 수행하는 것이 아니라 추가 루프를 스캐폴딩 압축에 사용한다는 점이 확인되었습니다.",
+   "impact": "이번 연구는 개발자와 보안 팀 및 기술 사용자가 토큰 압축 제약 조건 하에서 순환 또는 루프 형태의 transformer 레이어가 자체적으로 숨겨진 다중 홉 추론을 수행할 것이라고 기대해서는 안 된다는 점을 시사합니다. 루프 기반 압축은 토큰 수를 줄이고 실행 속도를 향상시킬 수 있지만, 토큰당 디코딩 비용으로 인해 압축된 단일 루프 대안이 실제 소요 시간 측면에서 여전히 유리할 수 있습니다.",
+   "keyPoints": [
+    "포인터 체이싱 작업을 사용하여 TML-d24-varloop-research에서 제어된 GRPO를 테스트함.",
+    "압축된 L=3 모델은 모든 깊이에서 압축된 L=1 모델보다 30-37퍼센트 적은 토큰을 사용함.",
+    "프로브를 통해 잠재적 다중 홉 구성이 발생하지 않으며 추가 루프가 스캐폴딩 압축을 처리함이 확인됨.",
+    "압축된 L=3 모델은 제약 없는 L=3보다 빠르게 실행되지만 실제 소요 시간에서는 압축된 L=1보다 뒤처짐."
+   ]
+  }
+ }
+}

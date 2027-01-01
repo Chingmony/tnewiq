@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0905ff4cc15ed49c",
+ "contentHash": "b909d0485750da4d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:38:30.197Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+   "summary": "Researchers have proposed OmniPlex-RL, a native omni-modal agent trained by single-rollout reinforcement learning to address challenges such as window saturation and evidence loss. The method uses segments that compact context before the window fills, stores observations in an omni-modal hypergraph memory, and trains each segment as its own sample. On twelve benchmarks, including five held out of training, OmniPlex-RL led all benchmarks with an average F1 score of 27.0.",
+   "impact": "This approach could improve how omni-modal agents handle long contexts and complex multimodal inputs without running into window saturation or losing evidence. Developers and researchers working with reinforcement learning and multimodal agents may find the publicly available software and data useful for future implementations.",
+   "keyPoints": [
+    "OmniPlex-RL uses single-rollout reinforcement learning to train native omni-modal agents.",
+    "It features segments that compact context before the context window fills and an omni-modal hypergraph memory.",
+    "The method outperformed eight baselines across twelve text, multimodal, and omni-modal benchmarks."
+   ]
+  },
+  "km": {
+   "title": "OmniPlex-RL: ការបង្រួមបរិបទសម្រាប់ភ្នាក់ងារសិក្សាពង្រឹងពហុម៉ូដធម្មជាតិ Omni-Modal",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើ OmniPlex-RL ដែលជាភ្នាក់ងារពហុម៉ូដធម្មជាតិបណ្តុះបណ្តាលដោយការសិក្សាពង្រឹងការបញ្ចេញតែមួយ ដើម្បីដោះស្រាយបញ្ហាប្រឈមដូចជាការឆ្អែតបង្អួចនិងការបាត់បង់ភស្តុតាង។ វិធីសាស្ត្រនេះប្រើប្រាស់ផ្នែកដែលបង្រួមបរិបទមុនពេលបង្អួចពោរពេញ និងរក្សាទុកការសង្កេតក្នុងអង្គចងចាំ hypergraph ពហុម៉ូដ។ វាបាននាំមុខលើលក្ខណៈវិនិច្ឆ័យចំនួនដប់ពីរជាមួយនឹងពិន្ទុ F1 មធ្យម 27.0។",
+   "impact": "វិធីសាស្ត្រនេះអាចកែលម្អរបៀបដែលភ្នាក់ងារពហុម៉ូដគ្រប់គ្រងបរិបទវែងនិងព័ត៌មានបញ្ចូលដ៏ស្មុគស្មាញដោយមិនជួបប្រទះការឆ្អែតបង្អួច។ អ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវអាចប្រើប្រាស់កម្មវិធីនិងទិន្នន័យដែលបានផ្ដល់ជូនជាសាធារណៈសម្រាប់ការអនុវត្ត។",
+   "keyPoints": [
+    "OmniPlex-RL ប្រើប្រាស់ការសិក្សាពង្រឹងការបញ្ចេញតែមួយដើម្បីបណ្តុះបណ្តាលភ្នាក់ងារពហុម៉ូដធម្មជាតិ។",
+    "វាមានផ្នែកដែលបង្រួមបរិបទមុនពេលបង្អួចបរិបទពេញ។",
+    "វាបានវ៉ាដាច់គំរូផ្សេងទៀតនៅលើការវាយតម្លៃចំនួនដប់ពីរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "OmniPlex-RL：用于原生全模态智能体强化学习的上下文压缩",
+   "summary": "研究人员提出了 OmniPlex-RL，这是一种通过单次 rollout 强化学习训练的原生全模态智能体，旨在解决窗口饱和和证据丢失等挑战。该方法引入了在上下文窗口填满之前压缩上下文的片段，将每个观察结果存储在全模态超图内存中。在十二个基准测试中，OmniPlex-RL 取得了领先地位，平均 F1 达到了 27.0。",
+   "impact": "这种方法可能会改善全模态智能体处理长上下文和复杂多模态输入的方式，而不会遇到窗口饱和或证据丢失的问题。开发者和研究人员可能会发现公开的软件和数据对未来的实现很有帮助。",
+   "keyPoints": [
+    "OmniPlex-RL 使用单次 rollout 强化学习来训练原生全模态智能体。",
+    "它在上下文窗口填满前压缩上下文并使用全模态超图内存。",
+    "在十二个文本、多模态和全模态基准测试中表现优于八个基线。"
+   ]
+  },
+  "ko": {
+   "title": "OmniPlex-RL: 네이티브 전이모달 에이전트 강화학습을 위한 컨텍스트 압축",
+   "summary": "연구원들은 윈도우 포화 및 증거 손실과 같은 문제를 해결하기 위해 단일 롤아웃 강화학습으로 훈련된 네이티브 전이모달 에이전트인 OmniPlex-RL을 제안했습니다. 이 방법은 윈도우가 채워지기 전에 컨텍스트를 압축하는 세그먼트를 도입하고 각 관측값을 전이모달 하이퍼그래프 메모리에 저장합니다. 12개의 벤치마크에서 OmniPlex-RL은 평균 F1 27.0을 기록하며 선두를 차지했습니다.",
+   "impact": "이 접근 방식은 전이모달 에이전트가 윈도우 포화나 증거 손실 없이 긴 컨텍스트와 복잡한 멀티모달 입력을 처리하는 방식을 개선할 수 있습니다. 개발자와 연구원들은 공개된 소프트웨어와 데이터를 향후 구현에 활용할 수 있습니다.",
+   "keyPoints": [
+    "OmniPlex-RL은 단일 롤아웃 강화학습을 사용하여 네이티브 전이모달 에이전트를 훈련합니다.",
+    "컨텍스트 윈도우가 채워지기 전에 컨텍스트를 압축하는 세그먼트를 특징으로 합니다.",
+    "12개의 텍스트, 멀티모달 및 전이모달 벤치마크에서 기존 기준을 능가했습니다."
+   ]
+  }
+ }
+}

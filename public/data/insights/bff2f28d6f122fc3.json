@@ -1,0 +1,51 @@
+{
+ "schemaVersion": 1,
+ "articleId": "bff2f28d6f122fc3",
+ "contentHash": "1190983ffee853d5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:37:55.193Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+   "summary": "A survey of world models used by language agents examines how reliably predictive fidelity guides model selection. The authors classified 126 studies and synthesized data from pairwise comparisons to evaluate the relationship between prediction metrics and downstream performance. The findings show that predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average, though concordance drops with smaller prediction gaps. Based on these findings, the study proposes hypotheses on when forecasts improve decisions and recommendations for evaluation and reporting.",
+   "impact": "Security teams, developers, and technology users working with language agents may need to reconsider how they select world models. The results suggest that model selection should account for specific prediction errors that change agent actions and impact downstream performance, rather than relying solely on general prediction scores.",
+   "keyPoints": [
+    "Classified 126 studies by world model construction, utilization, and application domain",
+    "Analyzed 1,431 pairwise comparisons from 41 studies",
+    "Found predictive fidelity and downstream performance favor the same variant in 75% of untied comparisons on average",
+    "Proposes four hypotheses and six recommendations for evaluation and reporting"
+   ]
+  },
+  "km": {
+   "title": "តើការព្យាករណ៍ជួយដល់ការរៀបចំផែនការពេលណា? ការស្ទង់មតិមួយស្តីពី World Models សម្រាប់ Language Agents",
+   "summary": "ភ្នាក់ងារភាសាប្រើប្រាស់ world models ដើម្បីរំពឹងទុកនូវផលវិបាកនៃសកម្មភាព រៀបចំផែនការ និងស្វែងយល់ពីគោលនយោបាយ។ ការសិក្សានេះបានចាត់ថ្នាក់ការសិក្សាចំនួន ១២៦ និងបានធ្វើការសំយោគការប្រៀបធៀបពីការសិក្សាចំនួន ៤១។ លទ្ធផលបង្ហាញថា ភាពស្មោះត្រង់នៃការទស្សន៍ទាយ និងដំណើរការប្រព័ន្ធបានគាំទ្រវ៉ារ្យ៉ង់ដូចគ្នាក្នុង ៧៥% នៃការប្រៀបធៀប។",
+   "impact": "ក្រុមការងារសុវត្ថិភាព និងអ្នកអភិវឌ្ឍន៍អាចនឹងត្រូវពិចារណាម្តងទៀតអំពីរបៀបដែលពួកគេជ្រើសរើស world models ដោយផ្អែកលើកំហុសនៃការទស្សន៍ទាយដែលអាចផ្លាស់ប្តូរសកម្មភាពរបស់ភ្នាក់ងារ។",
+   "keyPoints": [
+    "បានចាត់ថ្នាក់ការសិក្សា ១២៦ តាមការសាងសង់ ការប្រើប្រាស់ និងដែនកម្មវិធី",
+    "បានពិនិត្យការប្រៀបធៀប ១,៤៣១ ពីការសិក្សា ៤១",
+    "ស្នើឱ្យមានសម្មតិកម្មចំនួនបួន និងអនុសាសន៍ចំនួនប្រាំាំប្រាំសម្រាប់ការវាយតម្លៃ"
+   ]
+  },
+  "zh-CN": {
+   "title": "预测何时有助于规划？语言代理世界模型综述",
+   "summary": "语言代理使用世界模型来预判行动后果、进行规划并学习策略。该研究对126项研究进行了分类，并对41项研究中的1431个成对比较进行了综合分析。结果表明，在平均26项研究中，预测保真度和下游性能在75%的非平局比较中倾向于相同的变体。",
+   "impact": "开发人员和技术用户在选择语言代理的世界模型时，可能需要考虑哪些预测错误会改变代理的行动，并影响下游性能，而不仅仅依赖通用的预测得分。",
+   "keyPoints": [
+    "按世界模型构建、利用和应用领域对126项研究进行了分类",
+    "对来自41项研究的1431个成对比较进行了探索性综合",
+    "提出了关于预测何时改善决策的四个假设以及六项评估和报告建议"
+   ]
+  },
+  "ko": {
+   "title": "예측은 언제 계획에 도움이 되는가? 언어 에이전트를 위한 세계 모델 조사",
+   "summary": "언어 에이전트는 세계 모델을 사용하여 행동의 결과를 예측하고 계획을 세우며 정책을 학습합니다. 이 연구는 126개의 연구를 분류하고 41개 연구에서 수집된 쌍별 비교를 분석했습니다. 결과적으로 예측 충실도와 다운스트림 성능이 평균 75%의 비교에서 동일한 변향을 지지하는 것으로 나타났습니다.",
+   "impact": "개발자와 보안 팀은 에이전트의 행동을 변경하는 예측 오류와 다운스트림 성능에 미치는 영향을 고려하여 모델을 선택해야 할 수 있습니다.",
+   "keyPoints": [
+    "세계 모델 구축, 활용, 응용 영역별로 126개 연구 분류",
+    "41개 연구의 1,431개 쌍별 비교 분석",
+    "예측이 결정을 개선하는 시기에 대한 4가지 가설과 6가지 권장 사항 제안"
+   ]
+  }
+ }
+}

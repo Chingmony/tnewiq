@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "fbbf4ad31e52743f",
+ "contentHash": "8dc30ba868ef700e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:34:37.692Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+   "summary": "Researchers introduce the Scoped Error Repair Graph (SERG), a correction layer designed to help deployed agents adapt across organizations without altering model weights. SERG utilizes two knowledge graphs, a workflow graph for steps and rules and an error-fix graph for typed failures and validated repairs. Tested on new enterprise benchmarks named OrgWorld, SERG outperforms standard baselines and improves compliance when local rules override standard procedures.",
+   "impact": "This approach could help developers adapt AI agents to different organizational environments without retraining model weights, while improving task success and compliance under varying local rules.",
+   "keyPoints": [
+    "SERG uses a workflow graph and an error-fix graph to adapt agents without modifying model weights.",
+    "OrgWorld benchmarks evaluate synthetic organizations executing common workflows under distinct policies.",
+    "SERG outperforms plain and few-shot baselines across three LLM backbones.",
+    "The method demonstrates generalization to external benchmarks like AppWorld Test-Challenge and SpreadsheetBench 2."
+   ]
+  },
+  "km": {
+   "title": "នីតិវិធីដូចគ្នា, ផ្លូវច្បាប់ខុសគ្នា៖ ការសម្របខ្លួនបន្តបន្ទាប់ផ្អែកលើកំហុសនៅទូទាំងបរិបទ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ Scoped Error Repair Graph (SERG) ដែលជាស្រទាប់ תיܩតម្រូវ ដើម្បីជួយភ្នាក់ងារដែលបានដាក់ពង្រាយសម្របខ្លួននៅទូទាំងស្ថាប័នដោយមិនបាច់កែប្រែទម្ងន់គំរូ។ SERG ប្រើក្រាហ្វចំណេះដឹងចំនួនពីរដើម្បីតាមដានដំណើរការការងារ និងកំហុសដែលបានកែតម្រូវ។ ការធ្វើតេស្តបង្ហាញថា SERG លើសពីមូលដ្ឋានស្តង់ដារ និងធ្វើឱ្យប្រសើរឡើងនូវការអនុលោមតាមច្បាប់។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍សម្របភ្នាក់ងារ AI ទៅកាន់បរិយាកាសស្ថាប័នផ្សេងៗដោយមិនចាំបាច់កែប្រែទម្ងន់គំរូ ខណៈពេលដែលបង្កើនភាពជោគជ័យនៃកិច្ចការ។",
+   "keyPoints": [
+    "SERG ប្រើក្រាហ្វដំណើរការការងារ និងក្រាហ្វកែតម្រូវកំហុសដើម្បីសម្របភ្នាក់ងារដោយមិនប៉ះពាល់ដល់ទម្ងន់គំរូ។",
+    "OrgWorld ត្រូវបានប្រើជាការវាស់ស្ថាប័នសំយោគក្រោមគោលការណ៍ផ្សេងៗគ្នា។",
+    "SERG ដំណើរការល្អជាងមូលដ្ឋានទូទៅលើ LLM បី។",
+    "វិធីសាស្ត្រនេះបង្ហាញពីការទូទៅលើការវាស់ស្ថាប័នខាងក្រៅដូចជា AppWorld និង SpreadsheetBench 2។"
+   ]
+  },
+  "zh-CN": {
+   "title": "相同流程，不同规则：跨上下文的持续错误驱动自适应",
+   "summary": "研究人员引入了范围错误修复图（SERG），这是一个纠错层，旨在帮助部署的智能体在不同组织之间进行自适应，而无需更新其模型权重。SERG利用两个知识图谱来记录工作流以及类型化故障和已验证的修复。在OrgWorld企业基准测试中，SERG超越了普通和少样本基准，并提高了在局部规则覆盖标准流程时的合规性。",
+   "impact": "这种方法可以帮助开发者在不需要重新训练模型权重的情况下，让AI智能体适应不同的组织环境，同时在不同的本地规则下提高任务成功率和合规性。",
+   "keyPoints": [
+    "SERG使用工作流图和错误修复图在不更新模型权重的情况下调整智能体。",
+    "OrgWorld基准测试评估了在不同政策下执行常见工作流的合成组织。",
+    "SERG在三个LLM骨干网络上的表现优于基准。",
+    "该方法展示了向外部基准（如AppWorld Test-Challenge和SpreadsheetBench 2）泛化的能力。"
+   ]
+  },
+  "ko": {
+   "title": "동일한 절차, 다른 규칙: 맥락 전반에 걸친 지속적인 오차 기반 적응",
+   "summary": "연구원들은 모델 가중치를 업데이트하지 않고도 배포된 에이전트가 조직 전반에 걸쳐 적응할 수 있도록 돕는 보정 계층인 Scoped Error Repair Graph(SERG)를 도입했습니다. SERG는 두 개의 지식 그래프를 사용하여 워크플로와 유형별 오류 및 검증된 수정을 기록합니다. 새로운 기업용 벤치마크인 OrgWorld에서 테스트한 결과, SERG는 기본 기준선을 능가하고 규정 준수율을 향상시켰습니다.",
+   "impact": "이 접근 방식은 개발자가 모델 가중치를 다시 학습시키지 않고도 다양한 조직 환경에 AI 에이전트를 적응시키고, 다양한 로컬 규칙 하에서 작업 성공률과 규정 준수를 향상시키는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "SERG는 모델 가중치 수정 없이 에이전트를 적응시키기 위해 워크플로 그래프와 오류 수정 그래프를 사용합니다.",
+    "OrgWorld 벤치마크는 서로 다른 정책 하에서 일반적인 워크플로를 실행하는 합성 조직을 평가합니다.",
+    "SERG는 세 가지 LLM 백본에서 기존 기준선보다 우수한 성능을 보였습니다.",
+    "이 방법은 AppWorld Test-Challenge 및 SpreadsheetBench 2와 같은 외부 벤치마크로의 일반화 성능을 보여줍니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c3b2d9e2bf4067dd",
+ "contentHash": "40046370b13ddbe1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:37:31.241Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "When Does Merging by Language Help? Translated Copies in Multilingual Retrieval Evaluation",
+   "summary": "Researchers investigated how much multilingual retrieval results depend on translated copies in evaluation collections. Using a baseline that ranks each language separately and merges the lists, they found that performance varies significantly depending on whether multiple translated copies of an answer are present. Removing translated copies caused the merge method to fall behind the best correction in all tested cases. The study recommends that papers on language bias report this baseline, the number of languages holding an answer, and results using a single copy.",
+   "impact": "This research could help security teams and developers evaluating multilingual retrieval systems understand how dataset artifacts and translated copies influence performance metrics. Developers may need to account for language bias baselines and single-copy evaluations when testing retrieval models.",
+   "keyPoints": [
+    "A parameter-free baseline ranking each language separately and merging lists improves nDCG@20 over cosine on two fully translated pools across seven encoders.",
+    "Deleting translated copies causes the merge method to fall behind the best correction in all 14 cases.",
+    "A softer merge using scores depends much less on the copies.",
+    "Researchers suggest that papers on language bias should report this baseline, the count of languages holding answers, and single-copy results."
+   ]
+  },
+  "km": {
+   "title": "តើការបញ្ចូលគ្នាជាភាសាជួយនៅពេលណា? ច្បាប់ចម្លងដែលបានបកប្រែក្នុងការវាយតម្លៃការទាញយកពហុភាសា",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលថាតើលទ្ធផលនៃការទាញយកពហុភាសាអាស្រ័យកម្រិតណាមួយទៅលើច្បាប់ចម្លងដែលបានបកប្រែនៅក្នុងបណ្តុំការវាយតម្លៃ។ ការសិក្សាបានរកឃើញថាការអនុវត្តប្រែប្រួលយ៉ាងខ្លាំងអាស្រ័យលើថាតើមានច្បាប់ចម្លងដែលបានបកប្រែច្រើននៃចម្លើយដែរឬទេ។ ការលុបច្បាប់ចម្លងដែលបានបកប្រែចេញធ្វើឱ្យវិធីសាស្ត្របញ្ចូលគ្នានេះធ្លាក់ចុះនៅពីក្រោយការកែតម្រូវល្អបំផុតនៅក្នុងគ្រប់ករណីទាំងអស់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមការងារបច្ចេកវិទ្យាក្នុងការយល់ដឹងពីរបៀបដែលច្បាប់ចម្លងដែលបានបកប្រែប៉ះពាល់ដល់រង្វាស់នៃការអនុវត្តប្រព័ន្ធទាញយកពហុភាសា។ អ្នកអភិវឌ្ឍន៍ប្រហែលជាត្រូវគិតគូរពីមូលដ្ឋាននៃការផ្អៀងភាសាពេលកំពុងសាកល្បងម៉ូដែល។",
+   "keyPoints": [
+    "វិធីសាស្ត្រផ្ដល់ចំណាត់ថ្នាក់តាមភាសានីមួយៗដោយឡែកពីគ្នា និងបញ្ចូលបញ្ជីចូលគ្នាជួយកែលម្អ nDCG@20 លើកូស៊ីនុសនៅលើបណ្តុំដែលបានបកប្រែពេញលេញចំនួនពីរ។",
+    "ការលុបច្បាប់ចម្លងដែលបានបកប្រែធ្វើឱ្យវិធីសាស្ត្របញ្ចូលគ្នាចាញ់ការកែតម្រូវល្អបំផុតក្នុងករណីទាំង ១៤។",
+    "ការបញ្ចូលគ្នាដោយទន់ភ្លន់ជាងមុនដែលប្រើពិន្ទុគឺពឹងផ្អែកតិចជាងមុនលើច្បាប់ចម្លង។",
+    "ឯកសារស្រាវជ្រាវស្តីពីការលំអៀងភាសាควรរាយការណ៍ពីមូលដ្ឋាននេះ និងលទ្ធផលដែលមានច្បាប់ចម្លងតែមួយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "语言合并何时有帮助？多语言检索评估中的翻译副本",
+   "summary": "研究人员探讨了多语言检索结果在多大程度上取决于评估集中的翻译副本。通过使用按语言分别排序并依次合并列表的基线方法，发现在存在多个翻译副本时其性能表现较好。然而，当删除翻译副本后，该合并方法在所有测试情况下均落后于最佳修正方案。研究建议有关语言偏差的论文应报告该基线、包含答案的语言数量以及使用单个副本的结果。",
+   "impact": "这项研究可能帮助开发人员和技术人员了解数据集中的翻译副本如何影响多语言检索系统的性能指标。在测试检索模型时，开发人员可能需要考虑语言偏差基线和单副本评估结果。",
+   "keyPoints": [
+    "在七个编码器中，对每种语言分别排序并合并列表的基线方法在两个完全翻译的池上提高了nDCG@20。",
+    "删除翻译副本后，合并方法在所有14个案例中均落后于最佳修正方案。",
+    "使用分数的较软合并对副本的依赖程度要低得多。",
+    "关于语言偏差的论文应报告该基线、拥有答案的语言数量以及单个副本的结果。"
+   ]
+  },
+  "ko": {
+   "title": "언어별 병합은 언제 도움이 되는가? 다국어 검색 평가에서의 번역된 사본",
+   "summary": "연구진은 다국어 검색 결과가 평가 컬렉션 내의 번역된 사본에 얼마나 의존하는지 조사했습니다. 각 언어를 개별적으로 순위를 매기고 목록을 차례로 병합하는 기본 방식을 사용한 결과, 성능은 답변의 번역된 사본이 여러 개 존재하는지 여부에 따라 크게 달라졌습니다. 번역된 사본을 삭제하자 병합 방법은 모든 경우에서 최선의 보정보다 뒤처지게 되었습니다. 연구진은 언어 편향에 관한 논문이 이 기준선과 답변을 보유한 언어의 수, 그리고 단일 사본을 사용한 결과를 보고해야 한다고 제안합니다.",
+   "impact": "이번 연구는 개발자와 기술 사용자가 데이터셋 아티팩트와 번역된 사본이 다국어 검색 시스템의 성능 지표에 미치는 영향을 이해하는 데 도움을 줄 수 있습니다. 개발자는 검색 모델을 테스트할 때 언어 편향 기준선과 단일 사본 평가를 고려해야 할 수 있습니다.",
+   "keyPoints": [
+    "각 언어를 개별적으로 순위를 매기고 병합하는 파라미터 없는 기준선은 7개의 인코더 전반에서 완전히 번역된 두 개의 풀에 대해 cosine 대비 nDCG@20을 향상시킵니다.",
+    "번역된 사본을 삭제하면 14가지 경우 모두에서 병합 방법이 최선의 보정보다 뒤처지게 됩니다.",
+    "점수를 사용하는 더 부드러운 병합 방식은 사본에 대한 의존도가 훨씬 낮습니다.",
+    "언어 편향에 관한 논문은 이 기준선, 답변을 보유한 언어의 수, 그리고 단일 사본의 결과를 보고해야 합니다."
+   ]
+  }
+ }
+}

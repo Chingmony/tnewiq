@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "858fda9de5778746",
+ "contentHash": "d48e6ecdbf2dffa3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:33:23.303Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+   "summary": "Researchers studied state tracking in multimodal large language models using graph reasoning tasks to see if models depend only on the final state. They introduced final-state sufficiency and a controlled test using matched histories with reversed update orders. All seven tested models violated final-state sufficiency when update histories resulted in the complete graph on four nodes. Even when accuracy remained perfect across different update orders, the correct-answer margin often varied.",
+   "impact": "This research suggests that developers and security teams evaluating multimodal LLMs should look beyond simple accuracy metrics. By measuring correct-answer margins across different update orders that reach the same state, evaluators can better uncover underlying biases in model reasoning.",
+   "keyPoints": [
+    "Final-state sufficiency requires that once a final state is reached, the answer distribution depends solely on that state.",
+    "All seven tested models violated final-state sufficiency for complete graphs on four nodes because their margins depended on update order.",
+    "For Qwen3-VL-8B and Gemma-4-12B, accuracy was often perfect under both orders, yet the correct-answer margin still depended on the order.",
+    "Activation patching transferred 80 to 96 percent of the order effect between histories in both models."
+   ]
+  },
+  "km": {
+   "title": "ការយល់ដឹងពីការតាមដានស្ថានភាពនៅក្នុង Multimodal LLMs៖ ការសិក្សាអំពីភាពគ្រប់គ្រាន់នៃស្ថានភាពចុងក្រោយក្នុងការហេតុផលក្រាហ្វ",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាពីការតាមដានស្ថានភាពនៅក្នុងម៉ូដែលភាសាខ្នាតធំ multimodal ដោយប្រើប្រាស់ភារកិច្ចហេតុផលក្រាហ្វដើម្បីមើលថាតើម៉ូដែលពឹងផ្អែកលើស្ថានភាពចុងក្រោយតែប៉ុណ្ណោះដែរឬទេ។ ពួកគេបានណែនាំពីភាពគ្រប់គ្រាន់នៃស្ថានភាពចុងក្រោយ និងការធ្វើតេស្តគ្រប់គ្រងដោយប្រើប្រាស់ប្រវត្តិដែលបានផ្គូផ្គងជាមួយលំដាប់បច្ចុប្បន្នភាពបញ្ច្រាស។ ម៉ូដែលទាំងប្រាំពីរដែលបានធ្វើតេស្តទាំងអស់បានបំពានលើភាពគ្រប់គ្រាន់នៃស្ថានភាពចុងក្រោយនៅពេលដែលប្រវត្តិបច្ចុប្បន្នភាពបណ្តាលឱ្យមានក្រាហ្វពេញលេញនៅលើโหนดបួន។ សូម្បីតែពេលដែលភាពត្រឹមត្រូវនៅតែល្អឥតខ្ចោះនៅទូទាំងលំដាប់បច្ចុប្បន្នភាពផ្សេងគ្នា ក៏រឹមចម្លើយត្រឹមត្រូវច្រើនតែប្រែប្រួលដែរ។",
+   "impact": "ការស្រាវជ្រាវនេះបង្ហាញថាអ្នកអភិវឌ្ឍន៍និងក្រុមសន្តិសុខដែលវាយតម្លៃ multimodal LLMs គួរតែមើលរំលងរង្វាស់ភាពត្រឹមត្រូវសាមញ្ញ។ តាមរយៈការវាស់វែងរឹមចម្លើយត្រឹមត្រូវនៅទូទាំងលំដាប់បច្ចុប្បន្នភាពផ្សេងគ្នាដែលទៅដល់ស្ថានភាពដូចគ្នា អ្នកវាយតម្លៃអាចបង្ហាញពីលំអៀងមូលដ្ឋាននៅក្នុងហេតុផលរបស់ម៉ូដែលបានប្រសើរជាងមុន។",
+   "keyPoints": [
+    "ភាពគ្រប់គ្រាន់នៃស្ថានភាពចុងក្រោយទាមទារថាពេលដែលស្ថានភាពចុងក្រោយត្រូវបានឈានដល់ ការចែកចាយចម្លើយពឹងផ្អែកលើស្ថានភាពនោះតែប៉ុណ្ណោះ។",
+    "ម៉ូដែលទាំងប្រាំពីរដែលបានធ្វើតេស្តបានបំពានលើភាពគ្រប់គ្រាន់នៃស្ថានភាពចុងក្រោយសម្រាប់ក្រាហ្វពេញលេញនៅលើโหนดបួនព្រោះរឹមរបស់ពួកគេពឹងផ្អែកលើលំដាប់បច្ចុប្បន្នភាព។",
+    "សម្រាប់ Qwen3-VL-8B និង Gemma-4-12B ភាពត្រឹមត្រូវគឺល្អឥតខ្ចោះជាញឹកញាប់ក្រោមលំដាប់ទាំងពីរ ប៉ុន្តែរឹមចម្លើយត្រឹមត្រូវនៅតែពឹងផ្អែកលើលំដាប់។",
+    "ការបិទភ្ជាប់សកម្មភាពបានផ្ទេរ ៨០ ដល់ ៩៦ ភាគរយនៃឥទ្ធិពលលំដាប់រវាងប្រវត្តិនៅក្នុងម៉ូដែលទាំងពីរ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "理解多模态大语言模型中的状态追踪：图推理中最终状态充分性研究",
+   "summary": "研究人员使用图推理任务研究了多模态大语言模型中的状态追踪，以观察模型是否仅依赖于最终状态。他们引入了最终状态充分性概念，并使用顺序相反的匹配历史记录进行了受控测试。当更新历史导致四个节点上的完全图时，测试的所有七个模型都违反了最终状态充分性。即使在不同的更新顺序下准确率保持完美，正确答案的边际效益也经常会发生变化。",
+   "impact": "这项研究表明，评估多模态大语言模型的开发人员和安全团队应该超越简单的准确率指标。通过测量达到相同状态的不同更新顺序下的正确答案边际，评估人员可以更好地揭示模型推理中潜在的偏差。",
+   "keyPoints": [
+    "最终状态充分性要求一旦达到最终状态，答案分布应完全取决于该状态。",
+    "由于边际取决于更新顺序，测试的所有七个模型在四个节点的完全图上都违反了最终状态充分性。",
+    "对于 Qwen3-VL-8B 和 Gemma-4-12B，在两种顺序下准确率通常都是完美的，但正确答案的边际仍然取决于顺序。",
+    "激活补丁在两个模型的不同历史之间转移了 80% 到 96% 的顺序效应。"
+   ]
+  },
+  "ko": {
+   "title": "멀티모달 대형 언어 모델의 상태 추적 이해: 그래프 추론에서의 최종 상태 충족성 연구",
+   "summary": "연구원들은 모델이 최종 상태에만 의존하는지 확인하기 위해 그래프 추론 작업을 사용하여 멀티모달 대형 언어 모델의 상태 추적을 연구했습니다. 그들은 최종 상태 충족성과 업데이트 순서가 반대인 일치하는 기록을 사용한 통제 테스트를 도입했습니다. 업데이트 기록이 4개 노드의 완전한 그래프를 생성할 때 테스트된 7개 모델 모두 최종 상태 충족성을 위반했습니다. 서로 다른 업데이트 순서에서도 정확도가 완벽하게 유지되는 경우에도 정답 마진은 종종 달라졌습니다.",
+   "impact": "이번 연구는 멀티모달 LLM을 평가하는 개발자와 보안 팀이 단순한 정확도 지표를 넘어서야 함을 시사합니다. 동일한 상태에 도달하는 서로 다른 업데이트 순서에 걸쳐 정답 마진을 측정함으로써 평가자는 모델 추론의 근본적인 편향을 더 잘 파악할 수 있습니다.",
+   "keyPoints": [
+    "최종 상태 충족성은 최종 상태에 도달하면 답변 분포가 해당 상태에만 의존해야 한다는 것을 요구합니다.",
+    "테스트된 7개 모델 모두 마진이 업데이트 순서에 따라 달라지기 때문에 4개 노드의 완전한 그래프에서 최종 상태 충족성을 위반했습니다.",
+    "Qwen3-VL-8B 및 Gemma-4-12B의 경우 두 순서 모두에서 정확도가 완벽한 경우가 많았지만 정답 마진은 여전히 순서에 따라 달라졌습니다.",
+    "활성화 패칭은 두 모델의 기록 간에 순서 효과의 80~96%를 전송했습니다."
+   ]
+  }
+ }
+}

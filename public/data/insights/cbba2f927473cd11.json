@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cbba2f927473cd11",
+ "contentHash": "57f40c29e8746472",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T17:33:35.540Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Modeling Longitudinal Patient States with an EHR World Model",
+   "summary": "Researchers introduced EHR-State, a medical world model with over one billion parameters designed to represent evolving patient states and predict clinical outcomes using longitudinal electronic health records. The model uses a semantics-aware event tokenizer and a causal Transformer trained in two stages on MIMIC-IV and eICU. Evaluated across 150 clinical tasks, EHR-State achieved the highest AUROC on 110 tasks and demonstrated generalization across three external settings.",
+   "impact": "This research could provide developers and researchers with a powerful tool for predicting clinical outcomes and measurements from complex electronic health records. The model's ability to generalize to external settings may improve predictive accuracy across diverse medical environments.",
+   "keyPoints": [
+    "EHR-State is an EHR world model with more than 1B parameters.",
+    "It combines a semantics-aware event tokenizer with a causal Transformer.",
+    "Trained on MIMIC-IV and eICU using self-supervised trajectory modeling and multitask predictive learning.",
+    "Achieved the highest AUROC on 110 out of 150 evaluated clinical tasks."
+   ]
+  },
+  "km": {
+   "title": "ការគំរូស្ថានភាពអ្នកជំងឺតាមរយៈពេលវេលាជាមួយ EHR World Model",
+   "summary": "អ្នកស្រាវជ្រាវបានដាក់បង្ហាញ EHR-State ដែលជាគំរូពិភពលោកផ្នែកវេជ្ជសាស្ត្រដែលមានប៉ារ៉ាម៉ែត្រជាងមួយពាន់លាន ដើម្បីតំណាងឱ្យស្ថានភាពអ្នកជំងឺដែលវិវត្ត និងព្យាករណ៍ពីលទ្ធផលគ្លីនិកដោយប្រើកំណត់ត្រាសុខភាពអេឡិចត្រូនិកតាមរយៈពេលវេលា។ គំរូនេះប្រើប្រាស់ឧបករណ៍សម្គាល់ព្រឹត្តិការណ៍ដែលដឹងពីអត្ថន័យ និង Causal Transformer ដែលត្រូវបានបណ្តុះបណ្តាលលើ MIMIC-IV និង eICU។ វាទទួលបាន AUROC ខ្ពស់បំផុតលើកិច្ចការចំនួន ១១០ ក្នុងចំណោមកិច្ចការគ្លីនិកចំនួន ១៥០។",
+   "impact": "ការស្រាវជ្រាវនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវនូវឧបករណ៍ដ៏មានឥទ្ធិពលសម្រាប់ការទស្សន៍ទាយលទ្ធផលគ្លីនិកពីកំណត់ត្រាសុខភាពអេឡិចត្រូនិកដ៏ស្មុគស្មាញ។",
+   "keyPoints": [
+    "EHR-State គឺជាគំរូពិភពលោក EHR ដែលមានប៉ារ៉ាម៉ែត្រជាង ១ ពាន់លាន។",
+    "វាបញ្ចូលគ្នានូវកម្មវិធីសម្គាល់ព្រឹត្តិការណ៍ និង Causal Transformer ។",
+    "បានទទួល AUROC ខ្ពស់បំផុតលើកិច្ចការចំនួន ១១០ ក្នុងចំណោមកិច្ចការចំនួន ១៥០។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用 EHR 世界模型对纵向患者状态进行建模",
+   "summary": "研究人员推出了 EHR-State，这是一个拥有超过 10 亿参数的医疗世界模型，旨在利用纵向电子健康记录来表示不断变化的患者状态并预测临床结果。该模型结合了语义感知事件分词器和因果 Transformer，在 MIMIC-IV 和 eICU 上进行了两阶段训练。在 150 项临床任务的评估中，EHR-State 在 110 项任务上取得了最高的 AUROC。",
+   "impact": "这项研究可以为开发人员和研究人员提供一个强大的工具，用于根据复杂的电子健康记录预测临床结果和测量结果。该模型泛化到外部环境的能力可能会提高不同医疗环境中的预测准确性。",
+   "keyPoints": [
+    "EHR-State 是一个拥有超过 10 亿参数的 EHR 世界模型。",
+    "它结合了语义感知事件分词器与因果 Transformer。",
+    "在 MIMIC-IV 和 eICU 上进行了自我监督轨迹建模和多任务预测学习训练。",
+    "在 150 个评估临床任务中的 110 个任务上实现了最高 AUROC。"
+   ]
+  },
+  "ko": {
+   "title": "EHR 월드 모델을 사용한 종단적 환자 상태 모델링",
+   "summary": "연구원들은 종단적 전자의무기록을 사용하여 진화하는 환자 상태를 나타내고 임상 결과를 예측하도록 설계된 10억 개 이상의 파라미터를 가진 의료 월드 모델인 EHR-State를 소개했습니다. 이 모델은 시의성 인식 이벤트 토크나이저와 인과적 Transformer를 결합하여 MIMIC-IV 및 eICU에서 훈련되었습니다. 150개의 임상 작업에서 평가된 EHR-State는 110개의 작업에서 가장 높은 AUROC를 달성했습니다.",
+   "impact": "이 연구는 개발자와 연구원들에게 복잡한 전자의무기록에서 임상 결과와 측정을 예측할 수 있는 강력한 도구를 제공할 수 있습니다. 외부 환경으로 일반화되는 모델의 능력은 다양한 의료 환경에서 예측 정확도를 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "EHR-State는 10억 개 이상의 파라미터를 가진 EHR 월드 모델입니다.",
+    "의미 인식 이벤트 토크나이저와 인과적 Transformer를 결합합니다.",
+    "MIMIC-IV 및 eICU에서 자기 지도 궤적 모델링 및 다중 작업 예측 학습을 통해 훈련되었습니다.",
+    "150개의 평가된 임상 작업 중 110개에서 가장 높은 AUROC를 달성했습니다."
+   ]
+  }
+ }
+}
