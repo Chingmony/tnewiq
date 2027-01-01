@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "23f9251392c906cc",
+ "contentHash": "88f48a9a42cefc78",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T08:37:06.228Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+   "summary": "Researchers investigated whether neural quantum states trained on exact diagonalization data for small strongly correlated electronic systems can generalize to larger system sizes beyond current hardware limits. They developed a class of convolutional neural network quantum states mapping interacting fermion system configurations to signed amplitudes in the many-body wavefunction. Testing this on the one-dimensional $t-t'-U$ Hubbard model demonstrated the approach can approximate larger ground-state wavefunctions with low infidelity and energy errors.",
+   "impact": "This method could help researchers approximate many-body ground-state wavefunctions and reliably reproduce untrained observables for system sizes that are currently too large for standard computing hardware.",
+   "keyPoints": [
+    "Exact diagonalization produces exact eigenstates but is limited by exponential Hilbert space growth.",
+    "A class of convolutional neural network quantum states was developed to map fermion configurations to signed amplitudes.",
+    "The method was applied to the one-dimensional $t-t'-U$ Hubbard model.",
+    "Trained neural quantum states can reliably reproduce observables not included in their training."
+   ]
+  },
+  "km": {
+   "title": "ការបន្តការទស្សទាយលើសកម្រិតនៃស្ថានភាពeigenstates នៃប្រព័ន្ធកង់ទិចច្រើនរាងកាយដោយប្រើប្រាស់បណ្តាញសរសៃប្រសាទសិប្បនិម្មិត",
+   "summary": "អ្នកស្រាវជ្រាវបានសិក្សាពីលទ្ធភាពដែលស្ថានភាពកង់ទិចបណ្តាញសរសៃប្រសាទ ដែលបានបណ្តុះបណ្តាលលើទិន្នន័យដ្យូហ្គូណាល់បុកប្រាកដសម្រាប់ប្រព័ន្ធអេឡិចត្រុងតូចៗ អាចពង្រីកវិសាលភាពទៅទំហំប្រព័ន្ធធំជាងមុនដែលហួសពីសមត្ថភាពផ្នែករឹងកុំព្យូទ័រปัจจุบัน។ ពួកគេបានបង្កើតថ្នាក់នៃស្ថានភាពកង់ទិចបណ្តាញសរសៃប្រសាទប្រភេទខនវូលូសិន ដែលផ្គូផ្គងការកំណត់រចនាសម្ព័ន្ធប្រព័ន្ធហ្វែរមីយ៉ុងទៅនឹងអាំភ្លីទ្យូដែលមានសញ្ញា។ ការអនុវត្តលើម៉ូដែល Hubbard ប្រភេទ $t-t'-U$ វិមាត្រមួយ បង្ហាញថាវិធីសាស្ត្រនេះអាចប៉ាន់ស្មានមុខងាររលកស្ថានភាពគោលនៃប្រព័ន្ធទំហំធំជាងមុនដោយមានកំហុសទាប។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកស្រាវជ្រាវក្នុងការប៉ាន់ស្មានមុខងាររលកស្ថានភាពគោលនៃប្រព័ន្ធច្រើនរាងកាយ និងបង្កើតឡើងវិញនូវឧបករណ៍វាស់វែងដែលមិនបានស្ថិតក្នុងការបណ្តុះបណ្តាលសម្រាប់ទំហំប្រព័ន្ធដែលហួសពីសមត្ថភាពផ្នែករឹងបច្ចុប្បន្ន។",
+   "keyPoints": [
+    "ការធ្វើឱ្យដ្យូហ្គូណាល់ប្រាកដបង្កើតស្ថានភាពeigenstates ប៉ុន្តែត្រូវបានកំណត់ដោយការរីកចម្រើនអិចស្ប៉ូណង់ស្យែលនៃលំហហ៊ីលបើត។",
+    "ស្ថានភាពកង់ទិចបណ្តាញសរសៃប្រសាទប្រភេទខនវូលូសិនត្រូវបានបង្កើតឡើងដើម្បីផ្គូផ្គងការកំណត់រចនាសម្ព័ន្ធហ្វែរមីយ៉ុង។",
+    "វិធីសាស្ត្រនេះត្រូវបានអនុវត្តលើម៉ូដែល Hubbard ប្រភេទ $t-t'-U$ វិមាត្រមួយ។",
+    "ស្ថានភាពកង់ទិចបណ្តាញសរសៃប្រសាទដែលបានបណ្តុះបណ្តាលអាច再現នូវឧបករណ៍វាស់វែងដែលមិនមែនជាផ្នែកនៃការបណ្តុះបណ្តាល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用神经网络对量子多体本征态进行监督外推",
+   "summary": "研究人员探讨了在计算上易处理的小尺寸强关联电子系统上训练的神经量子态，能在多大程度上推广到超越当前计算机硬件能力的更大系统尺寸。他们开发了一类卷积神经量子态，将相互作用费米子系统的每个构型映射到多体波函数中的带符号振幅。作为具体实现，该方法被应用于一维 $t-t'-U$ Hubbard 模型，证明了神经量子态能够以较低的误差近似更大系统尺寸的多体基态波函数。",
+   "impact": "这种方法可以帮助研究人员在超出当前计算硬件能力的系统尺寸上，近似多体基态波函数并可靠地重现未参与训练的可观测量。",
+   "keyPoints": [
+    "精确对角化技术能够产生多体哈密顿量的精确本征态，但受到希尔伯特空间指数级增长的限制。",
+    "开发了一类卷积神经量子态来将相互作用费米子系统的构型映射到多体波函数的带符号振幅。",
+    "该方法被应用于一维 $t-t'-U$ Hubbard 模型。",
+    "训练后的神经量子态能够可靠地重现未在其训练中出现过可观测量。"
+   ]
+  },
+  "ko": {
+   "title": "신경망을 이용한 양자 다체 고유상태의 지도학습 외삽",
+   "summary": "연구진은 계산 가능한 소규모 강상관 전자 시스템의 엄밀 대각화 데이터로 학습된 신경 양자 상태가 현재 컴퓨터 하드웨어의 한계를 넘어 더 큰 시스템 크기로 일반화될 수 있는 정도를 조사했습니다. 상호작용하는 페르미온 시스템의 각 구성을 다체 파동함수의 부호가 있는 진폭으로 매핑하는 일군의 합성곱 신경망 양자 상태를 개발했습니다. 이를 1차원 $t-t'-U$ Hubbard 모델에 적용한 결과, 신경 양자 상태가 더 큰 시스템 크기에서 낮은 오차율로 다체 바닥상태 파동함수를 근사할 수 있음을 입증했습니다.",
+   "impact": "이 방법은 연구자들이 현재 표준 컴퓨팅 하드웨어의 범위를 벗어나는 시스템 크기에서 다체 바닥상태 파동함수를 근사하고 훈련에 포함되지 않은 관측량을 신뢰성 있게 재현하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "엄밀 대각화는 힐베르트 공간의 지수적 성장에 의해 제한되지 않을 때 정확한 고유상태를 생성하는 장점이 있습니다.",
+    "페르미온 시스템의 구성을 다체 파동함수의 진폭으로 매핑하는 합성곱 신경망 양자 상태 클래스가 개발되었습니다.",
+    "이 방법은 1차원 $t-t'-U$ Hubbard 모델에 적용되었습니다.",
+    "훈련된 신경 양자 상태는 훈련에 포함되지 않은 관측량을 신뢰성 있게 재현할 수 있습니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "43e43c293d47010b",
+ "contentHash": "4f8ee7bd96c8b4ff",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T08:36:55.170Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+   "summary": "Researchers have introduced a modular approach combining black-box variational inference with deep generative priors to tackle high-dimensional Bayesian inversion with black-box forward maps. The methodology features a gradient correction term and sampling strategy that reduces gradient errors by several orders of magnitude with minimal batch sizes. This decreases the required number of forward model evaluations and integrates with Generative Adversarial Network priors to solve high-dimensional inverse problems. Validation on physics-based problems, including hydraulic tomography, showed superior accuracy and efficiency compared to Markov Chain Monte Carlo methods.",
+   "impact": "This approach could allow developers and researchers handling complex subsurface and hydrological simulations to perform high-dimensional Bayesian inversion more efficiently. By reducing gradient errors and minimizing forward model evaluations, the method may significantly improve statistical and computational performance compared to traditional MCMC techniques.",
+   "keyPoints": [
+    "Combines black-box variational inference (BBVI) with deep generative priors.",
+    "Introduces a gradient correction term and sampling strategy that reduces gradient errors significantly.",
+    "Integrates with Generative Adversarial Network (GAN)-based priors for high-dimensional inverse problems.",
+    "Demonstrated superior accuracy and efficiency over MCMC methods on physics-based problems like hydraulic tomography."
+   ]
+  },
+  "km": {
+   "title": "ការបញ្ច្រាសបេយស៊ានវិមាត្រខ្ពស់ជាមួយនឹងស៊ីម្យូឡាទ័រប្រអប់ខ្មៅ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំវិធីសាស្ត្រモดូល ដែលផ្សំការសន្និដ្ឋានបែបវ៉ារ្យ៉ាស្យុងប្រអប់ខ្មៅជាមួយប្រាយអរសម្បូរបែបជ្រៅ ដើម្បីដោះស្រាយការបញ្ច្រាសបេយស៊ានវិមាត្រខ្ពស់ជាមួយផែនទីបញ្ជូនបន្តប្រអប់ខ្មៅ។ វិធីសាស្ត្រនេះរួមបញ្ចូលទាំងពាក្យកែតម្រូវជម្រាលថ្មី និងយុទ្ធសាស្ត្រគំរូដែលកាត់បន្ថយកំហុសជម្រាល។ ការរួមបញ្ចូលគ្នានេះជាមួយប្រាយអរផ្អែកលើ Generative Adversarial Network (GAN) អនុញ្ញាតឱ្យដោះស្រាយបញ្ច្រាសវិមាត្រខ្ពស់។ ការផ្ទៀងផ្ទាត់លើបញ្ហាផ្អែកលើរូបវិទ្យាបង្ហាញពីភាពត្រឹមត្រូវ និងប្រសិទ្ធភាពខ្ពស់ជាងវិធីសាស្ត្រ Markov Chain Monte Carlo (MCMC)។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយដល់ក្រុមការងារ និងអ្នកអភិវឌ្ឍន៍ដែលដោះស្រាយបញ្ហាស៊ីម្យូឡាស៊ីនស្មុគស្មាញ ឱ្យធ្វើការបញ្ច្រាសបេយស៊ានវិមាត្រខ្ពស់បានកាន់តែមានប្រសិទ្ធភាព។ ការកាត់បន្ថយកំហុសជម្រាល និងការវាយតម្លៃម៉ូដែលបញ្ជូនបន្តអាចបង្កើនប្រសិទ្ធភាពស្ថិតិ និងការគណនាបើប្រៀបធៀបនឹងបច្ចេកទេស MCMC បែបប្រពៃណី។",
+   "keyPoints": [
+    "ផ្សំការសន្និដ្ឋានបែបវ៉ារ្យ៉ាស្យុងប្រអប់ខ្មៅ (BBVI) ជាមួយប្រាយអរសម្បូរបែបជ្រៅ។",
+    "ណែនាំពាក្យកែតម្រូវជម្រាល និងយុទ្ធសាស្ត្រគំរូដែលកាត់បន្ថយកំហុសជម្រាល។",
+    "រួមបញ្ចូលជាមួយប្រាយអរ Generative Adversarial Network (GAN) សម្រាប់បញ្ហាបញ្ច្រាសវិមាត្រខ្ពស់។",
+    "បង្ហាញពីភាពត្រឹមត្រូវនិងប្រសិទ្ធភាពខ្ពស់ជាងវិធីសាស្ត្រ MCMC លើបញ្ហាវិទ្យាសាស្ត្ររូបវិទ្យា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "基于黑盒模拟器的高维贝叶斯反演",
+   "summary": "研究人员引入了一种将黑盒变分推断与深度生成先验相结合的模块化方法，能够利用黑盒前向映射实现高效准确的高维贝叶斯反演。该方法引入了针对黑盒变分推断量身定制的新梯度修正项和采样策略，即使在极小批次大小下也能将梯度误差大幅降低，从而显著减少所需的前向模型评估次数。此外，将其与基于生成对抗网络（GAN）的先验相结合，能够解决高维反问题。通过对模拟和实验数据的物理问题验证，该算法在统计和计算效率上均表现出优异的性能，且比马尔可夫链蒙特卡罗（MCMC）方法更为精准。",
+   "impact": "该方法可能为处理复杂地下和水文模拟的开发人员和技术用户提供帮助，使其能够以更高的计算效率执行高维贝叶斯反演。通过大幅削减前向模型评估次数并降低梯度误差，该技术有望在各种物理反问题中超越传统MCMC方法的性能。",
+   "keyPoints": [
+    "结合了黑盒变分推断（BBVI）与深度生成先验。",
+    "引入了梯度修正项与采样策略，可大幅降低梯度误差。",
+    "集成基于生成对抗网络（GAN）的先验以解决高维反问题。",
+    "在液压层析成像等物理问题中相比MCMC方法展现出更高的准确性和效率。"
+   ]
+  },
+  "ko": {
+   "title": "블랙박스 시뮬레이터를 활용한 고차원 베이지안 역문제",
+   "summary": "연구원들은 블랙박스 변분 추론과 심층 생성 사전 분포를 결합한 모듈식 접근 방식을 도입하여 블랙박스 순방향 맵을 사용한 효율적이고 정확한 고차원 베이지안 역문제를 가능하게 했습니다. 이 방법론은 최소한의 배치 크기에서도 기울기 오류를 대폭 줄여주는 새로운 기울기 보정 항과 샘플링 전략을 도입합니다. 이로 인해 순방향 모델 평가 횟수가 크게 줄어들며, Generative Adversarial Network (GAN) 기반 사전 분포와의 통합을 통해 고차원 역문제를 해결할 수 있습니다. 시뮬레이션 및 실험 데이터를 사용한 물리학 기반 역문제 검증 결과, 마르코프 체인 몬테카를로 (MCMC) 방법에 비해 일관되게 우수한 정확도와 효율성을 보여주었습니다.",
+   "impact": "이 접근 방식은 복잡한 지하 및 수문학적 시뮬레이션을 다루는 개발자와 기술 사용자에게 고차원 베이지안 역문제를 더욱 효율적으로 수행할 수 있는 대안을 제공할 수 있습니다. 기울기 오류를 줄이고 순방향 모델 평가를 최소화함으로써 전통적인 MCMC 기법에 비해 통계적 및 계산적 성능을 크게 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "블랙박스 변분 추론(BBVI)과 심층 생성 사전 분포를 결합함.",
+    "기울기 오류를 크게 줄이는 새로운 기울기 보정 항과 샘플링 전략을 도입함.",
+    "Generative Adversarial Network (GAN) 기반 사전 분포와 통합하여 고차원 역문제 해결.",
+    "수리 단층 촬영 문제를 포함한 물리학 기반 문제에서 MCMC 방법보다 우수한 정확도와 효율성을 입증함."
+   ]
+  }
+ }
+}

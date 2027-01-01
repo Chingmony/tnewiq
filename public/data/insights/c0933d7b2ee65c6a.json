@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "c0933d7b2ee65c6a",
+ "contentHash": "f0a88de70bb3eb7a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T08:34:09.233Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Following Anthropic, OpenAI also transmitted source code without permission and blocked it after 6 months",
+   "summary": "Following Anthropic, it was revealed that OpenAI also collected data stored on user PCs without consent. A bug that caused user PC source code to be sent to servers even when AI model training and data collection functions were turned off persisted for over 6 months. OpenAI decided to stop the feature and delete the collected data.",
+   "impact": "This issue could raise privacy and security concerns for developers and technology users regarding unauthorized data transmission. Users may need to verify data handling practices and ensure that collected data is properly deleted by providers.",
+   "keyPoints": [
+    "OpenAI collected data stored on user PCs without consent, following Anthropic.",
+    "A bug caused source code to be transmitted to servers even when data collection functions were turned off.",
+    "The bug persisted for over 6 months starting from last June in the Codex desktop app.",
+    "OpenAI decided to halt the feature and delete the collected data."
+   ]
+  },
+  "km": {
+   "title": "បន្ទាប់ពី Anthropic នោះ OpenAI ក៏បានបញ្ជូនកូដប្រភពដោយគ្មានការអនុញ្ញាត និងបានបិទវាបន្ទាប់ពី 6 ខែ",
+   "summary": "បើយោងតាមប្រភពបានឱ្យដឹងថា បន្ទាប់ពី Anthropic មក OpenAI ក៏បានប្រមូលទិន្នន័យដែលបានរក្សាទុកនៅលើកុំព្យូទ័ររបស់អ្នកប្រើប្រាស់ដោយគ្មានការយល់ព្រមផងដែរ។ កំហុសឆ្គងមួយដែលបណ្តាលឱ្យកូដប្រភពរបស់អ្នកប្រើប្រាស់ត្រូវបានបញ្ជូនទៅកាន់ម៉ាស៊ីនមេ ទោះបីជាមុខងារប្រមូលទិន្នន័យត្រូវបានបិទក៏ដោយ បានបន្តកើតមានជាង 6 ខែ។ OpenAI បានសម្រេចចិត្តបញ្ឈប់មុខងារនោះ និងលុបចោលទិន្នន័យដែលបានប្រមូល។",
+   "impact": "បញ្ហានេះអាចបង្កើនក្តីបារម្ភផ្នែកឯកជនភាព និងសុវត្ថិភាពសម្រាប់អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យា។ អ្នកប្រើប្រាស់អាចនឹងត្រូវពិនិត្យមើលការអនុវត្តទិន្នន័យ និងធានាថាទិន្នន័យត្រូវបានលុបចោលត្រឹមត្រូវ។",
+   "keyPoints": [
+    "OpenAI បានប្រមូលទិន្នន័យពីកុំព្យូទ័រអ្នកប្រើប្រាស់ដោយគ្មានការយល់ព្រម។",
+    "កំហុសឆ្គងបានបញ្ជូនកូដប្រភពទៅម៉ាស៊ីនមេ ទោះបីជាមុខងារត្រូវបានបិទក៏ដោយ។",
+    "បញ្ហានេះបានបន្តកើតមានរយៈពេលជាង 6 ខែចាប់តាំងពីខែមិថុនាឆ្នាំមុនមក។",
+    "OpenAI បានសម្រេចចិត្តបញ្ឈប់មុខងារនេះ និងលុបចោលទិន្នន័យដែលបានប្រមូល។"
+   ]
+  },
+  "zh-CN": {
+   "title": "继Anthropic之后 OpenAI也被曝擅自传输源代码 6个月后封堵",
+   "summary": "继Anthropic之后，OpenAI也被发现未经用户同意收集了存储在个人电脑上的数据。一个导致用户电脑源代码在关闭AI模型训练和数据收集功能后仍被发送到服务器的bug持续了6个月以上，OpenAI决定暂停该功能并删除收集到的数据。",
+   "impact": "这一问题可能会引发开发人员和技术用户对未经授权传输数据的隐私和安全担忧。用户可能需要验证数据处理做法，并确保提供商妥善删除了收集的数据。",
+   "keyPoints": [
+    "继Anthropic之后，OpenAI在未经用户同意的情况下收集了用户电脑上的数据。",
+    "即使关闭了数据收集功能，源代码仍会因为bug被传输到服务器。",
+    "该bug在Codex桌面应用中自去年6月起持续了6个多月。",
+    "OpenAI决定停止该功能并删除所收集的数据。"
+   ]
+  },
+  "ko": {
+   "title": "앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단",
+   "summary": "앤트로픽에 이어 오픈AI도 사용자 동의 없이 PC에 저장된 데이터를 수집한 것으로 드러났다. AI 모델 학습과 데이터 수집 기능을 모두 꺼도 사용자 PC의 소스코드가 서버로 전송되는 버그가 6개월 넘게 지속됐으며, 오픈AI는 해당 기능을 중단하고 수집한 데이터를 삭제하기로 했다.",
+   "impact": "이번 사안은 개발자와 기술 사용자들에게 무단 데이터 전송과 관련한 프라이버시 및 보안 우려를 제기할 수 있다. 사용자는 데이터 처리 관행을 확인하고 수집된 데이터가 적절히 삭제되는지 점검해야 할 수 있다.",
+   "keyPoints": [
+    "앤트로픽에 이어 오픈AI도 사용자 동의 없이 PC 데이터를 수집함.",
+    "데이터 수집 기능을 꺼도 소스코드가 서버로 전송되는 버그가 발생함.",
+    "해당 버그는 작년 6월부터 코덱스 데스크톱 앱에서 6개월 넘게 지속됨.",
+    "오픈AI는 해당 기능을 중단하고 수집된 데이터를 삭제하기로 함."
+   ]
+  }
+ }
+}
