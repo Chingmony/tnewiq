@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "2798ef1740f50d8f",
+ "contentHash": "0d72217d744be6ce",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:49:07.228Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+   "summary": "Researchers have introduced CD-Spec, a training-free and algorithmically lossless cross-block self-speculative trajectory pipeline designed for continuous diffusion and flow language models. The method uses interim predictions from active blocks as provisional prefixes to advance future blocks simultaneously in a single packed forward pass. It achieves average decoding speedups ranging from 1.50x to 4.94x across various model configurations and benchmarks without changing the native sampling rule.",
+   "impact": "This approach could allow developers and users to significantly accelerate continuous diffusion language model inference speeds without compromising generation quality or altering native sampling rules.",
+   "keyPoints": [
+    "CD-Spec is a training-free, algorithmically lossless cross-block self-speculative trajectory pipeline for CDLMs.",
+    "It uses interim predicted token sequences as provisional prefixes to advance active and future blocks together.",
+    "The pipeline achieves a 1.50x to 4.94x average decoding speedup across four models and benchmarks."
+   ]
+  },
+  "km": {
+   "title": "CD-Spec៖ ការឌិកូដស្វ័យប្រវត្តិឆ្លងប្លុកដោយគ្មានការបាត់បង់សម្រាប់គំរូភាសាចែកចាយបន្តបន្ទាប់",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ CD-Spec ដែលជាបំពង់បង្ហូរគន្លងស្វ័យប្រវត្តិឆ្លងប្លុកដោយគ្មានការបាត់បង់កម្រិតក្បួនដោះស្រាយ និងមិនទាមទារការបណ្តុះបណ្តាលសម្រាប់គំរូភាសាចែកចាយបន្តបន្ទាប់។ វិធីសាស្ត្រនេះប្រើប្រាស់ការព្យាករណ៍បណ្តោះអាសន្នពីប្លុកសកម្មជាបុព្វបទបណ្តោះអាសន្នដើម្បីជំរុញប្លុកអនាគតក្នុងពេលដំណាលគ្នា។ វាសម្រេចបានល្បឿនឌិកូដលឿនជាងមុនពី ១.៥០ដង ដល់ ៤.៩៤ដង នៅលើការកំណត់រចនាសម្ព័ន្ធគំរូ និងការវាស់ស្ទង់ផ្សេងៗ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយឱ្យអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បង្កើនល្បឿននៃការទាញសេចក្តីសន្និដ្ឋានរបស់គំរូភាសាចែកចាយបន្តបន្ទាប់យ៉ាងខ្លាំងដោយមិនបាត់បង់គុណភាព។",
+   "keyPoints": [
+    "CD-Spec គឺជាបំពង់បង្ហូរគន្លងស្វ័យប្រវត្តិឆ្លងប្លុកដែលគ្មានការបាត់បង់ និងមិនទាមទារការបណ្តុះបណ្តាល។",
+    "វាប្រើប្រាស់លំដាប់ថូខឹនដែលបានព្យាករណ៍ជាមុនជាបុព្វបទបណ្តោះអាសន្ន។",
+    "បំពង់បង្ហូរនេះសម្រេចបានការបង្កើនល្បឿនឌិកូដមធ្យមពី ១.៥០ដង ដល់ ៤.៩៤ដង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "CD-Spec：用于连续扩散语言模型的无损跨块自猜想解码",
+   "summary": "研究人员推出了CD-Spec，这是一种针对连续扩散和流语言模型的无训练、算法无损的跨块自猜想轨迹流水线。该方法利用活动块的中期预测标记序列作为临时前缀，在一个打包的前向传递中同时推进活动块和未来的多个块。在不改变原生采样规则的情况下，它在多种模型配置和基准测试中实现了1.50倍至4.94倍的平均解码加速。",
+   "impact": "这种方法可以帮助开发者和技术用户显著提高连续扩散语言模型的推理速度，同时不会损害生成质量或改变原生采样规则。",
+   "keyPoints": [
+    "CD-Spec是一种针对CDLM的无训练且算法无损的跨块自猜想轨迹流水线。",
+    "它使用中期预测的标记序列作为临时前缀来同时推进区块。",
+    "在四个模型系列和四个基准测试的六种配置中实现了1.50倍到4.94倍的平均解码加速。"
+   ]
+  },
+  "ko": {
+   "title": "CD-Spec: 연속 확산 언어 모델을 위한 무손실 크로스 블록 자체 추측 디코딩",
+   "summary": "연구진은 연속 확산 및 플로우 언어 모델을 위해 훈련이 필요 없고 알고리즘적으로 무손실인 크로스 블록 자체 추측 궤적 파이프라인인 CD-Spec을 선보였습니다. 이 방법은 활성 블록의 중간 예측 토큰 시퀀스를 임시 접두사로 사용하여 단일 패키지 순방향 패스에서 활성 블록과 미래 블록들을 함께 발전시킵니다. 네이티브 샘플링 규칙을 변경하지 않고도 여러 모델 구성 및 벤치마크에서 1.50배에서 4.94배의 평균 디코딩 속도 향상을 달성합니다.",
+   "impact": "이 접근 방식은 개발자와 사용자가 생성 품질을 저하시키거나 네이티브 샘플링 규칙을 변경하지 않고도 연속 확산 언어 모델의 추론 속도를 크게 가속화할 수 있도록 지원할 수 있습니다.",
+   "keyPoints": [
+    "CD-Spec은 CDLM을 위한 훈련이 필요 없는 무손실 크로스 블록 자체 추측 궤적 파이프라인입니다.",
+    "중간에 예측된 토큰 시퀀스를 임시 접두사로 사용하여 활성 블록과 미래 블록을 함께 진행합니다.",
+    "4개의 모델 패밀리와 4개의 벤치마크에서 1.50배~4.94배의 평균 디코딩 속도 향상을 달성합니다."
+   ]
+  }
+ }
+}

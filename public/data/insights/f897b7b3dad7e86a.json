@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "f897b7b3dad7e86a",
+ "contentHash": "eb78b7c4a0ce8518",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:48:54.619Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+   "summary": "Large language model agents deployed in open-ended environments often lack task-specific evaluators, complicating the verification-generation gap. To address this, researchers proposed Meta-Rubrics, a framework that infers natural-language rubrics as reward functions at deployment time. The framework uses a rubric generator and an LLM judge, optimized with reinforcement learning, to assign credit and guide policy behavior. Evaluations in user simulation and data curation showed that Meta-Rubrics outperforms baseline adaptation approaches.",
+   "impact": "This research could help developers improve how large language model agents adapt to open-ended tasks where explicit verifiers are missing. Security teams and technology users may benefit from more reliable evaluation and adaptation mechanisms in complex environments.",
+   "keyPoints": [
+    "Meta-Rubrics infers reward functions represented as natural-language rubrics at deployment time.",
+    "The framework combines a rubric generator and an LLM judge to provide scalar scores and feedback.",
+    "It outperforms non-oracle adaptation methods such as in-context learning and evolutionary search in tested settings."
+   ]
+  },
+  "km": {
+   "title": "Meta-Rubrics: ការរៀនស្វែងរកRubricsនៅពេលដាក់ពង្រាយសម្រាប់ការសម្របខ្លួនតាមភារកិច្ចដែលមានប្រសិទ្ធភាព",
+   "summary": "ភ្នាក់ងារគំរូភាសាខ្នាតធំត្រូវបានដាក់ពង្រាយកាន់តែខ្លាំងឡើងនៅក្នុងបរិយាកាសបើកចំហ ដែលគោលបំណងភារកិច្ចមិនមានការបញ្ជាក់ច្បាស់លាស់។ អ្នកស្រាវជ្រាវបានស្នើឡើងនូវ Meta-Rubrics ដែលជាក្របខ័ណ្ឌមួយដើម្បីอนุមានមុខងាររង្វាន់ជា rubrics ភាសាធម្មជាតិនៅពេលដាក់ពង្រាយ។ ក្របខ័ណ្ឌនេះប្រើប្រាស់ម៉ាស៊ីនបង្កើត rubric និង LLM judge ដើម្បីដឹកនាំឥរិយាបថគោលនយោបាយ។ ការវាយតម្លៃបានបង្ហាញថា Meta-Rubrics ដំណើរការល្អជាងវិធីសាស្ត្រសម្របខ្លួនផ្សេងទៀត។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍កែលម្អរបៀបដែលភ្នាក់ងារគំរូភាសាសម្របខ្លួនទៅនឹងភារកិច្ចបើកចំហដែលគ្មានឧបករណ៍ផ្ទៀងផ្ទាត់ជាក់លាក់។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចទទួលបានអត្ថប្រយោជន៍ពីយន្តការវាយតម្លៃដែលគួរឱ្យទុកចិត្តជាងមុន។",
+   "keyPoints": [
+    "Meta-Rubrics อนุមានមុខងាររង្វាន់ជា rubrics ភាសាធម្មជាតិនៅពេលដាក់ពង្រាយ។",
+    "វាផ្សំម៉ាស៊ីនបង្កើត rubric និង LLM judge ដើម្បីផ្តល់ពិន្ទុនិងមតិកែលម្អ។",
+    "វាដំណើរការល្អជាងវិធីសាស្ត្រសម្របខ្លួនដែលមិនមែនជា oracle ក្នុងស្ថានភាពដែលបានសាកល្បង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Meta-Rubrics：学习在部署时发现评分标准以实现高效的任务适应",
+   "summary": "部署在开放式环境中的大型语言模型智能体常常缺乏特定任务的评估器。为了解决这一问题，研究人员提出了Meta-Rubrics框架，该框架能够在部署时将奖励函数推断为自然语言评分标准。该框架利用评分标准生成器和一个LLM评委，通过强化学习进行联合优化以指导策略行为。在用户模拟和数据整理任务中的评估表明，Meta-Rubrics的表现优于基线适应方法。",
+   "impact": "这项研究可以帮助开发者改进大型语言模型智能体适应缺乏明确验证器的开放式任务的方式。安全团队和技术用户可能会受益于复杂环境中更可靠的评估和适应机制。",
+   "keyPoints": [
+    "Meta-Rubrics在部署时推断表示为自然语言评分标准的奖励函数。",
+    "该框架结合了评分标准生成器和LLM评委来提供标量分数和反馈。",
+    "在测试设置中，它的表现优于上下文学习和进化搜索等非预言机适应方法。"
+   ]
+  },
+  "ko": {
+   "title": "Meta-Rubrics: 효율적인 작업 적응을 위해 배포 시 Rubric을 학습하고 발견하기",
+   "summary": "개방형 환경에 배포되는 거대 언어 모델 에이전트는 작업별 평가기가 부족한 경우가 많습니다. 이를 해결하기 위해 연구진은 배포 시 자연어 rubric 형태로 보상 함수를 추론하는 프레임워크인 Meta-Rubrics를 제안했습니다. 이 프레임워크는 rubric 생성기와 LLM 판사를 사용하여 정책 행동을 유도합니다. 사용자 시뮬레이션 및 데이터 큐레이션 평가에서 Meta-Rubrics는 기준 적응 접근 방식보다 뛰어난 성능을 보였습니다.",
+   "impact": "이 연구는 개발자가 명시적 검증기가 없는 개방형 작업에 거대 언어 모델 에이전트가 적응하는 방식을 개선하는 데 도움을 줄 수 있습니다. 보안 팀과 기술 사용자는 복잡한 환경에서 더욱 신뢰할 수 있는 평가 및 적응 메커니즘의 혜택을 누릴 수 있습니다.",
+   "keyPoints": [
+    "Meta-Rubrics는 배포 시 자연어 rubric으로 표현된 보상 함수를 추론합니다.",
+    "이 프레임워크는 rubric generator와 LLM judge를 결합하여 점수와 피드백을 제공합니다.",
+    "테스트된 설정에서 문맥 내 학습 및 진화적 탐색과 같은 비오라클 적응 접근 방식보다 뛰어난 성능을 발휘합니다."
+   ]
+  }
+ }
+}

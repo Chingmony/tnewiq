@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e8a2c633602d1eb9",
+ "contentHash": "8af75588818ad24e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:50:04.066Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+   "summary": "Researchers introduce an offline decision-optimization paradigm called Return to the Rules, where a coding agent uses pretrained priors to write, test, and evolve a standalone rule policy in program space. Tested on AI-Esport Bench across seven games and 124,568 matches, GPT-6.3 Astra ranked first in all seven games it entered with zero online API cost. Joint code and action-log audits revealed silent zero-exception defects and four specific failure modes in valid code.",
+   "impact": "This approach could offer developers and security teams an inspectable alternative to deep reinforcement learning by using white-box decision strategies. It may help avoid benchmark saturation and reduce online API costs for complex decision-making systems.",
+   "keyPoints": [
+    "The coding agent evolves a standalone rule policy through local practice and log inspection, then freezes the code for zero LLM call real-time play.",
+    "AI-Esport Bench evaluated policies across seven games in four genres over 124,568 matches.",
+    "GPT-6.3 Astra ranked first in all seven games it entered, including a 353-line Honor of Kings policy executing 600 official matches.",
+    "Audits exposed silent zero-exception defects and four failure modes where valid code still loses."
+   ]
+  },
+  "km": {
+   "title": "ត្រឡប់ទៅរកច្បាប់វិញ៖ Black-Box LLMs សំយោគយុទ្ធសាស្ត្រសម្រេចចិត្ត White-Box ដែលវិវត្តខ្លួនឯងនៅលើ AI-Esport Bench",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំគំរូបង្កើនប្រសិទ្ធភាពការសម្រេចចិត្តក្រៅបណ្តាញ ដែលហៅថា Return to the Rules ដែលភ្នាក់ងារសរសេរកូដប្រើប្រាស់ចំណេះដឹងមុនដើម្បីសរសេរ សាកល្បង និងវិវត្តគោលនយោបាយច្បាប់ឯករាជ្យនៅក្នុងលំហកម្មវិធី។ ត្រូវបានសាកល្បងនៅលើ AI-Esport Bench ឆ្លងកាត់ប្រាំពីរហ្គេម និងការប្រកួតចំនួន ១២៤.៥៦៨ GPT-6.3 Astra បានឈរនៅចំណាត់ថ្នាក់លេខមួយក្នុងហ្គេមទាំងប្រាំពីរដែលខ្លួនបានចូលរួមដោយមិនគិតថ្លៃ API លើបណ្តាញ។ ការត្រួតពិនិត្យកូដ និងកំណត់ហេតុសកម្មភាពរួមគ្នាបានបង្ហាញពីពិការភាពស្ងៀមស្ងាត់ និងរបៀបបរាជ័យចំនួនបួននៅក្នុងកូដត្រឹមត្រូវ។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់ឱ្យអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខនូវทางเลือกដែលអាចត្រួតពិនិត្យបានជំនួសឱ្យការរៀនពង្រឹងជ្រៅដោយប្រើប្រាស់យុទ្ធសាស្ត្រសម្រេចចិត្ត white-box ។ វាអាចជួយជៀសវាងការឆ្អែតស្ដង់ដារ និងកាត់បន្ថយការចំណាយ API លើបណ្តាញសម្រាប់ប្រព័ន្ធសម្រេចចិត្តស្មុគស្មាញ។",
+   "keyPoints": [
+    "ភ្នាក់ងារសរសេរកូដវិវត្តគោលនយោបាយច្បាប់ឯករាជ្យតាមរយៈការអនុវត្តក្នុងស្រុក និងការត្រួតពិនិត្យកំណត់ហេតុ មុនពេលបិទកូដសម្រាប់ការលេងតាមពេលវេលាពិតប្រាកដដោយគ្មានការហៅ LLM ។",
+    "AI-Esport Bench បានវាយតម្លៃគោលនយោបាយឆ្លងកាត់ប្រាំពីរហ្គេមក្នុងបួនប្រភេទ និងការប្រកួតចំនួន ១២៤.៥៦៨ ។",
+    "GPT-6.3 Astra បានឈរនៅចំណាត់ថ្នាក់លេខមួយក្នុងហ្គេមទាំងប្រាំពីរដែលខ្លួនបានចូលរួម រួមទាំងគោលនយោបាយ Honor of Kings ចំនួន ៣៥៣ បន្ទាត់ផងដែរ។",
+    "ការត្រួតពិនិត្យបានបង្ហាញពីពិការភាពស្ងៀមស្ងាត់ និងរបៀបបរាជ័យចំនួនបួនដែលកូដត្រឹមត្រូវនៅតែចាញ់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "回归规则：黑盒大语言模型在 AI-Esport Bench 上合成自我进化的白盒决策策略",
+   "summary": "研究人员引入了一种名为“回归规则”的离线决策优化范式，其中编码 agent 利用预训练先验在程序空间中编写、测试并演进独立的规则策略。AI-Esport Bench 在四个流派的七款游戏以及 124,568 场比赛中对提交的策略进行了评估，GPT-6.3 Astra 在其参加的所有七款游戏中均排名第一，且零线上 API 成本。联合代码和动作日志审计暴露出静默的零异常缺陷，并识别出有效代码仍然失败的四种失效模式。",
+   "impact": "这种方法可以为开发人员和安全团队提供一种替代深度强化学习的可审查白盒决策策略替代方案。它可能有助于避免基准测试饱和，并降低复杂决策系统的线上 API 成本。",
+   "keyPoints": [
+    "编码 agent 通过本地练习和日志检查来编写、测试和演进独立的规则策略，随后冻结代码以实现零 LLM 调用的实时运行。",
+    "AI-Esport Bench 跨四个流派的七款游戏评估了 124,568 场比赛中的策略。",
+    "GPT-6.3 Astra 在其参加的所有七款游戏中排名第一，其中包括执行了 600 场官方比赛的 353 行 Honor of Kings 策略。",
+    "代码和日志审计暴露出静默的零异常缺陷以及代码有效但仍然失败的四种失效模式。"
+   ]
+  },
+  "ko": {
+   "title": "규칙으로의 회귀: AI-Esport Bench에서 자기 진화형 화이트박스 의사결정 전략을 합성하는 블랙박스 LLM",
+   "summary": "연구원들은 사전 학습된 사전 지식을 바탕으로 코딩 에이전트가 프로그램 공간에서 독립형 규칙 정책을 작성, 테스트 및 진화시키는 '규칙으로의 회귀'라는 오프라인 의사결정 최적화 패러다임을 연구합니다. AI-Esport Bench는 4개 장르의 7개 게임과 124,568회의 경기를 통해 제출된 정책을 평가했으며, GPT-6.3 Astra는 참가한 7개 게임 모두에서 1위를 차지했습니다. 공동 코드 및 액션 로그 감사를 통해 예외가 없는 무소음 결함과 유효한 코드에서도 실패하는 네 가지 실패 모드가 드러났습니다.",
+   "impact": "이 접근 방식은 개발자와 보안 팀에게 심층 강화 학습을 대체할 수 있는 검사 가능한 화이트박스 의사결정 전략을 제공할 수 있습니다. 벤치마크 포화를 방지하고 복잡한 의사결정 시스템의 온라인 API 비용을 줄이는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "코딩 에이전트는 로컬 연습과 로그 검사를 통해 독립형 규칙 정책을 작성, 테스트 및 진화시킨 후 LLM 호출 없이 실시간 플레이를 위해 코드를 동결합니다.",
+    "AI-Esport Bench는 4개 장르의 7개 게임에서 124,568회의 경기를 거쳐 정책을 평가했습니다.",
+    "GPT-6.3 Astra는 참가한 7개 게임 모두에서 1위를 차지했으며, 600회의 공식 경기를 실행하는 353줄의 Honor of Kings 정책을 포함합니다.",
+    "감사를 통해 예외가 없는 무소음 결함과 유효한 코드가 여전히 패배하는 네 가지 실패 모드가 노출되었습니다."
+   ]
+  }
+ }
+}

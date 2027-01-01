@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "87b968699a715a16",
+ "contentHash": "b9ed72b6eaf88693",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:52:35.698Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+   "summary": "Researchers propose WriteAlign, a training-free context compressor for large language models that uses attention write projections guided by the model's own predictions. By projecting each write onto the gradient of the most likely next token's log probability and summing their absolute values, the method identifies sentences containing supporting evidence. WriteAlign requires only one prefill per context window without backpropagation or decoding.",
+   "impact": "This method could help developers and technology users process long inputs more efficiently by reducing end-to-end time to first token while maintaining or improving performance.",
+   "keyPoints": [
+    "WriteAlign is a training-free context compressor.",
+    "It projects each write onto the gradient of the most likely next token's log probability.",
+    "It sums absolute values across heads and layers to avoid cancellation.",
+    "It reduces mean end-to-end time to first token while achieving strong scores on benchmarks."
+   ]
+  },
+  "km": {
+   "title": "ការអនុញ្ញាតឱ្យការព្យាករណ៍ផ្ទាល់ខ្លួនរបស់ LLMs ណែនាំការបង្ហាប់បរិបទតាមរយៈ Attention Write Projections",
+   "summary": "អ្នកស្រាវជ្រាវបានស្នើ WriteAlign ដែលជាឧបករណ៍បង្ហាប់បរិបទមិនត្រូវការការបណ្តុះបណ្តាលសម្រាប់ LLMs ដោយប្រើ Attention Write Projections ដែលណែនាំដោយការព្យាករណ៍របស់ម៉ូដែលផ្ទាល់។ វិធីសាស្ត្រនេះកំណត់អត្តសញ្ញាណប្រយោគដែលមានភស្តុតាងគាំទ្រដោយការព្យាករណ៍ការសរសេរនីមួយៗទៅលើជម្រាលនៃប្រូបាប៊ីលីតេថូខនបន្ទាប់។ WriteAlign ត្រូវការតែការបំពេញមុនមួយក្នុងមួយបង្អួចបរិបទដោយគ្មាន backpropagation ឬការឌិកូដ។",
+   "impact": "វិធីសាស្ត្រនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាក្នុងការដំណើរការ உள்ளீடுវែងៗបានយ៉ាងមានប្រសិទ្ធភាពជាងមុនដោយកាត់បន្ថយពេលវេលាដំបូង.",
+   "keyPoints": [
+    "WriteAlign គឺជាឧបករណ៍បង្ហាប់បរិបទមិនត្រូវការការបណ្តុះបណ្តាល។",
+    "វាព្យាករណ៍ការសរសេរនីមួយៗទៅលើជម្រាលប្រូបាប៊ីលីតេថូខន។",
+    "វាគណនាសរុបតម្លៃដាច់ខាតដើម្បីជៀសវាងការបោះបង់ចោល។",
+    "វាជួយកាត់បន្ថយពេលវេលាដំបូងសម្រាប់ உள்ளீடுវែងៗ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "利用 LLM 自身的预测通过注意力写入投影来指导上下文压缩",
+   "summary": "研究人员提出了 WriteAlign，这是一个针对大语言模型的免训练上下文压缩器，它利用由模型自身预测指导的注意力写入投影。通过将每次写入投影到最可能下一个标记的对数概率梯度上并对其绝对值求和，该方法能够识别包含支持证据的句子。WriteAlign 每个上下文窗口只需要一次预填充，无需反向传播或解码。",
+   "impact": "该方法可以帮助开发者和技术用户更高效地处理长输入，在减少首字延迟的同时保持或提高性能。",
+   "keyPoints": [
+    "WriteAlign 是一个免训练的上下文压缩器。",
+    "它将每次写入投影到最可能下一个标记的对数概率梯度上。",
+    "它跨注意力和层对绝对值求和以避免抵消。",
+    "它在减少首字延迟的同时在基准测试中获得了出色的分数。"
+   ]
+  },
+  "ko": {
+   "title": "LLM 자체의 예측이 Attention Write Projections을 통해 컨텍스트 압축을 안내하도록 허용",
+   "summary": "연구진은 모델 자체의 예측에 의해 유도되는 어텐션 쓰기 투영을 사용하는 대형 언어 모델용 훈련 없는 컨텍스트 압축기인 WriteAlign을 제안했습니다. 각 쓰기를 가장 가능성이 높은 다음 토큰의 로그 확률 기울기에 투영하고 절댓값을 합산하여, 이 방법은 지원 증거가 포함된 문장을 식별합니다. WriteAlign은 역전파나 디코딩 없이 컨텍스트 창당 한 번의 프리필만 필요로 합니다.",
+   "impact": "이 방법은 개발자와 기술 사용자가 첫 토큰까지의 시간을 줄이면서 긴 입력을 더 효율적으로 처리하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "WriteAlign은 훈련이 필요 없는 컨텍스트 압축기입니다.",
+    "각 쓰기를 가장 가능성이 높은 다음 토큰의 로그 확률 기울기에 투영합니다.",
+    "상쇄를 방지하기 위해 헤드와 레이어 전반의 절댓값을 합산합니다.",
+    "첫 토큰까지의 평균 시간을 줄이면서 벤치마크에서 우수한 점수를 기록합니다."
+   ]
+  }
+ }
+}

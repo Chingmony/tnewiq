@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "0d53d48963de450f",
+ "contentHash": "7f35289680dc97ac",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:52:10.220Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Reprise: Adapting Post-Trained Reasoning Language Models for Looping",
+   "summary": "Researchers introduce Reprise, an approach that converts existing language models into looped models by repeatedly applying a range of layers in latent space. The method consists of Loop Residual Injection for architecture and Initial-policy Distillation for training on the models' own reasoning traces. This approach allows existing post-trained reasoning language models to be adapted into looped models that outperform base models on reasoning tasks.",
+   "impact": "This technique could offer a parameter-efficient way for developers to scale language model computational depth without increasing physical model size. It may also provide improved reasoning performance over models like Qwen3-0.6B and Qwen3-1.7B without requiring training from scratch.",
+   "keyPoints": [
+    "Looping expands computational depth without increasing model size.",
+    "Reprise adapts existing post-trained reasoning language models into looped models.",
+    "The method includes Loop Residual Injection and Initial-policy Distillation.",
+    "Reprise improves average accuracy by 10.5 points over Qwen3-0.6B and 5.0 points over Qwen3-1.7B."
+   ]
+  },
+  "km": {
+   "title": "Reprise៖ ការកែសម្រួលគំរូភាសាហេតុផលដែលបានបណ្តុះបណ្តាលរួចសម្រាប់ដំណើរការរង្វិលជុំ",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំវិធីសាស្ត្រ Reprise ដែលបំប្លែងគំរូភាសាដែលមានស្រាប់ទៅជាគំរូមានរង្វិលជុំ ដោយអនុវត្តស្រទាប់ជាច្រើនដដែលៗក្នុងលំហបំប្លែង។ វិធីសាស្ត្រនេះរួមមានយន្តការ Loop Residual Injection និងការបណ្តុះបណ្តាលតាមរយៈ Initial-policy Distillation ។ វាជួយឱ្យគំរូហេតុផលដែលបានបណ្តុះបណ្តាលរួចអាចដំណើរការបានល្អជាងមុនលើកិច្ចការហេតុផលពិបាកៗ។",
+   "impact": "វិធីសាស្ត្រនេះអាចផ្តល់នូវមធ្យោបាយដែលមានប្រសិទ្ធភាពប៉ារ៉ាម៉ែត្រសម្រាប់អ្នកអភិវឌ្ឍន៍ក្នុងការបង្កើនជម្រៅគណនារបស់គំរូភាសាដោយមិនបាច់បង្កើនទំហំគំរូឡើយ។",
+   "keyPoints": [
+    "ដំណើរការរង្វិលជុំពង្រីកជម្រៅគណនាដោយមិនបង្កើនទំហំគំរូ។",
+    "Reprise កែសម្រួលគំរូហេតុផលដែលមានស្រាប់ទៅជាគំរូមានរង្វិលជុំ។",
+    "វាបង្កើនភាពត្រឹមត្រូវជាមធ្យមលើ Qwen3-0.6B និង Qwen3-1.7B ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Reprise：将后训练推理语言模型适配为循环模型",
+   "summary": "研究人员提出了 Reprise，这是一种将现有语言模型转换为循环模型的方法，通过在潜在空间中重复应用一系列层来扩展计算深度。该方法包含用于架构的循环残差注入以及用于在模型自身推理轨迹上进行训练的初始策略蒸馏。该技术能够将现有的后训练推理语言模型适配为在推理任务上表现更优的循环模型。",
+   "impact": "该技术可能会为开发人员提供一种参数高效的方法来扩展语言模型的计算深度，而无需增加模型大小。它还可能在不需要从头训练的情况下，提高模型在推理基准测试中的准确性。",
+   "keyPoints": [
+    "循环方法能够在不增加模型大小的情况下扩展计算深度。",
+    "Reprise 能够将现有的后训练推理语言模型适配为循环模型。",
+    "该方法包含循环残差注入和初始策略蒸馏。",
+    "与 Qwen3-0.6B 相比平均准确率提升 10.5 个点，与 Qwen3-1.7B 相比提升 5.0 个点。"
+   ]
+  },
+  "ko": {
+   "title": "Reprise: 루핑을 위한 사후 학습 추론 언어 모델 어댑팅",
+   "summary": "연구원들은 잠재 공간에서 일련의 레이어를 반복적으로 적용하여 언어 모델의 계산 깊이를 확장하는 루핑 모델 변환 접근 방식인 Reprise를 소개했다. 이 방법은 루프 잔차 주입(Loop Residual Injection) 아키텍처와 초기 정책 증류(Initial-policy Distillation) 학습 방법을 포함한다. 이를 통해 기존의 사후 학습된 추론 언어 모델을 어려운 추론 작업에서 더 뛰어난 성능을 내는 루핑 모델로 적응시킬 수 있다.",
+   "impact": "이 기술은 개발자들이 모델 크기를 늘리지 않고도 언어 모델의 계산 깊이를 확장할 수 있는 파라미터 효율적인 방법을 제공할 수 있다. 또한 처음부터 학습할 필요 없이 Qwen3-0.6B 및 Qwen3-1.7B 대비 추론 정확도를 향상시킬 수 있다.",
+   "keyPoints": [
+    "루핑은 모델 크기를 늘리지 않고도 계산 깊이를 확장한다.",
+    "Reprise는 기존의 사후 학습된 추론 언어 모델을 루핑 모델로 적응시킨다.",
+    "루프 잔차 주입과 초기 정책 증류 기법을 포함한다.",
+    "Qwen3-0.6B 대비 평균 정확도를 10.5포인트, Qwen3-1.7B 대비 5.0포인트 향상시킨다."
+   ]
+  }
+ }
+}

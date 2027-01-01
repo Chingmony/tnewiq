@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "04dc90068f88116c",
+ "contentHash": "013cc2f3f0a4734a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:51:33.906Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions",
+   "summary": "Researchers tested whether finding model components responsible for a behaviour can guide effective targeted parameter edits, using Qwen2.5-1.5B and SmolLM2-1.7B on MedQA questions. They found that localization did not reveal a concentrated set of layers, and targeted low-rank edits failed to outperform or significantly differ from random placements. The trained edits memorized training data rather than generalizing to held-out questions.",
+   "impact": "Security teams and developers relying on interpretability methods to locate and patch model behaviors should be aware that localization may not successfully guide effective edits. Testing edits against random placements and a noise floor is important to verify whether model editing strategies actually generalize.",
+   "keyPoints": [
+    "Tested the locate-then-repair strategy using Qwen2.5-1.5B and SmolLM2-1.7B models with MedQA questions.",
+    "Localization showed that the top three layers carried only 42% and 27% of the ablation effect respectively.",
+    "Targeted edits raised training accuracy but failed to improve held-out accuracy beyond the noise floor.",
+    "Randomly placed edits sometimes outperformed targeted ones."
+   ]
+  },
+  "km": {
+   "title": "ការកំណត់ទីតាំងមិនមែនជាការជួសជុលទេ៖ ការធ្វើតេស្តដែលបានចុះឈ្មោះជាមុននៃការកែសម្រួលរ៉េកទាបគោលដៅក្នុងគំរូភាសាខ្នាតតូចដែលឆ្លើយសំណួរប្រឡងវេជ្ជសាស្ត្រ",
+   "summary": "អ្នកស្រាវជ្រាវបានធ្វើតេស្តថាតើការស្វែងរកសមាសគត់គំរូដែលមានទំនួលខុសត្រូវចំពោះឥរិយាបថអាចណែនាំការកែសម្រួលប៉ារ៉ាម៉ែត្រគោលដៅប្រកបដោយប្រសិទ្ធភាពដែរឬទេ ដោយប្រើប្រាស់គំរូ Qwen2.5-1.5B និង SmolLM2-1.7B លើសំណួរ MedQA។ ពួកគេបានរកឃើញថាការកំណត់ទីតាំងមិនបង្ហាញពីស្រទាប់ដែលប្រមូលផ្តុំនោះទេ ហើយការកែសម្រួលរ៉េកទាបគោលដៅមិនអាចដំណើរការល្អជាង ឬខុសប្លែកពីការដាក់ដោយចៃដន្យនោះទេ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើវិធីសាស្ត្របកស្រាយដើម្បីកំណត់ទីតាំងនិងជួសជុលឥរិយាបថគំរូគួរតែដឹងថាការកំណត់ទីតាំងប្រហែលជាមិនអាចណែនាំការកែសម្រួលប្រកបដោយប្រសិទ្ធភាពនោះទេ។ ការធ្វើតេស្តការកែសម្រួលធៀបនឹងការដាក់ដោយចៃដន្យគឺមានសារៈសំខាន់ដើម្បីផ្ទៀងផ្ទាត់ថាតើយុទ្ធសាស្ត្រកែសម្រួលគំរូពិតជាទូទៅដែរឬទេ។",
+   "keyPoints": [
+    "បានធ្វើតេស្តយុទ្ធសាស្ត្រកំណត់ទីតាំងរួចជួសជុលដោយប្រើប្រាស់គំរូ Qwen2.5-1.5B និង SmolLM2-1.7B។",
+    "ការកំណត់ទីតាំងបានបង្ហាញថាស្រទាប់កំពូលទាំងបីមានត្រឹមតែ 42% និង 27% នៃឥទ្ធិពលនៃការបំបែក។",
+    "ការកែសម្រួលគោលដៅបានដំឡើងភាពត្រឹមត្រូវនៃការបណ្តុះបណ្តាល ប៉ុន្តែមិនបានកែលម្អភាពត្រឹមត្រូវដែលនៅសល់នោះទេ។",
+    "ការកែសម្រួលដែលដាក់ដោយចៃដន្យជួនកាលមានដំណើរការល្អជាងការកែសម្រួលគោលដៅ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "定位不等于修复：在回答医学考试问题的小型语言模型中对目标低秩编辑的预注册测试",
+   "summary": "研究人员在回答MedQA医学考试问题时，使用Qwen2.5-1.5B和SmolLM2-1.7B模型测试了寻找负责某种行为的模型组件是否可以指导有效的有针对性的参数编辑。他们发现定位并未显示出一组集中的层，并且有针对性的低秩编辑未能优于或显著区别于随机放置。受训的编辑记住了训练数据，而没有推广到未见过的问题。",
+   "impact": "依赖可解释性方法来定位和修补模型行为的安全团队和开发人员应该意识到，定位可能无法成功指导有效的编辑。针对随机放置和噪声底限测试编辑对于验证模型编辑策略是否真正具有泛化能力非常重要。",
+   "keyPoints": [
+    "使用Qwen2.5-1.5B和SmolLM2-1.7B模型以及MedQA问题测试了定位然后修复的策略。",
+    "定位显示前三层仅分别承载了42%和27%的消融效应。",
+    "有针对性的编辑提高了训练准确率，但未能将保留数据的准确率提高到噪声底限以上。",
+    "随机放置的编辑有时表现得比有针对性的编辑更好。"
+   ]
+  },
+  "ko": {
+   "title": "위치 파악은 수리가 아닙니다: 의학 시험 문제를 답변하는 소형 언어 모델에서의 타겟 저랭크 편집에 대한 사전 등록 테스트",
+   "summary": "연구진은 MedQA 의학 면허 시험 데이터셋의 질문을 사용하여 Qwen2.5-1.5B 및 SmolLM2-1.7B 모델로 특정 행동을 담당하는 모델 구성 요소를 찾는 것이 효과적인 타겟 매개변수 편집을 안내할 수 있는지 테스트했습니다. 연구 결과 위치 파악은 집중된 레이어 세트를 드러내지 못했으며, 타겟팅된 저랭크 편집은 무작위 배치보다 우수한 성과를 내지 못하거나 유의미한 차이를 보이지 않았습니다. 훈련된 편집은 미지의 질문으로 일반화되지 못하고 훈련 데이터를 암기했습니다.",
+   "impact": "해석 가능성 방법에 의존하여 모델 동작을 찾아내고 패치하는 보안 팀과 개발자는 위치 파악이 효과적인 편집을 성공적으로 안내하지 못할 수 있음을 인지해야 합니다. 모델 편집 전략이 실제로 일반화되는지 확인하려면 무작위 배치 및 노이즈 한계 대비 편집을 테스트하는 것이 중요합니다.",
+   "keyPoints": [
+    "Qwen2.5-1.5B 및 SmolLM2-1.7B 모델과 MedQA 질문을 사용하여 위치 파악 후 수리 전략을 테스트함.",
+    "위치 파악 결과 상위 세 개의 레이어가 각각 소거 효과의 42%와 27%만을 차지하는 것으로 나타남.",
+    "타겟팅된 편집은 훈련 정확도를 높였으나 미지의 질문에 대한 정확도는 노이즈 한계 내에 머묾.",
+    "무작위로 배치된 편집이 타겟팅된 편집보다 더 나은 결과를 보이기도 함."
+   ]
+  }
+ }
+}

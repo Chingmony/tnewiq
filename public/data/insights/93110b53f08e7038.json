@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "93110b53f08e7038",
+ "contentHash": "fd62184e47c23d5c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:50:28.762Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "summary": "AI agents based on large language models often present multiple-choice clarifying menus when requests are underspecified, typically putting their preferred choice first. Researchers analyzed 21,289 such questions from SWE-chat and Agent Arena answered by over 3,000 people and compared them to LLM-based user simulators like Claude. The findings show that developers select the agent's first option 59 percent of the time, while general users do so 33 percent of the time, often leaving the menu to type their own answers or provide none. In contrast, simulated user models rarely leave the menu, which drives their higher rates of choosing the first option.",
+   "impact": "This study highlights limitations in using LLM-based user simulators to evaluate AI agents, noting that simulators do not replicate human tendencies to stray from predefined menus. Developers and security teams building evaluation pipelines may need to account for this assistant bias and use specific baselines like the first-option rule and fixed answer rates.",
+   "keyPoints": [
+    "Developers take the agent's first option in 59 percent of clarifying questions, write their own or choose otherwise in 31 percent, and leave 10 percent open.",
+    "General users select the first option 33 percent of the time, pick other options 46 percent of the time, and leave 21 percent open.",
+    "Simulated users powered by Claude models leave the menu in at most 4 percent of cases, showing a strong assistant bias.",
+    "Evaluations involving simulated users should incorporate baselines including the first-option rule and fixed answer rates."
+   ]
+  },
+  "km": {
+   "title": "ការសួរឬបញ្ជាក់? របៀបដែលមនុស្ស និងអ្នកប្រើប្រាស់ក្លែងធ្វើ ឆ្លើយសំណួរបំភ្លឺរបស់ភ្នាក់ងារ AI",
+   "summary": "ភ្នាក់ងារ AI ដែលបង្កើតឡើងនៅលើគំរូភាសាខ្នាតធំ (LLMs) มักจะหยุดសួររឿងបំភ្លឺនៅពេលសំណើមិនទាន់ច្បាស់លាស់ ដោយច្រើនតែជាម៉ឺនុយជម្រើសច្រើន។ ការសិក្សានេះបានវិភាគសំណួរចំនួន ២១.២៨៩ ពីកំណត់ហេតុសាធារណៈចំនួនពីរគឺ SWE-chat និង Agent Arena ដែលបានសួរមនុស្សជាង ៣.០០០ នាក់ និងប្រៀបធៀបពួកវាទៅនឹងអ្នកប្រើប្រាស់ក្លែងធ្វើ។ លទ្ធផលបង្ហាញថា អ្នកអភិវឌ្ឍន៍ជ្រើសរើសជម្រើសទីមួយរបស់ភ្នាក់ងារក្នុងអត្រា ៥៩ភាគរយ ខណៈពេលដែលអ្នកប្រើប្រាស់ទូទៅជ្រើសរើស ៣៣ភាគរយ ដោយច្រើនតែចាកចេញពីម៉ឺនុយដើម្បីវាយបញ្ចូលចម្លើយផ្ទាល់ខ្លួន។",
+   "impact": "ការសិក្សានេះបង្ហាញពីដែនកំណត់ក្នុងការប្រើប្រាស់អ្នកប្រើប្រាស់ក្លែងធ្វើផ្អែកលើ LLM ដើម្បីវាយតម្លៃភ្នាក់ងារ AI ដែលអាចមានសារៈសំខាន់សម្រាប់ក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខក្នុងការរៀបចំប្រព័ន្ធវាយតម្លៃ។",
+   "keyPoints": [
+    "អ្នកអភិវឌ្ឍន៍យកជម្រើសទីមួយរបស់ភ្នាក់ងារក្នុង ៥៩ភាគរយនៃសំណួរបំភ្លឺ។",
+    "អ្នកប្រើប្រាស់ទូទៅជ្រើសរើសជម្រើសទីមួយក្នុងអត្រា ៣៣ភាគរយ។",
+    "គំរូអ្នកប្រើប្រាស់ក្លែងធ្វើកម្រនឹងចាកចេញពីម៉ឺនុយណាស់ ដែលបណ្តាលឱ្យមានអត្រាជ្រើសរើសជម្រើសទីមួយខ្ពស់ជាង។"
+   ]
+  },
+  "zh-CN": {
+   "title": "提问还是确认？人类与模拟用户如何回答AI代理的澄清问题",
+   "summary": "基于大语言模型的AI代理在请求不够明确时会暂停并提出澄清问题，通常以多选项菜单的形式呈现并将自己偏好的选项放在首位。研究人员分析了来自两个公共日志SWE-chat和Agent Arena中21,289个此类问题，并将其与基于大语言模型的用户模拟器进行了比较。结果显示，开发人员在59%的问题中选择代理的首选选项，而普通用户这一比例为33%，并且人类经常离开菜单输入自己的答案或不作回答。",
+   "impact": "这项研究强调了使用基于大语言模型的用户模拟器来评估AI代理时的局限性，表明模拟器无法真实复制人类偏离预定义菜单的倾向。开发人员和安全团队在构建评估流程时可能需要考虑这种助手偏差，并使用首选项规则等基准。",
+   "keyPoints": [
+    "开发人员在59%的问题中接受代理的首选选项，在31%中选择其他答案，并有10%不予选择。",
+    "普通用户接受首选选项的比例为33%，选择其他答案为46%，不予选择为21%。",
+    "由Claude模型扮演的用户在最多4%的情况下会离开菜单，表现出明显的助手偏差。",
+    "使用模拟用户的评估应当报告无需模型的两个基准：首选项规则和固定答案率。"
+   ]
+  },
+  "ko": {
+   "title": "질문인가 확인인가? 사람과 시뮬레이션된 사용자가 AI 에이전트의 명확화 질문에 답하는 방식",
+   "summary": "대규모 언어 모델 기반의 AI 에이전트는 요청이 불명확할 때 멈춰 서서 명확화 질문을 던지며, 보통 선호하는 옵션을 첫 번째로 배치한 객관식 메뉴 형태로 제공합니다. 연구진은 두 개의 공개 로그 인 SWE-chat과 Agent Arena에서 3,000명이 넘는 사람들에게 던져진 2만 1,289개의 질문과 그에 대한 답변을 분석하고, 이를 LLM 기반 사용자 시뮬레이터와 비교했습니다. 연구 결과 개발자는 에이전트의 첫 번째 옵션을 59% 선택한 반면 일반 사용자는 33%를 선택했으며, 종종 메뉴를 벗어나 직접 답을 입력하거나 응답하지 않는 것으로 나타났습니다.",
+   "impact": "이번 연구는 LLM 기반 사용자 시뮬레이터를 사용하여 AI 에이전트를 평가할 때의 한계를 보여주며, 시뮬레이터가 사전 정의된 메뉴를 벗어나는 인간의 성향을 제대로 모방하지 못한다는 점을 지적합니다. 개발자와 보안 팀은 이러한 평가 파이프라인에서 조교 편향을 고려하고 첫 번째 옵션 규칙과 같은 기본선을 사용해야 할 수 있습니다.",
+   "keyPoints": [
+    "개발자는 명확화 질문의 59%에서 에이전트의 첫 번째 옵션을 선택하고, 31%는 다른 답을 하며, 10%는 비워둡니다.",
+    "일반 사용자의 첫 번째 옵션 선택 비율은 33%, 다른 답변은 46%, 미응답은 21%입니다.",
+    "Claude 모델로 구동되는 시뮬레이션된 사용자는 최대 4%만 메뉴를 벗어나며 강한 조교 편향을 보입니다.",
+    "시뮬레이션된 사용자를 활용한 평가는 모델이 필요 없는 첫 번째 옵션 규칙과 고정 답변율이라는 두 가지 기준선을 보고해야 합니다."
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "02c7eac5df0992cd",
+ "contentHash": "0f5959f99c7bfee7",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:50:14.867Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "AGAM: Alignment-Gated Momentum For Deep Learning Optimization",
+   "summary": "Researchers introduce AGAM, a state-preserving and drop-in gating mechanism for momentum-based optimizers designed to address misalignment between historical momentum and current gradients caused by loss geometry and mini-batch noise. AGAM uses a tensor-wise, alignment-adaptive gating coefficient to transiently attenuate historical momentum contributions with minimal computational overhead and no extra hyperparameters. The authors instantiate AGAM with SGDM, AdamW, and Lion, demonstrating through empirical evaluations on ResNet, MAE ViT pre-training, and LLM fine-tuning that AGAM-augmented optimizers consistently outperform base optimizers and alignment-aware baselines.",
+   "impact": "Developers and researchers training deep learning models could see consistent performance improvements across tasks like image classification and LLM fine-tuning by integrating this two-line modification into existing optimizers without adding hyperparameter tuning overhead.",
+   "keyPoints": [
+    "AGAM is a state-preserving, drop-in gating mechanism implemented as a two-line modification.",
+    "It uses a tensor-wise, alignment-adaptive gating coefficient to attenuate historical momentum contributions.",
+    "It is instantiated with SGDM, AdamW, and Lion.",
+    "Evaluations across ResNet, MAE ViT, and LLM fine-tuning show AGAM consistently outperforms base and alignment-aware baselines."
+   ]
+  },
+  "km": {
+   "title": "AGAM៖ ការបង្កើនល្បឿននៃការកែសម្រួលគំរូជ្រៅតាមរយៈ Alignment-Gated Momentum",
+   "summary": "អ្នកស្រាវជ្រាវបានណែនាំ AGAM ដែលជាយន្តការទប់ស្កាត់សម្រាប់កែសម្រួលការដំណើរការគំរូនេសាទកម្រិតជ្រៅ ដោយដោះស្រាយបញ្ហាការមិនស៊ីសង្វាក់គ្នារវាងសន្ទុះប្រវត្តិសាស្ត្រ និងជម្រាលបច្ចុប្បន្ន។ AGAM ប្រើប្រាស់មេគុណទប់ស្កាត់ដែលសម្របតាមការតម្រឹមដើម្បីកាត់បន្ថយការរួមចំណែកនៃសន្ទុះប្រវត្តិសាស្ត្រដោយចំណាយពេលតិចតួចបំផុត។ ការវាយតម្លៃជាក់ស្តែងលើ ResNet, MAE ViT និងការកែសម្រួល LLM បានបង្ហាញថាឧបករណ៍បង្កើនល្បឿនដែលប្រើ AGAM គឺល្អជាងមុន។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងក្រុមបច្ចេកវិទ្យាអាចទទួលបានលទ្ធផលប្រសើរជាងមុនក្នុងការបណ្តុះបណ្តាលគំរូសិក្សាកម្រិតជ្រៅដោយមិនចាំបាច់ចំណាយពេលបន្ថែមលើការកំណត់ប៉ារ៉ាម៉ែត្រ។",
+   "keyPoints": [
+    "AGAM គឺជាយន្តការទប់ស្កាត់ដែលមានការកែប្រែត្រឹមតែពីរជួរប៉ុណ្ណោះ។",
+    "វាប្រើប្រាស់មេគុណទប់ស្កាត់តាមបែប tensor-wise ដើម្បីកាត់បន្ថយសន្ទុះប្រវត្តិសាស្ត្រ។",
+    "វាត្រូវបានភ្ជាប់ជាមួយ SGDM, AdamW និង Lion។",
+    "ការធ្វើតេស្តបង្ហាញថាវាមានប្រសិទ្ធភាពខ្ពស់ជាងមុនលើការងារផ្សេងៗដូចជា ResNet និង LLM។"
+   ]
+  },
+  "zh-CN": {
+   "title": "AGAM：用于深度学习优化的对齐门控动量",
+   "summary": "研究人员推出了 AGAM，这是一种针对基于动量的优化器的状态保留且即插即用的门控机制，旨在解决由局部损失几何形态和微批次噪声引起的历史动量与当前梯度之间的错位问题。AGAM 通过张量级、对齐自适应的门控系数瞬时减弱历史动量的贡献，且计算开销极小且无需额外的超参数。作者将 AGAM 实例化到 SGDM、AdamW 和 Lion 中，在 ResNet 图像分类、MAE ViT 预训练和大语言模型微调上的经验评估表明，增强后的优化器持续优于基础优化器和对齐感知基准。",
+   "impact": "开发人员和技术团队在训练深度学习模型时，可以通过将这一两行代码的修改集成到现有的优化器中，在图像分类和模型微调等任务中获得更一致的性能提升，且无需增加超参数调优负担。",
+   "keyPoints": [
+    "AGAM 是一种状态保留且即插即用的门控机制，仅需修改两行代码。",
+    "它采用张量级、对齐自适应的门控系数来减弱历史动量的贡献。",
+    "该方法已与 SGDM、AdamW 和 Lion 进行了实例化结合。",
+    "在 ResNet、MAE ViT 和 LLM 微调上的评估显示其性能持续优于基准。"
+   ]
+  },
+  "ko": {
+   "title": "AGAM: 딥러닝 최적화를 위한 얼라인먼트 게이트 모멘텀",
+   "summary": "연구진은 로스 지오메트리와 미니배치 노이즈로 인해 발생하는 과거 모멘텀과 현재 그래디언트 간의 불일치 문제를 해결하기 위해 모멘텀 기반 옵티마이저를 위한 상태 유지형 드롭인 게이트 메커니즘인 AGAM을 소개합니다. AGAM은 텐서 단위의 얼라인먼트 적응형 게이트 계수를 통해 최소한의 연산 오버헤드와 추가 하이퍼파라미터 없이 역사적 모멘텀의 기여도를 일시적으로 완화합니다. 저자들은 SGDM, AdamW, Lion에 AGAM을 적용하였으며 ResNet 이미지 분류, MAE ViT 사전 훈련, LLM 파인튜닝을 통한 실증 평가에서 AGAM이 적용된 옵티마이저가 기존 옵티마이저보다 일관되게 우수한 성능을 보인다는 것을 입증했습니다.",
+   "impact": "개발자와 보안 팀 및 기술 사용자는 추가적인 하이퍼파라미터 튜닝 부담 없이 기존 옵티마이저에 간단한 코드를 통합하여 이미지 분류 및 대형 언어 모델 파인튜닝과 같은 작업에서 일관된 성능 향상을 얻을 수 있습니다.",
+   "keyPoints": [
+    "AGAM은 두 줄의 수정으로 구현되는 상태 유지형 드롭인 게이트 메커니즘입니다.",
+    "텐서 단위의 얼라인먼트 적응형 게이트 계수를 사용하여 역사적 모멘텀의 기여도를 줄입니다.",
+    "SGDM, AdamW, Lion과 결합되어 instantiation 되었습니다.",
+    "ResNet, MAE ViT, LLM 파인튜닝 평가에서 기존 기준선보다 일관된 우수성을 입증했습니다."
+   ]
+  }
+ }
+}

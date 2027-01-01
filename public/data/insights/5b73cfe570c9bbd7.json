@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "5b73cfe570c9bbd7",
+ "contentHash": "34a103f9769c2f2d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:49:52.660Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+   "summary": "Language model services can retry difficult requests, but deciding how far to proceed down a ranked list is challenging because risk guarantees can fail after selection. The authors introduce Select, a framework that separates conformal calibration from spending by calibrating a baseline policy called Surface on exchangeable batches. Select maximizes predicted net utility over certified lengths while preserving Surface's joint failure event. In paired replays across nine datasets, Select raised mean net utility while increasing mean calls.",
+   "impact": "This framework could help language model operators optimize retry strategies and balance costs with correct answers. Security teams and technology users may see improved reliability when services handle difficult requests.",
+   "keyPoints": [
+    "Select separates conformal calibration from spending.",
+    "The framework builds on a baseline policy called Surface.",
+    "Select maximizes predicted net utility over certified lengths.",
+    "Paired replays across nine datasets showed an increase in mean net utility and mean calls."
+   ]
+  },
+  "km": {
+   "title": "តើបើយើងគួរព្យាយាមម្តងទៀតប៉ុន្មានចម្លើយ៖ កម្រិតនៃការធ្វើឱ្យប្រសើរឡើងវិញបន្ទាប់ពីការក្រិតខ្នាត Conformal",
+   "summary": "សេវាកម្មគំរូភាសាអាចព្យាយាមសំណើដែលពិបាកម្តងទៀត ប៉ុន្តែការសម្រេចចិត្តថាតើត្រូវបន្តដល់ចំណុចណាមួយគឺជាការប្រឈមព្រោះការធានារ៉ាប់រងហានិភ័យអាចបរាជ័យបន្ទាប់ពីជ្រើសរើស។ អ្នកនិពន្ធបានណែនាំ Select ដែលជាក្របខ័ណ្ឌមួយបំបែកការក្រិតខ្នាត conformal ចេញពីការចំណាយ។ Select បង្កើនអត្ថប្រយោជន៍សុទ្ធដែលបានព្យាករណ៍លើប្រវែងដែលបានបញ្ជាក់ខណៈពេលដែលរក្សាករណីបរាជ័យរបស់ Surface ។ នៅក្នុងការចាក់សារថ្មីតាមគូទូទាំងชุดទិន្នន័យចំនួនប្រាំបួន Select បានកើនឡើងមធ្យមអត្ថប្រយោជន៍សុទ្ធ។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចជួយអ្នកប្រតិបត្តិគំរូភាសាក្នុងការបង្កើនប្រសិទ្ធភាពយុទ្ធសាស្ត្រព្យាយាមម្តងទៀត និងតុល្យភាពការចំណាយជាមួយចម្លើយត្រឹមត្រូវ។ ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចឃើញភាពជឿជាក់ប្រសើរឡើងនៅពេលសេវាកម្មដោះស្រាយសំណើពិបាក។",
+   "keyPoints": [
+    "Select បំបែកការក្រិតខ្នាត conformal ចេញពីការចំណាយ។",
+    "ក្របខ័ណ្ឌនេះបង្កើតឡើងនៅលើគោលនយោបាយមូលដ្ឋានដែលហៅថា Surface ។",
+    "Select បង្កើនអត្ថប្រយោជន៍សុទ្ធដែលបានព្យាករណ៍លើប្រវែងដែលបានបញ្ជាក់។",
+    "ការចាក់សារថ្មីតាមគូទូទាំងชุดទិន្នន័យប្រាំបួនបានបង្ហាញពីការកើនឡើងនៃអត្ថប្រយោជន៍សុទ្ធនិងការហៅមធ្យម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "我们应该重试多少个答案：保形校准后重新优化的局限性",
+   "summary": "语言模型服务可以重试困难的请求，但由于选择后风险保证可能会失效，决定在排名列表中推进多远是一个挑战。作者引入了 Select 框架，通过在可交换批次上校准名为 Surface 的基线策略，将保形校准与开销分离。Select 在保持 Surface 联合失败事件的同时，最大化认证长度上的预测净效用。在九个数据集的成对重放中，Select 提高了平均净效用并增加了平均调用次数。",
+   "impact": "该框架可以帮助语言模型运营商优化重试策略，并在成本与正确答案之间取得平衡。当服务处理困难请求时，安全团队和技术用户可能会看到更高的可靠性。",
+   "keyPoints": [
+    "Select 将保形校准与开销分离。",
+    "该框架基于名为 Surface 的基线策略构建。",
+    "Select 在认证长度上最大化预测净效用。",
+    "在九个数据集的成对重放中显示平均净效用和平均调用次数增加。"
+   ]
+  },
+  "ko": {
+   "title": "얼마나 많은 답변을 재시도해야 하는가: 콩포말 캘리브레이션 이후 재최적화의 한계",
+   "summary": "언어 모델 서비스는 어려운 요청을 재시도할 수 있지만, 선택 후 위험 보장이 실패할 수 있기 때문에 순위 목록에서 어디까지 진행할지 결정하는 것은 어렵습니다. 저자들은 교환 가능한 배치에서 Surface라는 기준 정책을 보정하여 콩포말 캘리브레이션을 지출과 분리하는 프레임워크인 Select를 소개합니다. Select는 Surface의 결합 실패 이벤트를 보존하면서 인증된 길이에 걸쳐 예측된 순 효용을 극대화합니다. 9개의 데이터셋에 걸친 쌍 재생에서 Select는 평균 순 효용을 높였습니다.",
+   "impact": "이 프레임워크는 언어 모델 운영자가 재시도 전략을 최적화하고 비용과 정답 간의 균형을 맞추는 데 도움을 줄 수 있습니다. 보안 팀과 기술 사용자는 서비스가 어려운 요청을 처리할 때 향상된 신뢰성을 확인할 수 있습니다.",
+   "keyPoints": [
+    "Select는 콩포말 캘리브레이션을 지출과 분리합니다.",
+    "이 프레임워크는 Surface라는 기준 정책을 기반으로 구축되었습니다.",
+    "Select는 인증된 길이에 걸쳐 예측된 순 효용을 극대화합니다.",
+    "9개의 데이터셋에 걸친 쌍 재생에서 평균 순 효용과 평균 호출 수가 증가했습니다."
+   ]
+  }
+ }
+}

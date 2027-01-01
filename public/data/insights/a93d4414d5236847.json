@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a93d4414d5236847",
+ "contentHash": "22593a6b140f0c91",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:52:46.918Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+   "summary": "Researchers evaluated six rater configurations across five large language models to mark 935 substantive short answers from two public computer-science datasets. The evaluation tested models with and without reference answers using quadratic weighted kappa to measure agreement. Results showed that reference answers generally improved agreement, but performance varied between datasets and some models exhibited systematic scoring biases.",
+   "impact": "Security teams, developers, and technology users may find that large language models are suitable as moderated second markers when reference answers are supplied, but they should not be used as unsupervised replacements for human markers.",
+   "keyPoints": [
+    "Five LLMs in six configurations marked 935 answers from two public computer-science datasets.",
+    "With a reference answer, quadratic weighted kappa reached 0.69-0.82 on Mohler and 0.51-0.82 on SAF.",
+    "Reference answers raised quadratic weighted kappa by 0.09-0.31 for three configurations.",
+    "Four configurations marked 0.42-0.46 marks below the lecturers on a 5-mark scale."
+   ]
+  },
+  "km": {
+   "title": "គំរូភាសាខ្នាតធំជាឧបករណ៍កត់សម្គាល់ចម្លើយខ្លី៖ ចម្លើយយោង ភាពលំអៀងរបស់អ្នកវាយតម្លៃ និងកម្រិតព្រំដែននៃការយល់ស្របរបស់មនុស្សលើការវាយតម្លៃសាធារណៈ",
+   "summary": "អ្នកស្រាវជ្រាវបានធ្វើការវាយតម្លៃការកំណត់រចនាសម្ព័ន្ធអ្នកវាយតម្លៃចំនួនប្រាំមួយពីគំរូភាសាខ្នាតធំចំនួនប្រាំ ដើម្បីកត់សម្គាល់ចម្លើយខ្លីដែលមានខ្លឹមសារចំនួន 935 មកពីសំណុំទិន្នន័យវិទ្យាសាស្ត្រកុំព្យូទ័រសាធារណៈចំនួនពីរ។ ការវាយតម្លៃបានសាកល្បងគំរូទាំងនោះទាំងមាននិងគ្មានចម្លើយយោងដោយប្រើសន្ទស្សន៍ quadratic weighted kappa ដើម្បីវាស់វែងភាពយល់ស្រប។ លទ្ធផលបានបង្ហាញថាចម្លើយយោងជាទូទៅបានកែលម្អភាពយល់ស្រប ប៉ុន្តែដំណើរការបានប្រែប្រួលរវាងសំណុំទិន្នន័យ និងគំរូខ្លះបានបង្ហាញពីភាពលំអៀងជាប្រព័ន្ធក្នុងការឱ្យពិន្ទុ។",
+   "impact": "ក្រុមសន្តិសុខ អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងយល់ថា គំរូភាសាខ្នាតធំគឺសមស្របជាអ្នកកត់សម្គាល់ទីពីរដែលមានការសម្របសម្រួលនៅពេលដែលចម្លើយយោងត្រូវបានផ្តល់ជូន ប៉ុន្តែមិនគួរត្រូវបានប្រើប្រាស់ជាការជំនួសមនុស្សដោយគ្មានការត្រួតពិនិត្យនោះទេ។",
+   "keyPoints": [
+    "គំរូភាសាខ្នាតធំចំនួនប្រាំក្នុងចំណោមការកំណត់រចនាសម្ព័ន្ធចំនួនប្រាំឈុតបានកត់សម្គាល់ចម្លើយចំនួន 935 ពីសំណុំទិន្នន័យវិទ្យាសាស្ត្រកុំព្យូទ័រសាធារណៈចំនួនពីរ។",
+    "ជាមួយនឹងចម្លើយយោង សន្ទស្សន៍ quadratic weighted kappa ទទួលបាន 0.69-0.82 លើ Mohler និង 0.51-0.82 លើ SAF។",
+    "ចម្លើយយោងបានដំឡើងសន្ទស្សន៍ quadratic weighted kappa ចំនួន 0.09-0.31 សម្រាប់ការពិន្ទុចំនួនបី។",
+    "ការកំណត់រចនាសម្ព័ន្ធចំនួនបួនបានឱ្យពិន្ទុទាបជាងសាស្រ្តាចារ្យចំនួន 0.42-0.46 ពិន្ទុលើខ្នាត 5 ពិន្ទុ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "大语言模型作为简答题批改工具：参考答案、评分员偏见与公开基准上的人类一致性上限",
+   "summary": "研究人员评估了五个大语言模型的六种评分配置，对来自两个公共计算机科学简答数据集的935个实质性答案进行了批改。该评估在有和没有参考答案的情况下测试了模型，并使用二次加权kappa来衡量一致性。结果表明，参考答案通常能提高一致性，但性能在不同数据集之间有所差异，并且某些模型表现出了系统的评分偏差。",
+   "impact": "安全团队、开发人员和技术用户可能会发现，在提供参考答案的情况下，大语言模型适合作为受控的第二批改员，但不应用作人类批改员的无监督替代品。",
+   "keyPoints": [
+    "五个大语言模型的六种配置对来自两个公共计算机科学数据集的935个答案进行了批改。",
+    "在有参考答案的情况下，Mohler数据集上的二次加权kappa为0.69-0.82，SAF数据集上为0.51-0.82。",
+    "对于三种配置，参考答案使二次加权kappa提高了0.09-0.31。",
+    "在5分制评分标准下，有四种配置给出的分数比讲师低0.42-0.46分。"
+   ]
+  },
+  "ko": {
+   "title": "단답형 채점자로서의 대형 언어 모델: 공개 벤치마크에서의 모범 답안, 채점자 편향 및 인간 일치 상한선",
+   "summary": "연구원들은 두 개의 공공 컴퓨터 과학 단답형 데이터셋에서 가져온 935개의 실질적인 답변을 채점하기 위해 5개 대형 언어 모델의 6가지 채점자 구성을 평가했습니다. 이 평가는 모범 답안의 유무에 따라 모델을 테스트했으며, 일치도를 측정하기 위해 이차 가중 카파를 사용했습니다. 결과적으로 모범 답안은 전반적으로 일치도를 향상시켰지만, 성능은 데이터셋마다 달랐고 일부 모델은 체계적인 채점 편향을 보였습니다.",
+   "impact": "보안 팀, 개발자 및 기술 사용자는 모범 답안이 제공될 때 대형 언어 모델이 조정된 두 번째 채점자로 적합하다는 것을 알 수 있지만, 인간 채점자의 비감독 대체품으로 사용해서는 안 됩니다.",
+   "keyPoints": [
+    "5개 대형 언어 모델의 6가지 구성이 두 개의 공공 컴퓨터 과학 데이터셋에서 935개의 답변을 채점했습니다.",
+    "모범 답안이 있는 경우 이차 가중 카파는 Mohler에서 0.69-0.82, SAF에서 0.51-0.82였습니다.",
+    "모범 답안은 세 가지 구성에 대해 이차 가중 카파를 0.09-0.31만큼 높였습니다.",
+    "4개의 구성은 5점 만점 기준에서 강사보다 0.42-0.46점 낮게 채점했습니다."
+   ]
+  }
+ }
+}

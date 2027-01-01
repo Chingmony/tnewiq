@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "60135369e873e930",
+ "contentHash": "072f470c6cf640b9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:43:57.477Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "unkernel",
+   "summary": "unkernel is a new project by Pooya Parsa that compiles a real Linux kernel into WebAssembly, handling system calls directly as native WASM for a smaller and faster mechanism compared to full hardware emulators. The project launched in November and has quickly attracted significant activity, working well in browsers and offering server-side sandboxing potential. Additionally, unkernel-rs provides Rust and Python packages utilizing Wasmtime to run Linux 7.x micro-VMs.",
+   "impact": "This project could provide developers and security teams with a lightweight and robust sandbox mechanism for server-side code and browser environments. Technology users may benefit from cheaper and faster execution of full Linux environments within edge computing platforms like Cloudflare's Durable Objects.",
+   "keyPoints": [
+    "unkernel compiles a real Linux kernel to WebAssembly.",
+    "Syscalls are handled directly by the kernel running as native WASM.",
+    "unkernel-rs offers Rust and Python packages for running Linux 7.x micro-VMs using Wasmtime.",
+    "It is used by projects like computerplease to run full Linux machines inside Cloudflare Durable Objects."
+   ]
+  },
+  "km": {
+   "title": "unkernel",
+   "summary": "unkernel គឺជាប្រោងស៊េរីថ្មីមួយដែលបានបង្កើតឡើងដោយ Pooya Parsa ដោយបានចងក្រង Linux kernel ពិតប្រាកដទៅជា WebAssembly ដែលគ្រប់គ្រង syscalls ដោយផ្ទាល់ជា native WASM ។ វាផ្តល់នូវយន្តការតូចជាងនិងលឿនជាងមុនបើធៀបនឹងការត្រាប់តាមកុំព្យូទ័រពេញលេញ។ គម្រោងនេះបានចាប់ផ្តើមដំណើរការក្នុងខែវិច្ឆិកា និងកំពុងទទួលបានសកម្មភាពយ៉ាងច្រើន។",
+   "impact": "វាមិនអាចខ្វះបានទេក្នុងការជួយដល់ក្រុមអភិវឌ្ឍន៍ និងសន្តិសុខក្នុងការស្វែងរកប្រព័ន្ធ sandbox ដែលមានទម្ងន់ស្រាល និងរឹងមាំសម្រាប់កូដខាងម៉ាស៊ីនបម្រើ។ អ្នកប្រើប្រាស់បច្ចេកវិទ្យាក៏អាចទទួលបានអត្ថប្រយោជន៍ពីការដំណើរការប្រព័ន្ធ Linux ក្នុងតម្លៃថោកផងដែរ។",
+   "keyPoints": [
+    "unkernel គឺជា Linux kernel ដែលបានចងក្រងទៅជា WebAssembly ។",
+    "វាដំណើរការបានយ៉ាងល្អនៅក្នុងកម្មវិធីរុករកតាមអ៊ីនធឺណិត និងសម្រាប់ការប្រើប្រាស់ជា sandbox នៅខាងម៉ាស៊ីនបម្រើ។",
+    "unkernel-rs ផ្តល់នូវកញ្ចប់ Rust និង Python សម្រាប់ដំណើរការ Linux 7.x micro-VMs ដោយប្រើ Wasmtime ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "unkernel",
+   "summary": "unkernel 是由 Pooya Parsa 推出的一个新项目，它将真正的 Linux 内核编译为 WebAssembly，并通过作为原生 WASM 运行的内核直接处理系统调用，比模拟整个计算机的机制更小、更快。该项目于 11 月推出，已经吸引了大量关注，它不仅在浏览器中运行良好，还具有作为服务器端代码强大沙箱的潜力。此外，unkernel-rs 还提供了用于运行 Linux 7.x 微虚拟机（micro-VM）的 Rust 和 Python 软件包。",
+   "impact": "该项目可能为开发人员和安全团队提供一种轻量级且强大的服务器端代码沙箱机制。技术用户可以利用它在边缘计算平台（如 Cloudflare 的 Durable Objects）内部以极低成本运行完整的 Linux 虚拟机。",
+   "keyPoints": [
+    "unkernel 是一个编译为 WebAssembly 的真实 Linux 内核。",
+    "系统调用由作为原生 WASM 运行的内核直接处理。",
+    "unkernel-rs 使用 Wasmtime 引擎通过 Python 和 Rust 运行 Linux 7.x 微虚拟机。",
+    "它被用于在 Cloudflare 的 Durable Objects 中运行极低成本的完整 Linux 机器。"
+   ]
+  },
+  "ko": {
+   "title": "unkernel",
+   "summary": "unkernel은 Pooya Parsa가 선보인 새로운 프로젝트로, 실제 Linux 커널을 WebAssembly로 컴파일하여 네이티브 WASM으로 실행되는 커널이 시스템 콜을 직접 처리하도록 만듭니다. 전체 컴퓨터를 에뮬레이트하는 기존 방식보다 더 작고 빠른 메커니즘을 제공하며, 11월에 출시된 이후 큰 주목을 받고 있습니다. 브라우저에서 잘 작동할 뿐만 아니라 서버 측 코드용 샌드박스로서의 잠재력도 보여주고 있습니다.",
+   "impact": "개발자와 보안 팀에게 서버 측 코드와 브라우저 환경을 위한 가볍고 강력한 샌드박스 메커니즘을 제공할 수 있습니다. 기술 사용자들은 엣지 컴퓨팅 플랫폼 내에서 완전한 Linux 환경을 더 저렴하고 빠르게 실행하는 이점을 누릴 수 있습니다.",
+   "keyPoints": [
+    "unkernel은 WebAssembly로 컴파일된 실제 Linux 커널입니다.",
+    "네이티브 WASM으로 실행되는 커널이 시스템 콜을 직접 처리합니다.",
+    "unkernel-rs 패키지를 통해 Wasmtime 엔진을 사용하여 Linux 7.x micro-VM을 실행할 수 있습니다.",
+    "Cloudflare의 Durable Objects 내부에서 저렴하게 완전한 Linux 머신을 구동하는 데 사용됩니다."
+   ]
+  }
+ }
+}

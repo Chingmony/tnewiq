@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "dfa795424433733d",
+ "contentHash": "4af4c2c32c218536",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:52:23.436Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
+   "summary": "Researchers presented LOOM, a general-purpose data system for verifiable tasks that decouples execution environments, synthesis steps, and task definitions to help agents build environments, generate tasks, and verify them at scale. The system uses a Super Docker image approach to turn each GitHub repository into an image that restores multiple revisions, supporting many tasks from a single validated image. LOOM was instantiated for repository-level software engineering with ten adapters, resulting in 1,284 verifiable tasks from 358 repositories across nine languages and the creation of the LoomBench benchmark.",
+   "impact": "This system could improve agent training data pipelines by decoupling environments and task definitions, enabling developers and researchers to expand verifiable capabilities more efficiently. The modular approach and cost-effective task generation may lower barriers for scaling repository-level software engineering agents.",
+   "keyPoints": [
+    "LOOM decouples execution environments, synthesis steps, and task definitions.",
+    "Super Docker raised 24-month continuous offline build coverage from 32.0% to 82.1% over latest-commit images.",
+    "The system delivered 1,284 verifiable tasks from 358 repositories across nine languages.",
+    "LoomBench was designed as a multilingual benchmark holding out repository families across ten capabilities."
+   ]
+  },
+  "km": {
+   "title": "LOOM៖ ការរចនាប្រព័ន្ធទិន្នន័យគោលបំណងទូទៅសម្រាប់ការរុញច្រានបរិយាកាសដែលអាចផ្ទៀងផ្ទាត់បានទៅកាន់ព្រំដែនសមត្ថភាព",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញ LOOM ដែលជាប្រព័ន្ធទិន្នន័យគោលបំណងទូទៅសម្រាប់កិច្ចការដែលអាចផ្ទៀងផ្ទាត់បាន ដែលបំបែកបរិយាកាសប្រតិបត្តិ ជំហានសំយោគ និងនិយមន័យកិច្ចការ។ ប្រព័ន្ធនេះប្រើប្រាស់រូបភាព Super Docker ដើម្បីបង្វែរឃ្លាំង GitHub នីមួយៗទៅជារូបភាពដែលអាចស្តារការកែសម្រួលច្រើនឡើងវិញ។ វាត្រូវបានបង្កើតឡើងសម្រាប់វិស្វកម្មសូហ្វវែរកម្រិតឃ្លាំងដែលមានអាដាប់ទ័រចំនួនដប់ និងបានបង្កើតកិច្ចការដែលអាចផ្ទៀងផ្ទាត់បានចំនួន ១២៨៤។",
+   "impact": "ប្រព័ន្ធនេះអាចជួយកែលម្អបំពង់ទិន្នន័យបណ្តុះបណ្តាលភ្នាក់ងារ និងអាចកាត់បន្ថយឧបសគ្គសម្រាប់ការពង្រីកភ្នាក់ងារវិស្វកម្មសូហ្វវែរកម្រិតឃ្លាំង។",
+   "keyPoints": [
+    "LOOM បំបែកបរិយាកាសប្រតិបត្តិ ជំហានសំយោគ និងនិយមន័យកិច្ចការ។",
+    "Super Docker បានដំឡើងការគ្របដណ្តប់ការសាងេងក្រៅបណ្តាញពី ៣២.០% ដល់ ៨២.១%。",
+    "ប្រព័ន្ធនេះបានផ្តល់កិច្ចការដែលអាចផ្ទៀងផ្ទាត់បានចំនួន ១២៨៤ ពីឃ្លាំងចំនួន ៣៥៨។"
+   ]
+  },
+  "zh-CN": {
+   "title": "LOOM：将可验证环境推向能力边界的通用数据系统设计",
+   "summary": "研究人员提出了LOOM，这是一个用于可验证任务的通用数据系统，它将执行环境、合成步骤和任务定义解耦，以便代理能够大规模构建环境、生成任务并进行验证。该系统使用Super Docker镜像将每个GitHub仓库转换为支持多个版本的镜像。LOOM通过十个适配器实例化为仓库级软件工程，从九种语言的358个仓库中交付了1,284个可验证任务，并设计了LoomBench基准测试。",
+   "impact": "该系统通过解耦环境和任务定义，可能会改善代理训练数据管线，使开发人员和研究人员能够更有效地扩展可验证能力。模块化方法和具有成本效益的任务生成可能会降低扩展仓库级软件工程代理的门槛。",
+   "keyPoints": [
+    "LOOM解耦了执行环境、合成步骤和任务定义。",
+    "Super Docker将24个月连续离线构建覆盖率从32.0%提高到82.1%。",
+    "在九种语言的358个仓库中交付了1,284个可验证任务。",
+    "设计了LoomBench多语言基准测试，涵盖全部十种能力。"
+   ]
+  },
+  "ko": {
+   "title": "LOOM: 검증 가능한 환경을 역량 한계로 확장하기 위한 범용 데이터 시스템 설계",
+   "summary": "연구진은 실행 환경, 합성 단계, 작업 정의를 분리하여 에이전트가 규모에 맞춰 환경을 구축하고 작업을 생성 및 검증할 수 있도록 지원하는 범용 데이터 시스템인 LOOM을 발표했습니다. 이 시스템은 Super Docker 이미지를 사용하여 각 GitHub 저장소를 여러 리비전을 복원하는 이미지로 변환합니다. LOOM은 10개의 어댑터를 통해 저장소 수준의 소프트웨어 공학에 적용되었으며 9개 언어의 358개 저장소에서 1,284개의 검증 가능한 작업을 제공하고 LoomBench 벤치마크를 설계했습니다.",
+   "impact": "이 시스템은 환경과 작업 정의를 분리하여 에이전트 학습 데이터 파이프라인을 개선할 수 있으며, 개발자와 연구원이 검증 가능한 역량을 더 효율적으로 확장할 수 있도록 지원할 수 있습니다. 모듈식 접근 방식과 비용 효율적인 작업 생성은 저장소 수준 소프트웨어 공학 에이전트 확장의 장벽을 낮출 수 있습니다.",
+   "keyPoints": [
+    "LOOM은 실행 환경, 합성 단계, 작업 정의를 분리합니다.",
+    "Super Docker는 24개월 연속 오프라인 빌드 커버리지를 32.0%에서 82.1%로 높였습니다.",
+    "9개 언어의 358개 저장소에서 1,284개의 검증 가능한 작업이 제공되었습니다.",
+    "10가지 역량 전반에 걸쳐 저장소 패밀리를 보존하는 다국어 벤치마크인 LoomBench가 설계되었습니다."
+   ]
+  }
+ }
+}

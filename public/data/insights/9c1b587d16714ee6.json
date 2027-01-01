@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "9c1b587d16714ee6",
+ "contentHash": "89244c67b08355f5",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:49:29.788Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+   "summary": "Researchers presented an executable-reasoning pipeline for financial benchmarks that uses no language model at prediction time. The system identifies question templates, induces exact-arithmetic programs, and verifies them against reference programs. In the FinReason Cup at IEEE BigData 2026, the pipeline ranked fourth in Task 1 and fifth in Task 3, matching leaderboard cases and achieving high scores with its XBRL rule engine.",
+   "impact": "This approach demonstrates that program induction can solve template-based financial benchmarks without language models at prediction time. However, it also highlights that exact agreement with released instances can conceal formulas contradicting the stated calculation.",
+   "keyPoints": [
+    "The pipeline calls no language model at prediction time.",
+    "It ranked fourth of 27 in Task 1 of the FinReason Cup at IEEE BigData 2026.",
+    "The XBRL rule engine scored 96.62% on the Task 3 test set, ranking fifth of 23.",
+    "The stated-calculation check identified 38 templates where the selected formula fit a coincidence holding only in released instances."
+   ]
+  },
+  "km": {
+   "title": "ការសន្និដ្ឋានផ្នែកហិរញ្ញវត្ថុដែលអាចប្រតិបត្តិបាននៅក្នុង FinReason Cup៖ ការបញ្ចូលកម្មវិធី និងការផ្ទៀងផ្ទាត់សវនកម្មផ្អែកលើច្បាប់",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពីបំពង់ដំណើរការសន្និដ្ឋានដែលអាចប្រតិបត្តិបានសម្រាប់គោលដៅហិរញ្ញវត្ថុ ដែលមិនប្រើប្រាស់គំរូភាសាណាមួយក្នុងពេលទស្សន៍ទាយនោះទេ។ ប្រព័ន្ធនេះកំណត់គំរូសំណួរ បង្កើតកម្មវិធីគណិតវិទ្យាពិតប្រាកដ និងផ្ទៀងផ្ទាត់វាធៀបនឹងកម្មវិធីយោង។ នៅក្នុងព្រឹត្តិការណ៍ FinReason Cup នៅ IEEE BigData 2026 បំពង់ដំណើរការនេះទទួលបានចំណាត់ថ្នាក់ទីបួនក្នុងភារកិច្ចទី១ និងចំណាត់ថ្នាក់ទីប្រាំក្នុងភារកិច្ចទី៣។",
+   "impact": "វិធីសាស្ត្រនេះបង្ហាញថាការបញ្ចូលកម្មវិធីអាចដោះស្រាយគោលដៅហិរញ្ញវត្ថុដែលមានមូលដ្ឋានលើគំរូដោយមិនចាំបាច់មានគំរូភាសាក្នុងពេលទស្សន៍ទាយនោះទេ។ ទោះបីជាយ៉ាងណាក៏ដោយ វាបញ្ជាក់ផងដែរថាការយល់ព្រមពិតប្រាកដជាមួយគំរូដែលបានចេញផ្សាយអាចលាក់បាំងរូបមន្តដែលផ្ទុយពីការគណនាដែលបានចែង។",
+   "keyPoints": [
+    "បំពង់ដំណើរការមិនហៅប្រើប្រាស់គំរូភាសាណាមួយក្នុងពេលទស្សន៍ទាយទេ។",
+    "វាទទួលបានចំណាត់ថ្នាក់ទី៤ ក្នុងចំណោម២៧ ក្នុងភារកិច្ចទី១ នៃ FinReason Cup នៅ IEEE BigData 2026។",
+    "ម៉ាស៊ីនច្បាប់ XBRL ទទួលបានពិន្ទុ ៩៦.៦២% លើសំណុំតេស្តភារកិច្ចទី៣ ដោយជាប់ចំណាត់ថ្នាក់ទី៥ ក្នុងចំណោម២៣។",
+    "ការពិនិត្យការគណនាដែលបានចែងបានរកឃើញគំរូ៣៨ ដែលរូបមន្តដែលបានជ្រើសរើសត្រូវគ្នាទៅនឹងភាពចៃដន្យដែលកើតមានតែនៅក្នុងសំណាកដែលបានចេញផ្សាយប៉ុណ្ណោះ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "FinReason Cup中的可执行财务推理：程序归纳与基于规则的审计验证",
+   "summary": "研究人员提出了一种用于财务基准的可执行推理管道，在预测时无需调用任何语言模型。该系统通过带掩码的文本识别问题模板，推导精确算术程序，并针对参考程序进行检查。在IEEE BigData 2026的FinReason Cup中，该管道在任务1中排名第27中的第四位，其XBRL规则引擎在任务3测试集上得分96.62%，排名第23中的第五位。",
+   "impact": "这种方法证明了程序归纳可以在预测时不使用语言模型来解决基于模板的财务基准。然而，这也表明与发布实例的完全一致可能会隐藏与所述计算相矛盾的公式。",
+   "keyPoints": [
+    "该管道在预测时不会调用语言模型。",
+    "在IEEE BigData 2026的FinReason Cup任务1中，它在27个参赛者中排名第四。",
+    "XBRL规则引擎在任务3测试集上的得分为96.62%，在23个参赛者中排名第五。",
+    "所说明的计算检查暴露出程序归纳的一个局限性，即与发布实例的完全一致可能掩盖不符合规定的公式。"
+   ]
+  },
+  "ko": {
+   "title": "FinReason Cup에서의 실행 가능한 재무 추론: 프로그램 유도 및 규칙 기반 감사 검증",
+   "summary": "연구진은 예측 시 언어 모델을 호출하지 않는 재무 벤치마크용 실행 가능 추론 파이프라인을 제시했습니다. 이 시스템은 질문 템플릿을 식별하고 정확한 산술 프로그램을 유도하며 참조 프로그램과 대조하여 검증합니다. IEEE BigData 2026의 FinReason Cup에서 이 파이프라인은 태스크 1에서 27개 팀 중 4위를 차지했으며, XBRL 규칙 엔진은 태스크 3 테스트 세트에서 96.62%를 기록하여 23개 팀 중 5위를 차지했습니다.",
+   "impact": "이 접근 방식은 프로그램 유도가 예측 시 언어 모델 없이 템플릿 기반 재무 벤치마크를 해결할 수 있음을 보여줍니다. 그러나 출시된 인스턴스들과의 정확한 일치가 명시된 계산과 모순되는 공식을 숨길 수 있다는 한계도 드러냅니다.",
+   "keyPoints": [
+    "이 파이프라인은 예측 시점에 언어 모델을 호출하지 않습니다.",
+    "IEEE BigData 2026의 FinReason Cup 태스크 1에서 27개 팀 중 4위를 기록했습니다.",
+    "XBRL 규칙 엔진은 태스크 3 테스트 세트에서 96.62%를 기록하여 23개 팀 중 5위를 차지했습니다.",
+    "명시된 계산 검사를 통해 선택된 공식이 출시된 인스턴스에서만 성립하는 우연과 일치하는 38개의 템플릿을 식별했습니다."
+   ]
+  }
+ }
+}

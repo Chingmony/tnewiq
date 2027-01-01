@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e93e18fc6db59311",
+ "contentHash": "7379f301c516cc98",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:48:44.024Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+   "summary": "Researchers present the first complete graphical criterion for determining the number of solutions for every effect in tree-shaped structural causal models. This provides a deterministic polynomial-time algorithm taking O(n^2) time for n variables without evaluating any polynomials. The approach classifies effects as having one, two, or infinitely many solutions based on counting linearly independent left-hand sides and evaluating missing bidirected edges.",
+   "impact": "This graphical criterion and deterministic algorithm could help developers and researchers efficiently analyze causal effects and compute solutions in linear structural causal models without relying on polynomial identity testing.",
+   "keyPoints": [
+    "Provides the first complete graphical criterion for the number of solutions of every effect in tree-shaped structural causal models.",
+    "Yields a deterministic polynomial-time algorithm taking O(n^2) time for n variables.",
+    "A unique solution is a rational function of covariances, whereas two solutions require a square root."
+   ]
+  },
+  "km": {
+   "title": "ការកំណត់អត្តសញ្ញាណទូទៅនៅក្នុងគំរូហេតុផលរចនាសម្ព័ន្ធរាងជាដើមឈើ៖ លក្ខណៈវិនិច្ឆ័យក្រាហ្វិកពេញលេញ",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញនូវលក្ខណៈវិនិច្ឆ័យក្រាហ្វិកពេញលេញដំបូងគេសម្រាប់ការកំណត់ចំនួនដំណោះស្រាយសម្រាប់បែបផែននីមួយៗនៅក្នុងគំរូហេតុផលរចនាសម្ព័ន្ធរាងជាដើមឈើ។ វិធីសាស្ត្រនេះផ្តល់នូវក្បួនដោះស្រាយពេលវេលាពហុធាDeterministic ដែលប្រើពេលវេលា O(n^2) សម្រាប់អរូបី n ដោយមិនចាំបាច់វាយតម្លៃពហុធាណាមួយឡើយ។ វាអាចកំណត់ថាតើបែបផែនមួយមានដំណោះស្រាយមួយ ពីរ ឬអនន្តដោយផ្អែកលើការរាប់ផ្នែកខាងឆ្វេងដែលមិនអាស្រ័យគ្នា.",
+   "impact": "លក្ខណៈវិនិច្ឆ័យក្រាហ្វិកនិងក្បួនដោះស្រាយនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវក្នុងការវិភាគបែបផែនហេតុផល និងគណនាដំណោះស្រាយនៅក្នុងគំរូហេតុផលរចនាសម្ព័ន្ធលីេនេអ៊ែរបានយ៉ាងមានប្រសិទ្ធភាព។",
+   "keyPoints": [
+    "ផ្តល់នូវលក្ខណៈវិនិច្ឆ័យក្រាហ្វិកពេញលេញដំបូងគេសម្រាប់ចំនួនដំណោះស្រាយនៃបែបផែននីមួយៗ។",
+    "បង្កើតក្បួនដោះស្រាយពេលវេលាពហុធាDeterministic ដែលប្រើពេលវេលា O(n^2) សម្រាប់អរូបី n។",
+    "ដំណោះស្រាយតែមួយគត់គឺជាអនុគមន៍សនិទាននៃ covariance ខណៈពេលដែលពីរដំណោះស្រាយត្រូវការការបូកឬសការេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "树形结构因果模型中的通用可识别性：完整的图论准则",
+   "summary": "研究人员提出了首个完整的图论准则，用于确定树形结构因果模型中每个效应的解的数量。这产生了一个确定性的多项式时间算法，对于n个变量需要O(n^2)的时间，且无需评估任何多项式。该方法通过对线性无关的左侧项进行计数并评估缺失的双向边，将效应分类为一个解、两个解或无穷多个解。",
+   "impact": "这一图论准则和确定性算法可以帮助开发人员和研究人员在无需依赖多项式恒等式测试的情况下，高效地分析因果效应并计算线性结构因果模型中的解。",
+   "keyPoints": [
+    "给出了树形结构因果模型中每个效应解数量的首个完整图论准则。",
+    "产生了一个针对n个变量需要O(n^2)时间的确定性多项式时间算法。",
+    "唯一解是协方差的有理函数，而两个解则需要平方根。"
+   ]
+  },
+  "ko": {
+   "title": "트리 형태의 구조적 인과 모델에서의 일반적 식별 가능성: 완전한 그래픽 기준",
+   "summary": "연구자들은 트리 형태의 구조적 인과 모델에서 모든 효과의 해 개수를 결정하기 위한 최초의 완전한 그래픽 기준을 제시합니다. 이 기준은 다항식을 평가하지 않고 n개의 변수에 대해 O(n^2) 시간이 소요되는 결정론적 다항식 시간 알고리즘을 제공합니다. 이 접근 방식은 선형 독립적인 좌변의 개수를 세고 누락된 양방향 간선을 평가하여 효과가 하나의 해, 두 개의 해, 또는 무한히 많은 해를 가지는지 분류합니다.",
+   "impact": "이 그래픽 기준과 결정론적 알고리즘은 개발자와 연구원들이 다항식 항등식 테스트에 의존하지 않고도 선형 구조적 인과 모델에서 인과 효과를 효율적으로 분석하고 해를 계산하는 데 도움을 줄 수 있습니다.",
+   "keyPoints": [
+    "트리 형태 구조적 인과 모델에서 모든 효과의 해 개수에 대한 최초의 완전한 그래픽 기준을 제공합니다.",
+    "n개의 변수에 대해 O(n^2) 시간이 걸리는 결정론적 다항식 시간 알고리즘을 산출합니다.",
+    "고유한 해는 공분산의 유리함수이며, 두 개의 해는 제곱근이 필요합니다."
+   ]
+  }
+ }
+}

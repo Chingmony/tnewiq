@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e4dba63e3c20017c",
+ "contentHash": "4a9f952f2e33f69e",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:49:42.420Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Learning with empirical measures: practical transformers with universality guarantees",
+   "summary": "Researchers propose the Quantile Transformer, a new transformer-based architecture designed for learning with empirical measures. The approach encodes empirical measures as finite-dimensional tokens derived from order statistics for measures on R, and extends this to elliptical distributions for measures on Rd using one-dimensional projections. This design successfully reduces the computational burden associated with all-to-all particle interactions and expensive optimal transport subprocedures found in previous methods. Preliminary synthetic experiments demonstrate the approach's effectiveness in both learning performance and computational efficiency.",
+   "impact": "This new architecture could offer developers and researchers a more computationally efficient way to handle empirical measures in transformer models without relying on expensive optimal transport subprocedures. The universality guarantees and validated performance may encourage broader adoption of transformers in tasks involving complex distributional data.",
+   "keyPoints": [
+    "Introduces the Quantile Transformer architecture for learning with empirical measures.",
+    "Reduces computational burden by avoiding all-to-all particle interactions and optimal transport subprocedures.",
+    "Establishes universal approximation guarantees for continuous maps on compact classes for R and Rd.",
+    "Preliminary synthetic experiments validate both learning performance and computational efficiency."
+   ]
+  },
+  "km": {
+   "title": "ការសិក្សាជាមួយរង្វាស់ εμπειρικ (empirical): ტрансформερ လက်တွေ့និយមជាមួយការធានាសកល",
+   "summary": "អ្នកស្រាវជ្រាវได้ស្នើឡើងនូវ Quantile Transformer ដែលជាស្ថាបត្យកម្មផ្អែកលើ transformer ថ្មីមួយត្រូវបានរចនាឡើងសម្រាប់ការសិក្សាជាមួយ empirical measures។ វិធីសាស្ត្រនេះជួយកាត់បន្ថយបន្ទុកគណនារបស់ស្រទាប់ transformer ដែលមានស្រាប់សម្រាប់កិច្ចការនេះ។ ការពិសោធន៍សំយោគเบื้องต้นបានបញ្ជាក់ពីវិធីសាស្ត្រនេះទាក់ទងនឹងដំណើរការរៀននិងប្រសិទ្ធភាពគណនា។",
+   "impact": "ស្ថាបត្យកម្មថ្មីនេះអាចផ្ដល់ឱ្យអ្នកអភិវឌ្ឍន៍នូវមធ្យោបាយដែលមានប្រសិទ្ធភាពជាងមុនក្នុងការจัดการ empirical measures ក្នុងម៉ូដែល transformer ដោយមិនចាំបាច់ពឹងផ្អែកលើ optimal transport subprocedures ที่มีតម្លៃថ្លៃ។",
+   "keyPoints": [
+    "ដាក់បង្ហាញស្ថាបត្យកម្ម Quantile Transformer សម្រាប់ការសិក្សាជាមួយ empirical measures។",
+    "កាត់បន្ថយបន្ទុកគណនាដោយหลีกเลี่ยงการโต้ตอบแบบ all-to-all particle និង optimal transport subprocedures។",
+    "បង្កើតការធានាการประมาณสากลសម្រាប់แผนទីต่อเนื่อง។",
+    "ការពិសោធន៍សំយោគเบื้องต้นផ្ទៀងផ្ទាត់ทั้งប្រសិទ្ធភាពการរៀนและប្រសិទ្ធភាពគណនា។"
+   ]
+  },
+  "zh-CN": {
+   "title": "使用经验测度学习：具有通用性保证的实用 Transformer",
+   "summary": "研究人员提出了 Quantile Transformer，这是一种基于 Transformer 的新架构，用于处理经验测度学习。该架构减轻了现有 Transformer 层在此任务上的计算负担，避免了全对全粒子交互或昂贵的最优传输子程序。对于 R 上的测度，它将每个经验测度编码为派生自顺序统计量的有限维 Token，并建立了紧致类上连续映射的通用近似保证。初步的合成实验验证了该方法在学习性能和计算效率方面的有效性。",
+   "impact": "这一新架构可能为开发人员提供一种更具计算效率的方法，在 Transformer 模型中处理经验测度，而无需依赖昂贵的最优传输子程序。通用性保证和经过验证的性能可能会鼓励在涉及复杂分布数据的任务中更广泛地采用 Transformer。",
+   "keyPoints": [
+    "推出了用于经验测度学习的 Quantile Transformer 架构。",
+    "通过消除全对全粒子交互和最优传输子程序来减轻计算负担。",
+    "为 R 和 Rd 上的紧致类连续映射建立了通用近似保证。",
+    "初步的合成实验验证了学习性能和计算效率。"
+   ]
+  },
+  "ko": {
+   "title": "경험적 측도를 이용한 학습: 보편성 보장이 포함된 실용적인 트랜스포머",
+   "summary": "연구진은 경험적 측도 학습을 위한 새로운 트랜스포머 기반 아키텍처인 Quantile Transformer를 제안했습니다. 이 아키텍처는 기존 트랜스포머 계층이 요구하던 전면 입자 상호작용이나 비용이 많이 드는 최적 운송 하위 절차의 계산 부담을 완화합니다. R 상의 측도에 대해 순서 통계량에서 파생된 유한 차원 토큰으로 각 경험적 측도를 인코딩하며, 콤팩트 클래스의 연속 맵에 대한 보편적 근사 보장을 확립합니다. 예비 합성 실험을 통해 학습 성능과 계산 효율성 모두에서 이 접근 방식의 유효성이 검증되었습니다.",
+   "impact": "이 새로운 아키텍처는 개발자와 연구원에게 비용이 많이 드는 최적 운송 하위 절차에 의존하지 않고도 트랜스포머 모델에서 경험적 측도를 처리할 수 있는 더 계산 효율적인 방법을 제공할 수 있습니다. 보편성 보장과 검증된 성능은 복잡한 분포 데이터를 다루는 작업에서 트랜스포머의 채택을 촉진할 수 있습니다.",
+   "keyPoints": [
+    "경험적 측도 학습을 위한 Quantile Transformer 아키텍처 소개",
+    "전면 입자 상호작용 및 최적 운송 하위 절차를 피해 계산 부담 감소",
+    "R 및 Rd의 콤팩트 클래스에 대한 연속 맵의 보편적 근사 보장 확립",
+    "학습 성능과 계산 효율성 측면에서 예비 합성 실험을 통해 검증됨"
+   ]
+  }
+ }
+}

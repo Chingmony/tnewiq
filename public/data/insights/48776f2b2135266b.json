@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "48776f2b2135266b",
+ "contentHash": "d93ac9b9d2bf166a",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:50:56.163Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
+   "summary": "Researchers have developed ReCal-Route, a budget-aware framework designed to directly optimize user-specified classification metrics in LLM-as-a-judge routing. The approach formulates routing as a mixed-integer linear program using a quasi-linear representation with nuisance parameters. It also incorporates a post-call recalibration method that enhances decisions using existing predictions without requiring additional model calls.",
+   "impact": "This framework could help development and safety teams optimize their LLM judge routing for better classification metrics like F1 score while staying within a defined budget. It may improve the efficiency and cost-effectiveness of safety violation detection systems.",
+   "keyPoints": [
+    "ReCal-Route directly optimizes user-specified classification metrics instead of average proxy quality.",
+    "The framework uses a quasi-linear representation for a mixed-integer linear program with nuisance parameters.",
+    "A post-call recalibration feature improves decisions using returned predictions without extra model calls.",
+    "Testing on a real-world safety violation detection problem showed improvements in F1 score over competing methods."
+   ]
+  },
+  "km": {
+   "title": "ការបញ្ជូនបន្តដែលបានលៃតម្រូវឡើងវិញសម្រាប់ LLM Judges៖ ការបង្កើនប្រសិទ្ធភាពរង្វាស់នៃការចាត់ថ្នាក់ក្នុងកម្រិតថវិកា",
+   "summary": "អ្នកស្រាវជ្រាវបានអភិវឌ្ឍ ReCal-Route ដែលជាក្របខ័ណ្ឌគាំទ្រថវិកាក្នុងការបង្កើនប្រសិទ្ធភាពរង្វាស់នៃការចាត់ថ្នាក់ដោយផ្ទាល់សម្រាប់ LLM-as-a-judge។ វិធីសាស្ត្រនេះបង្កើតការបញ្ជូនបន្តជាកម្មវិធីលីនេអ៊ែរចំនួនគត់ចម្រុះដោយប្រើតំណាង quasi-linear ។ វาก៏រួមបញ្ចូលផងដែរនូវការលៃតម្រូវក្រោយការហៅទូរសព្ទ ដើម្បីកែលម្អការសម្រេចចិត្តដោយមិនចាំបាច់មានការហៅទូរសព្ទគំរូន្ថែម។",
+   "impact": "ក្របខ័ណ្ឌនេះអាចជួយក្រុមអភិវឌ្ឍន៍ និងសុវត្ថិភាពបង្កើនប្រសិទ្ធភាពការបញ្ជូនបន្តគំរូ LLM របស់ពួកគេសម្រាប់រង្វាស់ប្រសើរជាងមុន ខណៈពេលដែលស្ថិតក្នុងថវិកាដែលបានកំណត់។ វាអាចកែលម្អប្រសិទ្ធភាពនៃប្រព័ន្ធរកឃើញការរំលោភបំពានសុវត្ថិភាព។",
+   "keyPoints": [
+    "ReCal-Route បង្កើនប្រសិទ្ធភាពរង្វាស់នៃការចាត់ថ្នាក់ដែលបានបញ្ជាក់ដោយអ្នកប្រើប្រាស់ដោយផ្ទាល់។",
+    "ក្របខ័ណ្ឌនេះប្រើប្រាស់តំណាង quasi-linear សម្រាប់កម្មវិធីលីនេអ៊ែរចំនួនគត់ចម្រុះ។",
+    "ការលៃតម្រូវក្រោយការហៅជួយកែលម្អការសម្រេចចិត្តដោយមិនមានការហៅគំរូន្ថែម។",
+    "ការធ្វើតេស្តលើបញ្ហាប្រឈមសុវត្ថិភាពក្នុងពិភពពិតបានបង្ហាញពីភាពប្រសើរឡើងនៃពិន្ទុ F1។"
+   ]
+  },
+  "zh-CN": {
+   "title": "面向大语言模型评判者的重新校准路由：在预算内优化分类指标",
+   "summary": "研究人员开发了 ReCal-Route，这是一个预算感知的框架，旨在直接优化大语言模型评判路由中用户指定的分类指标。该方法使用带有 nuisance 参数的拟线性表示，将路由表述为一个混合整数线性规划问题。此外，它引入了一种事后校准方法，利用返回的预测结果进一步改善决策，而无需额外的模型调用。",
+   "impact": "该框架可以帮助开发和安全团队在预算范围内为其大语言模型评判路由优化分类指标（如 F1 分数）。它可能会提高真实世界安全违规检测系统的效率和效果。",
+   "keyPoints": [
+    "ReCal-Route 直接优化用户指定的分类指标，而不是平均代理质量。",
+    "该框架使用带 nuisance 参数的拟线性表示来构建混合整数线性规划。",
+    "事后校准功能无需额外的模型调用即可利用现有预测改进决策。",
+    "在真实世界的安全违规检测问题中应用该方法提升了 F1 分数。"
+   ]
+  },
+  "ko": {
+   "title": "LLM Judge를 위한 재보정된 라우팅: 예산 제약 내에서 분류 지표 최적화",
+   "summary": "연구원들은 LLM-as-a-judge 라우팅에서 사용자가 지정한 분류 지표를 직접 최적화하도록 설계된 예산 인식 프레임워크인 ReCal-Route를 개발했습니다. 이 접근 방식은 누이언스 파라미터가 포함된 준선형 표현을 사용하여 라우팅을 혼합 정수 선형 계획법으로 공식화합니다. 또한 추가적인 모델 호출 없이 반환된 예측을 사용하여 결정을 더욱 개선하는 사후 재보정 기능을 도입합니다.",
+   "impact": "이 프레임워크는 개발 및 보안 팀이 정해진 예산 내에서 더 나은 분류 지표를 위해 LLM judge 라우팅을 최적화하는 데 도움을 줄 수 있습니다. 이는 실제 보안 위반 탐지 시스템의 효율성과 비용 효과성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "ReCal-Route는 평균 프록시 품질 대신 사용자가 지정한 분류 지표를 직접 최적화합니다.",
+    "이 프레임워크는 누이언스 파라미터가 있는 혼합 정수 선형 계획법을 위해 준선형 표현을 사용합니다.",
+    "사후 재보정 기능은 추가 모델 호출 없이 기존 예측을 사용하여 결정을 개선합니다.",
+    "실제 보안 위반 탐지 문제에 적용한 결과 F1 점수에서 경쟁 방법보다 향상된 성능을 보였습니다."
+   ]
+  }
+ }
+}

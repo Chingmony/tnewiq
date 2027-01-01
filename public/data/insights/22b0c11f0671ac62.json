@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "22b0c11f0671ac62",
+ "contentHash": "0cfeb5a39eeeab5c",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-01T00:51:20.432Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Anisotropic Gaussian Follow-the-Perturbed-Leader for Structured Online Learning",
+   "summary": "Researchers present a regret bound for Gaussian follow-the-perturbed-leader (FTPL) with an arbitrary covariance for online learning with a finite set of actions and linear rewards. The bound is expressed through a novel measure of mutual compatibility between the covariance and the action and reward sets. The study demonstrates that anisotropic FTPL can achieve minimax regret rates for certain maximum matchings where IID Gaussian FTPL performs worse.",
+   "impact": "This research could help developers and researchers working on structured online learning understand how covariance choices affect regret. The findings may guide the selection of anisotropic perturbations for better performance in specific structured settings.",
+   "keyPoints": [
+    "Presents a regret bound for Gaussian FTPL with an arbitrary covariance using a novel mutual compatibility measure.",
+    "Anisotropic FTPL achieves the minimax regret rate for maximum matchings of complete graphs in certain conditions.",
+    "IID Gaussian FTPL with predetermined variances can have significantly higher worst-case regret for the same matchings.",
+    "The bound recovers best known FTPL rates for structured online learning and yields sharper rates in cases with well-separated actions."
+   ]
+  },
+  "km": {
+   "title": "Anisotropic Gaussian Follow-the-Perturbed-Leader សម្រាប់ Structured Online Learning",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្ហាញពីដែនកំណត់នៃការស្តាយក្រោយសម្រាប់ Gaussian follow-the-perturbed-leader (FTPL) ដែលមាន covariance តាមអំពើចិត្ត សម្រាប់ការរៀនអនឡាញដែលមានសំណុំសកម្មភាពកំណត់និងរង្វាន់លីនេអ៊ែរ។ ការសិក្សាបានបង្ហាញថា anisotropic FTPL អាចសម្រេចបានអត្រារស្តាយក្រោយ minimax សម្រាប់ matching អតិបរមាជាក់លាក់ ខណៈដែល IID Gaussian FTPL មានដំណើរការអាក្រក់ជាង។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយដល់អ្នកអភិវឌ្ឍន៍និងអ្នកស្រាវជ្រាវក្នុងការយល់ដឹងពីរបៀបដែលជម្រើស covariance ប៉ះពាល់ដល់ការស្តាយក្រោយនៅក្នុង structured online learning។ ការរកឃើញទាំងនេះអាចណែនាំពីការជ្រើសរើសការរំខាន anisotropic សម្រាប់ដំណើរការកាន់តែប្រសើរ។",
+   "keyPoints": [
+    "បង្ហាញពីដែនកំណត់នៃការស្តាយក្រោយសម្រាប់ Gaussian FTPL ជាមួយនឹង covariance តាមអំពើចិត្ត។",
+    "Anisotropic FTPL សម្រេចបានអត្រារស្តាយក្រោយ minimax សម្រាប់ maximum matchings ក្រោមលក្ខខណ្ឌជាក់លាក់។",
+    "IID Gaussian FTPL អាចមានការស្តាយក្រោយអាក្រក់បំផុតខ្ពស់ជាងសម្រាប់ matchings ដូចគ្នា។",
+    "ដែនកំណត់នេះទទួលបានអត្រា FTPL ល្អបំផុតដែលគេស្គាល់សម្រាប់ structured online learning និងផ្ដល់អត្រាស្រួចជាងមុន។"
+   ]
+  },
+  "zh-CN": {
+   "title": "面向结构化在线学习的各向异性高斯追随受扰领者算法",
+   "summary": "研究人员提出了针对具有任意协方差的高斯追随受扰领者（FTPL）算法的遗憾界，适用于具有有限动作集和线性奖励的在线学习。该遗憾界通过协方差与动作集及奖励集之间相互相容性的新测度来表示。研究表明，在特定最大匹配问题中，各向异性 FTPL 可以达到 minimax 遗憾率，而 IID 高斯 FTPL 的表现则较差。",
+   "impact": "这项研究可以帮助从事结构化在线学习的开发人员和研究人员理解协方差选择如何影响遗憾值。这些发现可能会指导各向异性扰动的选择，以在特定的结构化场景中获得更好的性能。",
+   "keyPoints": [
+    "利用新型相互相容性测度提出了具有任意协方差的高斯 FTPL 遗憾界。",
+    "在特定条件下，各向异性 FTPL 可针对完全图的最大匹配达到 minimax 遗憾率。",
+    "对于相同的最大匹配，具有预定方差序列的 IID 高斯 FTPL 可能产生更高的最坏情况遗憾。",
+    "该遗憾界恢复了结构化在线学习中已知的最佳 FTPL 速率，并在动作充分分离时给出更尖锐的速率。"
+   ]
+  },
+  "ko": {
+   "title": "구조화된 온라인 학습을 위한 이방성 가우스 Follow-the-Perturbed-Leader",
+   "summary": "연구원들은 유한한 액션 집합과 선형 보상을 가진 온라인 학습을 위해 임의의 공분산을 가진 가우스 follow-the-perturbed-leader (FTPL)에 대한 후회 상한을 제시했습니다. 이 상한은 공분산과 액션 및 보상 집합 간의 상호 호환성에 대한 새로운 척도로 표현됩니다. 연구에 따르면 이방성 FTPL은 특정 최대 매칭에서 미니맥스 후회율을 달성할 수 있으며, IID 가우스 FTPL은 더 나쁜 성능을 보입니다.",
+   "impact": "이 연구는 구조화된 온라인 학습을 다루는 개발자와 연구자들이 공분산 선택이 후회에 미치는 영향을 이해하는 데 도움을 줄 수 있습니다. 이러한 발견은 특정 구조화된 설정에서 더 나은 성능을 위해 이방성 교란의 선택을 안내할 수 있습니다.",
+   "keyPoints": [
+    "새로운 상호 호환성 척도를 사용하여 임의의 공분산을 가진 가우스 FTPL의 후회 상한을 제시함.",
+    "이방성 FTPL은 특정 조건에서 완전 그래프의 최대 매칭에 대해 미니맥스 후회율을 달성함.",
+    "미리 결정된 분산 시퀀스를 가진 IID 가우스 FTPL은 동일한 매칭에 대해 최악의 경우 후회가 더 높을 수 있음.",
+    "이 상한은 구조화된 온라인 학습에 대해 알려진 가장 좋은 FTPL 비율을 복원하고 더 명확한 비율을 제공함."
+   ]
+  }
+ }
+}
