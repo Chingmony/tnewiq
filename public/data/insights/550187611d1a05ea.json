@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "550187611d1a05ea",
+ "contentHash": "c1502e5d9bf988bf",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T14:44:39.120Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Running DeepSeek's latest model on 4 GPUs from 10 years ago... Inference without CUDA",
+   "summary": "An inference engine has been released that runs DeepSeek's latest AI model at up to 284 tokens per second using four NVIDIA Volta architecture GPUs released in 2017. The engine, named Dyalith and built by developer Copersil, features a custom execution environment that does not use NVIDIA's CUDA platform. A video demonstrating the execution of DeepSeek's V4.1 Flash model on four Volta GPUs was shared on GitHub and Reddit.",
+   "impact": "This development could demonstrate that older hardware can still be utilized for advanced AI inference tasks without relying on proprietary ecosystems like CUDA. Developers and technology users may find new ways to optimize performance on legacy hardware using alternative runtime environments.",
+   "keyPoints": [
+    "A Rust-based AI inference engine called Dyalith was released on GitHub and Reddit.",
+    "It runs DeepSeek's V4.1 Flash model using four NVIDIA Volta architecture GPUs from 2017.",
+    "The engine achieves speeds of up to 284 tokens per second.",
+    "It operates without using NVIDIA's CUDA platform by implementing its own execution environment."
+   ]
+  },
+  "km": {
+   "title": "ដំណើរការម៉ូឌែលចុងក្រោយរបស់ DeepSeek លើ GPU ចំនួន 4 កាលពី 10 ឆ្នាំមុន... ការសន្និដ្ឋានដោយគ្មាន CUDA",
+   "summary": "ម៉ាស៊ីនសន្និដ្ឋានមួយត្រូវបានគេបញ្ចេញ ដែលអាចដំណើរការម៉ូឌែល AI ចុងក្រោយរបស់ DeepSeek ក្នុងល្បឿនរហូតដល់ 284 តូកែនក្នុងមួយវិនាទី ដោយប្រើ GPU ស្ថាបត្យកម្ម Volta របស់ NVIDIA ចំនួន 4 គ្រឿងដែលបានចេញផ្សាយក្នុងឆ្នាំ 2017។ វាត្រូវបានបង្កើតឡើងដោយអ្នកអភិវឌ្ឍន៍ Copersil ដែលមានឈ្មោះថា Dyalith និងសរសេរដោយភាសា Rust ដោយមិនប្រើប្រាស់ប្រព័ន្ធ CUDA នោះទេ។",
+   "impact": "ព្រឹត្តិការណ៍នេះអាចបង្ហាញថា hardware ចាស់ៗនៅតែអាចយកមកប្រើប្រាស់សម្រាប់កិច្ចការ AI កម្រិតខ្ពស់បាន។ អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាអាចនឹងមានវិធីសាស្ត្រថ្មីៗក្នុងការកែលម្អដំណើរការលើ hardware ចាស់ដោយប្រើប្រាស់បរិយាកាសប្រតិបត្តិផ្សេង.",
+   "keyPoints": [
+    "ម៉ាស៊ីនសន្និដ្ឋាន AI ដែលមានឈ្មោះថា Dyalith ត្រូវបានបញ្ចេញនៅលើ GitHub និង Reddit។",
+    "វាដំណើរការម៉ូឌែល V4.1 Flash របស់ DeepSeek ដោយប្រើប្រាស់ GPU Volta ចំនួន 4 គ្រឿង។",
+    "ល្បឿនដំណើរការឡើងដល់ 284 តូកែនក្នុងមួយវិនាទី។",
+    "វាដំណើរការដោយមិនប្រើប្រាស់ប្រព័ន្ធ CUDA របស់ NVIDIA នោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "用10年前的4张GPU运行DeepSeek最新模型...无需CUDA进行推理",
+   "summary": "一个全新的AI推理引擎被公开，它使用2017年发布的四张英伟达Volta架构GPU，以每秒最高284个Token的速度运行DeepSeek的最新AI模型。该推理引擎由开发者Copersil基于Rust语言开发并命名为Dyalith，其特点是实现了不使用英伟达CUDA平台的自主运行环境。相关在四张Volta GPU上运行DeepSeek V4.1 Flash模型的视频已在GitHub和Reddit上发布。",
+   "impact": "这一进展可能表明旧硬件仍可用于高级AI推理任务，且无需依赖专有的CUDA生态系统。开发者和技术用户或许能借此探索在老旧硬件上优化性能的新方法。",
+   "keyPoints": [
+    "基于Rust语言开发的AI推理引擎Dyalith在GitHub和Reddit上发布。",
+    "该引擎使用四张2017年发布的英伟达Volta架构GPU运行DeepSeek的V4.1 Flash模型。",
+    "运行速度最高可达每秒284个Token。",
+    "它未使用英伟达的CUDA平台，而是实现了自主运行环境。"
+   ]
+  },
+  "ko": {
+   "title": "10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론",
+   "summary": "2017년에 등장한 엔비디아 볼타 아키텍처 기반 GPU 4개로 딥시크의 최신 AI 모델을 초당 최대 284토큰의 속도로 구동하는 추론 엔진이 공개되었다. 개발자 코퍼실은 러스트 기반의 AI 추론 엔진 다이알리스를 깃허브와 레딧을 통해 공개했으며, 엔비디아의 쿠다를 사용하지 않고 자체 실행 환경을 구현한 것이 특징이다. 볼타 GPU 4개에서 딥시크의 V4.1 플래시 모델을 실행하는 영상도 함께 공개됐다.",
+   "impact": "이번 개발은 오래된 하드웨어에서도 쿠다와 같은 특정 플랫폼에 의존하지 않고 고성능 AI 추론 작업을 수행할 수 있음을 보여줄 수 있다. 개발자와 기술 사용자들은 대안적인 실행 환경을 통해 레거시 하드웨어의 성능을 최적화하는 새로운 방법을 모색할 수 있게 된다.",
+   "keyPoints": [
+    "러스트 기반의 AI 추론 엔진 다이알리스가 깃허브와 레딧을 통해 공개됨.",
+    "2017년 출시된 엔비디아 볼타 GPU 4개를 사용하여 딥시크 V4.1 플래시 모델을 구동함.",
+    "초당 최대 284토큰의 속도를 기록함.",
+    "엔비디아의 쿠다 플랫폼을 사용하지 않고 자체 실행 환경을 구현함."
+   ]
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7f89d9136a6f8469",
+ "contentHash": "e2f601064aa5f760",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T14:45:14.896Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Reflection cuts inference GPUs in half while maintaining 99% of AI performance",
+   "summary": "US AI startup Reflection AI announced that it reduced the required inference GPUs by half while maintaining approximately 99% of the performance of its open-weight model, Beam 1.0. Through collaboration with Nvidia and an inference engine development team, the company increased token throughput per GPU up to sixfold and generation speed up to threefold using a separate token prediction technology.",
+   "impact": "This optimization could significantly reduce hardware costs and resource requirements for running large AI models. Developers and infrastructure teams may benefit from improved generation speeds and higher token throughput.",
+   "keyPoints": [
+    "Inference GPU requirements were cut in half while retaining about 99% of Beam 1.0 performance.",
+    "Token throughput per GPU increased by up to six times.",
+    "Generation speed increased by up to three times using token prediction technology."
+   ]
+  },
+  "km": {
+   "title": "Reflection កាត់បន្ថយ GPU បញ្ន្នងពាក់កណ្តាល ខណៈដែលរក្សាដំណើរការ AI បាន 99%",
+   "summary": "ក្រុមហ៊ុន סטארტអាፕ AI អាមេរិក Reflection AI បានបង្ហាញពីលទ្ធផលនៃការកាត់បន្ថយ GPU ដែលត្រូវការសម្រាប់កាត់បន្ថយពាក់កណ្តាល ខណៈដែលរក្សាដំណើរការម៉ូដែល open-weight ហៅថា Beam 1.0 បានប្រហែល 99%។ ក្រុមហ៊ុនបានសហការជាមួយ Nvidia និងក្រុមអភិវឌ្ឍន៍ម៉ាស៊ីនបញ្ន្នង ដើម្បីបង្កើនល្បឿនដំណើរការតូខិនក្នុងមួយ GPU រហូតដល់ 6 ដង។",
+   "impact": "ការបង្កើនប្រសិទ្ធភាពនេះអាចកាត់បន្ថយការចំណាយលើផ្នែករឹងយ៉ាងខ្លាំង និងបង្កើនល្បឿនបង្កើតសម្រាប់អ្នកអភិវឌ្ឍន៍។",
+   "keyPoints": [
+    "បានកាត់បន្ថយ GPU បញ្ន្នងពាក់កណ្តាលដោយរក្សាដំណើរការ 99%",
+    "បង្កើនល្បឿនតូខិនក្នុងមួយ GPU រហូតដល់ 6 ដង",
+    "បង្កើនល្បឿនបង្កើតរហូតដល់ 3 ដង"
+   ]
+  },
+  "zh-CN": {
+   "title": "Reflection在保持99% AI性能的同时将推理GPU减半",
+   "summary": "美国AI初创公司Reflection AI宣布，其开源权重模型Beam 1.0在保持约99%性能的同时，将推理所需的GPU数量减少了一半。通过与Nvidia及推理引擎开发团队合作，该公司将每个GPU的词元吞吐量提高了最多6倍，并利用单独的词元预测技术将生成速度提高了最多3倍。",
+   "impact": "这一优化可能会显著降低运行大型AI模型的硬件成本和资源需求。开发人员和基础设施团队可能会受益于更高的生成速度和词元吞吐量。",
+   "keyPoints": [
+    "推理GPU需求减半，同时保留了约99%的Beam 1.0性能。",
+    "每个GPU的词元吞吐量最高提高6倍。",
+    "利用词元预测技术使生成速度最高提升3倍。"
+   ]
+  },
+  "ko": {
+   "title": "리플렉션, AI 성능 99% 유지하며 추론 GPU 절반으로 줄여",
+   "summary": "미국 AI 스타트업 리플렉션 AI가 오픈 웨이트 모델 Beam 1.0의 성능을 약 99% 유지하면서 추론에 필요한 GPU를 절반으로 줄인 결과를 공개했다. 엔비디아 및 추론 엔진 개발팀과 공동으로 진행한 최적화를 통해 GPU당 토큰 처리량을 최대 6배 높였으며, 별도의 토큰 예측 기술을 적용해 생성 속도도 최대 3배 높였다.",
+   "impact": "이번 최적화는 대규모 AI 모델 운영에 필요한 하드웨어 비용과 리소스를 크게 절감하는 데 도움을 줄 수 있다. 개발자와 인프라 팀은 향상된 생성 속도와 토큰 처리량의 이점을 얻을 수 있다.",
+   "keyPoints": [
+    "Beam 1.0 성능을 약 99% 유지하며 추론 GPU 절반 감축",
+    "GPU당 토큰 처리량을 최대 6배 향상",
+    "토큰 예측 기술을 적용해 생성 속도를 최대 3배 높임"
+   ]
+  }
+ }
+}
