@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "cacb7a9ff1ff055f",
+ "contentHash": "7ea69a3285fd8cc1",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:39:53.508Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "PrecisionProbe: Detecting Silent Substitution in Open-Weight LLM APIs",
+   "summary": "Third-party APIs are increasingly used to serve open-weight language models. However, users currently cannot verify if providers silently replace advertised models with cheaper variants such as quantized, pruned, fine-tuned, or distilled versions. This practice can undermine reproducibility and fair billing for users.",
+   "impact": "This issue could affect developers and technology users relying on third-party APIs by compromising reproducibility and leading to unfair billing. Security teams and users may need new verification methods to detect unauthorized model substitutions.",
+   "keyPoints": [
+    "Third-party APIs increasingly serve open-weight language models.",
+    "Providers may silently substitute advertised models with cheaper variants.",
+    "Substitutions include quantized, pruned, fine-tuned, or distilled variants.",
+    "This undermines reproducibility and fair billing."
+   ]
+  },
+  "km": {
+   "title": "PrecisionProbe៖ ការរកឃើញការជំនួសដោយស្ងៀមស្ងាត់នៅក្នុង API របស់ LLM ដែលមានទម្ងន់បើកចំហ",
+   "summary": "API របស់ភាគីទីបីត្រូវបានប្រើប្រាស់កាន់តែច្រើនឡើងដើម្បីបម្រើគំរូភាសាដែលមានទម្ងន់បើកចំហ។ ប៉ុន្តែអ្នកប្រើប្រាស់មិនអាចផ្ទៀងផ្ទាត់ថាតើអ្នកផ្តល់សេវាជំនួសគំរូដែលបានផ្សាយពាណិជ្ជកម្មដោយស្ងៀមស្ងាត់ជាមួយនឹងកំណែថោកជាងនេះដែរឬទេ។ ការអនុវត្តនេះអាចប៉ះពាល់ដល់ភាពអាចផលិតឡើងវិញបាន និងការគិតប្រាក់ដោយយុត្តិធម៌។",
+   "impact": "បញ្ហានេះអាចប៉ះពាល់ដល់អ្នកអភិវឌ្ឍន៍ និងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលពឹងផ្អែកលើ API ភាគីទីបីដោយធ្វើឱ្យប៉ះពាល់ដល់ភាពអាចផលិតឡើងវិញបាន។ ក្រុមសន្តិសុខ និងអ្នកប្រើប្រាស់អាចនឹងត្រូវការវិធីសាស្ត្រផ្ទៀងផ្ទាត់ថ្មីៗ។",
+   "keyPoints": [
+    "API ភាគីទីបីបម្រើគំរូភាសាដែលមានទម្ងន់បើកចំហកាន់តែច្រើនឡើង។",
+    "អ្នកផ្តល់សេវាអាចជំនួសគំរូដោយស្ងៀមស្ងាត់ជាមួយនឹងកំណែថោកជាង។",
+    "ការជំនួសរួមមានកំណែដែលបានកាត់បន្ថយ ឬកែសម្រួល។",
+    "បញ្ហានេះបំផ្លាញភាពអាចផលិតឡើងវិញបាន និងការគិតប្រាក់ដោយយុត្តិធម៌។"
+   ]
+  },
+  "zh-CN": {
+   "title": "PrecisionProbe：检测开源权重 LLM API 中的静默替换",
+   "summary": "第三方 API 越来越多地用于提供开源权重语言模型，但用户无法验证提供商是否悄悄将宣传的模型替换为更便宜的量化、剪枝、微调或蒸馏变体。这种情况会破坏可复现性和公平计费。",
+   "impact": "这可能会对依赖第三方 API 的开发者和技术用户产生影响，导致可复现性受损以及计费不公。安全团队和用户可能需要新的验证方法来检测未授权的模型替换。",
+   "keyPoints": [
+    "第三方 API 越来越多地提供开源权重语言模型。",
+    "提供商可能会用更便宜的变体悄悄替换宣传的模型。",
+    "替代变体包括量化、剪枝、微调或蒸馏版本。",
+    "这会破坏可复现性和公平计费。"
+   ]
+  },
+  "ko": {
+   "title": "PrecisionProbe: 오픈웨이트 LLM API에서의 은밀한 대체 탐지",
+   "summary": "제3자 API가 오픈웨이트 언어 모델을 제공하는 데 점점 더 많이 사용되고 있지만, 사용자는 제공업체가 광고된 모델을 더 저렴한 양자화, 가지치기, 미세 조정 또는 증류 변형으로 몰래 교체하는지 확인할 수 없습니다. 이로 인해 재현성과 공정한 청구가 저해될 수 있습니다.",
+   "impact": "이 문제는 제3자 API에 의존하는 개발자와 기술 사용자에게 영향을 주어 재현성을 손상시키고 불공정한 청구로 이어질 수 있습니다. 보안 팀과 사용자는 승인되지 않은 모델 교체를 감지하기 위한 새로운 검증 방법이 필요할 수 있습니다.",
+   "keyPoints": [
+    "제3자 API가 오픈웨이트 언어 모델을 점점 더 많이 제공하고 있음.",
+    "제공업체가 광고된 모델을 더 저렴한 변형으로 몰래 교체할 수 있음.",
+    "교체되는 변형에는 양자화, 가지치기, 미세 조정, 증류 버전이 포함됨.",
+    "이는 재현성과 공정한 청구를 저해함."
+   ]
+  }
+ }
+}

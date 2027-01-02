@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "a1abc60a0b51d780",
+ "contentHash": "58dacd0577b2afd3",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:37:22.765Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+   "summary": "Long-horizon LLM agents continually accumulate interaction history while dealing with finite active context. To operate continuously, these agents must decide what information to retain when context is compacted, without knowing future task requirements. This decision is studied as bounded online semantic retention.",
+   "impact": "This research could help developers manage finite context windows for LLM agents operating over long horizons. It may improve how agents retain necessary information during context compaction.",
+   "keyPoints": [
+    "Long-horizon LLM agents continuously gather interaction history.",
+    "Active context is finite and requires compaction.",
+    "Agents must decide what to retain without knowing future tasks."
+   ]
+  },
+  "km": {
+   "title": "ការរៀនពីអ្វីដែលត្រូវរក្សាទុក៖ ការរក្សាទុកអត្ថន័យអនឡាញសម្រាប់បរិបទ LLM រយៈពេលវែង",
+   "summary": "ភ្នាក់ងារ LLM រយៈពេលវែងប្រមូលផ្តុំប្រវត្តិអន្តរកម្មជាបន្តបន្ទាប់ ខណៈពេលដែលបរិបទសកម្មមានកំណត់។ ដើម្បីដំណើរការបន្ត ភ្នាក់ងារទាំងនេះត្រូវសម្រេចចិត្តថាតើព័ត៌មានណាត្រូវរក្សាទុកនៅពេលបរិបទត្រូវបានបង្រួម ដោយមិនដឹងពីតម្រូវការភារកិច្ចនាពេលអនាគត។ ការសម្រេចចិត្តនេះត្រូវបានសិក្សាជាការរក្សាទុកអត្ថន័យអនឡាញដែលមានកំណត់។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ក្នុងការគ្រប់គ្រងបង្អួចបរិបទដែលមានកំណត់សម្រាប់ភ្នាក់ងារ LLM ដែលដំណើរការក្នុងរយៈពេលវែង។ វាអាចកែលម្អរបៀបដែលភ្នាក់ងាររក្សាទុកព័ត៌មានចាំបាច់ក្នុងអំឡុងពេលបង្រួមបរិបទ។",
+   "keyPoints": [
+    "ភ្នាក់ងារ LLM រយៈពេលវែងប្រមូលផ្តុំប្រវត្តិអន្តរកម្មជាបន្តបន្ទាប់។",
+    "បរិបទសកម្មមានកំណត់ និងទាមទារការបង្រួម។",
+    "ភ្នាក់ងារត្រូវសម្រេចចិត្តថាតើត្រូវរក្សាទុកអ្វីដោយមិនដឹងពីភារកិច្ចអនាគត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "学习保留内容：长视距LLM上下文的在线语义保留",
+   "summary": "长视距LLM智能体在持续积累交互历史的同时，其活动上下文是有限的。为了继续运行，智能体必须在未知未来任务需求的情况下，决定在上下文压缩时保留哪些信息。这项研究将此决策视为有界在线语义保留。",
+   "impact": "这项研究可能帮助开发人员为长期运行的LLM智能体管理有限的上下文窗口。它或许能改善智能体在上下文压缩期间保留必要信息的方式。",
+   "keyPoints": [
+    "长视距LLM智能体会持续积累交互历史。",
+    "活动上下文是有限的且需要压缩。",
+    "智能体必须在未知未来任务的情况下决定保留内容。"
+   ]
+  },
+  "ko": {
+   "title": "유지할 내용 학습: 장기 LLM 컨텍스트를 위한 온라인 의미적 유지",
+   "summary": "장기 LLM 에이전트는 제한된 활성 컨텍스트를 다루면서 상호 작용 기록을 지속적으로 축적합니다. 계속해서 작동하기 위해 에이전트는 미래의 작업 요구 사항을 알지 못한 채 컨텍스트가 압축될 때 어떤 정보를 유지할지 결정해야 합니다. 이 연구는 이 결정을 제한된 온라인 의미적 유지로 다룹니다.",
+   "impact": "이 연구는 개발자가 장기적으로 작동하는 LLM 에이전트를 위해 제한된 컨텍스트 창을 관리하는 데 도움을 줄 수 있습니다. 컨텍스트 압축 중에 에이전트가 필요한 정보를 유지하는 방식을 개선할 수 있습니다.",
+   "keyPoints": [
+    "장기 LLM 에이전트는 상호 작용 기록을 지속적으로 수집합니다.",
+    "활성 컨텍스트는 유한하며 압축이 필요합니다.",
+    "에이전트는 미래 작업을 알지 못한 채 유지할 내용을 결정해야 합니다."
+   ]
+  }
+ }
+}

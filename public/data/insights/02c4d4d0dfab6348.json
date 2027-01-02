@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "02c4d4d0dfab6348",
+ "contentHash": "7ef76839433b02f9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:35:44.832Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection",
+   "summary": "A study examined how NetFlow intrusion detection scores survive the cumulative removal of service and protocol information, stack and application metadata, and absolute capture time. The evaluation covered four benchmark families, three NetFlow generations, and nine classifiers across binary and multiclass tasks. Results showed that median attack-class F1 shifted slightly, while median multiclass macro-F1 dropped significantly. However, experimental protocols involving duplicate removal and early stopping prevent determining how much of each decline stemmed solely from the removed fields.",
+   "impact": "Security teams and developers relying on NetFlow benchmarks might need to re-evaluate how contextual metadata and feature ablation impact model reliability. The findings suggest that performance metrics could be partially driven by benchmark artifacts rather than pure threat detection capabilities.",
+   "keyPoints": [
+    "Tested cumulative removal of service info, protocol data, metadata, and timestamps across 648 evaluations.",
+    "Median attack-class F1 changed from 0.9940 to 0.9924.",
+    "Median multiclass macro-F1 dropped from 0.4809 to 0.3569.",
+    "Experimental limitations prevent confirming if declines were caused entirely by the removed fields."
+   ]
+  },
+  "km": {
+   "title": "ផ្ទះបាយកាតគោលដៅ NetFlow? ការជម្រះលក្ខណៈពិសេសប្រមូលផ្តុំក្នុងការរកឃើញការឈ្លានពាន",
+   "summary": "ការសិក្សាមួយបានពិនិត្យមើលពីរបៀបដែលពិន្ទុរកឃើញការឈ្លានពានបណ្តាញ NetFlow រស់រានមានជីវិតពីការដកចេញជាបន្តបន្ទាប់នូវព័ត៌មានសេវាកម្ម និងប្រូតូកូល មេតាដាតា Stap និងកម្មវិធី និងពេលវេលាចាប់យកដាច់ខាត។ ការវាយតម្លៃនេះបានគ្របដណ្តប់ក្រុមគោលដៅចំនួនបួន ជំនាន់ NetFlow ចំនួនបី និងកម្មវិធីចាត់ថ្នាក់ចំនួនប្រាំបប។ លទ្ធផលបានបង្ហាញថា F1 ថ្នាក់វាយប្រហារមធ្យមបានផ្លាស់ប្តូរតិចតួច ខណៈដែល macro-F1 ពហុថ្នាក់មធ្យមបានធ្លាក់ចុះយ៉ាងខ្លាំង។ ទោះជាយ៉ាងណាក៏ដោយ ពិធីការពិសោធន៍រារាំងការកំណត់ថាតើការធ្លាក់ចុះនីមួយៗកើតចេញពីវាលដែលបានយកចេញតែប៉ុណ្ណោះ។",
+   "impact": "ក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ដែលពឹងផ្អែកលើគោលដៅ NetFlow អាចចាំបាច់ត្រូវវាយតម្លៃឡើងវិញនូវរបៀបដែលមេតាដាតាบริบทនិងការជម្រះលក្ខណៈពិសេសប៉ះពាល់ដល់ភាពជឿជាក់របស់ម៉ូដែល។ ការរកឃើញបង្ហាញថាការវាស់វែងដំណើរការអាចត្រូវបានជំរុញដោយផ្នែកដោយវត្ថុបុរាណគោលដៅជាជាងសមត្ថភាពរកឃើញការគំរាមកំហែងសុទ្ធសាធ។",
+   "keyPoints": [
+    "បានសាកល្បងការដកចេញជាបន្តបន្ទាប់នៃព័ត៌មានសេវាកម្ម ទិន្នន័យប្រូតូកូល មេតាដាតា និងត្រាពេលវេលានៅទូទាំងការវាយតម្លៃចំនួន 648 ។",
+    "F1 ថ្នាក់វាយប្រហារមធ្យមបានផ្លាស់ប្តូរពី 0.9940 ទៅ 0.9924 ។",
+    "Macro-F1 ពហុថ្នាក់មធ្យមបានធ្លាក់ចុះពី 0.4809 ទៅ 0.3569 ។",
+    "ដែនកំណត់ពិសោធន៍រារាំងការបញ្ជាក់ថាតើការធ្លាក់ចុះត្រូវបានបង្កឡើងទាំងស្រុងដោយវាលដែលបានយកចេញឬអត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "NetFlow 基准测试是纸牌屋吗？入侵检测中的累积特征消融",
+   "summary": "一项研究检查了 NetFlow 网络入侵检测分数在累积去除服务与协议信息、堆栈与应用程序元数据以及绝对捕获时间后受到的影响。该研究涵盖了四个基准系列、三代 NetFlow 以及九个分类器，分别进行了二分类和多分类评估。结果显示，中位数攻击类 F1 略有变化，而中位数多分类 macro-F1 则显着下降。然而，由于实验协议中包含重复项去除和早停机制，目前无法确定每次下降有多少仅是由去除的字段引起的。",
+   "impact": "依赖 NetFlow 基准的安全团队和开发人员可能需要重新评估上下文元数据和特征消融对模型可靠性的影响。研究结果表明，性能指标可能部分受基准人工制品驱动，而非纯粹的威胁检测能力。",
+   "keyPoints": [
+    "在 648 次评估中测试了服务信息、协议数据、元数据和时间戳的累积去除。",
+    "中位数攻击类 F1 从 0.9940 变更为 0.9924。",
+    "中位数多分类 macro-F1 从 0.4809 下降到 0.3569。",
+    "实验局限性导致无法确定下降是否完全由被移除的字段引起。"
+   ]
+  },
+  "ko": {
+   "title": "NetFlow 벤치마크는 모래성인가? 침입 탐지에서의 누적 특징 제거",
+   "summary": "한 연구는 서비스 및 프로토콜 정보, 스택 및 애플리케이션 메타데이터, 절대 캡처 시간을 누적 제거할 때 NetFlow 네트워크 침입 탐지 점수가 어떻게 유지되는지 조사했습니다. 이번 평가는 네 가지 벤치마크 패밀리, 세 세대의 NetFlow, 그리고 아홉 개의 분류기를 대상으로 이진 및 다중 분류를 나누어 수행되었습니다. 결과에 따르면 중앙값 공격 클래스 F1은 소폭 변경된 반면, 중앙값 다중 클래스 macro-F1은 크게 하락했습니다. 그러나 중복 제거와 조기 종료를 포함하는 실험 프로토콜로 인해 각 하락분의 얼마만큼이 제거된 필드 자체만으로 인한 것인지는 확정할 수 없습니다.",
+   "impact": "NetFlow 벤치마크에 의존하는 보안 팀과 개발자는 컨텍스트 메타데이터와 특징 제거가 모델 신뢰성에 미치는 영향을 재평가해야 할 수 있습니다. 이번 연구 결과는 성능 지표가 순수한 위협 탐지 능력보다는 벤치마크 인공물에 의해 부분적으로 좌우될 수 있음을 시사합니다.",
+   "keyPoints": [
+    "648건의 평가에서 서비스 정보, 프로토콜 데이터, 메타데이터, 타임스탬프의 누적 제거를 테스트했습니다.",
+    "중앙값 공격 클래스 F1은 0.9940에서 0.9924로 변경되었습니다.",
+    "중앙값 다중 클래스 macro-F1은 0.4809에서 0.3569로 하락했습니다.",
+    "실험적 한계로 인해 하락의 원인이 제거된 필드 단독 때문인지 확정할 수 없습니다."
+   ]
+  }
+ }
+}

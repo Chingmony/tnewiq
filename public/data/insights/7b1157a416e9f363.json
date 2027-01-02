@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "7b1157a416e9f363",
+ "contentHash": "112e7cc15c59d26d",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:36:25.563Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "How Robust are Diffusion Classifiers to Data Poisoning Attacks?",
+   "summary": "Diffusion classifiers utilize class-conditional reconstruction errors for classification and have shown promising robustness against adversarial attacks during test time. However, their specific level of robustness against training-time data poisoning attacks remains largely unexplored outside of certain settings. This research examines this unexplored area.",
+   "impact": "Security teams and developers working with machine learning models could find this research useful for understanding potential vulnerabilities in diffusion classifiers. It may help guide future defensive strategies against training-time data manipulation.",
+   "keyPoints": [
+    "Diffusion classifiers classify based on class-conditional reconstruction errors.",
+    "They have previously shown promising robustness to test-time adversarial attacks.",
+    "Robustness to training-time poisoning has remained largely unexplored beyond specific settings."
+   ]
+  },
+  "km": {
+   "title": "តើ Diffusion Classifiers មានភាពរឹងមាំចំពោះការវាយប្រហារបំពុលទិន្នន័យកម្រិតណា?",
+   "summary": "Diffusion classifiers ធ្វើការចាត់ថ្នាក់ផ្អែកលើកំហុសនៃការស្ថាបនាឡើងវិញតាមលក្ខខណ្ឌថ្នាក់ ហើយបានបង្ហាញពីភាពរឹងមាំដ៏មានសង្ឃឹមចំពោះការវាយប្រហារ adversarial ក្នុងអំឡុងពេលធ្វើតេស្ត។ ទោះបីជាយ៉ាងណាក៏ដោយ ភាពរឹងមាំរបស់ពួកវាក្នុងការប្រឆាំងនឹងការបំពុលក្នុងអំឡុងពេលបណ្តុះបណ្តាលនៅមិនទាន់ត្រូវបានរុករកឱ្យបានស៊ីជម្រៅនៅឡើយទេ។ ការងារនេះសិក្សាអំពីបញ្ហានេះ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍អាចយល់ដឹងកាន់តែច្បាស់អំពីភាពងាយរងគ្រោះនៅក្នុង diffusion classifiers និងអាចប្រើប្រាស់វាដើម្បីការពារប្រព័ន្ធ។",
+   "keyPoints": [
+    "Diffusion classifiers ចាត់ថ្នាក់ផ្អែកលើកំហុសនៃការស្ថាបនាឡើងវិញតាមលក្ខខណ្ឌថ្នាក់។",
+    "ពួកវាបានបង្ហាញពីភាពរឹងមាំចំពោះការវាយប្រហារ adversarial ពេលធ្វើតេស្ត។",
+    "ភាពរឹងមាំចំពោះការបំពុលពេលបណ្តុះបណ្តាលនៅមិនទាន់ត្រូវបានរុករកគ្រប់ជ្រុងជ្រោយទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "扩散分类器对数据投毒攻击的稳健性如何？",
+   "summary": "扩散分类器基于类条件重建误差进行分类，并在测试时对抗性攻击表现出有前景的稳健性。然而，它们对训练时投毒攻击的稳健性在特定设置之外尚未得到充分探索。这项工作探讨了这一领域。",
+   "impact": "安全团队和开发人员可以借助此研究了解扩散分类器潜在的安全弱点，并可能为未来的模型防御策略提供参考。",
+   "keyPoints": [
+    "扩散分类器根据类条件重建误差进行分类。",
+    "它们在测试时对抗性攻击中表现出良好的稳健性。",
+    "其对训练时投毒的稳健性在特定设置之外仍未被探索。"
+   ]
+  },
+  "ko": {
+   "title": "데이터 포이즈닝 공격에 대한 Diffusion Classifiers의 견고성은 어느 정도인가?",
+   "summary": "Diffusion Classifiers는 클래스 조건부 재구성 오류를 기반으로 분류를 수행하며 테스트 시 적대적 공격에 대해 유망한 견고성을 보여주었습니다. 그러나 특정 설정 외에는 훈련 시점의 데이터 포이즈닝에 대한 견고성이 아직 탐구되지 않았습니다. 본 연구는 이 미지의 영역을 다룹니다.",
+   "impact": "개발자와 보안 팀은 머신러닝 모델의 잠재적 취약성을 파악하고 향후 방어 전략을 수립하는 데 이 연구의 통찰을 활용할 수 있습니다.",
+   "keyPoints": [
+    "Diffusion Classifiers는 클래스 조건부 재구성 오류를 기반으로 분류합니다.",
+    "테스트 시점의 적대적 공격에 대해 유망한 견고성을 입증했습니다.",
+    "특정 설정을 제외하고는 훈련 시점 포이즈닝에 대한 견고성이 탐구되지 않았습니다."
+   ]
+  }
+ }
+}

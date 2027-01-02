@@ -1,0 +1,53 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e1f6cb8dc73cc482",
+ "contentHash": "1eaaf3068beeedf9",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:35:55.292Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets",
+   "summary": "Sharing a gradient-boosted regression model can inadvertently share the target values it was trained on. Because different trees group the same training rows differently under squared loss, the leaf values form a linear system that allows recipients who know the training features to recover individual targets. Tests on multiple frameworks and datasets showed that a high percentage of training targets can be accurately recovered, and common safeguards are shown to be insufficient.",
+   "impact": "Security teams and technology users publishing machine learning models could be exposed to privacy leaks, as test errors do not reliably indicate this data disclosure. Developers should be aware that releasing models may reveal sensitive training data and should perform recommended checks before release.",
+   "keyPoints": [
+    "Leaf values across multiple trees create a linear system that exposes training targets.",
+    "Researchers recovered 95.0% of targets from LightGBM models using default settings and 1,000 training rows.",
+    "Similar recovery rates were observed for scikit-learn and CatBoost.",
+    "Test error does not reliably indicate when target disclosure is happening."
+   ]
+  },
+  "km": {
+   "title": "ចែករំលែកម៉ូដែល ចែករំលែកស្លាក៖ ដើមឈើ Gradient-Boosted អាចបង្ហាញពីគោលដៅបណ្តុះបណ្តាលរបស់ពួកវា",
+   "summary": "ការចែករំលែកម៉ូដែលការថយក្រោយ gradient-boosted អាចបណ្តាលឱ្យមានការចែករំលែកតម្លៃគោលដៅដែលវាត្រូវបានបណ្តុះបណ្តាល។ ដើមឈើផ្សេងៗគ្នាដាក់ក្រុមជួរដេកបណ្តុះបណ្តាលដូចគ្នាខុសៗគ្នា ដែលអនុញ្ញាតឱ្យអ្នកទទួលដឹងពីលក្ខណៈពិសេសអាចសង្គ្រោះគោលដៅនីមួយៗ។ ការធ្វើតេស្តលើក្របខ័ណ្ឌផ្សេងៗបានបង្ហាញថាភាគរយខ្ពស់នៃគោលដៅបណ្តុះបណ្តាលអាចត្រូវបានសង្គ្រោះយ៉ាងត្រឹមត្រូវ។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកប្រើប្រាស់បច្ចេកវិទ្យាដែលផ្សព្វផ្សាយម៉ូដែលរៀនម៉ាស៊ីនអាចប្រឈមមុខនឹងការលេចធ្លាយភាពឯកជនដោយសារតែតេស្តខុសមិនបង្ហាញពីការបញ្ចេញទិន្នន័យនេះទេ។ អ្នកអភិវឌ្ឍន៍គួរតែដឹងថាការបញ្ចេញម៉ូដែលអាចបង្ហាញទិន្នន័យបណ្តុះបណ្តាលដ៏រសើប។",
+   "keyPoints": [
+    "តម្លៃស្លឹកនៅទั่วដើមឈើជាច្រើនបង្កើតបានជាប្រព័ន្ធលីនែអ៊ែរដែលបង្ហាញពីគោលដៅបណ្តុះបណ្តាល។",
+    "អត្រាសង្គ្រោះស្រដៀងគ្នាត្រូវបានគេសង្កេតឃើញសម្រាប់ scikit-learn និង CatBoost ។",
+    "កំហុសតេស្តមិនបង្ហាញគួរឱ្យទុកចិត្តពីការលេចធ្លាយគោលដៅនោះទេ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "共享模型即共享标签：梯度提升树可能泄露其训练目标",
+   "summary": "共享梯度提升回归模型可能相当于共享其训练所用的目标值（标签）。由于不同的树以不同方式对相同的训练行进行分组，因此叶子节点的值形成了一个线性系统，使知道训练行特征的接收者能够恢复各个目标。对多个框架和数据集的测试表明，绝大部分训练目标可以被准确恢复，且常见的安全防范措施并不充分。",
+   "impact": "发布机器学习模型的技术用户和安全团队可能会面临隐私泄露的风险，因为测试错误无法可靠地指示这种数据泄露。开发人员在发布模型之前应意识到潜在风险并执行相应的检查。",
+   "keyPoints": [
+    "多棵树中的叶子值组合成了暴露训练目标的线性系统。",
+    "研究人员从默认设置的LightGBM模型中恢复了95.0%的目标。",
+    "scikit-learn和CatBoost的表现也出现了相似的恢复率。",
+    "测试错误并不能可靠地表明目标泄露正在发生。"
+   ]
+  },
+  "ko": {
+   "title": "모델 공유는 레이블 공유: 그래디언트 부스팅 트리가 훈련 타겟을 드러낼 수 있음",
+   "summary": "그래디언트 부스팅 회귀 모델을 공유하는 것은 훈련된 타겟 값을 공유하는 것과 같을 수 있습니다. 서로 다른 트리가 동일한 훈련 행을 다르게 그룹화하기 때문에 리프 값은 선형 시스템을 형성하여 훈련 행의 기능을 아는 수신자가 개별 타겟을 복구할 수 있게 합니다. 여러 프레임워크와 데이터셋에 대한 테스트에서 높은 비율의 훈련 타겟이 정확하게 복구될 수 있음을 보여주었으며 일반적인 보호 조치는 불충분합니다.",
+   "impact": "머신러닝 모델을 게시하는 보안 팀과 기술 사용자는 테스트 오차가 이 데이터 공개를 안정적으로 나타내지 않기 때문에 프라이버시 유출에 노출될 수 있습니다. 개발자는 모델 배포가 민감한 훈련 데이터를 드러낼 수 있음을 인지해야 합니다.",
+   "keyPoints": [
+    "여러 트리의 리프 값은 훈련 타겟을 노출하는 선형 시스템을 생성합니다.",
+    "기본 설정의 LightGBM 모델에서 95.0%의 타겟이 복구되었습니다.",
+    "scikit-learn과 CatBoost에서도 유사한 복구율이 관찰되었습니다.",
+    "테스트 오차는 타겟 공개 여부를 안정적으로 나타내지 않습니다."
+   ]
+  }
+ }
+}

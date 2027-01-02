@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b8b8df8d3518aea6",
+ "contentHash": "bcbad7ff94655dbb",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:37:41.549Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+   "summary": "Researchers investigated whether LLM agents succeed due to harness edits or if they would have succeeded anyway by retesting 63 apparent fixes on OfficeQA. In 23 cases where all prior attempts had failed, original harnesses still achieved a mean pass rate of 31.9% over six new attempts. This highlights questions regarding the true effectiveness of certain harness modifications.",
+   "impact": "Developers and researchers building self-improving LLM agent harnesses may need to rigorously retest modifications to ensure performance gains are genuinely caused by the edits rather than random variance. This could lead to more robust evaluation methodologies for AI agent improvements.",
+   "keyPoints": [
+    "Retested 63 apparent fixes on OfficeQA.",
+    "Identified 23 cases where all prior attempts had failed.",
+    "Original harnesses achieved a mean pass rate of 31.9% over six new attempts in the 23-case group."
+   ]
+  },
+  "km": {
+   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+   "summary": "អ្នកស្រាវជ្រាវបានពិនិត្យមើលថាតើភ្នាក់ងារ LLM ទទួលបានជោគជ័យដោយសារតែការកែសម្រួល ឬអាចទទួលបានជោគជ័យរួចជាស្រេច ដោយធ្វើតេស្តឡើងវិញនូវការជួសជុលចំនួន ៦៣ នៅលើ OfficeQA។ ក្នុងចំណោម ២៣ ករណីដែលរាល់ការប៉ុនប៉ងពីមុនបានបរាជ័យ កម្មវិធីដើមនៅតែទទួលបានអត្រាជាប់មធ្យម ៣១.៩ភាគរយ លើការប៉ុនប៉ងថ្មីចំនួនប្រាំបួន។",
+   "impact": "អ្នកអភិវឌ្ឍន៍ និងអ្នកស្រាវជ្រាវអាចចាំបាច់ត្រូវពិនិត្យឡើងវិញយ៉ាងតឹងរ៉ឹងនូវការកែសម្រួល ដើម្បីធានាថាការកើនឡើងនៃដំណើរការត្រូវបានបង្កឡើងដោយការកែសម្រួលពិតប្រាកដ។ នេះអាចនាំឱ្យមានវិធីសាស្ត្រវាយតម្លៃកាន់តែរឹងមាំសម្រាប់ភ្នាក់ងារ AI។",
+   "keyPoints": [
+    "បានធ្វើតេស្តឡើងវិញនូវការជួសជុលចំនួន ៦៣ នៅលើ OfficeQA",
+    "បានរកឃើញ ២៣ ករណីដែលរាល់ការប៉ុនប៉ងពីមុនបានបរាជ័យ",
+    "កម្មវិធីដើមសម្រេចបានអត្រាជាប់មធ្យម ៣១.៩ភាគរយ លើការប៉ុនប៉ងថ្មី"
+   ]
+  },
+  "zh-CN": {
+   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+   "summary": "研究人员通过在OfficeQA上重新测试63个表面上的修复，探讨了LLM代理是由于 harness 的修改而成功，还是本来就会成功。在所有先前尝试都失败的23个案例中，原始 harness 在六次新尝试中仍然实现了31.9%的平均通过率。这凸显了对某些 harness 修改的真实有效性的质疑。",
+   "impact": "开发人员和研究人员在构建自改进的LLM代理 harness 时，可能需要严格重新测试修改，以确保性能提升是由修改真正引起的，而不是随机变异。这可能会带来更稳健的AI代理改进评估方法。",
+   "keyPoints": [
+    "在OfficeQA上重新测试了63个表面修复。",
+    "识别出23个先前所有尝试都失败的案例。",
+    "原始 harness 在六次新尝试中取得了31.9%的平均通过率。"
+   ]
+  },
+  "ko": {
+   "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+   "summary": "연구원들은 OfficeQA에서 63개의 명백한 수정 사항을 재테스트하여 LLM 에이전트가 하네스 수정 덕분에 성공한 것인지 아니면 원래 성공했을 것인지 조사했습니다. 이전에 모든 시도가 실패했던 23건의 경우에서도 원래 하네스는 6번의 새로운 시도에서 평균 31.9%의 통과율을 달성했습니다. 이는 특정 하네스 수정의 실제 효과에 대한 의문을 제기합니다.",
+   "impact": "자기 개선형 LLM 에이전트 하네스를 구축하는 개발자와 연구원은 성능 향상이 무작위 변동이 아닌 수정으로 인해 진정으로 발생했는지 확인하기 위해 수정 사항을 엄격하게 재테스트해야 할 수 있습니다. 이는 AI 에이전트 개선을 위한 보다 강력한 평가 방법론으로 이어질 수 있습니다.",
+   "keyPoints": [
+    "OfficeQA에서 63개의 명백한 수정 사항 재테스트",
+    "이전 모든 시도가 실패했던 23건 확인",
+    "해당 23건 그룹에서 원래 하네스가 새로운 6번의 시도 동안 평균 31.9%의 통과율 달성"
+   ]
+  }
+ }
+}

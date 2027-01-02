@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "14a5fe185a9eb7c5",
+ "contentHash": "c5746040797cd30b",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:37:13.559Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+   "summary": "LLM agent teams are typically coordinated via workflow graphs, but these setups lack interaction safety guarantees regarding structural and input/output type checks. Agents can experience deadlocks, fail to propagate decisions, or act prematurely. Furthermore, runtime deviations can still occur even when an interaction plan is sound.",
+   "impact": "This research may matter to developers and security teams building LLM agent teams, as it highlights ongoing runtime coordination risks. Addressing these interaction safety issues could help prevent deadlocks and premature agent actions.",
+   "keyPoints": [
+    "LLM agent teams are commonly coordinated using workflow graphs.",
+    "Structural and input/output type checks do not ensure interaction safety.",
+    "Agents may deadlock, fail to propagate decisions, or act prematurely.",
+    "Runtime deviations can still happen despite a sound interaction plan."
+   ]
+  },
+  "km": {
+   "title": "ProtoGuard៖ ការអន្តរកម្មភ្នាក់ងារ LLM ប្រកបដោយសុវត្ថិភាព និងប្រសិទ្ធភាពតូខេន តាមរយៈពិធីការផ្លូវការ",
+   "summary": "ក្រុមភ្នាក់ងារ LLM ភាគច្រើនត្រូវបានសម្របសម្រួលតាមរយៈក្រាហ្វលំហូរការងារ ប៉ុន្តែការត្រួតពិនិត្យប្រភេទរចនាសម្ព័ន្ធ និងការបញ្ចូល/លទ្ធផលមិនធានាសុវត្ថិភាពអន្តរកម្មនោះទេ។ ភ្នាក់ងារអាចជាប់គាំង ខកខានក្នុងការបញ្ជូនការសម្រេចចិត្ត ឬធ្វើសកម្មភាពមុនពេលកំណត់។ សូម្បីតែមានផែនការអន្តរកម្មត្រឹមត្រូវក៏ដោយ ក៏គម្លាតពេលរត់ប្រព័ន្ធនៅតែកើតមានដែរ។",
+   "impact": "ផលប៉ះពាល់នេះអាចមានសារៈសំខាន់ចំពោះអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខដែលបង្កើតក្រុមភ្នាក់ងារ LLM ដោយវាបង្ហាញពីហានិភ័យនៃការសម្របសម្រួលពេលរត់ប្រព័ន្ធ។ ការដោះស្រាយបញ្ហាសុវត្ថិភាពអន្តរកម្មទាំងនេះអាចជួយការពារការជាប់គាំង និងសកម្មភាពមុនពេលកំណត់របស់ភ្នាក់ងារ។",
+   "keyPoints": [
+    "ក្រុមភ្នាក់ងារ LLM ត្រូវបានសម្របសម្រួលជាទូទៅតាមរយៈក្រាហ្វលំហូរការងារ។",
+    "ការត្រួតពិនិត្យប្រភេទរចនាសម្ព័ន្ធ និងការបញ្ចូល/លទ្ធផលមិនធានាសុវត្ថិភាពអន្តរកម្មទេ។",
+    "ភ្នាក់ងារអាចជាប់គាំង ខកខានបញ្ជូនការសម្រេចចិត្ត ឬធ្វើសកម្មភាពមុនពេលកំណត់។",
+    "គម្លាតពេលរត់ប្រព័ន្ធនៅតែកើតមានទោះបីមានផែនការអន្តរកម្មល្អក៏ដោយ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ProtoGuard：通过形式化协议实现安全且高效的 LLM 智能体交互",
+   "summary": "大语言模型智能体团队通常通过工作流图进行协调，但结构和输入/输出类型检查并不能确保交互安全性：智能体可能会死锁、未能传播决策或过早采取行动。即使有健全的交互计划，运行时偏差仍然可能发生。",
+   "impact": "这可能对构建 LLM 智能体团队的开发人员和安全团队很重要，因为它指出了持续存在的运行时协调风险。解决这些交互安全问题可能有助于防止死锁和智能体过早采取行动。",
+   "keyPoints": [
+    "LLM 智能体团队通常通过工作流图进行协调。",
+    "结构和输入/输出类型检查无法确保交互安全。",
+    "智能体可能会死锁、无法传播决策或过早行动。",
+    "尽管有健全的交互计划，运行时偏差仍可能发生。"
+   ]
+  },
+  "ko": {
+   "title": "ProtoGuard: 공식 프로토콜을 통한 안전하고 토큰 효율적인 LLM 에이전트 상호작용",
+   "summary": "LLM 에이전트 팀은 일반적으로 워크플로 그래프를 통해 조정되지만 구조 및 입력/출력 유형 검사는 상호작용 안전성을 보장하지 않습니다. 에이전트는 교착 상태에 빠지거나, 결정을 전파하지 못하거나, 조기에 행동할 수 있습니다. 건전한 상호작용 계획이 있더라도 런타임 편차가 여전히 발생할 수 있습니다.",
+   "impact": "이 연구는 LLM 에이전트 팀을 구축하는 개발자와 보안 팀에게 중요할 수 있으며 지속적인 런타임 조정 위험을 강조합니다. 이러한 상호작용 안전 문제를 해결하면 교착 상태와 에이전트의 조기 행동을 방지하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "LLM 에이전트 팀은 일반적으로 워크플로 그래프를 통해 조정됩니다.",
+    "구조 및 입력/출력 유형 검사는 상호작용 안전성을 보장하지 않습니다.",
+    "에이전트는 교착 상태에 빠지거나 결정을 전파하지 못하거나 조기에 행동할 수 있습니다.",
+    "건전한 상호작용 계획에도 불구하고 런타임 편차가 여전히 발생할 수 있습니다."
+   ]
+  }
+ }
+}

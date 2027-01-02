@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "b2192f2e59053d57",
+ "contentHash": "61c739a64657dc47",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:40:12.967Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+   "summary": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. To address this, SafetyFusion is introduced for LingualSafety 1.0 under the Qwen/Qwen3-8B backbone constraint. It operates across English, Hindi, Bengali, Marathi, and Punjabi.",
+   "impact": "Security teams and developers working with multilingual models may find this approach useful for mitigating cross-lingual alignment gaps and persuasive jailbreaks in Indic languages. The strategy could help improve safety defenses in systems built on Qwen/Qwen3-8B.",
+   "keyPoints": [
+    "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps.",
+    "Attacks use social engineering frames.",
+    "SafetyFusion is presented for LingualSafety 1.0.",
+    "The setup uses the Qwen/Qwen3-8B backbone across English, Hindi, Bengali, Marathi, and Punjabi."
+   ]
+  },
+  "km": {
+   "title": "Contrastive Strategy Geometry, Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+   "summary": "ការវាយប្រហារแบบ Jailbreak បញ្ចុះបញ្ចូលជាភាសាឥណ្ឌាបានទាញយកប្រយោជន៍ពីគម្លាតនៃការតម្រឹមឆ្លងភាសាដោយប្រើប្រាស់ស៊ុមវិស្វកម្មសង្គម។ សម្រាប់ LingualSafety 1.0 ក្រោមការកំណត់ខ្នងបង្អែក Qwen/Qwen3-8B យើងខ្ញុំសូមបង្ហាញ SafetyFusion។ វាដំណើរការលើភាសាអង់គ្លេស ហិណ្ឌូ បេកាល់ Marathi និង Punjabi។",
+   "impact": "ក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ដែលធ្វើការជាមួយម៉ូដែលពហុភាសាអាចយល់ឃើញថាវិធីសាស្ត្រនេះមានប្រយោជន៍ក្នុងការកាត់បន្ថយគម្លាតនៃការតម្រឹមឆ្លងភាសា។ យុទ្ធសាស្ត្រនេះអាចជួយកែលម្អការការពារសុវត្ថិភាពនៅក្នុងប្រព័ន្ធដែលបង្កើតឡើងនៅលើ Qwen/Qwen3-8B។",
+   "keyPoints": [
+    "ការវាយប្រហារแบบ Jailbreak បញ្ចុះបញ្ចូលជាភាសាឥណ្ឌា ទាញយកប្រយោជន៍ពីគម្លាតនៃការតម្រឹមឆ្លងភាសា។",
+    "ការវាយប្រហារប្រើប្រាស់ស៊ុមវិស្វកម្មសង្គម។",
+    "SafetyFusion ត្រូវបានបង្ហាញសម្រាប់ LingualSafety 1.0។",
+    "វាប្រើប្រាស់ខ្នងបង្អែក Qwen/Qwen3-8B លើភាសាអង់គ្លេស ហិណ្ឌូ បេកាល់ Marathi និង Punjabi។"
+   ]
+  },
+  "zh-CN": {
+   "title": "Contrastive Strategy Geometry, Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+   "summary": "印度语言中的说服式越狱利用社交工程框架攻击跨语言对齐漏洞。针对在 Qwen/Qwen3-8B 主干约束下的 LingualSafety 1.0，我们提出了 SafetyFusion。该方案涵盖英语、印地语、孟加拉语、马拉地语和旁遮普语。",
+   "impact": "使用多语言模型的安全团队和开发人员可能会发现此方法有助于缓解跨语言对齐漏洞和印度语言中的说服式越狱。该策略可能有助于提高基于 Qwen/Qwen3-8B 构建的系统的安全防御能力。",
+   "keyPoints": [
+    "印度语言中的说服式越狱利用了跨语言对齐漏洞。",
+    "攻击使用了社交工程框架。",
+    "针对 LingualSafety 1.0 推出了 SafetyFusion。",
+    "该方案基于 Qwen/Qwen3-8B 主干，涉及英语、印地语、孟加拉语、马拉地语和旁遮普语。"
+   ]
+  },
+  "ko": {
+   "title": "Contrastive Strategy Geometry, Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+   "summary": "인도 언어의 설득형 탈옥(jailbreak)은 소셜 엔지니어링 프레임을 사용하여 다국어 정렬 격차를 악용합니다. Qwen/Qwen3-8B 백본 제약 조건 하에서 LingualSafety 1.0을 위한 SafetyFusion이 제시됩니다. 이는 영어, 힌디어, 벵골어, 마라티어, 펀자브어 전반에 걸쳐 작동합니다.",
+   "impact": "다국어 모델을 다루는 보안 팀과 개발자는 이 접근 방식을 통해 다국어 정렬 격차와 인도 언어의 설득형 탈옥을 완화하는 데 도움을 받을 수 있습니다. 이 전략은 Qwen/Qwen3-8B 기반 시스템의 안전 방어를 개선하는 데 기여할 수 있습니다.",
+   "keyPoints": [
+    "인도 언어의 설득형 탈옥은 다국어 정렬 격차를 악용합니다.",
+    "공격은 소셜 엔지니어링 프레임을 사용합니다.",
+    "SafetyFusion이 LingualSafety 1.0을 위해 제시되었습니다.",
+    "영어, 힌디어, 벵골어, 마라티어, 펀자브어 전반에서 Qwen/Qwen3-8B 백본 제약 조건을 사용합니다."
+   ]
+  }
+ }
+}

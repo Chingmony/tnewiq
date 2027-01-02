@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "e492e41afe3eb37a",
+ "contentHash": "0fa92ab3e1186cd8",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:38:44.759Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
+   "summary": "Multi-bit watermarking for large language models aims to embed decodable source identifiers into generated text. Exact and robust recovery remains difficult while preserving text quality under normal and adversarial settings. The paper proposes UniCoMark to address these challenges through the co-design of error-resilient recovery and sampling.",
+   "impact": "This research could help developers and security teams embed more reliable and robust identifiers into LLM outputs. It may improve the accuracy of source identification while maintaining text quality under different conditions.",
+   "keyPoints": [
+    "Multi-bit watermarking embeds decodable source identifiers into LLM-generated text.",
+    "Exact and robust recovery has been difficult while preserving text quality.",
+    "UniCoMark co-designs error-resilient recovery and sampling."
+   ]
+  },
+  "km": {
+   "title": "UniCoMark៖ ការដាក់ស្លាកសញ្ញាទឹកច្រើនប៊ីតដែលគ្មានលក្ខោព្យអគតិនិងរឹងមាំសម្រាប់ LLM តាមរយៈការរចនារួមគ្នានៃការសង្គ្រោះប្រកបដោយភាពធន់នឹងកំហុស និងការយកគំរូតាម",
+   "summary": "ការដាក់ស្លាកសញ្ញាទឹកច្រើនប៊ីតសម្រាប់ម៉ូដែលភាសាខ្នាតធំមានគោលបំណងបង្កប់កំណត់សម្គាល់ប្រភពដែលត្រឹមត្រូវទៅក្នុងអត្ថបទដែលបានបង្កើត។ ការសង្គ្រោះដ៏ពិតប្រាកដនិងរឹងមាំនៅតែពិបាក ខណៈពេលដែលរក្សាគុណភាពអត្ថបទក្នុងស្ថានភាពធម្មតា និងស្ថានភាពប្រឆាំង។ ការសិក្សានេះស្នើឡើង UniCoMark ដើម្បីដោះស្រាយបញ្ហាប្រឈមទាំងនេះ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍ និងក្រុមសន្តិសុខបង្កប់កំណត់សម្គាល់ដែលគួរឱ្យទុកចិត្តជាងមុនទៅក្នុងលទ្ធផលរបស់ LLM ។ វាអាចកែលម្អភាពត្រឹមត្រូវនៃការកំណត់អត្តសញ្ញាណប្រភពខណៈពេលដែលរក្សាគុណភាពអត្ថបទ។",
+   "keyPoints": [
+    "ការដាក់ស្លាកសញ្ញាទឹកច្រើនប៊ីតបង្កប់កំណត់សម្គាល់ប្រភពទៅក្នុងអត្ថបទដែលបង្កើតដោយ LLM ។",
+    "ការសង្គ្រោះប្រកបដោយភាពរឹងមាំនៅតែមានការពិបាកក្នុងការរក្សាគុណភាពអត្ថបទ។",
+    "UniCoMark រចនារួមគ្នានូវការសង្គ្រោះប្រកបដោយភាពធន់នឹងកំហុស និងការយកគំរូតាម។"
+   ]
+  },
+  "zh-CN": {
+   "title": "UniCoMark：通过纠错恢复与采样的协同设计实现无偏且鲁棒的多比特大模型数字水印",
+   "summary": "大语言模型的多比特水印旨在将可解码的源标识符嵌入生成的文本中。在正常和对抗设置下，要在保持文本的同时实现精确且鲁棒的恢复仍然很困难。本文提出了 UniCoMark，通过纠错恢复和采样的协同设计来解决这些挑战。",
+   "impact": "这项研究可以帮助开发人员和安全团队在 LLM 输出中嵌入更可靠的标识符。它可能会在不同条件下提高源识别的准确性，同时保持文本质量。",
+   "keyPoints": [
+    "多比特水印将可解码的源标识符嵌入到 LLM 生成的文本中。",
+    "在保持文本质量的同时实现精确且鲁棒的恢复一直很困难。",
+    "UniCoMark 协同设计了纠错恢复和采样机制。"
+   ]
+  },
+  "ko": {
+   "title": "UniCoMark: 오류 복원력 복구 및 샘플링의 공동 3설계를 통한 편향 없고 견고한 멀티 비트 LLM 워터마킹",
+   "summary": "대형 언어 모델을 위한 멀티 비트 워터마킹은 생성된 텍스트에 디코딩 가능한 소스 식별자를 삽입하는 것을 목표로 합니다. 정상 및 적대적 환경에서 텍스트 품질을 유지하면서 정확하고 견고한 복구를 수행하기는 여전히 어렵습니다. 본 논문에서는 오류 복원력 복구와 샘플링의 공동 설계를 통해 이러한 문제를 해결하는 UniCoMark를 제안합니다.",
+   "impact": "이 연구는 개발자와 보안 팀이 LLM 출력에 더 신뢰할 수 있고 견고한 식별자를 삽입하는 데 도움을 줄 수 있습니다. 다양한 조건에서 텍스트 품질을 유지하면서 소스 식별의 정확성을 향상시킬 수 있습니다.",
+   "keyPoints": [
+    "멀티 비트 워터마킹은 LLM이 생성한 텍스트에 소스 식별자를 삽입합니다.",
+    "텍스트 품질을 유지하면서 정확하고 견고한 복구를 수행하는 것은 어려웠습니다.",
+    "UniCoMark는 오류 복원력 복구와 샘플링을 공동으로 설계합니다."
+   ]
+  }
+ }
+}

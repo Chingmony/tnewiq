@@ -1,0 +1,54 @@
+{
+ "schemaVersion": 1,
+ "articleId": "8e5dccac4d79400b",
+ "contentHash": "81f56d11f82163ff",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:35:34.130Z",
+ "basedOn": "feed-text",
+ "languages": {
+  "en": {
+   "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+   "summary": "Researchers built ClawDojo to run real defense code on an unmodified personal agent to test against injected instructions in tools. It labels tool results, scores task completion and attack success separately, and measures defense utility cost. Testing across 11 defense configurations on five models showed that policy enforcement on tool calls is effective, whereas rule-based defenses failed.",
+   "impact": "This tool could help security teams and developers safely evaluate defenses for personal agents. It may provide a way to measure utility costs and understand why certain rule-based defenses fail.",
+   "keyPoints": [
+    "ClawDojo runs real defense code on an unmodified personal agent.",
+    "It labels every tool result with its origin.",
+    "Policy enforcement on each tool call proved to be among the most effective defenses.",
+    "Rule-based defenses failed due to unmatched attacks, unseen hooks, or late actions."
+   ]
+  },
+  "km": {
+   "title": "ClawDojo៖ ការធ្វើតេស្តការពារដែលមានសុវត្ថិភាព និងអាចកម្មវិធីបានសម្រាប់ភ្នាក់ងារផ្ទាល់ខ្លួន",
+   "summary": "អ្នកស្រាវជ្រាវបានបង្កើត ClawDojo ដើម្បីដំណើរការកូដការពារពិតប្រាកដនៅលើភ្នាក់ងារផ្ទាល់ខ្លួនដែលមិនបានកែប្រែ ដើម្បីសាកល្បងប្រឆាំងនឹងការបញ្ជាបញ្ចូលគ្នាក្នុងឧបករណ៍។ វាដាក់ស្លាកលទ្ធផលឧបករណ៍ ដាក់ពិន្ទុការបំពេញភារកិច្ច និងភាពជោគជ័យនៃការវាយប្រហារដោយឡែកពីគ្នា និងវាស់វែងតម្លៃប្រយោជន៍នៃការការពារ។ ការធ្វើតេស្តលើការកំណត់រចនាសម្ព័ន្ធការពារចំនួន ១១ លើម៉ូដែលចំនួនប្រាំបានបង្ហាញថា ការអនុវត្តគោលនយោបាយលើការហៅឧបករណ៍មានប្រសិទ្ធភាព ខណៈដែលការការពារផ្អែកលើច្បាប់បានបរាជ័យ។",
+   "impact": "ឧបករណ៍នេះអាចជួយក្រុមសន្តិសុខ និងអ្នកអភិវឌ្ឍន៍ក្នុងការវាយតម្លៃការការពារសម្រាប់ភ្នាក់ងារផ្ទាល់ខ្លួនដោយសុវត្ថិភាព។ វាអាចផ្តល់នូវមធ្យោបាយមួយដើម្បីវាស់វែងតម្លៃប្រយោជន៍ និងយល់ពីមូលហេតុដែលការការពារផ្អែកលើច្បាប់មួយចំនួនបរាជ័យ។",
+   "keyPoints": [
+    "ClawDojo ដំណើរការកូដការពារពិតប្រាកដនៅលើភ្នាក់ងារផ្ទាល់ខ្លួនដែលមិនបានកែប្រែ។",
+    "វាដាក់ស្លាកលទ្ធផលឧបករណ៍នីមួយៗជាមួយនឹងប្រភពរបស់វា។",
+    "ការអនុវត្តគោលនយោបាយលើការហៅឧបករណ៍នីមួយៗបង្ហាញថាវាជាការការពារដ៏មានប្រសិទ្ធភាពបំផុតមួយ។",
+    "ការការពារផ្អែកលើច្បាប់បានបរាជ័យដោយសារតែការវាយប្រហារដែលមិនត្រូវគ្នា ឬសកម្មភាពយឺតយ៉ាវ។"
+   ]
+  },
+  "zh-CN": {
+   "title": "ClawDojo：针对个人代理的安全、可编程防御测试",
+   "summary": "研究人员构建了 ClawDojo，在未修改的个人代理上运行真实的防御代码，以测试针对工具中注入指令的防御效果。它标记工具结果，分别对外设任务完成度与攻击成功率进行评分，并衡量防御的实用性成本。对五个模型的 11 种防御配置进行的测试表明，对每次工具调用强制执行策略是最有效的防御之一，而基于规则的防御则失败了。",
+   "impact": "该工具可以帮助安全团队和开发人员安全地评估个人代理的防御能力。它可能提供一种方法来衡量实用性成本，并了解某些基于规则的防御失败的原因。",
+   "keyPoints": [
+    "ClawDojo 在未修改的个人代理上运行真实的防御代码。",
+    "它使用来源标记每个工具结果。",
+    "对每次工具调用强制执行策略是被证明最有效的防御措施之一。",
+    "基于规则的防御因规则匹配攻击少、钩子未看到攻击或行动过迟而失败。"
+   ]
+  },
+  "ko": {
+   "title": "ClawDojo: 개인 에이전트를 위한 안전하고 프로그래밍 가능한 방어 테스트",
+   "summary": "연구원들은 수정되지 않은 개인 에이전트에서 실제 방어 코드를 실행하여 도구 내 주입된 명령에 대응하는 테스트를 수행하는 ClawDojo를 구축했습니다. 이 도구는 도구 결과를 레이블링하고 작업 완료와 공격 성공을 별도로 채점하며 방어의 유틸리티 비용을 측정합니다. 5개 모델에 대한 11가지 방어 구성 테스트 결과, 각 도구 호출에 정책을 적용하는 것이 가장 효과적인 방어 중 하나인 반면 규칙 기반 방어는 실패했습니다.",
+   "impact": "이 도구는 보안 팀과 개발자가 개인 에이전트의 방어를 안전하게 평가하는 데 도움을 줄 수 있습니다. 유틸리티 비용을 측정하고 특정 규칙 기반 방어가 실패한 이유를 파악하는 수단을 제공할 수 있습니다.",
+   "keyPoints": [
+    "ClawDojo는 수정되지 않은 개인 에이전트에서 실제 방어 코드를 실행합니다.",
+    "모든 도구 결과에 출처를 레이블링합니다.",
+    "각 도구 호출에 대한 정책 집행은 가장 효과적인 방어 중 하나로 나타났습니다.",
+    "규칙 기반 방어는 일치하는 공격이 적거나, 훅이 공격을 감지하지 못하거나, 늦게 대응하여 실패했습니다."
+   ]
+  }
+ }
+}

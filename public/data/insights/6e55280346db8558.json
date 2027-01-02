@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "6e55280346db8558",
+ "contentHash": "03317dcfc861df94",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:38:08.265Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Separating Detection and Dissemination Agents for V2X Misbehavior Alerts Without a Roadside Unit",
+   "summary": "Connected vehicles must warn each other directly over V2V when no roadside unit is in reach, requiring receivers to decide whether to relay the warning. An in-vehicle design can handle this through either one integrated agent or two separate agents for detection and forwarding. This research explores how these agent structures function without infrastructure support.",
+   "impact": "This research could help developers design more effective in-vehicle alert systems for connected vehicles. Understanding how to divide detection and forwarding tasks may improve network communication and safety protocols in V2V environments.",
+   "keyPoints": [
+    "Connected vehicles warn each other directly over V2V without roadside units.",
+    "Receiving vehicles must decide whether to relay incoming warnings.",
+    "In-vehicle designs can use an integrated agent or two separate agents for detection and forwarding."
+   ]
+  },
+  "km": {
+   "title": "ការបំបែកភ្នាក់ងាររកឃើញ និងផ្សព្វផ្សាយសម្រាប់ការជូនដំណឹងពីការប្រព្រឹត្តខុស V2X ដោយគ្មានអង្គភាពអមផ្លូវ",
+   "summary": "យានយន្តដែលបានតភ្ជាប់ត្រូវតែព្រមានគ្នាទៅវិញទៅមកដោយផ្ទាល់តាមរយៈ V2V នៅពេលដែលគ្មានអង្គភាពអមផ្លូវស្ថិតក្នុងចម្ងាយដែលអាចទៅដល់ ដែលតម្រូវឱ្យអ្នកទទួលសម្រេចចិត្តថាតើត្រូវបញ្ជូនការព្រមានបន្តដែរឬទេ។ ការរចនាខាងក្នុងយានយន្តអាចដោះស្រាយការរកឃើញ និងការបញ្ជូនបន្តតាមរយៈភ្នាក់ងាររួមបញ្ចូលគ្នាតែមួយ ឬភ្នាក់ងារដាច់ដោយឡែកពីរ។ ការស្រាវជ្រាវនេះស្វែងយល់ពីរបៀបដែលរចនាសម្ព័ន្ធភ្នាក់ងារទាំងនេះដំណើរការដោយគ្មានការគាំទ្រពីហេដ្ឋារចនាសម្ព័ន្ធ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយអ្នកអភិវឌ្ឍន៍រចនាប្រព័ន្ធជូនដំណឹងក្នុងយានយន្តដែលមានប្រសិទ្ធភាពជាងមុនសម្រាប់យានយន្តដែលបានតភ្ជាប់។ ការយល់ដឹងពីរបៀបបែងចែកភារកិច្ចរកឃើញ និងការបញ្ជូនបន្តអាចកែលម្អការទំនាក់ទំនងបណ្តាញ និងពិធីការសុវត្ថិភាពនៅក្នុងបរិយាកាស V2V។",
+   "keyPoints": [
+    "យានយន្តដែលបានតភ្ជាប់ព្រមានគ្នាទៅវិញទៅមកដោយផ្ទាល់តាមរយៈ V2V ដោយគ្មានអង្គភាពអមផ្លូវ។",
+    "យានយន្តដែលទទួលត្រូវតែសម្រេចចិត្តថាតើត្រូវបញ្ជូនការព្រមានដែលចូលមកបន្តដែរឬទេ។",
+    "ការរចនាខាងក្នុងយានយន្តអាចប្រើប្រាស់ភ្នាក់ងាររួមបញ្ចូលគ្នា ឬភ្នាក់ងារដាច់ដោយឡែកពីរសម្រាប់ការរកឃើញ និងការបញ្ជូនបន្ត។"
+   ]
+  },
+  "zh-CN": {
+   "title": "在没有路侧单元的情况下分离 V2X 违规警报的检测与传播代理",
+   "summary": "当没有路侧单元在范围内时，互联车辆必须直接通过 V2V 互相发出警告，并且每个接收器必须决定是否转发该警告。车内设计可以将检测和转发交给一个集成代理，或者交给两个独立的代理。这项研究探讨了这些代理结构在没有基础设施支持的情况下如何运作。",
+   "impact": "这项研究可能有助于开发者为互联车辆设计更有效的车内警报系统。了解如何划分检测和转发任务可能会改善 V2V 环境中的网络通信和安全协议。",
+   "keyPoints": [
+    "互联车辆在没有路侧单元的情况下直接通过 V2V 互相发出警告。",
+    "接收车辆必须决定是否转发传入的警告。",
+    "车内设计可以使用一个集成代理或两个独立的代理来进行检测和转发。"
+   ]
+  },
+  "ko": {
+   "title": "노변 장치 없는 V2X 이상 행위 경고를 위한 탐지 및 전파 에이전트 분리",
+   "summary": "노변 장치가 닿지 않는 곳에 있을 때 커넥티드 카는 V2V를 통해 서로 직접 경고해야 하며, 각 수신자는 경고를 중계할지 여부를 결정해야 합니다. 차량 내 설계는 탐지 및 전달을 하나의 통합된 에이전트에 맡기거나 두 개의 별도 에이전트에 맡길 수 있습니다. 이 연구는 인프라 지원 없이 이러한 에이전트 구조가 어떻게 작동하는지 탐구합니다.",
+   "impact": "이 연구는 개발자들이 커넥티드 카를 위한 더 효과적인 차량 내 경고 시스템을 설계하는 데 도움을 줄 수 있습니다. 탐지 및 전달 작업을 분할하는 방법을 이해하면 V2V 환경에서의 네트워크 통신 및 안전 프로토콜이 향상될 수 있습니다.",
+   "keyPoints": [
+    "커넥티드 카는 노변 장치 없이 V2V를 통해 직접 서로 경고합니다.",
+    "수신 차량은 들어오는 경고를 중계할지 여부를 결정해야 합니다.",
+    "차량 내 설계는 탐지 및 전달을 위해 통합 에이전트 또는 두 개의 별도 에이전트를 사용할 수 있습니다."
+   ]
+  }
+ }
+}

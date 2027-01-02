@@ -1,0 +1,50 @@
+{
+ "schemaVersion": 1,
+ "articleId": "57b691ff67c61144",
+ "contentHash": "9e0580d29c646314",
+ "model": "gemini-flash-lite-latest",
+ "generatedAt": "2027-01-02T06:38:54.468Z",
+ "basedOn": "excerpt",
+ "languages": {
+  "en": {
+   "title": "Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries",
+   "summary": "Cryptanalytic model extraction aims to recover functionally equivalent weights of a black-box neural network up to unavoidable symmetries. Previous full-parameter Transformer attacks required continuous post-embedding inputs or idealized FP64 arithmetic. The study explores whether adversaries can achieve extraction under more realistic constraints.",
+   "impact": "This research could help security teams and developers understand the vulnerability of transformer models to cryptanalytic extraction under finite-precision and discrete-token query limitations.",
+   "keyPoints": [
+    "Cryptanalytic model extraction seeks functionally equivalent weight recovery of black-box neural networks.",
+    "Existing full-parameter Transformer attacks previously required continuous post-embedding inputs or idealized FP64 arithmetic.",
+    "The research focuses on GPT-2-style Transformers under finite-precision discrete-token queries."
+   ]
+  },
+  "km": {
+   "title": "ការទាញយកប៉ារ៉ាម៉ែត្រពេញលេញនៃ GPT-2-Style Transformers ក្រោមសំណួរតួអក្សរដាច់ដោយឡែកដែលមានភាពជាក់លាក់កំណត់",
+   "summary": "ការទាញយកគំរូ cryptanalytic ស្វែងរកការសង្គ្រោះទម្ងន់ដែលស្មើគ្នានៃមុខងារនៃបណ្តាញសរសៃប្រសាទប្រអប់ខ្មៅ។ ការវាយប្រហារ Transformer ប៉ារ៉ាម៉ែត្រពេញលេញដែលមានស្រាប់ទាមទារនូវការបញ្ចូលក្រោយការបង្កប់ជាបន្តបន្ទាប់ ឬនព្វន្ត FP64 ដែលល្អឥតខ្ចោះ។ ការសិក្សានេះពិនិត្យមើលថាតើគូប្រជែងអាចសម្រេចបាននូវការទាញយកក្រោមការកំណត់ជាក់ស្តែងជាងមុនដែរឬទេ។",
+   "impact": "ការស្រាវជ្រាវនេះអាចជួយក្រុមសន្តិសុខនិងអ្នកអភិវឌ្ឍន៍ឱ្យយល់ពីភាពងាយរងគ្រោះនៃគំរូ transformer ចំពោះការទាញយក cryptanalytic ក្រោមភាពជាក់លាក់កំណត់និងដែនកំណត់សំណួរតួអក្សរដាច់ដោយឡែក។",
+   "keyPoints": [
+    "ការទាញយកគំរូ cryptanalytic ស្វែងរកការសង្គ្រោះទម្ងន់ដែលស្មើគ្នានៃមុខងារនៃបណ្តាញសរសៃប្រសាទប្រអប់ខ្មៅ។",
+    "ការវាយប្រហារ Transformer ប៉ារ៉ាម៉ែត្រពេញលេញដែលមានស្រាប់ پێველទាមទារនូវការបញ្ចូលក្រោយការបង្កប់ជាបន្តបន្ទាប់ ឬនព្វន្ត FP64 ដែលល្អឥតខ្ចោះ។",
+    "ការស្រាវជ្រាវផ្តោតលើ GPT-2-Style Transformers ក្រោមសំណួរតួអក្សរដាច់ដោយឡែកដែលមានភាពជាក់លាក់កំណត់។"
+   ]
+  },
+  "zh-CN": {
+   "title": "有限精度离散词元查询下 GPT-2-Style Transformers 的全参数提取",
+   "summary": "密码分析模型提取旨在恢复黑盒神经网络功能上等效的权重。现有的全参数 Transformer 攻击需要连续的嵌入后输入或理想化的 FP64 算术。该研究探讨了攻击者是否能在更现实的约束下实现提取。",
+   "impact": "这项研究可能有助于安全团队和开发人员理解 Transformer 模型在有限精度和离散词元查询限制下面临密码分析提取的脆弱性。",
+   "keyPoints": [
+    "密码分析模型提取寻求恢复黑盒神经网络功能上等效的权重。",
+    "现有的全参数 Transformer 攻击以前需要连续的嵌入后输入或理想化的 FP64 算术。",
+    "研究重点关注有限精度离散词元查询下的 GPT-2-Style Transformers。"
+   ]
+  },
+  "ko": {
+   "title": "유한 정밀도 이산 토큰 쿼리 하에서의 GPT-2-Style Transformers 전체 파라미터 추출",
+   "summary": "암호분석적 모델 추출은 블랙박스 신경망의 기능적으로 동등한 가중치 복구를 목표로 합니다. 기존의 전체 파라미터 Transformer 공격은 연속적인 임베딩 후 입력 또는 이상적인 FP64 산술을 요구했습니다. 본 연구는 공격자가 더 현실적인 제약 하에서 추출을 달성할 수 있는지 탐구합니다.",
+   "impact": "이 연구는 보안 팀과 개발자가 유한 정밀도 및 이산 토큰 쿼리 제한 하에서 transformer 모델이 암호분석적 추출에 취약할 수 있음을 이해하는 데 도움이 될 수 있습니다.",
+   "keyPoints": [
+    "암호분석적 모델 추출은 블랙박스 신경망의 기능적으로 동등한 가중치 복구를 추구합니다.",
+    "기존의 전체 파라미터 Transformer 공격은 연속적인 임베딩 후 입력 또는 이상적인 FP64 산술을 요구했습니다.",
+    "이 연구는 유한 정밀도 이산 토큰 쿼리 하의 GPT-2-Style Transformers에 초점을 맞추고 있습니다."
+   ]
+  }
+ }
+}
